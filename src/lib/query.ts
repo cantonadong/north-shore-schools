@@ -71,7 +71,7 @@ export function rankSchools(list: School[], f: Pick<State, 'sort' | 'dir' | 'wei
   const sign = dir === 'desc' ? -1 : 1
   const byName = (a: Row, b: Row) => a.school.name.localeCompare(b.school.name)
   if (sort === 'name') return rows.sort((a, b) => sign * byName(a, b))
-  const attainment = ['ue', 'l3', 'l2', 'l1', 'retention17'].includes(sort)
+  const attainment = ['ue', 'l3', 'l2', 'l1', 'retention17', 'tertiary', 'degree'].includes(sort)
   const ranked = (r: Row) => r.value !== null && !(attainment && smallCohort(r.school))
   rows.sort((a, b) => Number(ranked(b)) - Number(ranked(a)) || (ranked(a) ? sign * (a.value! - b.value!) : 0) || byName(a, b))
   rows.forEach((r, i) => {

@@ -23,7 +23,7 @@ export const SUMMARY_LABEL: Record<SummaryKey, L> = {
   curriculum: l('课程能否照顾所有学生？', 'How well does the curriculum respond to all learners?'), improvement: l('规划能否支撑持续改进？', 'How well do planning and conditions support improvement?'),
   inclusion: l('是否包容并关注身心健康？', 'How well does the school include all learners?'), community: l('家校合作如何？', 'How well does the school partner with families?'),
 }
-export const ATTAINMENT_LABEL: Record<AttainmentKey, L> = { l1: l('NCEA 1 级', 'NCEA Level 1'), l2: l('NCEA 2 级', 'NCEA Level 2'), l3: l('NCEA 3 级', 'NCEA Level 3'), ue: l('大学入学 UE', 'University Entrance'), retention17: l('留校至 17 岁', 'Retained to 17') }
+export const ATTAINMENT_LABEL: Record<AttainmentKey, L> = { l1: l('NCEA 1 级', 'NCEA Level 1'), l2: l('NCEA 2 级', 'NCEA Level 2'), l3: l('NCEA 3 级', 'NCEA Level 3'), ue: l('大学入学 UE', 'University Entrance'), retention17: l('留校至 17 岁', 'Retained to 17'), tertiary: l('升读大专院校', 'Into tertiary study'), degree: l('升读学位课程', 'Into degree study') }
 
 // ---- ERO 达标档位（小学、初中的主要学业依据） ----
 export const BAND_KEYS: BandKey[] = ['reading', 'writing', 'maths', 'attendance']
@@ -115,6 +115,8 @@ export const METRICS: Metric[] = [
   att('l2', l('L2', 'L2'), '离校生中至少达到 NCEA 2 级或同等水平的比例。', 'Share of leavers with at least NCEA Level 2 or equivalent.'),
   att('l1', l('L1', 'L1'), '离校生中至少达到 NCEA 1 级或同等水平的比例。', 'Share of leavers with at least NCEA Level 1 or equivalent.'),
   att('retention17', l('留校', 'Retention'), '离校生中读到 17 岁或以上才离校的比例。', 'Share of leavers who stayed to age 17 or older.'),
+  att('degree', l('读学位', 'Degree'), '离校一年后在新西兰就读学士或以上课程的比例。最新一届是 2024 年离校生；出国留学或间隔年的学生不计入。', 'Share of leavers studying at bachelor level or above in New Zealand one year after leaving. Latest cohort: 2024 leavers. Study overseas and gap years are not counted.'),
+  att('tertiary', l('升学', 'Tertiary'), '离校一年后在新西兰就读任何大专课程（含职业课程）的比例。最新一届是 2024 年离校生；出国留学或间隔年的学生不计入。', 'Share of leavers in any tertiary study in New Zealand, vocational included, one year after leaving. Latest cohort: 2024 leavers. Study overseas and gap years are not counted.'),
   { key: 'eroMean', label: l('ERO 平均评级', 'ERO average rating'), short: l('ERO', 'ERO'), group: 'ero', levels: [], better: 1, scale: [0, 4], get: eroMean, format: (v) => v.toFixed(2), hint: l('教育评估署 2026 年新版报告 14 个领域的平均档位（满分 4）。平均值由本站计算，ERO 本身不给总评。', 'Average of the 14 judgements in ERO reports since mid-2026 (out of 4). Calculated by this site; ERO gives no overall grade.') },
   { key: 'vsExpected', label: l('超出预期', 'Versus expected'), short: l('超预期', 'vs exp.'), group: 'derived', levels: ['secondary'], better: 1, scale: null, get: vsExpected, format: pp, hint: l(`NCEA 3 级达成率减去同等 EQI 学校的预期值（百分点）。本站用 ${eqiFit.n} 所学校线性回归估算，仅供参考。`, `NCEA Level 3 rate minus the rate expected for the school's EQI (percentage points). A linear estimate by this site from ${eqiFit.n} schools; indicative only.`) },
   { key: 'l3Trend', label: l('三年变化', 'Three-year change'), short: l('变化', 'Change'), group: 'derived', levels: ['secondary'], better: 1, scale: null, get: l3Trend, format: pp, hint: l('NCEA 3 级达成率从最早到最新一年的变化（百分点），通常为 2023 至 2025 年。', 'Change in the NCEA Level 3 rate from the first to the latest year (percentage points), usually 2023 to 2025.') },
@@ -126,9 +128,9 @@ export const metricsFor = (level: Level) => METRICS.filter((m) => !m.levels.leng
 export const metricByKey = Object.fromEntries(METRICS.map((m) => [m.key, m])) as Record<MetricKey, Metric>
 
 // ---- 综合分：用户自定权重 ----
-export type WeightKey = Exclude<MetricKey, 'basics' | 'l1' | 'eqi' | 'roll' | 'intlPct'>
+export type WeightKey = Exclude<MetricKey, 'basics' | 'l1' | 'tertiary' | 'eqi' | 'roll' | 'intlPct'>
 export type Weights = Record<WeightKey, number>
-export const WEIGHT_KEYS: WeightKey[] = ['reading', 'writing', 'maths', 'attendance', 'ue', 'l3', 'l2', 'retention17', 'eroMean', 'vsExpected', 'l3Trend']
+export const WEIGHT_KEYS: WeightKey[] = ['reading', 'writing', 'maths', 'attendance', 'ue', 'l3', 'l2', 'retention17', 'degree', 'eroMean', 'vsExpected', 'l3Trend']
 const weights = (w: Partial<Weights>) => Object.fromEntries(WEIGHT_KEYS.map((k) => [k, w[k] ?? 0])) as Weights
 export interface Preset { id: string; label: L; note: L; weights: Weights }
 const eroOnly: Preset = { id: 'ero', label: l('官方评级', 'ERO ratings'), note: l('只看 ERO 14 项评级', 'Only the 14 ERO judgements'), weights: weights({ eroMean: 100 }) }
@@ -139,7 +141,7 @@ const junior: Preset[] = [
 ]
 const senior: Preset[] = [
   { id: 'balanced', label: l('均衡', 'Balanced'), note: l('兼顾成绩、评级与进步', 'Results, ratings and progress'), weights: weights({ ue: 15, l3: 25, l2: 10, retention17: 10, eroMean: 15, vsExpected: 15, l3Trend: 10 }) },
-  { id: 'academic', label: l('升学优先', 'University focus'), note: l('看重大学入学与高阶成绩', 'University Entrance and senior results'), weights: weights({ ue: 45, l3: 40, l2: 15 }) },
+  { id: 'academic', label: l('升学优先', 'University focus'), note: l('看重升读学位、大学入学与高阶成绩', 'Degree study, University Entrance and senior results'), weights: weights({ degree: 40, l3: 35, ue: 15, l2: 10 }) },
   { id: 'growth', label: l('超出预期', 'Value added'), note: l('看重超出生源预期与进步', 'Results above expectation, and progress'), weights: weights({ l3: 15, retention17: 10, eroMean: 15, vsExpected: 40, l3Trend: 20 }) },
   eroOnly,
 ]

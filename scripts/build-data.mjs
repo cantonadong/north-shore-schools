@@ -2,7 +2,7 @@
 import { readFile } from 'node:fs/promises'
 import { areaOf, authorityOf, boardOf, ERO_AREAS, path, readJson, writeJson } from './config.mjs'
 
-const METRICS = ['l1', 'l2', 'l3', 'ue', 'retention17']
+const METRICS = ['l1', 'l2', 'l3', 'ue', 'retention17', 'tertiary', 'degree']
 const directory = await readJson(path('data/sources/directory.json'))
 const ero = await readJson(path('data/sources/ero.json'))
 const bandFile = await readJson(path('data/manual/ero-bands.json'), { records: [] })
@@ -31,7 +31,7 @@ for (const [id, m] of Object.entries(byId)) {
   for (const k of METRICS) m[k]?.sort((a, b) => a.year - b.year)
   const at = (k, y) => m[k]?.find((p) => p.year === y)?.value
   for (const y of new Set(METRICS.flatMap((k) => m[k]?.map((p) => p.year) ?? [])))
-    for (const [hi, lo] of [['l1', 'l2'], ['l2', 'l3'], ['l3', 'ue']])
+    for (const [hi, lo] of [['l1', 'l2'], ['l2', 'l3'], ['l3', 'ue'], ['tertiary', 'degree']])
       if (at(hi, y) < at(lo, y)) errors.push(`${id}/${y}: ${hi} 低于 ${lo}，不可能`)
 }
 

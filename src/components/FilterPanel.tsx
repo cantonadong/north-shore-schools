@@ -83,7 +83,7 @@ export function FilterPanel({state:s,set}:ViewProps) {
     <section className="space-y-2 border-t border-line pt-4">
       <h3 className="font-semibold">{t(l('数据门槛','Thresholds'))}</h3>
       <p className="text-xs text-muted">{t(l('设了门槛后，没有该项数据的学校会被隐藏。','Setting a threshold hides schools missing that measure.'))}</p>
-      {s.level==='secondary' ? (['l3','ue','l2','retention17'] as const).map(k=><div key={k}>{slider(k)}</div>) :
+      {s.level==='secondary' ? (['l3','ue','degree','l2','retention17'] as const).map(k=><div key={k}>{slider(k)}</div>) :
         s.level!=='specialist' && BAND_KEYS.map(k=><label key={k} className="block">{t(l(`${metricByKey[k].label.zh}至少`,`Minimum for ${metricByKey[k].label.en.toLowerCase()}`))}
           <select className={select+' mt-1 w-full'} value={s.min[k] ?? 0} onChange={e=>bound('min',k,+e.target.value)}>
             <option value="0">{t(any)}</option>

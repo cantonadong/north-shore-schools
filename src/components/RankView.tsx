@@ -39,7 +39,7 @@ export function RankView(props:ViewProps & {rows:Row[]}) {
   const reduced = useReducedMotion()
   const specialist = level==='specialist'
   const junior = level==='primary' || level==='intermediate'
-  const columns:MetricKey[] = junior ? BAND_KEYS : ['ue','l3','eroMean','eqi']
+  const columns:MetricKey[] = junior ? BAND_KEYS : ['l3','ue','degree','eqi']
   const metric = sort==='score'||sort==='name'?null:metricByKey[sort]
   const diverges = sort==='l3Trend'||sort==='vsExpected'
   const extent = Math.max(1,...rows.map(r=>Math.abs(r.value ?? 0)))
@@ -128,7 +128,7 @@ export function RankView(props:ViewProps & {rows:Row[]}) {
       {!specialist && <div className={grid+' sticky top-0 z-10 hidden bg-surface text-xs font-semibold text-muted @min-[940px]:grid'}>
         <span/><div className="flex flex-wrap gap-x-3">{heading('name')}{sort!=='name' && heading(sort)}</div>
         <div className={cells}>{columns.map(heading)}</div>
-        <div className="flex justify-center gap-2">{junior && heading('eqi')}{junior?heading('eroMean'):<span className="py-3">{t(l('ERO 报告','ERO report'))}</span>}</div>
+        <div className="flex justify-center gap-2">{junior && heading('eqi')}{heading('eroMean')}</div>
       </div>}
       {rows.slice(0,missing<0?rows.length:missing).map(renderRow)}
       {missing>=0 && <>

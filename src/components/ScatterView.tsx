@@ -10,7 +10,7 @@ export default function ScatterView({state,set,rows}:ViewProps & {rows:Row[]}) {
   const [active,highlight]=useState<number>()
   if(state.level==='specialist') return <EmptyNote>{t(l('特教学校没有可比的学业数据。','Comparable results are unavailable for specialist schools.'))}</EmptyNote>
   const senior=state.level==='secondary'
-  const options:MetricKey[]=senior?['l3','ue','l2','retention17']:['basics',...BAND_KEYS]
+  const options:MetricKey[]=senior?['l3','ue','degree','tertiary','l2','retention17']:['basics',...BAND_KEYS]
   const key=state.focus && options.includes(state.focus)?state.focus:options[0]
   const metric=metricByKey[key]
   const label=t(metric.label)

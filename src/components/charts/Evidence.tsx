@@ -51,7 +51,7 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
           {point && <Link url={point.url}>{point.year}</Link>}
           {k==='roll' && s.rollDate && <small> · {s.rollDate}</small>}
           {k==='eroMean' && <small>{s.ero?.latest?.date.slice(0,7)}</small>}
-          {m.group==='attainment' && (!drawer?<div className="relative my-3 h-px bg-line"><span className="absolute size-3 -translate-1/2 rounded-full" style={{left:v+'%',background:SERIES[i]}}/></div>:k!=='retention17' && (s.attainment?.[k as AttainmentKey]?.filter(p=>p.year>=2023&&p.year<=2025).length??0)>1 && <Trend list={[s]} mini={k as AttainmentKey}/>)}
+          {m.group==='attainment' && (!drawer?<div className="relative my-3 h-px bg-line"><span className="absolute size-3 -translate-1/2 rounded-full" style={{left:v+'%',background:SERIES[i]}}/></div>:k!=='retention17' && (s.attainment?.[k as AttainmentKey]?.length??0)>1 && <Trend list={[s]} mini={k as AttainmentKey}/>)}
         </>}
         {best && <span className="ml-1 rounded bg-sea-soft px-1 text-xs text-sea">{t(l('最高','Highest'))}</span>}
       </>

@@ -5,7 +5,7 @@ export type Level = 'primary' | 'intermediate' | 'secondary' | 'specialist'
 export type BandKey = 'reading' | 'writing' | 'maths' | 'attendance'
 /** ERO 量词档位：1 不到三分之一 … 6 几乎全部；null = 报告用词没有对应的官方区间 */
 export type Band = 1 | 2 | 3 | 4 | 5 | 6
-export type AttainmentKey = 'l1' | 'l2' | 'l3' | 'ue' | 'retention17'
+export type AttainmentKey = 'l1' | 'l2' | 'l3' | 'ue' | 'retention17' | 'tertiary' | 'degree'
 export type EroKey =
   | 'achievement' | 'progress' | 'literacy' | 'numeracy' | 'attendance' | 'engagement' | 'equity'
   | 'leadership' | 'teaching' | 'curriculum' | 'assessment' | 'additionalNeeds' | 'improvement' | 'governance'

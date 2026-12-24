@@ -57,7 +57,7 @@ test('URL 往返一致；非法参数回落默认值', () => {
   for (const level of LEVELS) expect(fromQuery(toQuery(at(level)))).toEqual(at(level))
   expect(fromQuery('')).toEqual(defaults)
   expect(fromQuery('sort=constructor:up&min=__proto__:1&areas=x&w=1-2')).toEqual({ ...defaults, areas: [] })
-  expect(WEIGHT_KEYS).toHaveLength(11)
+  expect(WEIGHT_KEYS).toHaveLength(12)
 })
 test('默认排名快照（数据更新后请人工核对再用 vitest -u 更新）', () => {
   for (const level of ['primary', 'intermediate', 'secondary'] as const) {

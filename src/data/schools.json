@@ -136,6 +136,52 @@
       "url": "https://www.educationcounts.govt.nz/find-school/school/qualifications/ncea-level-1?district=&region=&school=25",
       "cohort": 252
      }
+    ],
+    "tertiary": [
+     {
+      "year": 2022,
+      "value": 58.3,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=25",
+      "cohort": 252
+     },
+     {
+      "year": 2023,
+      "value": 58.9,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=25",
+      "cohort": 248
+     },
+     {
+      "year": 2024,
+      "value": 55.3,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=25",
+      "cohort": 257
+     }
+    ],
+    "degree": [
+     {
+      "year": 2022,
+      "value": 36.1,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=25",
+      "cohort": 252
+     },
+     {
+      "year": 2023,
+      "value": 40.7,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=25",
+      "cohort": 248
+     },
+     {
+      "year": 2024,
+      "value": 35,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=25",
+      "cohort": 257
+     }
     ]
    },
    "bands": null,
@@ -302,6 +348,52 @@
       "source": "Kiwiblog",
       "url": "https://www.kiwiblog.co.nz/2026/09/impressive_ue_for_leavers_school_2025.html"
      }
+    ],
+    "tertiary": [
+     {
+      "year": 2022,
+      "value": 59.8,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=27",
+      "cohort": 261
+     },
+     {
+      "year": 2023,
+      "value": 60.5,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=27",
+      "cohort": 261
+     },
+     {
+      "year": 2024,
+      "value": 64.3,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=27",
+      "cohort": 277
+     }
+    ],
+    "degree": [
+     {
+      "year": 2022,
+      "value": 37.2,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=27",
+      "cohort": 261
+     },
+     {
+      "year": 2023,
+      "value": 38.7,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=27",
+      "cohort": 261
+     },
+     {
+      "year": 2024,
+      "value": 43,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=27",
+      "cohort": 277
+     }
     ]
    },
    "bands": null,
@@ -455,6 +547,52 @@
       "value": 74.1,
       "source": "Kiwiblog",
       "url": "https://www.kiwiblog.co.nz/2026/09/top_70_schools_university_entrance_ue_for_leavers.html"
+     }
+    ],
+    "tertiary": [
+     {
+      "year": 2022,
+      "value": 67.1,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=28",
+      "cohort": 662
+     },
+     {
+      "year": 2023,
+      "value": 67.9,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=28",
+      "cohort": 610
+     },
+     {
+      "year": 2024,
+      "value": 71.1,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=28",
+      "cohort": 615
+     }
+    ],
+    "degree": [
+     {
+      "year": 2022,
+      "value": 56.9,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=28",
+      "cohort": 662
+     },
+     {
+      "year": 2023,
+      "value": 54.9,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=28",
+      "cohort": 610
+     },
+     {
+      "year": 2024,
+      "value": 57.1,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=28",
+      "cohort": 615
      }
     ]
    },
@@ -667,6 +805,52 @@
       "url": "https://www.educationcounts.govt.nz/find-school/school/qualifications/ncea-level-1?school=30",
       "cohort": 140
      }
+    ],
+    "tertiary": [
+     {
+      "year": 2022,
+      "value": 42.5,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=30",
+      "cohort": 106
+     },
+     {
+      "year": 2023,
+      "value": 45.1,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=30",
+      "cohort": 113
+     },
+     {
+      "year": 2024,
+      "value": 50.4,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=30",
+      "cohort": 141
+     }
+    ],
+    "degree": [
+     {
+      "year": 2022,
+      "value": 20.8,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=30",
+      "cohort": 106
+     },
+     {
+      "year": 2023,
+      "value": 24.8,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=30",
+      "cohort": 113
+     },
+     {
+      "year": 2024,
+      "value": 24.1,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=30",
+      "cohort": 141
+     }
     ]
    },
    "bands": null,
@@ -833,6 +1017,52 @@
       "source": "Kiwiblog",
       "url": "https://www.kiwiblog.co.nz/2026/09/impressive_ue_for_leavers_school_2025.html"
      }
+    ],
+    "tertiary": [
+     {
+      "year": 2022,
+      "value": 51.7,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=31",
+      "cohort": 118
+     },
+     {
+      "year": 2023,
+      "value": 39.8,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=31",
+      "cohort": 98
+     },
+     {
+      "year": 2024,
+      "value": 44.7,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=31",
+      "cohort": 94
+     }
+    ],
+    "degree": [
+     {
+      "year": 2022,
+      "value": 28.8,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=31",
+      "cohort": 118
+     },
+     {
+      "year": 2023,
+      "value": 24.5,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=31",
+      "cohort": 98
+     },
+     {
+      "year": 2024,
+      "value": 26.6,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=31",
+      "cohort": 94
+     }
     ]
    },
    "bands": null,
@@ -998,6 +1228,52 @@
       "value": 58.4,
       "source": "Kiwiblog",
       "url": "https://www.kiwiblog.co.nz/2026/09/impressive_ue_for_leavers_school_2025.html"
+     }
+    ],
+    "tertiary": [
+     {
+      "year": 2022,
+      "value": 60.1,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=32",
+      "cohort": 248
+     },
+     {
+      "year": 2023,
+      "value": 63.2,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=32",
+      "cohort": 228
+     },
+     {
+      "year": 2024,
+      "value": 65,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=32",
+      "cohort": 280
+     }
+    ],
+    "degree": [
+     {
+      "year": 2022,
+      "value": 39.9,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=32",
+      "cohort": 248
+     },
+     {
+      "year": 2023,
+      "value": 39.9,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=32",
+      "cohort": 228
+     },
+     {
+      "year": 2024,
+      "value": 42.9,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=32",
+      "cohort": 280
      }
     ]
    },
@@ -1230,6 +1506,52 @@
       "source": "Kiwiblog",
       "url": "https://www.kiwiblog.co.nz/2026/09/impressive_ue_for_leavers_school_2025.html"
      }
+    ],
+    "tertiary": [
+     {
+      "year": 2022,
+      "value": 84.5,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=35",
+      "cohort": 116
+     },
+     {
+      "year": 2023,
+      "value": 84.5,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=35",
+      "cohort": 110
+     },
+     {
+      "year": 2024,
+      "value": 84.1,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=35",
+      "cohort": 132
+     }
+    ],
+    "degree": [
+     {
+      "year": 2022,
+      "value": 77.6,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=35",
+      "cohort": 116
+     },
+     {
+      "year": 2023,
+      "value": 72.7,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=35",
+      "cohort": 110
+     },
+     {
+      "year": 2024,
+      "value": 80.3,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=35",
+      "cohort": 132
+     }
     ]
    },
    "bands": {
@@ -1392,6 +1714,52 @@
       "source": "Kiwiblog",
       "url": "https://www.kiwiblog.co.nz/2026/09/top_70_schools_university_entrance_ue_for_leavers.html"
      }
+    ],
+    "tertiary": [
+     {
+      "year": 2022,
+      "value": 65.8,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=36",
+      "cohort": 322
+     },
+     {
+      "year": 2023,
+      "value": 75.4,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=36",
+      "cohort": 353
+     },
+     {
+      "year": 2024,
+      "value": 68.9,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=36",
+      "cohort": 370
+     }
+    ],
+    "degree": [
+     {
+      "year": 2022,
+      "value": 48.8,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=36",
+      "cohort": 322
+     },
+     {
+      "year": 2023,
+      "value": 61.5,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=36",
+      "cohort": 353
+     },
+     {
+      "year": 2024,
+      "value": 58.9,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=36",
+      "cohort": 370
+     }
     ]
    },
    "bands": null,
@@ -1551,6 +1919,52 @@
       "value": 79.9,
       "source": "Kiwiblog",
       "url": "https://www.kiwiblog.co.nz/2026/09/top_70_schools_university_entrance_ue_for_leavers.html"
+     }
+    ],
+    "tertiary": [
+     {
+      "year": 2022,
+      "value": 73,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=37",
+      "cohort": 433
+     },
+     {
+      "year": 2023,
+      "value": 69.2,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=37",
+      "cohort": 442
+     },
+     {
+      "year": 2024,
+      "value": 69,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=37",
+      "cohort": 509
+     }
+    ],
+    "degree": [
+     {
+      "year": 2022,
+      "value": 56.4,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=37",
+      "cohort": 433
+     },
+     {
+      "year": 2023,
+      "value": 53.8,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=37",
+      "cohort": 442
+     },
+     {
+      "year": 2024,
+      "value": 55.6,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=37",
+      "cohort": 509
      }
     ]
    },
@@ -1725,6 +2139,52 @@
       "value": 83,
       "source": "Kiwiblog",
       "url": "https://www.kiwiblog.co.nz/2026/09/impressive_ue_for_leavers_school_2025.html"
+     }
+    ],
+    "tertiary": [
+     {
+      "year": 2022,
+      "value": 76,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=38",
+      "cohort": 437
+     },
+     {
+      "year": 2023,
+      "value": 74.7,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=38",
+      "cohort": 359
+     },
+     {
+      "year": 2024,
+      "value": 76.3,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=38",
+      "cohort": 400
+     }
+    ],
+    "degree": [
+     {
+      "year": 2022,
+      "value": 65.9,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=38",
+      "cohort": 437
+     },
+     {
+      "year": 2023,
+      "value": 63.5,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=38",
+      "cohort": 359
+     },
+     {
+      "year": 2024,
+      "value": 65.3,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=38",
+      "cohort": 400
      }
     ]
    },
@@ -1936,6 +2396,52 @@
       "source": "Education Counts",
       "url": "https://www.educationcounts.govt.nz/find-school/school/retention?district=&region=&school=39",
       "cohort": 144
+     }
+    ],
+    "tertiary": [
+     {
+      "year": 2022,
+      "value": 71.2,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=39",
+      "cohort": 132
+     },
+     {
+      "year": 2023,
+      "value": 75.2,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=39",
+      "cohort": 137
+     },
+     {
+      "year": 2024,
+      "value": 69.3,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=39",
+      "cohort": 150
+     }
+    ],
+    "degree": [
+     {
+      "year": 2022,
+      "value": 56.1,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=39",
+      "cohort": 132
+     },
+     {
+      "year": 2023,
+      "value": 59.9,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=39",
+      "cohort": 137
+     },
+     {
+      "year": 2024,
+      "value": 52.7,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=39",
+      "cohort": 150
      }
     ]
    },
@@ -2229,6 +2735,52 @@
       "source": "Kiwiblog",
       "url": "https://www.kiwiblog.co.nz/2026/09/top_70_schools_university_entrance_ue_for_leavers.html"
      }
+    ],
+    "tertiary": [
+     {
+      "year": 2022,
+      "value": 70.8,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=432",
+      "cohort": 120
+     },
+     {
+      "year": 2023,
+      "value": 73,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=432",
+      "cohort": 111
+     },
+     {
+      "year": 2024,
+      "value": 60.4,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=432",
+      "cohort": 144
+     }
+    ],
+    "degree": [
+     {
+      "year": 2022,
+      "value": 52.5,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=432",
+      "cohort": 120
+     },
+     {
+      "year": 2023,
+      "value": 54.1,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=432",
+      "cohort": 111
+     },
+     {
+      "year": 2024,
+      "value": 46.5,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=432",
+      "cohort": 144
+     }
     ]
    },
    "bands": {
@@ -2451,6 +3003,52 @@
       "source": "Education Counts",
       "url": "https://www.educationcounts.govt.nz/find-school/school/qualifications/ncea-level-1?district=7603&region=2&school=563",
       "cohort": 344
+     }
+    ],
+    "tertiary": [
+     {
+      "year": 2022,
+      "value": 62.5,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=563",
+      "cohort": 315
+     },
+     {
+      "year": 2023,
+      "value": 64.2,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=563",
+      "cohort": 307
+     },
+     {
+      "year": 2024,
+      "value": 57.1,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=563",
+      "cohort": 317
+     }
+    ],
+    "degree": [
+     {
+      "year": 2022,
+      "value": 40.6,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=563",
+      "cohort": 315
+     },
+     {
+      "year": 2023,
+      "value": 40.7,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=563",
+      "cohort": 307
+     },
+     {
+      "year": 2024,
+      "value": 35.3,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=563",
+      "cohort": 317
      }
     ]
    },
@@ -2730,6 +3328,52 @@
       "source": "Education Counts",
       "url": "https://www.educationcounts.govt.nz/find-school/school/qualifications/ncea-level-1?school=854",
       "cohort": 51
+     }
+    ],
+    "tertiary": [
+     {
+      "year": 2022,
+      "value": 35,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=854",
+      "cohort": 60
+     },
+     {
+      "year": 2023,
+      "value": 42.5,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=854",
+      "cohort": 40
+     },
+     {
+      "year": 2024,
+      "value": 43.9,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=854",
+      "cohort": 41
+     }
+    ],
+    "degree": [
+     {
+      "year": 2022,
+      "value": 3.3,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=854",
+      "cohort": 60
+     },
+     {
+      "year": 2023,
+      "value": 10,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=854",
+      "cohort": 40
+     },
+     {
+      "year": 2024,
+      "value": 7.3,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?school=854",
+      "cohort": 41
      }
     ]
    },
@@ -7394,6 +8038,52 @@
       "url": "https://www.educationcounts.govt.nz/find-school/school/qualifications/ncea-level-1?district=&region=&school=6763",
       "cohort": 216
      }
+    ],
+    "tertiary": [
+     {
+      "year": 2022,
+      "value": 54.1,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary?district=&region=&school=6763",
+      "cohort": 205
+     },
+     {
+      "year": 2023,
+      "value": 57.7,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary?district=&region=&school=6763",
+      "cohort": 208
+     },
+     {
+      "year": 2024,
+      "value": 56.1,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary?district=&region=&school=6763",
+      "cohort": 214
+     }
+    ],
+    "degree": [
+     {
+      "year": 2022,
+      "value": 29.8,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary?district=&region=&school=6763",
+      "cohort": 205
+     },
+     {
+      "year": 2023,
+      "value": 29.3,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary?district=&region=&school=6763",
+      "cohort": 208
+     },
+     {
+      "year": 2024,
+      "value": 36.9,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary?district=&region=&school=6763",
+      "cohort": 214
+     }
     ]
    },
    "bands": {
@@ -7919,6 +8609,52 @@
       "source": "Education Counts",
       "url": "https://www.educationcounts.govt.nz/find-school/school/qualifications/ncea-level-1?district=&region=&school=6977",
       "cohort": 159
+     }
+    ],
+    "tertiary": [
+     {
+      "year": 2022,
+      "value": 56.9,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=6977",
+      "cohort": 137
+     },
+     {
+      "year": 2023,
+      "value": 58.5,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=6977",
+      "cohort": 142
+     },
+     {
+      "year": 2024,
+      "value": 67.3,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=6977",
+      "cohort": 162
+     }
+    ],
+    "degree": [
+     {
+      "year": 2022,
+      "value": 37.2,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=6977",
+      "cohort": 137
+     },
+     {
+      "year": 2023,
+      "value": 36.6,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=6977",
+      "cohort": 142
+     },
+     {
+      "year": 2024,
+      "value": 45.1,
+      "source": "Education Counts",
+      "url": "https://www.educationcounts.govt.nz/find-school/school/progression-to-tertiary/qualification-level?district=&region=&school=6977",
+      "cohort": 162
      }
     ]
    },
