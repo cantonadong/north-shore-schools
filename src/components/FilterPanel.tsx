@@ -10,9 +10,9 @@ export const clearFilters = {
 }
 const any = l('不限','Any')
 const zone = {any, yes:l('有','Yes'), no:l('无','No')}
-const years = {any, '6':l('读到 6 年级','To Year 6'), '8':l('读到 8 年级','To Year 8')}
+const years = {any, '6':l('读到 6 年级','To Year 6'), '8':l('读到 8 年级或更高','To Year 8 or above')}
 const ero = l('只看有 ERO 14 项评级','With all 14 ERO ratings')
-const donations = l('不收捐款的学校','No donations requested')
+const donations = l('除学校露营外不征求捐款','No donation requests except school camps')
 const maxRoll = Math.max(...schools.map(s => s.roll ?? 0))
 
 export function activeFilters(s:State,t:(v:L)=>string) {

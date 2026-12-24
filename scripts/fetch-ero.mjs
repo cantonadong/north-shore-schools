@@ -3,7 +3,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { extractText, getDocumentProxy } from 'unpdf'
 import { ERO_AREAS, path, readJson, today, writeJson } from './config.mjs'
-import { evaluationLink, parsePage, parseRatings, plain } from './ero-parse.mjs'
+import { evaluationLink, parsePage, parseRatings, plain, reportDate } from './ero-parse.mjs'
 
 const BASE = 'https://www.ero.govt.nz'
 const CONCURRENCY = 4
@@ -48,14 +48,20 @@ async function one(r) {
     let report = null // 最新一份含质量判断的报告：{ date, url, text }
     let ratings = null
     let reportUrl = null
+    let attachmentFailed = false
     for (const href of page.pdfs) {
       const url = new URL(href, BASE).href
       let parsed = null
       try {
         const text = await pdfText(url, id)
         parsed = parseRatings(text)
-        if (parsed) report = { date: page.reports[0]?.date, url, text: text.replace(/\s+/g, ' ') }
+        if (parsed) {
+          const own = reportDate(text)
+          if (own && own !== page.reports[0]?.date) problems.push(`${id} ${r.Org_Name}: PDF 日期 ${own} 与页面最新日期 ${page.reports[0]?.date} 不同，已采用 PDF 日期`)
+          report = { date: own ?? page.reports[0]?.date, url, text: text.replace(/\s+/g, ' ') }
+        }
       } catch (e) {
+        attachmentFailed = true
         problems.push(`${id} ${r.Org_Name}: 附件无法读取（${e.message}）${url}`)
       }
       if (parsed) {
@@ -64,6 +70,7 @@ async function one(r) {
         break
       }
     }
+    if (attachmentFailed && !ratings && previous[id]?.ratings) throw new Error('评级附件暂时无法读取')
     if (page.pdfs.length && !ratings && page.reports[0]?.date >= '2026-05') problems.push(`${id} ${r.Org_Name}: 有 PDF 但未解析出评级`)
     // 跨页时页眉里的校名会粘在说明末尾
     const tail = new RegExp(`\\s*${page.title.replace(/[^A-Za-z0-9 ]/g, '.')}$`)

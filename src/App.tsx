@@ -2,7 +2,7 @@ import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { Moon, Sun, Link2, Info, SlidersHorizontal, Waves } from 'lucide-react'
 import { dataset, schools, schoolById } from './lib/data'
 import { l, useI18n } from './lib/i18n'
-import { LEVELS, LEVEL_LABEL, levelOf, metricsFor } from './lib/metrics'
+import { LEVELS, LEVEL_LABEL, inLevel, metricsFor } from './lib/metrics'
 import { filterSchools, fromQuery, MAX_COMPARE, rankSchools, switchLevel, toQuery, type State, type View } from './lib/query'
 import { AboutDialog } from './components/AboutDialog'
 import { activeFilters, FilterPanel } from './components/FilterPanel'
@@ -112,7 +112,7 @@ export default function App() {
     </header>
     <nav className="grid grid-cols-2 gap-1 rounded-xl bg-sunken p-1 sm:grid-cols-4">
       {LEVELS.map(k=><button key={k} className="rounded-lg py-3 font-semibold aria-pressed:bg-surface aria-pressed:text-sea md:text-lg" aria-pressed={level===k} onClick={()=>level!==k && set(switchLevel(k))}>
-        {t(LEVEL_LABEL[k])} <span className="text-sm font-normal text-muted">{schools.filter(s=>levelOf(s)===k).length}</span>
+        {t(LEVEL_LABEL[k])} <span className="text-sm font-normal text-muted">{schools.filter(s=>inLevel(s,k)).length}</span>
       </button>)}
     </nav>
     <div className="my-4 flex items-center justify-between">

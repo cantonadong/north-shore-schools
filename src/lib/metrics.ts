@@ -5,6 +5,8 @@ import type { Area, AttainmentKey, Band, BandKey, EroKey, EroLevel, Level, Schoo
 
 export const LEVEL_LABEL: Record<Level, L> = { primary: l('小学', 'Primary'), intermediate: l('初中', 'Intermediate'), secondary: l('高中', 'Secondary'), specialist: l('特教', 'Specialist') }
 export const levelOf = (s: School): Level => (s.stage === 'composite' ? 'secondary' : s.stage)
+/** 一贯制学校（1–13 年级）也招小学生，因此同时出现在小学和高中两栏 */
+export const inLevel = (s: School, level: Level) => levelOf(s) === level || (level === 'primary' && s.stage === 'composite')
 export const STAGE_LABEL: Record<Stage, L> = { primary: l('小学', 'Primary'), intermediate: l('初中', 'Intermediate'), secondary: l('高中', 'Secondary'), composite: l('一贯制', 'Composite'), specialist: l('特教', 'Specialist') }
 export const AREA_LABEL: Record<Area, L> = { core: l('北岸核心', 'North Shore'), hibiscus: l('Hibiscus Coast', 'Hibiscus Coast'), northwest: l('Hobsonville 一带', 'Hobsonville area') }
 export const AUTHORITY_LABEL = { state: l('公立', 'State'), integrated: l('特色公立（多为教会学校）', 'State integrated') } as const

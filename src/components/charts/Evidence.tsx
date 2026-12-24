@@ -1,6 +1,6 @@
 import type {ReactNode} from 'react'
 import {l,Quote,useI18n} from '../../lib/i18n'
-import {AUTHORITY_LABEL,BAND_KEYS,BAND_LABEL,BAND_RANGE,ERO_KEYS,ERO_LABEL,ERO_LEVEL_LABEL,GENDER_LABEL,latest,levelOf,metricByKey,smallCohort,STAGE_LABEL,SUMMARY_LABEL,type MetricKey} from '../../lib/metrics'
+import {AUTHORITY_LABEL,BAND_KEYS,BAND_LABEL,BAND_RANGE,ERO_KEYS,ERO_LABEL,ERO_LEVEL_LABEL,GENDER_LABEL,inLevel,latest,levelOf,metricByKey,smallCohort,STAGE_LABEL,SUMMARY_LABEL,type MetricKey} from '../../lib/metrics'
 import type {School,SummaryKey,BandKey,AttainmentKey} from '../../lib/types'
 import {SERIES} from '../shared'
 import {Trend,exams} from './Trend'
@@ -17,7 +17,7 @@ const groups={
   european:l('欧洲裔','European'),maori:l('毛利裔','Māori'),pacific:l('太平洋岛裔','Pacific'),asian:l('亚裔','Asian'),
   melaa:l('中东、拉美及非洲裔','Middle Eastern, Latin American and African'),other:l('其他','Other')
 }
-export const junior=(s:School)=>['primary','intermediate'].includes(levelOf(s))
+export const junior=(s:School)=>inLevel(s,'primary')||levelOf(s)==='intermediate'
 const profile=(s:School)=>'https://www.educationcounts.govt.nz/find-school/school/profile?school='+s.id
 
 export function Evidence({list,header}:{list:School[],header?:(s:School,i:number)=>ReactNode}){
@@ -33,7 +33,7 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
   </tr>
   function metric(k:MetricKey){
     const m=metricByKey[k]
-    const applies=(s:School)=>!m.levels.length||m.levels.includes(levelOf(s))||(drawer&&k==='attendance'&&!!s.bands?.attendance)
+    const applies=(s:School)=>!m.levels.length||m.levels.some(k=>inLevel(s,k))||(drawer&&k==='attendance'&&!!s.bands?.attendance)
     const vals=list.filter(applies).map(m.get).filter(v=>v!==null)
     return row(t(m.label),(s,i)=>{
       if(!applies(s)) return na
@@ -45,24 +45,25 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
         {m.group==='basics'?band?<><div className="mb-1 flex gap-1">{[1,2,3,4,5,6].map(step=><span key={step} className={'h-2 flex-1 rounded-sm '+(band.band && step<=band.band?'bg-sea':'bg-sunken')}/>)}</div>
           {band.band?<>{t(BAND_LABEL[band.band])} {s.bands?.defined && BAND_RANGE[band.band]}</>:t(l('报告未给出可比档位','No comparable band in this report'))}
           <details><summary className="py-2 text-xs text-sea">{t(l('报告摘录','Report excerpt'))}</summary><Quote text={band.quote}/></details>
+          {band.note && <p className="text-xs text-muted">{t(band.note)}</p>}
         </>:'–':v===null?'–':<>
           {m.format(v,lang)}{' '}
           {point && <Link url={point.url}>{point.year}</Link>}
           {k==='roll' && s.rollDate && <small> · {s.rollDate}</small>}
           {k==='eroMean' && <small>{s.ero?.latest?.date.slice(0,7)}</small>}
-          {m.group==='attainment' && (!drawer?<div className="relative my-3 h-px bg-line"><span className="absolute size-3 -translate-1/2 rounded-full" style={{left:v+'%',background:SERIES[i]}}/></div>:k!=='retention17' && <Trend list={[s]} mini={k as AttainmentKey}/>)}
+          {m.group==='attainment' && (!drawer?<div className="relative my-3 h-px bg-line"><span className="absolute size-3 -translate-1/2 rounded-full" style={{left:v+'%',background:SERIES[i]}}/></div>:k!=='retention17' && (s.attainment?.[k as AttainmentKey]?.filter(p=>p.year>=2023&&p.year<=2025).length??0)>1 && <Trend list={[s]} mini={k as AttainmentKey}/>)}
         </>}
         {best && <span className="ml-1 rounded bg-sea-soft px-1 text-xs text-sea">{t(l('最高','Highest'))}</span>}
       </>
     },t(m.hint))
   }
   const report=(s:School)=><Link url={s.ero?.reportUrl??s.ero?.pageUrl}>{t(l('ERO 报告','ERO report'))} {s.ero?.latest?.date.slice(0,7)??'–'}</Link>
-  const bandSource=(s:School)=>s.bands?<Link url={s.bands.url}>{s.bands.date.slice(0,7)}</Link>:junior(s)?<>{report(s)} · {t(l('未包含学业达标结论','No attainment judgement reported'))}</>:na
+  const bandSource=(s:School)=>s.bands?<Link url={s.bands.url}>{s.bands.date.slice(0,7)}</Link>:junior(s)?<>{report(s)} · {t(s.bandsPending?l('新报告尚未整理','New report not processed yet'):l('未包含学业达标结论','No attainment judgement reported'))}</>:na
   const source=t(l('来源','Source'))
   const hasSenior=list.some(s=>levelOf(s)==='secondary')
   return <div className={drawer?'':'rounded-xl bg-surface px-2 pb-4 max-xl:max-h-[78dvh] max-xl:overflow-auto'}>
-    <table className="w-full table-fixed text-left text-sm [overflow-wrap:anywhere]" style={{minWidth:drawer?0:160+list.length*228}}>
-      <colgroup><col style={{width:drawer?'34%':160}}/>{list.map(s=><col key={s.id}/>)}</colgroup>
+    <table className="[--label:84px] [--school:128px] sm:[--label:160px] sm:[--school:228px] w-full table-fixed text-left text-sm [overflow-wrap:anywhere]" style={{minWidth:drawer?0:`calc(var(--label) + ${list.length} * var(--school))`}}>
+      <colgroup><col style={{width:drawer?'34%':'var(--label)'}}/>{list.map(s=><col key={s.id}/>)}</colgroup>
       {header && <thead className="sticky top-0 z-30 bg-surface"><tr><th className="sticky left-0 bg-surface px-2">{t(l('学校','School'))}</th>{list.map((s,i)=><th scope="col" key={s.id} className="p-3">{header(s,i)}</th>)}</tr></thead>}
       <tbody>
         {list.some(junior) && <>
@@ -77,7 +78,7 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
           {exams.map(metric)}
           {drawer?metric('vsExpected'):<tr><td colSpan={n}><Trend list={list}/></td></tr>}
           {drawer && metric('eroMean')}
-          {drawer && list[0].bands?.attendance && <>{row(source,bandSource)}{metric('attendance')}</>}
+          {drawer && !junior(list[0]) && list[0].bands?.attendance && <>{row(source,bandSource)}{metric('attendance')}</>}
         </>}
         {section(t(l('ERO 教育评估','ERO review')))}
         {row(source,report)}

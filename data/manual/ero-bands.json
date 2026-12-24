@@ -145,7 +145,11 @@
    },
    "writing": {
     "band": null,
-    "quote": "Writing Doing well A large majority of students experience success and achieve well."
+    "quote": "Writing Doing well A large majority of students experience success and achieve well.",
+    "note": {
+     "zh": "报告只说大部分学生\"体验到成功\"，没有说明达到课程标准的比例，因此不给档位。",
+     "en": "The report says a large majority \"experience success\" but not what share meet the expected level, so no band is given."
+    }
    }
   },
   {
@@ -561,7 +565,11 @@
    },
    "maths": {
     "band": 4,
-    "quote": "Most learners meet or exceed year-level expectations in reading, and a large majority do so in writing and mathematics."
+    "quote": "Most learners meet or exceed year-level expectations in reading, and a large majority do so in writing and mathematics.",
+    "note": {
+     "zh": "报告前后不一：概览写\"绝大多数\"，正文写\"大部分\"。这里取较低的一档。",
+     "en": "The report is inconsistent: its overview says \"most\", its findings say \"a large majority\". The lower band is used here."
+    }
    },
    "attendance": {
     "band": 4,

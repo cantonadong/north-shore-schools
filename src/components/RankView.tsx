@@ -84,6 +84,7 @@ export function RankView(props:ViewProps & {rows:Row[]}) {
           </div>
           <strong>{metric?.group==='basics' && sort!=='basics' && `${value}/6 · `}{metric?metric.format(value,lang):value.toFixed(1)}</strong>
         </div>}
+        {sort==='score' && value!==null && coverage<100 && <p className="text-xs text-muted">{t(l(`有 ${100-coverage}% 权重的数据缺失，按其余项折算`,`${100-coverage}% of the weighting has no data; scored on the rest`))}</p>}
         {rank===null && !small && <p className="text-xs text-muted">{sort==='score'?t(l(`数据覆盖不足（${coverage}%）`,`Insufficient coverage (${coverage}%)`)):t(l('暂无该项数据','Measure unavailable'))}</p>}
       </div>}
       {!specialist && <div className={cells+' col-span-full text-xs @min-[940px]:col-span-1 @min-[940px]:col-start-3 @min-[940px]:row-span-2 @min-[940px]:row-start-1'}>
@@ -102,7 +103,7 @@ export function RankView(props:ViewProps & {rows:Row[]}) {
         <a href={url} onClick={e=>e.stopPropagation()} target="_blank" rel="noreferrer" className="py-3 text-sea underline underline-offset-4">{t(l(`ERO ${date ?? '–'}`,`ERO ${date ?? '–'}`))}</a>
         {s.bands && s.ero?.ratings && s.ero.latest?.date!==date && <span>{t(l(`评级 ${s.ero.latest?.date ?? '–'}`,`Ratings ${s.ero.latest?.date ?? '–'}`))}</span>}
       </div>
-      {older && <a href={url} onClick={e=>e.stopPropagation()} target="_blank" rel="noreferrer" className="col-span-full text-xs text-sea underline underline-offset-4">{t(l(`最近一次 ERO 报告为 ${date}，未包含学业达标结论`,`The latest ERO report (${date}) does not include achievement findings.`))}</a>}
+      {older && <a href={url} onClick={e=>e.stopPropagation()} target="_blank" rel="noreferrer" className="col-span-full text-xs text-sea underline underline-offset-4">{t(s.bandsPending?l(`${date} 的新 ERO 报告尚未整理`,`The new ERO report (${date}) has not been processed yet.`):l(`最近一次 ERO 报告为 ${date}，未包含学业达标结论`,`The latest ERO report (${date}) does not include achievement findings.`))}</a>}
     </motion.article>
   }
   return <section className="@container rounded-xl bg-surface px-3 py-5 sm:px-5">

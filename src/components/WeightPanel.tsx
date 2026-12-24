@@ -16,7 +16,7 @@ export function WeightPanel({state:{level,weights},set}: ViewProps) {
       <span className="text-muted">{active && t(active.note)}</span>
     </div>
     <details className="mt-1">
-      <summary className="py-3 text-sea">{t(l('调整权重 · 本站计算，非官方评分','Adjust weights · Site calculation, no official grade'))}</summary>
+      <summary className="py-3 text-sea">{t(l('调整权重 · 本站计算，非官方评分（0 = 组内最低，100 = 组内最高）','Adjust weights · Site calculation, no official grade (0 = lowest in the group, 100 = highest)'))}</summary>
       <div className="grid gap-x-8 sm:grid-cols-2">
         {keys.map(k => <label key={k}>{t(metricByKey[k].label)}
           <span className="float-right">{Math.round(weights[k]*100/(total || 1))}%</span>

@@ -1,5 +1,6 @@
 // 筛选 + 排序 + URL 状态（可分享链接）
-import { LEVELS, levelOf, type MetricKey, metricByKey, PRESETS, type Score, scoreOf, smallCohort, WEIGHT_KEYS, type Weights } from './metrics'
+import { schoolById } from './data'
+import { inLevel, LEVELS, type MetricKey, metricByKey, metricsFor, PRESETS, type Score, scoreOf, smallCohort, WEIGHT_KEYS, weightKeysFor, type Weights } from './metrics'
 import type { Area, Level, School } from './types'
 
 export type View = 'rank' | 'map' | 'scatter' | 'compare'
@@ -8,7 +9,7 @@ export interface State {
   view: View
   q: string
   level: Level
-  /** 小学读到几年级：6 = Contributing，8 = Full Primary */
+  /** 小学读到几年级：6 = Contributing，8 = Full Primary 或一贯制 */
   upTo: 'any' | '6' | '8'
   areas: Area[]
   authority: ('state' | 'integrated')[]
@@ -22,20 +23,22 @@ export interface State {
   sort: SortKey
   dir: 'asc' | 'desc'
   weights: Weights
+  /** 散点图选中的指标 */
+  focus: MetricKey | null
   compare: number[]
   open: number | null
 }
 export const MAX_COMPARE = 4
 export const defaults: State = {
   view: 'rank', q: '', level: 'primary', upTo: 'any', areas: ['core'], authority: [], gender: [], zone: 'any', hasEro: false, noDonations: false,
-  min: {}, max: {}, sort: 'basics', dir: 'desc', weights: PRESETS.primary[0].weights, compare: [], open: null,
+  min: {}, max: {}, sort: 'basics', dir: 'desc', weights: PRESETS.primary[0].weights, focus: null, compare: [], open: null,
 }
 
-/** 小学、初中默认按官方读写数档位排，而不是综合分：综合分缺项时按其余权重折算，会让少公布一项的学校占便宜 */
-const DEFAULT_SORT: Record<Level, SortKey> = { primary: 'basics', intermediate: 'basics', secondary: 'score', specialist: 'name' }
+/** 默认按单项官方数据排（小学、初中看读写数，高中看 NCEA 3 级），而不是综合分：综合分缺项时按其余权重折算，会让少公布一项的学校占便宜 */
+const DEFAULT_SORT: Record<Level, SortKey> = { primary: 'basics', intermediate: 'basics', secondary: 'l3', specialist: 'name' }
 
 /** 切换学段：清掉只适用于旧学段的门槛，权重和排序回到新学段默认 */
-export const switchLevel = (level: Level): Partial<State> => ({ level, upTo: 'any', min: {}, max: {}, gender: [], sort: DEFAULT_SORT[level], dir: level === 'specialist' ? 'asc' : 'desc', weights: PRESETS[level][0].weights })
+export const switchLevel = (level: Level): Partial<State> => ({ level, upTo: 'any', min: {}, max: {}, gender: [], focus: null, sort: DEFAULT_SORT[level], dir: level === 'specialist' ? 'asc' : 'desc', weights: PRESETS[level][0].weights })
 
 export function filterSchools(list: School[], f: State) {
   const q = f.q.trim().toLowerCase()
@@ -48,7 +51,7 @@ export function filterSchools(list: School[], f: State) {
   return list.filter(
     (s) =>
       (!q || [s.name, s.suburb, s.board, s.address].some((t) => t.toLowerCase().includes(q))) &&
-      levelOf(s) === f.level && (f.level !== 'primary' || f.upTo === 'any' || String(s.years?.[1]) === f.upTo) && pick(f.areas, s.area) && pick(f.authority, s.authority) && pick(f.gender, s.gender) &&
+      inLevel(s, f.level) && (f.level !== 'primary' || f.upTo === 'any' || (f.upTo === '8' ? (s.years?.[1] ?? 0) >= 8 : s.years?.[1] === 6)) && pick(f.areas, s.area) && pick(f.authority, s.authority) && pick(f.gender, s.gender) &&
       (f.zone === 'any' || s.zoned === (f.zone === 'yes')) &&
       (!f.hasEro || !!s.ero?.ratings) &&
       (!f.noDonations || s.donations.startsWith('Donations should not')) &&
@@ -105,6 +108,7 @@ export function toQuery(s: State) {
   const base = switchLevel(s.level)
   if (s.sort !== base.sort || s.dir !== base.dir) p.set('sort', `${s.sort}:${s.dir}`)
   if (weightString(s.weights) !== weightString(PRESETS[s.level][0].weights)) p.set('w', weightString(s.weights))
+  if (s.focus) p.set('focus', s.focus)
   if (s.compare.length) p.set('compare', s.compare.join())
   if (s.open) p.set('school', String(s.open))
   return p.toString()
@@ -115,15 +119,16 @@ export function fromQuery(query: string): State {
   const oneOf = <T extends string>(v: string | null | undefined, ok: readonly T[], d: T) => (ok.includes(v as T) ? (v as T) : d)
   const list = <K extends (typeof LISTS)[number]>(k: K) =>
     (p.has(k) ? p.get(k)!.split(',').filter((x) => ALLOWED[k].includes(x)) : defaults[k]) as State[K]
+  const level = oneOf(p.get('level'), LEVELS, defaults.level)
+  const usable = (k: string) => metricsFor(level).some((m) => m.key === k)
   const bounds = (k: string) =>
     Object.fromEntries(
-      (p.get(k) ?? '').split(',').map((x) => x.split(':')).filter(([a, b]) => Object.hasOwn(metricByKey, a) && b && Number.isFinite(+b)).map(([a, b]) => [a, +b]),
+      (p.get(k) ?? '').split(',').map((x) => x.split(':')).filter(([a, b]) => usable(a) && b && Number.isFinite(+b)).map(([a, b]) => [a, +b]),
     )
-  const level = oneOf(p.get('level'), LEVELS, defaults.level)
   const base = { ...defaults, ...switchLevel(level) }
   const [sort, dir] = (p.get('sort') ?? '').split(':')
   const w = (p.get('w') ?? '').split('-').map(Number)
-  const ids = (p.get('compare') ?? '').split(',').map(Number).filter((n) => n > 0)
+  const ids = (p.get('compare') ?? '').split(',').map(Number).filter((n) => schoolById.has(n))
   return {
     view: oneOf(p.get('view'), ['rank', 'map', 'scatter', 'compare'], 'rank'),
     q: p.get('q') ?? '',
@@ -134,7 +139,8 @@ export function fromQuery(query: string): State {
     min: bounds('min'), max: bounds('max'),
     sort: (sort === 'score' || sort === 'name' || Object.hasOwn(metricByKey, sort) ? sort : base.sort) as SortKey,
     dir: oneOf(dir, ['asc', 'desc'], base.dir),
-    weights: w.length === WEIGHT_KEYS.length && w.every((n) => n >= 0 && n <= 100) ? (Object.fromEntries(WEIGHT_KEYS.map((k, i) => [k, w[i]])) as Weights) : base.weights,
+    weights: w.length === WEIGHT_KEYS.length && w.every((n) => n >= 0 && n <= 100) ? (Object.fromEntries(WEIGHT_KEYS.map((k, i) => [k, weightKeysFor(level).includes(k) ? w[i] : 0])) as Weights) : base.weights,
+    focus: usable(p.get('focus') ?? '') ? (p.get('focus') as MetricKey) : null,
     compare: [...new Set(ids)].slice(0, MAX_COMPARE),
     open: Number(p.get('school')) || null,
   }

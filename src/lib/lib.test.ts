@@ -1,16 +1,16 @@
 import { expect, test } from 'vitest'
 import { schoolById, schools } from './data'
-import { basicsMean, eqiFit, eroMean, latest, LEVELS, levelOf, PRESETS, scoreOf, vsExpected, WEIGHT_KEYS } from './metrics'
+import { basicsMean, eqiFit, eroMean, latest, LEVELS, inLevel, levelOf, PRESETS, scoreOf, vsExpected, WEIGHT_KEYS } from './metrics'
 import { defaults, filterSchools, fromQuery, rankSchools, type State, switchLevel, toQuery } from './query'
 
 const by = (id: number) => schoolById.get(id)!
 const at = (level: State['level'], patch: Partial<State> = {}): State => ({ ...defaults, areas: [], ...switchLevel(level), ...patch })
 
-test('默认是小学；每所学校恰好属于一个学段', () => {
+test('默认是小学；每所学校属于一个学段，一贯制学校另外出现在小学', () => {
   expect(defaults.level).toBe('primary')
   const total = LEVELS.reduce((n, level) => n + filterSchools(schools, at(level)).length, 0)
-  expect(total).toBe(schools.length)
-  expect(filterSchools(schools, at('primary')).every((s) => levelOf(s) === 'primary')).toBe(true)
+  expect(total).toBe(schools.length + schools.filter((s) => s.stage === 'composite').length)
+  expect(filterSchools(schools, at('primary')).every((s) => inLevel(s, 'primary') || levelOf(s) === 'primary')).toBe(true)
 })
 test('小学年级筛选：读到 6 年级 + 读到 8 年级 = 全部小学', () => {
   const n = (upTo: State['upTo']) => filterSchools(schools, at('primary', { upTo })).length

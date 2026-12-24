@@ -26,7 +26,7 @@ export function Trend({list,mini}:{list:School[],mini?:AttainmentKey}){
         end=Math.min(100-23*(lines.length-i-1),Math.max(end+23,y(last.value)))
         return <div key={s.id}>
           <svg className="absolute size-full pointer-events-none" viewBox="0 0 100 100" preserveAspectRatio="none">
-            <polyline points={pts.map(p=>x(p.year)+','+y(p.value)).join(' ')} fill="none" stroke={color} strokeWidth="2" vectorEffect="non-scaling-stroke"/>
+            {pts.slice(1).map((p,j)=>p.year-pts[j].year===1 && <line key={p.year} x1={x(pts[j].year)} y1={y(pts[j].value)} x2={x(p.year)} y2={y(p.value)} stroke={color} strokeWidth="2" strokeLinecap="round" vectorEffect="non-scaling-stroke"/>)}
             {!mini && <line x1={x(last.year)} y1={y(last.value)} x2="100" y2={end} stroke={color} vectorEffect="non-scaling-stroke"/>}
           </svg>
           {!mini && <span className="absolute left-full ml-3 w-56 -translate-y-1/2 text-xs" style={{top:end+'%'}}><i className="inline-block size-2 rounded-full" style={{background:color}}/> {s.name} {m.format(last.value,lang)}</span>}

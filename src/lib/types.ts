@@ -23,7 +23,8 @@ export interface School {
   principal: string | null; phone: string | null; email: string | null; website: string | null; opened: string | null
   attainment: Partial<Record<AttainmentKey, Point[]>> | null
   /** 最近一份 ERO 评估报告中的全校达标/出勤档位，附逐字原文 */
-  bands: ({ date: string; url: string; defined: boolean } & Partial<Record<BandKey, { band: Band | null; quote: string }>>) | null
+  bands: ({ date: string; url: string; defined: boolean } & Partial<Record<BandKey, { band: Band | null; quote: string; note?: { zh: string; en: string } }>>) | null
+  bandsPending: boolean
   ero: {
     pageUrl: string; reportUrl: string | null; latest: { type: string; date: string } | null
     ratings: Record<EroKey, { level: EroLevel; note: string }> | null

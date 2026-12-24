@@ -1,7 +1,7 @@
 import {useState} from 'react'
 import {schoolById,schools} from '../lib/data'
 import {l,useI18n} from '../lib/i18n'
-import {LEVELS,LEVEL_LABEL,levelOf,metricsFor,metricByKey,smallCohort} from '../lib/metrics'
+import {LEVELS,LEVEL_LABEL,inLevel,levelOf,metricsFor,metricByKey,smallCohort} from '../lib/metrics'
 import {MAX_COMPARE} from '../lib/query'
 import type {School} from '../lib/types'
 import {SERIES,type ViewProps} from './shared'
@@ -15,7 +15,9 @@ export default function CompareView({state,set,toggleCompare}:ViewProps){
   const [q,search]=useState('')
   const list=resolve(state.compare)
   const level=state.level
-  const mixed=new Set(list.map(levelOf)).size>1
+  // 一贯制学校属于两个学段：优先用当前栏目的学段作共同口径
+  const shared=[level,...LEVELS].find(k=>list.every(s=>inLevel(s,k)))
+  const mixed=list.length>0 && !shared
   const pool=schools.filter(s=>levelOf(s)===level)
   const sets=presets[level].map(resolve).filter(group=>group.length>1)
   for(let i=0;sets.length<3 && i<pool.length;i++){
@@ -24,7 +26,7 @@ export default function CompareView({state,set,toggleCompare}:ViewProps){
   }
   const insights:string[]=[]
   if(list.length>=2){
-    const metrics=mixed?[metricByKey.roll,metricByKey.eqi,metricByKey.intlPct]:metricsFor(levelOf(list[0]))
+    const metrics=mixed||!shared?[metricByKey.roll,metricByKey.eqi,metricByKey.intlPct]:metricsFor(shared)
     for(const m of metrics){
       const data=list.flatMap(s=>{
         const v=m.get(s)
@@ -36,7 +38,7 @@ export default function CompareView({state,set,toggleCompare}:ViewProps){
         return s.name+' ('+m.format(v,lang)+(date?', '+date.slice(0,7):'')+')'
       }
       const a=describe(data[0]),b=describe(data.at(-1)!),label=t(m.label)
-      insights.push(t(data[0].v===data.at(-1)!.v
+      insights.push(t(m.format(data[0].v,lang)===m.format(data.at(-1)!.v,lang)
         ?l(`${label}：${a} 与 ${b} 相同。`,`${a} and ${b} have the same result for ${label}.`)
         :l(`${label}：${a} 高于 ${b}。`,`${label} is higher at ${a} than at ${b}.`)))
       if(insights.length===4) break

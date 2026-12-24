@@ -42,6 +42,12 @@ export function parseRatings(raw) {
   return main
 }
 
+/** 报告 PDF 页眉里的日期（"… School Report July 2026"），读不到返回 null */
+export function reportDate(raw) {
+  const m = new RegExp(`School Report\\s*(${MONTHS}) (\\d{4})`).exec(flat(raw))
+  return m ? isoMonth(m[1], m[2]) : null
+}
+
 const QUESTIONS = [
   ['learners', /How well are learners succeeding\?/i],
   ['teaching', /What is the quality of teaching and learning\?/i],

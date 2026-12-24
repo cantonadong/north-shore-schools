@@ -2809,6 +2809,17 @@
       "sourceName": "Education Counts",
       "via": "search-snippet",
       "quote": "Hobsonville Point Secondary School  | 10  | 14  | 15  | 132  | 148  | 144  | 93.0  | 91.4  | 90.6"
+    },
+    {
+      "schoolId": 432,
+      "year": 2025,
+      "metric": "ue",
+      "value": 77,
+      "basis": "leavers",
+      "sourceUrl": "https://www.kiwiblog.co.nz/2026/09/top_70_schools_university_entrance_ue_for_leavers.html",
+      "sourceName": "Kiwiblog",
+      "via": "page",
+      "quote": "57 Kings Way School 77.0"
     }
   ],
   "notFound": [

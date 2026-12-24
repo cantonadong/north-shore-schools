@@ -139,6 +139,7 @@
     ]
    },
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/25/",
     "reportUrl": null,
@@ -304,6 +305,7 @@
     ]
    },
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/27/",
     "reportUrl": null,
@@ -465,6 +467,7 @@
      "quote": "A large majority of students attend regularly, and the school is approaching the Government’s regular attendance target."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/28/",
     "reportUrl": "https://www.ero.govt.nz/sites/default/files/media-documents/2026-07/School%20Report%20-%20Rangitoto%20College%20-%2028.pdf",
@@ -667,6 +670,7 @@
     ]
    },
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/30/",
     "reportUrl": null,
@@ -832,6 +836,7 @@
     ]
    },
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/31/",
     "reportUrl": null,
@@ -1005,6 +1010,7 @@
      "quote": "A large majority of students attend regularly."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/32/",
     "reportUrl": "https://www.ero.govt.nz/media/n0oe5bpf/school-report-northcote-college-32.pdf",
@@ -1235,6 +1241,7 @@
      "quote": "A small majority of students attend school regularly and the school is improving towards the Government’s target for regular attendance; thorough school processes for monitoring and following up on unexplained absences are evident."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/35/",
     "reportUrl": null,
@@ -1388,6 +1395,7 @@
     ]
    },
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/36/",
     "reportUrl": null,
@@ -1555,6 +1563,7 @@
      "quote": "A large majority of students attend school regularly; the school is progressing towards the Government’s attendance targets."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/37/",
     "reportUrl": null,
@@ -1728,6 +1737,7 @@
      "quote": "A small majority of students attend school regularly."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/38/",
     "reportUrl": "https://www.ero.govt.nz/media/mduh3q4f/school-report-westlake-girls-high-school-38.pdf",
@@ -1938,6 +1948,7 @@
      "quote": "Most students achieve high academic outcomes, attend regularly and are purposefully engaged in learning, with a large majority of Māori students achieving the same."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/39/",
     "reportUrl": null,
@@ -2010,6 +2021,7 @@
      "quote": "Most students attend regularly and meet the Government target of 80% regular attendance."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/344/",
     "reportUrl": "https://www.ero.govt.nz/media/cx2migvc/school-report-westminster-christian-school-344.pdf",
@@ -2209,6 +2221,14 @@
       "url": "https://www.educationcounts.govt.nz/find-school/school/qualifications/ncea-level-1?district=&region=&school=432",
       "cohort": 148
      }
+    ],
+    "ue": [
+     {
+      "year": 2025,
+      "value": 77,
+      "source": "Kiwiblog",
+      "url": "https://www.kiwiblog.co.nz/2026/09/top_70_schools_university_entrance_ue_for_leavers.html"
+     }
     ]
    },
    "bands": {
@@ -2232,6 +2252,7 @@
      "quote": "Attendance Doing well The school is making good progresses towards the target of 80% regular attendance."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/432/",
     "reportUrl": "https://www.ero.govt.nz/media/tzypcgzs/school-report-kingsway-school-432.pdf",
@@ -2434,6 +2455,7 @@
     ]
    },
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/563/",
     "reportUrl": null,
@@ -2486,6 +2508,7 @@
    "opened": "2021",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/725/",
     "reportUrl": null,
@@ -2558,6 +2581,7 @@
      "quote": "The large majority of learners attend school regularly."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/767/",
     "reportUrl": null,
@@ -2710,6 +2734,7 @@
     ]
    },
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/854/",
     "reportUrl": null,
@@ -2762,6 +2787,7 @@
    "opened": "1989",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1194/",
     "reportUrl": null,
@@ -2834,6 +2860,7 @@
      "quote": "The large majority of students attend school regularly; the school is yet to reach the 2024 Ministry of Education regular attendance target."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1202/",
     "reportUrl": null,
@@ -2886,6 +2913,7 @@
    "opened": "1953",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1221/",
     "reportUrl": null,
@@ -2938,6 +2966,7 @@
    "opened": "1979",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1222/",
     "reportUrl": null,
@@ -2990,6 +3019,7 @@
    "opened": "1960",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1223/",
     "reportUrl": null,
@@ -3051,7 +3081,11 @@
     },
     "writing": {
      "band": null,
-     "quote": "Writing Doing well A large majority of students experience success and achieve well."
+     "quote": "Writing Doing well A large majority of students experience success and achieve well.",
+     "note": {
+      "zh": "报告只说大部分学生\"体验到成功\"，没有说明达到课程标准的比例，因此不给档位。",
+      "en": "The report says a large majority \"experience success\" but not what share meet the expected level, so no band is given."
+     }
     },
     "maths": {
      "band": 5,
@@ -3062,6 +3096,7 @@
      "quote": "Most student attend school regularly and the school is meeting the Government target of 80% regular attendance, reflecting sustained improvement over time."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1225/",
     "reportUrl": "https://www.ero.govt.nz/media/redjtm5n/school-report-belmont-intermediate-1225.pdf",
@@ -3191,6 +3226,7 @@
      "quote": "The large majority of learners attend school regularly."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1226/",
     "reportUrl": null,
@@ -3270,6 +3306,7 @@
      "quote": "The small majority of students attend school regularly."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1228/",
     "reportUrl": null,
@@ -3349,6 +3386,7 @@
      "quote": "The large majority of students attend school regularly; the school is working towards meeting the Ministry of Education’s target for regular attendance."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1229/",
     "reportUrl": null,
@@ -3421,6 +3459,7 @@
      "quote": "Attendance information shows the school is not yet meeting the Ministry of Education targets"
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1230/",
     "reportUrl": null,
@@ -3493,6 +3532,7 @@
      "quote": "Attendance Doing well The school consistently exceeds the Government target of 80% regular attendance."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1231/",
     "reportUrl": "https://www.ero.govt.nz/media/mejjm2tv/school-report-birkenhead-school-1231.pdf",
@@ -3622,6 +3662,7 @@
      "quote": "Regular attendance is approaching the Ministry of Education 2024 target"
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1237/",
     "reportUrl": null,
@@ -3694,6 +3735,7 @@
      "quote": "The large majority of learners attend school regularly; regular attendance exceeds the 2024 Ministry of Education target."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1242/",
     "reportUrl": null,
@@ -3766,6 +3808,7 @@
      "quote": "The large majority of students attend school regularly."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1244/",
     "reportUrl": null,
@@ -3845,6 +3888,7 @@
      "quote": "Attendance The school is approaching the target of 80% regular attendance."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1260/",
     "reportUrl": null,
@@ -3924,6 +3968,7 @@
      "quote": "A large majority of learners attend school regularly; the school is approaching the Government’s target for regular attendance."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1278/",
     "reportUrl": null,
@@ -3996,6 +4041,7 @@
      "quote": "The large majority of learners attend school regularly."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1283/",
     "reportUrl": null,
@@ -4055,6 +4101,7 @@
    "opened": "1972",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1295/",
     "reportUrl": null,
@@ -4107,6 +4154,7 @@
    "opened": "1958",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1296/",
     "reportUrl": null,
@@ -4159,6 +4207,7 @@
    "opened": "1892",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1299/",
     "reportUrl": null,
@@ -4231,6 +4280,7 @@
      "quote": "Attendance The school is approaching the target of 80% regular attendance."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1304/",
     "reportUrl": null,
@@ -4310,6 +4360,7 @@
      "quote": "Attendance The school is approaching the target of 80% regular attendance."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1314/",
     "reportUrl": null,
@@ -4389,6 +4440,7 @@
      "quote": "The large majority of students attend school regularly; the school has met the Ministry of Education’s 2024 target for regular attendance."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1327/",
     "reportUrl": null,
@@ -4461,6 +4513,7 @@
      "quote": "Attendance The school is behind the target of 80% regular attendance."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1342/",
     "reportUrl": null,
@@ -4520,6 +4573,7 @@
    "opened": "1967",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1343/",
     "reportUrl": null,
@@ -4592,6 +4646,7 @@
      "quote": "The majority of learners attend school regularly; the school is not yet meeting the 2024 Ministry of Education target for regular attendance."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1350/",
     "reportUrl": null,
@@ -4644,6 +4699,7 @@
    "opened": "1966",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1361/",
     "reportUrl": null,
@@ -4716,6 +4772,7 @@
      "quote": "Attendance The school is approaching the target of 80% regular attendance."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1375/",
     "reportUrl": null,
@@ -4795,6 +4852,7 @@
      "quote": "The large majority of students attend school regularly."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1386/",
     "reportUrl": null,
@@ -4854,6 +4912,7 @@
    "opened": "1957",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1387/",
     "reportUrl": null,
@@ -4926,6 +4985,7 @@
      "quote": "The large majority of learners attend school regularly."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1394/",
     "reportUrl": null,
@@ -4985,6 +5045,7 @@
    "opened": "1918",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1395/",
     "reportUrl": null,
@@ -5057,6 +5118,7 @@
      "quote": "The large majority of learners attend school regularly."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1396/",
     "reportUrl": null,
@@ -5116,6 +5178,7 @@
    "opened": "1961",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1400/",
     "reportUrl": null,
@@ -5168,6 +5231,7 @@
    "opened": "1978",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1406/",
     "reportUrl": null,
@@ -5220,6 +5284,7 @@
    "opened": "1956",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1407/",
     "reportUrl": null,
@@ -5272,6 +5337,7 @@
    "opened": "1969",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1433/",
     "reportUrl": null,
@@ -5337,13 +5403,18 @@
     },
     "maths": {
      "band": 4,
-     "quote": "Most learners meet or exceed year-level expectations in reading, and a large majority do so in writing and mathematics."
+     "quote": "Most learners meet or exceed year-level expectations in reading, and a large majority do so in writing and mathematics.",
+     "note": {
+      "zh": "报告前后不一：概览写\"绝大多数\"，正文写\"大部分\"。这里取较低的一档。",
+      "en": "The report is inconsistent: its overview says \"most\", its findings say \"a large majority\". The lower band is used here."
+     }
     },
     "attendance": {
      "band": 4,
      "quote": "Attendance Doing well A large majority of students attend school regularly."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1481/",
     "reportUrl": "https://www.ero.govt.nz/sites/default/files/media-documents/2026-07/School%20Report%20-%20Sherwood%20School%20%28Auckland%29%20-%201481.pdf",
@@ -5453,6 +5524,7 @@
    "opened": "1869",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1482/",
     "reportUrl": null,
@@ -5525,6 +5597,7 @@
      "quote": "Regular attendance is lower than the Ministry of Education 2024 target"
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1492/",
     "reportUrl": null,
@@ -5577,6 +5650,7 @@
    "opened": "1858",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1498/",
     "reportUrl": null,
@@ -5629,6 +5703,7 @@
    "opened": "1895",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1500/",
     "reportUrl": null,
@@ -5701,6 +5776,7 @@
      "quote": "Attendance The school is approaching the target of 80% regular attendance."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1505/",
     "reportUrl": null,
@@ -5780,6 +5856,7 @@
      "quote": "Attendance The school is approaching the target of 80% regular attendance."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1512/",
     "reportUrl": null,
@@ -5859,6 +5936,7 @@
      "quote": "The large majority of learners attend school regularly."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1513/",
     "reportUrl": null,
@@ -5918,6 +5996,7 @@
    "opened": "1966",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1516/",
     "reportUrl": null,
@@ -5970,6 +6049,7 @@
    "opened": "1968",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1518/",
     "reportUrl": null,
@@ -6042,6 +6122,7 @@
      "quote": "Most learners attend school regularly, exceeding the Ministry of Education’s 2024 targets for attendance; attendance remains a school wide priority and continues to improve over time."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1524/",
     "reportUrl": null,
@@ -6094,6 +6175,7 @@
    "opened": "1877",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1525/",
     "reportUrl": null,
@@ -6146,6 +6228,7 @@
    "opened": "1968",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1528/",
     "reportUrl": null,
@@ -6218,6 +6301,7 @@
      "quote": "Attendance The school is approaching the target of 80% regular attendance."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1538/",
     "reportUrl": null,
@@ -6297,6 +6381,7 @@
      "quote": "Attendance The school is behind the target of 80% regular attendance."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1541/",
     "reportUrl": null,
@@ -6376,6 +6461,7 @@
      "quote": "Attendance rates meet the Ministry of Education 2024 target as most students attend regularly and engage in meaningful learning."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1543/",
     "reportUrl": null,
@@ -6448,6 +6534,7 @@
      "quote": "The large majority of learners attend school regularly."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1555/",
     "reportUrl": null,
@@ -6504,6 +6591,7 @@
    "opened": "1975",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1556/",
     "reportUrl": null,
@@ -6576,6 +6664,7 @@
      "quote": "The large majority of learners attend school regularly."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1571/",
     "reportUrl": null,
@@ -6655,6 +6744,7 @@
      "quote": "The large majority of learners attend regularly; the school has achieved the Ministry of Education’s 2024 attendance target."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1572/",
     "reportUrl": null,
@@ -6707,6 +6797,7 @@
    "opened": "1963",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1573/",
     "reportUrl": null,
@@ -6756,6 +6847,7 @@
    "opened": "1939",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1574/",
     "reportUrl": null,
@@ -6828,6 +6920,7 @@
      "quote": "Attendance The school is approaching the target of 80% regular attendance."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1575/",
     "reportUrl": null,
@@ -6952,6 +7045,7 @@
     ]
    },
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1584/",
     "reportUrl": null,
@@ -7024,6 +7118,7 @@
      "quote": "Most learners attend school regularly, and the school meets the Ministry of Education targets."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1592/",
     "reportUrl": null,
@@ -7076,6 +7171,7 @@
    "opened": "2005",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1663/",
     "reportUrl": null,
@@ -7148,6 +7244,7 @@
      "quote": "A small majority of students attend school regularly."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/4146/",
     "reportUrl": null,
@@ -7308,6 +7405,7 @@
      "quote": "A small majority of learners attend school regularly."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6763/",
     "reportUrl": null,
@@ -7360,6 +7458,7 @@
    "opened": "2013",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6788/",
     "reportUrl": null,
@@ -7432,6 +7531,7 @@
      "quote": "The small majority of learners attend school regularly."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6920/",
     "reportUrl": null,
@@ -7491,6 +7591,7 @@
    "opened": "1997",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6932/",
     "reportUrl": null,
@@ -7543,6 +7644,7 @@
    "opened": "2004",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6946/",
     "reportUrl": null,
@@ -7595,6 +7697,7 @@
    "opened": "2005",
    "attainment": null,
    "bands": null,
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6948/",
     "reportUrl": null,
@@ -7667,6 +7770,7 @@
      "quote": "The large majority of learners attend school regularly."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6955/",
     "reportUrl": null,
@@ -7827,6 +7931,7 @@
      "quote": "A small majority of students attend school regularly; the school is behind the Government’s 80% target for regular attendance."
     }
    },
+   "bandsPending": false,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6977/",
     "reportUrl": null,

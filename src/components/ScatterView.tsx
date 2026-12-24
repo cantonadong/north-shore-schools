@@ -7,12 +7,11 @@ import { EmptyNote, SERIES, type ViewProps } from './shared'
 
 export default function ScatterView({state,set,rows}:ViewProps & {rows:Row[]}) {
   const {t,lang}=useI18n()
-  const [choice,choose]=useState<MetricKey>('basics')
   const [active,highlight]=useState<number>()
   if(state.level==='specialist') return <EmptyNote>{t(l('特教学校没有可比的学业数据。','Comparable results are unavailable for specialist schools.'))}</EmptyNote>
   const senior=state.level==='secondary'
   const options:MetricKey[]=senior?['l3','ue','l2','retention17']:['basics',...BAND_KEYS]
-  const key=options.includes(choice)?choice:options[0]
+  const key=state.focus && options.includes(state.focus)?state.focus:options[0]
   const metric=metricByKey[key]
   const label=t(metric.label)
   const fit=key==='l3'
@@ -50,11 +49,11 @@ export default function ScatterView({state,set,rows}:ViewProps & {rows:Row[]}) {
   const range=!data.length?"":[...new Set([Math.min(...values),Math.max(...values)])].map(v=>metric.format(v,lang)).join(' – ')
   const missing=rows.length-data.length
   return <section className="min-w-0 space-y-3 text-sm">
-    <label>{t(l('背景与成绩','Background and results'))} <select className="min-h-10 rounded-lg bg-sunken px-3" value={key} onChange={e=>choose(e.target.value as MetricKey)}>
+    <label>{t(l('背景与成绩','Background and results'))} <select className="min-h-10 rounded-lg bg-sunken px-3" value={key} onChange={e=>set({focus:e.target.value as MetricKey})}>
       {options.map(k=><option key={k} value={k}>{t(metricByKey[k].label)}</option>)}</select></label>
     {data.length>0 && <>
-      <h2 className="text-xl font-semibold">{t(fit?l(`EQI 每高 10，NCEA 3 级达成率平均低 ${slope} 个百分点`,`For every 10 points of EQI, the NCEA Level 3 rate is ${slope} points lower on average`):senior?l(`${data.length} 所学校的${label}在 ${range} 之间`,`${label} across ${data.length} schools: ${range}`):l(`${data.length} 所学校中，${high} 所的${label}达到“绝大多数”或以上`,`${label}: ${high} of ${data.length} schools are at “Most” or above`))}</h2>
-      <p>{t(metric.hint)} {t(metricByKey.eqi.hint)}</p>
+      <h2 className="text-xl font-semibold">{t(fit?l(`EQI 每高 10，NCEA 3 级达成率平均低 ${slope} 个百分点`,`For every 10 points of EQI, the NCEA Level 3 rate is ${slope} points lower on average`):senior?l(`${data.length} 所学校的${label}在 ${range} 之间`,`${label} across ${data.length} schools: ${range}`):key==='basics'?l(`${data.length} 所学校中，${high} 所的读写数平均档位在 5/6 或以上`,`${high} of ${data.length} schools average 5/6 or higher across reading, writing and maths`):l(`${data.length} 所学校中，${high} 所的${label}达到“绝大多数”或以上`,`${label}: ${high} of ${data.length} schools are at “Most” or above`))}</h2>
+      <p>{t(metric.hint)} {t(metricByKey.eqi.label)}{t(l('：',': '))}{t(metricByKey.eqi.hint)}</p>
       <div className="overflow-x-auto">
         <div className="min-w-[640px] py-10 pl-28 pr-10">
           <div className="relative h-96">

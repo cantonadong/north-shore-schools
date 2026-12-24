@@ -10,6 +10,7 @@
     "test": "vitest run",
     "data:directory": "node scripts/fetch-directory.mjs",
     "data:ero": "node scripts/fetch-ero.mjs",
+    "data:audit": "node scripts/audit.mjs",
     "data:build": "node scripts/build-data.mjs",
     "data:update": "npm run data:directory && npm run data:ero && npm run data:build"
   },

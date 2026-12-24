@@ -16,7 +16,7 @@ for (const a of attainment.records) {
   const tag = `${a.schoolId}/${a.metric}/${a.year}`
   if (!ids.has(a.schoolId)) errors.push(`${tag}: 目录里没有这个学校 ID`)
   if (!METRICS.includes(a.metric)) errors.push(`${tag}: 未知指标`)
-  if (!(a.value >= 0 && a.value <= 100)) errors.push(`${tag}: 百分比越界 ${a.value}`)
+  if (!(Number.isFinite(a.value) && a.value >= 0 && a.value <= 100)) errors.push(`${tag}: 百分比越界 ${a.value}`)
   if (!a.sourceUrl) errors.push(`${tag}: 缺少来源`)
   if (seen.has(tag)) errors.push(`${tag}: 重复记录`)
   seen.add(tag)
@@ -50,7 +50,7 @@ for (const b of bandFile.records) {
     if (!v) continue
     if (!text.includes(v.quote)) errors.push(`档位 ${b.schoolId}/${k}: 引文不在报告原文中`)
     if (v.band !== null && !QUANTIFIER[v.band]?.test(v.quote)) errors.push(`档位 ${b.schoolId}/${k}: 引文里没有第 ${v.band} 档的量词`)
-    entry[k] = { band: v.band, quote: v.quote }
+    entry[k] = { band: v.band, quote: v.quote, ...(v.note ? { note: v.note } : {}) }
   }
   bands[b.schoolId] = entry
 }
@@ -93,6 +93,8 @@ const schools = directory.records.map((r) => {
     opened: r.DateSchoolOpened?.slice(0, 4) ?? null,
     attainment: byId[r.School_Id] ?? null,
     bands: bands[r.School_Id] ?? null,
+    // 有新报告但档位还没人工提取：界面要说"待整理"，不能说"报告没写"
+    bandsPending: !!e?.report && !bands[r.School_Id],
     ero: e ? { pageUrl: e.pageUrl, reportUrl: e.reportUrl, latest: e.reports[0] ?? null, ratings: e.ratings, summary: e.summary ?? null } : null,
   }
 })
