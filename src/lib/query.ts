@@ -28,11 +28,14 @@ export interface State {
 export const MAX_COMPARE = 4
 export const defaults: State = {
   view: 'rank', q: '', level: 'primary', upTo: 'any', areas: ['core'], authority: [], gender: [], zone: 'any', hasEro: false, noDonations: false,
-  min: {}, max: {}, sort: 'score', dir: 'desc', weights: PRESETS.primary[0].weights, compare: [], open: null,
+  min: {}, max: {}, sort: 'basics', dir: 'desc', weights: PRESETS.primary[0].weights, compare: [], open: null,
 }
 
+/** 小学、初中默认按官方读写数档位排，而不是综合分：综合分缺项时按其余权重折算，会让少公布一项的学校占便宜 */
+const DEFAULT_SORT: Record<Level, SortKey> = { primary: 'basics', intermediate: 'basics', secondary: 'score', specialist: 'name' }
+
 /** 切换学段：清掉只适用于旧学段的门槛，权重和排序回到新学段默认 */
-export const switchLevel = (level: Level): Partial<State> => ({ level, upTo: 'any', min: {}, max: {}, gender: [], sort: level === 'specialist' ? 'name' : 'score', dir: level === 'specialist' ? 'asc' : 'desc', weights: PRESETS[level][0].weights })
+export const switchLevel = (level: Level): Partial<State> => ({ level, upTo: 'any', min: {}, max: {}, gender: [], sort: DEFAULT_SORT[level], dir: level === 'specialist' ? 'asc' : 'desc', weights: PRESETS[level][0].weights })
 
 export function filterSchools(list: School[], f: State) {
   const q = f.q.trim().toLowerCase()

@@ -41,6 +41,11 @@ test('综合分：不随筛选变化；在 0–100 内；无 ERO 评估报告的
         if (v !== null) expect(v >= 0 && v <= 100).toBe(true)
       }
 })
+test('小学默认按读写数档位排：三科不全的没有名次，同档并列', () => {
+  const rows = rankSchools(filterSchools(schools, at('primary')), at('primary'))
+  expect(rows.every((r) => (r.rank === null) === (basicsMean(r.school) === null))).toBe(true)
+  for (let i = 1; i < rows.length; i++) if (rows[i].rank && rows[i].value === rows[i - 1].value) expect(rows[i].rank).toBe(rows[i - 1].rank)
+})
 test('回归：EQI 越高预期越低，残差均值为 0', () => {
   expect(eqiFit.slope).toBeLessThan(0)
   const r = schools.map(vsExpected).filter((v): v is number => v !== null)

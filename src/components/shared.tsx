@@ -1,4 +1,5 @@
 import { ERO_KEYS, ERO_LABEL, ERO_LEVEL_LABEL } from '../lib/metrics'
+import { l, useI18n } from '../lib/i18n'
 import type { State } from '../lib/query'
 import type { School } from '../lib/types'
 
@@ -14,15 +15,16 @@ export const SERIES = ['var(--s1)', 'var(--s2)', 'var(--s3)', 'var(--s4)']
 
 /** 潮位条：14 项 ERO 评级，柱高 = 档位（1–4），颜色深浅同步编码 */
 export function TideStrip({ school, height = 26, className = '' }: { school: School; height?: number; className?: string }) {
+  const { t } = useI18n()
   const r = school.ero?.ratings
   if (!r) return null
-  const text = ERO_KEYS.map((k) => `${ERO_LABEL[k]}：${ERO_LEVEL_LABEL[r[k].level]}`).join('，')
+  const text = ERO_KEYS.map((k) => `${t(ERO_LABEL[k])}: ${t(ERO_LEVEL_LABEL[r[k].level])}`).join('; ')
   return (
-    <span role="img" aria-label={`ERO 14 项评级。${text}`} className={`inline-flex items-end gap-[2px] ${className}`} style={{ height }}>
+    <span role="img" aria-label={t(l(`ERO 14 项评级。${text}`, `14 ERO judgements. ${text}`))} className={`inline-flex items-end gap-[2px] ${className}`} style={{ height }}>
       {ERO_KEYS.map((k) => (
         <span
           key={k}
-          title={`${ERO_LABEL[k]}：${ERO_LEVEL_LABEL[r[k].level]}`}
+          title={`${t(ERO_LABEL[k])}: ${t(ERO_LEVEL_LABEL[r[k].level])}`}
           className="w-[6px] rounded-t-[2px]"
           style={{ height: `${r[k].level * 25}%`, background: `var(--ero-${r[k].level})` }}
         />

@@ -1,0 +1,18 @@
+# 北岸公立学校对比
+
+纯静态站（Vite + React + TypeScript + Tailwind），中英双语，默认中文，小学优先。更新数据看 `UPDATE.md`。
+
+```
+scripts/       抓取、解析、合并校验（config.mjs 定义收录范围）
+data/sources/  机器抓取，不要手改
+data/manual/   人工/AI 整理：ERO 档位、高中成绩、中文译文；每条都带来源或原文
+data/inbox/    用户手动下载的官方文件
+src/data/      由 npm run data:build 生成，不要手改
+src/lib/       指标、评分、筛选、双语；所有口径在这里，UI 不自行计算
+src/components 界面
+```
+
+- 开发：`npm run dev`（端口 5199）；测试：`npm test`；构建：`npm run build`
+- 界面文字一律写成 `t(l('中文', 'English'))`；ERO 英文原文用 `<Quote>` 显示
+- 颜色只用 `src/index.css` 里的令牌
+- 数据缺失显示"–"，绝不显示 0，也绝不编造

@@ -57,7 +57,7 @@ export function parseSummary(text) {
   const out = {}
   found.forEach(({ key, m }, i) => {
     let s = text.slice(m.index + m[0].length, found[i + 1]?.m.index ?? m.index + m[0].length + 700)
-    if (!found[i + 1]) s = s.split(/Achievement in Foundation|Key priorities|Part B|This section|Attendance |Assessment |Other relevant/)[0]
+    if (!found[i + 1]) s = s.split(/Student Health and Safety|Achievement in |Key priorities|Part B|This section|Attendance |Assessment |Other relevant/)[0]
     s = flat(s)
     if (s.length > 420) s = s.slice(0, s.lastIndexOf('. ', 420) + 1) || s.slice(0, 420) + '…'
     if (s) out[key] = s
