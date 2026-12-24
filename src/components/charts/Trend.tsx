@@ -19,8 +19,8 @@ export function Trend({list,mini}:{list:School[],mini?:AttainmentKey}){
   return <div className={mini?'my-4 mx-4':'p-4'}>
     {!mini && <select aria-label={t(l('趋势指标','Trend metric'))} className="min-h-10 bg-sunken rounded-lg px-2" value={k} onChange={e=>change(e.target.value as AttainmentKey)}>{exams.map(a=><option key={a} value={a}>{t(metricByKey[a].label)}</option>)}</select>}
     {!lines.length?'–':<div className={mini?'relative h-10':'relative my-10 ml-12 mr-60 h-60'}>
-      {!mini && [low,high].map(v=><div key={v} className="absolute w-full border-t border-line" style={{top:y(v)+'%'}}><span className="absolute right-full pr-2 -translate-y-1/2">{v}%</span></div>)}
-      {!mini && [2023,2024,2025].map(v=><span key={v} className="absolute top-full mt-3 -translate-x-1/2" style={{left:x(v)+'%'}}>{v}</span>)}
+      {!mini && [low,high].map(v=><div key={v} className="absolute w-full border-t border-line" style={{top:y(v)+'%'}}><span className="whitespace-nowrap absolute right-full pr-2 -translate-y-1/2">{v}%</span></div>)}
+      {!mini && [2023,2024,2025].map(v=><span key={v} className="absolute top-full mt-3 -translate-x-1/2 whitespace-nowrap" style={{left:x(v)+'%'}}>{v}</span>)}
       {lines.sort((a,b)=>b.pts.at(-1)!.value-a.pts.at(-1)!.value).map(({s,color,pts},i)=>{
         const last=pts.at(-1)!
         end=Math.min(100-23*(lines.length-i-1),Math.max(end+23,y(last.value)))

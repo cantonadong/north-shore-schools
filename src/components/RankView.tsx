@@ -7,6 +7,7 @@ import type { BandKey, School } from '../lib/types'
 import { TideStrip, type ViewProps } from './shared'
 import { activeFilters, clearFilters } from './FilterPanel'
 import { WeightPanel } from './WeightPanel'
+import { Distribution } from './Distribution'
 
 function BandCell({school,k}:{school:School;k:BandKey}) {
   const {t} = useI18n()
@@ -25,7 +26,7 @@ function BandCell({school,k}:{school:School;k:BandKey}) {
   </>
 }
 
-const grid = 'items-center gap-3 @min-[940px]:grid-cols-[3rem_minmax(0,1fr)_minmax(0,1.35fr)_145px_40px]'
+const grid = 'items-center gap-3 @min-[940px]:gap-y-1.5 @min-[940px]:grid-cols-[3rem_minmax(0,1fr)_minmax(0,1.35fr)_145px_40px]'
 const cells = 'grid grid-cols-4 gap-2 text-center'
 const names = l('校名','School name')
 const score = l('综合分','Score')
@@ -62,18 +63,17 @@ export function RankView(props:ViewProps & {rows:Row[]}) {
     const end = 100*((value ?? lo)-lo)/(hi-lo)
     const action = selected?l(`从对比移除 ${s.name}`,`Remove ${s.name} from comparison`):l(`加入对比 ${s.name}`,`Add ${s.name} to comparison`)
     return <motion.article key={s.id} layout={reduced?false:'position'} transition={{duration:0.2}}
-      onClick={()=>set({open:s.id})} className={grid+' grid cursor-pointer grid-cols-[2.5rem_minmax(0,1fr)_40px] border-t border-line py-5 hover:bg-bg'}>
-      <div className="self-start text-center">
+      onClick={()=>set({open:s.id})} className={grid+' grid cursor-pointer grid-cols-[2.5rem_minmax(0,1fr)_40px] border-t border-line py-5 hover:bg-bg @min-[940px]:py-3.5'}>
+      <div className="self-start text-center tabular-nums @min-[940px]:row-span-2 @min-[940px]:self-center">
         <span className="text-2xl font-semibold tracking-tight text-sea">{rank ?? (sort==='name'?'':'–')}</span>
         {tied && <span className="block text-xs text-muted">{t(l('并列','Tied'))}</span>}
       </div>
       <div className="min-w-0">
-        <button className="min-h-10 text-left text-base font-semibold leading-snug hover:text-sea">{s.name}</button>
-        <p className="text-xs leading-5 text-muted">{[s.suburb,s.years && t(l(`${s.years.join('–')} 年级`,`Years ${s.years.join('–')}`)),t(AUTHORITY_LABEL[s.authority])].filter(Boolean).join(' · ')}</p>
-        <p className="text-xs text-muted">{t(l(`在校 ${s.roll ?? '–'} 人`,`Roll ${s.roll ?? '–'}`))} {small && <strong>{t(l('样本小','Small cohort'))}</strong>}</p>
+        <button className="min-h-10 text-left text-base font-semibold leading-snug hover:text-sea @min-[940px]:min-h-0">{s.name}</button>
+        <p className="text-xs leading-5 text-muted">{[s.suburb,s.years && t(l(`${s.years.join('–')} 年级`,`Years ${s.years.join('–')}`)),t(s.authority==='integrated'?l('特色公立','State integrated'):AUTHORITY_LABEL.state),t(l(`${s.roll ?? '–'} 人`,`Roll ${s.roll ?? '–'}`)),small && t(l('样本小','Small cohort'))].filter(Boolean).join(' · ')}</p>
       </div>
       <button aria-label={t(action)} title={t(action)} aria-pressed={selected} onClick={e=>{e.stopPropagation();toggleCompare(s.id)}}
-        className="col-start-3 row-start-1 grid size-10 place-items-center rounded-lg bg-sunken text-sea aria-pressed:bg-accent aria-pressed:text-on-accent @min-[940px]:col-start-5">
+        className="col-start-3 row-start-1 grid size-10 place-items-center rounded-lg bg-sunken text-sea aria-pressed:bg-accent aria-pressed:text-on-accent @min-[940px]:col-start-5 @min-[940px]:row-span-2">
         {selected?<Check size={18}/>:<Plus size={18}/>}
       </button>
       {sort!=='name' && <div className="col-span-full @min-[940px]:col-span-1 @min-[940px]:col-start-2 @min-[940px]:row-start-2">
@@ -123,10 +123,11 @@ export function RankView(props:ViewProps & {rows:Row[]}) {
       <button className="min-h-10 text-sea underline" onClick={()=>set(clearFilters)}>{t(l('清除全部','Clear all'))}</button>
     </div>:<>
       {junior && <p className="mb-3 text-xs leading-5 text-muted">{t(l('ERO 只公布档位，不公布百分比，所以并列很常见。缺少新报告不代表学校表现差。','ERO publishes bands without exact percentages, so ties are common. An older report does not imply poor performance.'))}</p>}
+      {!specialist && <Distribution {...props}/>}
       {!specialist && <div className={grid+' sticky top-0 z-10 hidden bg-surface text-xs font-semibold text-muted @min-[940px]:grid'}>
         <span/><div className="flex flex-wrap gap-x-3">{heading('name')}{sort!=='name' && heading(sort)}</div>
         <div className={cells}>{columns.map(heading)}</div>
-        <div className="flex justify-center gap-2">{heading('eroMean')}{junior && heading('eqi')}</div>
+        <div className="flex justify-center gap-2">{junior && heading('eqi')}{junior?heading('eroMean'):<span className="py-3">{t(l('ERO 报告','ERO report'))}</span>}</div>
       </div>}
       {rows.slice(0,missing<0?rows.length:missing).map(renderRow)}
       {missing>=0 && <>

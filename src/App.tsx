@@ -89,14 +89,16 @@ export default function App() {
   const info = t(l('数据说明','About the data'))
   const filters = t(l('筛选','Filters'))
   const controls = 'inline-flex min-h-10 min-w-10 items-center justify-center gap-2 rounded-lg px-2 hover:bg-sunken'
-  return <div className={'mx-auto max-w-[1600px] px-3 text-sm tabular-nums sm:px-6 xl:px-10 '+(compare.length && view!=='compare'?'pb-64 md:pb-36':'pb-24')}>
+  return <div className={'mx-auto max-w-[1600px] px-3 text-sm sm:px-6 xl:px-10 '+(compare.length && view!=='compare'?'pb-64 md:pb-36':'pb-24')}>
     <header className="flex flex-wrap items-center justify-between gap-2 py-5 md:py-7">
       <div>
         <h1 className="flex items-center gap-2 text-xl font-bold tracking-tight sm:text-2xl"><Waves className="text-sea"/>{t(l('北岸公立学校','North Shore public schools'))}</h1>
         <p className="mt-1 text-xs text-muted">{t(l(`共 ${schools.length} 所 · 目录更新于 ${dataset.updated.directory}`,`${schools.length} schools · Directory updated ${dataset.updated.directory}`))}</p>
       </div>
       <div className="flex items-center gap-1">
-        <button className={controls} aria-pressed={lang==='en'} onClick={()=>setLang(lang==='en'?'zh':'en')}>{t(l('中 / EN','中 / EN'))}</button>
+        <div role="group" aria-label={t(l('语言','Language'))} className="mr-1 flex rounded-lg bg-sunken p-1">
+          {(['zh','en'] as const).map(k=><button key={k} lang={k==='zh'?'zh-CN':'en'} aria-pressed={lang===k} onClick={()=>setLang(k)} className="min-h-8 min-w-10 rounded-md px-2 text-muted aria-pressed:bg-surface aria-pressed:font-semibold aria-pressed:text-ink">{k==='zh'?'中文':'EN'}</button>)}
+        </div>
         <button className={controls} aria-label={t(l('深色模式','Dark mode'))} aria-pressed={dark} onClick={()=>{
           try { localStorage.setItem('theme',dark?'light':'dark') } catch {}
           setDark(!dark)

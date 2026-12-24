@@ -26,7 +26,8 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
   const na=t(l('不适用','Not applicable'))
   const n=list.length+1
   const section=(title:string)=><tr><th colSpan={n} className="pt-7 pb-2 text-lg"><span className="sticky left-2">{title}</span></th></tr>
-  const row=(name:string,cell:(s:School,i:number)=>ReactNode,hint?:string)=><tr key={name} className="border-t border-line align-top">
+  let rowId=0
+  const row=(name:string,cell:(s:School,i:number)=>ReactNode,hint?:string)=><tr key={rowId++} className="border-t border-line align-top">
     <th scope="row" className="sticky left-0 z-10 bg-surface px-2 py-3 font-medium">{name}{hint && <details className="text-xs font-normal text-muted"><summary className="py-2">{t(l('说明','About'))}</summary>{hint}</details>}</th>
     {list.map((s,i)=><td key={s.id} className="p-3">{cell(s,i)??'–'}</td>)}
   </tr>
@@ -59,8 +60,8 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
   const bandSource=(s:School)=>s.bands?<Link url={s.bands.url}>{s.bands.date.slice(0,7)}</Link>:junior(s)?<>{report(s)} · {t(l('未包含学业达标结论','No attainment judgement reported'))}</>:na
   const source=t(l('来源','Source'))
   const hasSenior=list.some(s=>levelOf(s)==='secondary')
-  return <div className={drawer?'':'max-h-[78dvh] overflow-auto'}>
-    <table className="w-full table-fixed text-left text-sm tabular-nums [overflow-wrap:anywhere]" style={{minWidth:drawer?0:160+list.length*228}}>
+  return <div className={drawer?'':'rounded-xl bg-surface px-2 pb-4 max-xl:max-h-[78dvh] max-xl:overflow-auto'}>
+    <table className="w-full table-fixed text-left text-sm [overflow-wrap:anywhere]" style={{minWidth:drawer?0:160+list.length*228}}>
       <colgroup><col style={{width:drawer?'34%':160}}/>{list.map(s=><col key={s.id}/>)}</colgroup>
       {header && <thead className="sticky top-0 z-30 bg-surface"><tr><th className="sticky left-0 bg-surface px-2">{t(l('学校','School'))}</th>{list.map((s,i)=><th scope="col" key={s.id} className="p-3">{header(s,i)}</th>)}</tr></thead>}
       <tbody>
@@ -68,7 +69,7 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
           {section(t(l('学业达标','Attainment')))}
           {row(source,bandSource)}
           {list.some(s=>junior(s)&&!s.bands)&&<tr><td colSpan={n} className="p-2 text-muted">{t(l('早期报告没有这些档位，不代表学校表现较差。','Earlier reports omit these bands. This does not indicate weaker performance.'))}</td></tr>}
-          {BAND_KEYS.map(metric)}
+          {list.some(s=>s.bands) && BAND_KEYS.map(metric)}
         </>}
         {hasSenior && <>
           {section(t(l('NCEA 与升学','NCEA and pathways')))}

@@ -1,10 +1,14 @@
 import { useEffect, useRef, useState } from 'react'
-import { Map, Marker, LngLatBounds, Popup } from 'maplibre-gl'
+import { Map, Marker, LngLatBounds, Popup, setWorkerUrl } from 'maplibre-gl'
+import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url'
 import 'maplibre-gl/dist/maplibre-gl.css'
 import { l, useI18n } from '../lib/i18n'
 import { metricByKey, smallCohort } from '../lib/metrics'
 import type { Row } from '../lib/query'
 import type { ViewProps } from './shared'
+
+// Vite 不会自动打包 maplibre 6 的 worker，需显式指定
+setWorkerUrl(workerUrl)
 
 const style = () => 'https://tiles.openfreemap.org/styles/' + (document.documentElement.dataset.theme === 'dark' ? 'dark' : 'positron')
 

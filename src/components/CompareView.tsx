@@ -37,8 +37,8 @@ export default function CompareView({state,set,toggleCompare}:ViewProps){
       }
       const a=describe(data[0]),b=describe(data.at(-1)!),label=t(m.label)
       insights.push(t(data[0].v===data.at(-1)!.v
-        ?l(`${a} 与 ${b} 的${label}相同。`,`${a} and ${b} have the same result for ${label}.`)
-        :l(`按${label}比较，${a} 高于 ${b}。`,`${label} is higher at ${a} than at ${b}.`)))
+        ?l(`${label}：${a} 与 ${b} 相同。`,`${a} and ${b} have the same result for ${label}.`)
+        :l(`${label}：${a} 高于 ${b}。`,`${label} is higher at ${a} than at ${b}.`)))
       if(insights.length===4) break
     }
     for(const s of list){

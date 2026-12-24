@@ -24,9 +24,13 @@ export default function ScatterView({state,set,rows}:ViewProps & {rows:Row[]}) {
       text:[s.name,t(metricByKey.eqi.short)+' '+s.eqi,label+' '+metric.format(value,lang),date,t(metricByKey.roll.short)+' '+(s.roll??'–')].join(' · ')}]
   })
   const xs=data.map(d=>d.x)
-  const lo=Math.min(...xs)-4, hi=Math.max(...xs)+4
+  const span=Math.max(...xs)-Math.min(...xs)
+  const tick=span>100?20:10
+  const lo=Math.floor((Math.min(...xs)-3)/tick)*tick, hi=Math.ceil((Math.max(...xs)+3)/tick)*tick
+  const ticks=data.length?Array.from({length:(hi-lo)/tick+1},(_,i)=>lo+i*tick):[]
+  const floor=senior&&data.length?Math.floor((Math.min(...data.map(d=>d.value))-2)/10)*10:0
   const x=(v:number)=>100*(v-lo)/(hi-lo)
-  const y=(v:number)=>senior?100-v:(6-v)*20
+  const y=(v:number)=>senior?100*(100-v)/(100-floor):(6-v)*20
   const expected=(v:number)=>y(eqiFit.intercept+eqiFit.slope*v)
   const residuals=data.map(d=>d.res)
   const max=Math.max(0,...residuals), min=Math.min(0,...residuals)
@@ -36,31 +40,34 @@ export default function ScatterView({state,set,rows}:ViewProps & {rows:Row[]}) {
     const offset=senior?0:(near.sort((a,b)=>a.s.id-b.s.id).indexOf(d)-(near.length-1)/2)*Math.min(3,13/near.length)
     return {...d,left:x(d.x),top:y(d.value)+offset,slot:named.indexOf(d)}
   })
+  // 校名直接贴在点旁；上下相邻的名字错开，避免重叠
+  const labels=points.filter(p=>p.slot>=0).sort((a,b)=>a.top-b.top).map(p=>({...p,at:p.top}))
+  labels.forEach((p,i)=>{if(i) p.at=Math.max(p.at,labels[i-1].at+6)})
+  const high=data.filter(d=>d.value>=5).length
+  const slope=Math.abs(eqiFit.slope*10).toFixed(1)
   const selected=points.find(d=>d.s.id===active)
   const values=data.map(d=>d.value)
   const range=!data.length?"":[...new Set([Math.min(...values),Math.max(...values)])].map(v=>metric.format(v,lang)).join(' – ')
   const missing=rows.length-data.length
-  return <section className="min-w-0 space-y-3 text-sm tabular-nums">
+  return <section className="min-w-0 space-y-3 text-sm">
     <label>{t(l('背景与成绩','Background and results'))} <select className="min-h-10 rounded-lg bg-sunken px-3" value={key} onChange={e=>choose(e.target.value as MetricKey)}>
       {options.map(k=><option key={k} value={k}>{t(metricByKey[k].label)}</option>)}</select></label>
     {data.length>0 && <>
-      <h2 className="text-xl font-semibold">{t(l(`${data.length} 所学校的${label}范围为 ${range}`,`${label} across ${data.length} schools spans ${range}`))}</h2>
+      <h2 className="text-xl font-semibold">{t(fit?l(`EQI 每高 10，NCEA 3 级达成率平均低 ${slope} 个百分点`,`For every 10 points of EQI, the NCEA Level 3 rate is ${slope} points lower on average`):senior?l(`${data.length} 所学校的${label}在 ${range} 之间`,`${label} across ${data.length} schools: ${range}`):l(`${data.length} 所学校中，${high} 所的${label}达到“绝大多数”或以上`,`${label}: ${high} of ${data.length} schools are at “Most” or above`))}</h2>
       <p>{t(metric.hint)} {t(metricByKey.eqi.hint)}</p>
       <div className="overflow-x-auto">
-        <div className="min-w-[640px] py-10 pl-32 pr-6" style={{paddingRight:named.length?230:24}}>
+        <div className="min-w-[640px] py-10 pl-28 pr-10">
           <div className="relative h-96">
-            {(senior?[0,20,40,60,80,100]:[1,2,3,4,5,6]).map(v=><div key={v} className="absolute w-full border-t border-line" style={{top:y(v)+'%'}}><span className="absolute right-full w-32 pr-3 text-right -translate-y-1/2 text-xs">{senior?v+'%':t(BAND_LABEL[v as Band])}</span></div>)}
-            {[lo,Math.round((lo+hi)/2),hi].map(v=><span key={v} className="absolute top-full mt-5 -translate-x-1/2" style={{left:x(v)+'%'}}>{v}</span>)}
+            {(senior?Array.from({length:(100-floor)/10+1},(_,i)=>floor+i*10):[1,2,3,4,5,6]).map(v=><div key={v} className="absolute w-full border-t border-line" style={{top:y(v)+'%'}}><span className="absolute right-full w-28 pr-3 text-right -translate-y-1/2 text-xs">{senior?v+'%':t(BAND_LABEL[v as Band])}</span></div>)}
+            {ticks.map(v=><span key={v} className="absolute top-full mt-3 -translate-x-1/2 text-xs text-muted" style={{left:x(v)+'%'}}>{v}</span>)}
             <svg className="absolute size-full overflow-visible pointer-events-none" viewBox="0 0 100 100" preserveAspectRatio="none">
               {fit && <line x1="0" x2="100" y1={expected(lo)} y2={expected(hi)} stroke="var(--sea)" strokeDasharray="5 4" vectorEffect="non-scaling-stroke"/>}
-              {points.filter(p=>p.slot>=0).map(p=><line key={p.s.id} x1={p.left} y1={p.top} x2="100" y2={(p.slot+.5)*100/named.length} stroke={SERIES[p.series]??'var(--muted)'} vectorEffect="non-scaling-stroke"/>)}
             </svg>
             {points.map(p=><button key={p.s.id} aria-label={p.text} className="absolute grid pointer-fine:size-auto size-10 -translate-1/2 place-items-center hover:z-10 focus:z-10" style={{left:p.left+'%',top:p.top+'%'}}
               onFocus={()=>highlight(p.s.id)} onMouseEnter={()=>highlight(p.s.id)} onMouseLeave={()=>highlight(undefined)} onBlur={()=>highlight(undefined)} onKeyDown={e=>{if(e.key==='Escape') highlight(undefined)}} onClick={()=>set({open:p.s.id})}>
               <span className="rounded-full border border-surface" style={{background:SERIES[p.series]??'var(--sea)',width:senior?Math.max(8,Math.sqrt(p.s.roll??0)*.46):11,aspectRatio:1}}/>
             </button>)}
-            {named.map((d,i)=><button key={d.s.id} className="absolute left-full ml-2 min-h-10 w-52 -translate-y-1/2 text-left text-xs" style={{top:(i+.5)*100/named.length+'%'}} onClick={()=>set({open:d.s.id})}>
-              <i className="inline-block size-2 rounded-full" style={{background:SERIES[d.series]??'var(--sea)'}}/> {d.s.name} {fit && metricByKey.vsExpected.format(d.res,lang)}</button>)}
+            {labels.map(p=><span key={p.s.id} aria-hidden className="pointer-events-none absolute -translate-y-1/2 whitespace-nowrap text-xs font-medium" style={{top:p.at+'%',...(p.left>65?{right:'calc('+(100-p.left)+'% + 16px)'}:{left:'calc('+p.left+'% + 16px)'})}}>{p.s.name} {fit && metricByKey.vsExpected.format(p.res,lang)}</span>)}
             {selected && <div role="tooltip" className="pointer-events-none absolute z-20 w-52 rounded-lg bg-surface p-2 shadow" style={{left:'clamp(0px,'+selected.left+'%,100% - 13rem)',top:Math.min(72,Math.max(0,selected.top-27))+'%'}}>{selected.text}</div>}
           </div>
         </div>
