@@ -1,15 +1,18 @@
-import { useEffect, useRef, useState } from 'react'
-import { Map, Marker, LngLatBounds, Popup, setWorkerUrl } from 'maplibre-gl'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { type GeoJSONSource, Map, Marker, LngLatBounds, Popup, setWorkerUrl } from 'maplibre-gl'
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url'
 import 'maplibre-gl/dist/maplibre-gl.css'
 import { l, useI18n } from '../lib/i18n'
-import { metricByKey, smallCohort } from '../lib/metrics'
+import { schoolById, schools } from '../lib/data'
+import { inLevel, metricByKey, smallCohort } from '../lib/metrics'
 import type { Row } from '../lib/query'
-import type { ViewProps } from './shared'
+import { inZone, type Zone, zoneById, zones } from '../lib/zones'
+import { SERIES, type ViewProps } from './shared'
 
 // Vite 不会自动打包 maplibre 6 的 worker，需显式指定
 setWorkerUrl(workerUrl)
 
+const today = new Date().toLocaleDateString('sv-SE',{timeZone:'Pacific/Auckland'})
 const style = () => 'https://tiles.openfreemap.org/styles/' + (document.documentElement.dataset.theme === 'dark' ? 'dark' : 'positron')
 
 export default function MapView({ rows, state, set }: ViewProps & { rows: Row[] }) {
@@ -18,7 +21,12 @@ export default function MapView({ rows, state, set }: ViewProps & { rows: Row[] 
   const map = useRef<Map | null>(null)
   const fitted = useRef('')
   const [failed, fail] = useState(false)
-  const { sort, compare } = state
+  const { sort, compare, level, zoneOf } = state
+  const [pin, setPin] = useState<[number,number] | null>(null)
+  const [hover, setHover] = useState<number | null>(null)
+  const [styled, restyle] = useState(0)
+  /** 底图样式已就绪的地图实例；换主题时先清空，避免往未加载的样式里加图层 */
+  const ready = useRef<Map | null>(null)
   const metric = sort === 'score' || sort === 'name' ? null : metricByKey[sort]
   const title = metric ? t(metric.label) : t(sort === 'score' ? l('综合分','Weighted score') : l('校名','School name'))
   const format = (v:number) => metric?.format(v,lang) ?? v.toFixed(1)
@@ -35,7 +43,10 @@ export default function MapView({ rows, state, set }: ViewProps & { rows: Row[] 
     resize()
     const m = map.current = new Map({container:node, style:style(), center:[174.73,-36.76], zoom:11})
     m.on('error',()=>fail(true))
-    const observer = new MutationObserver(()=>{fail(false); m.setStyle(style())})
+    m.on('style.load',()=>{ready.current = m; restyle(n=>n+1)})
+    // 点在学校按钮上时不算选住址
+    m.on('click',e=>{ if(!(e.originalEvent.target as Element).closest('button')) setPin([e.lngLat.lng,e.lngLat.lat]) })
+    const observer = new MutationObserver(()=>{fail(false); ready.current = null; m.setStyle(style(),{diff:false})})
     observer.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']})
     window.addEventListener('resize',resize)
     return ()=>{window.removeEventListener('resize',resize); observer.disconnect(); m.remove(); map.current=null; fitted.current=''}
@@ -62,14 +73,16 @@ export default function MapView({ rows, state, set }: ViewProps & { rows: Row[] 
       const info=[s.name,sort==='name'?'':title+' '+(value===null?'–':format(value)),date?.slice(0,7),t(l(years+' 年级','Years '+years)),smallCohort(s)?t(l('样本小','Small cohort')):''].filter(Boolean).join(' · ')
       button.ariaLabel=info
       button.onclick=()=>set({open:s.id})
-      button.onfocus=button.onmouseenter=()=>{popup.setLngLat(pos).setText(info).addTo(m)}
-      button.onblur=button.onmouseleave=()=>{popup.remove()}
+      button.onfocus=button.onmouseenter=()=>{setHover(s.id);popup.setLngLat(pos).setText(info).addTo(m)}
+      button.onblur=button.onmouseleave=()=>{setHover(null);popup.remove()}
       button.onkeydown=e=>{if(e.key==='Escape') popup.remove()}
       return new Marker({element:button}).setLngLat(pos).addTo(m)
     })
-    if(ids && ids!==fitted.current) m.fitBounds(bounds,{padding:70,maxZoom:14,duration:0})
+    // 正在看某校学区时，筛选变化不移动视野
+    if(ids && ids!==fitted.current && !(zoneOf && zoneById.has(zoneOf))) m.fitBounds(bounds,{padding:70,maxZoom:14,duration:0})
     fitted.current=ids
-    return ()=>{popup.remove(); markers.forEach(marker=>marker.remove()); buttons.current.clear()}
+    // 移除元素不会触发 mouseleave，需手动清除
+    return ()=>{setHover(null); popup.remove(); markers.forEach(marker=>marker.remove()); buttons.current.clear()}
   },[markerKey,lang,sort])
   useEffect(()=>{
     buttons.current.forEach((dot,id)=>{
@@ -77,12 +90,78 @@ export default function MapView({ rows, state, set }: ViewProps & { rows: Row[] 
       dot.classList.toggle('ring-accent',compare.includes(id))
     })
   },[markerKey,lang,sort,compare])
+
+  // ---- 学区 ----
+  const hits = useMemo(()=>pin ? schools.filter(s=>inLevel(s,level) && zoneById.has(s.id) && inZone(pin,zoneById.get(s.id)!)) : [],[pin,level])
+  useEffect(()=>{
+    const m = map.current!
+    if (ready.current!==m) return
+    const css = getComputedStyle(document.documentElement)
+    const color = (v:string) => css.getPropertyValue(v.replace(/^var\(|\)$/g,'')).trim()
+    const shown = new globalThis.Map<number,string>()
+    for (const s of hits) shown.set(s.id,color('--sea'))
+    compare.forEach((id,i)=>shown.set(id,color(SERIES[i])))
+    for (const id of [zoneOf,hover]) if (id && !compare.includes(id)) shown.set(id,color('--sea'))
+    const features = [...shown].flatMap(([id,c])=>{
+      const z = zoneById.get(id)
+      return z ? [{...z,properties:{color:c,strong:id===hover || id===zoneOf ? 1 : 0}}] : []
+    })
+    const data = {type:'FeatureCollection' as const,features}
+    const source = m.getSource<GeoJSONSource>('zones')
+    if (source) { source.setData(data); return }
+    m.addSource('zones',{type:'geojson',data})
+    m.addLayer({id:'zone-fill',type:'fill',source:'zones',paint:{'fill-color':['get','color'],'fill-opacity':['case',['==',['get','strong'],1],0.16,0.07]}})
+    m.addLayer({id:'zone-line',type:'line',source:'zones',paint:{'line-color':['get','color'],'line-width':['case',['==',['get','strong'],1],3,1.75]}})
+  },[styled,hits,compare,zoneOf,hover])
+  useEffect(()=>{
+    if (!pin) return
+    const dot = document.createElement('span')
+    dot.className = 'pointer-events-none size-4 rounded-full border-4 border-ink bg-surface'
+    const marker = new Marker({element:dot}).setLngLat(pin).addTo(map.current!)
+    return ()=>{marker.remove()}
+  },[pin])
+  useEffect(()=>{
+    const z = zoneOf ? zoneById.get(zoneOf) : null
+    if (!z) return
+    const box = new LngLatBounds()
+    z.geometry.coordinates.forEach(p=>p[0].forEach(c=>box.extend(c)))
+    // 给左上角的说明面板留位置：宽屏让左边，窄屏让上边
+    const wide = host.current!.clientWidth>800
+    map.current!.fitBounds(box,{padding:{top:wide?70:230,left:wide?350:30,right:30,bottom:wide?50:80},duration:0})
+  },[zoneOf])
+  const one = zoneOf ? schoolById.get(zoneOf) : null
+  const later = (z?:Zone) => z?.properties.effective && z.properties.effective>today ? t(l(`新边界 ${z.properties.effective} 生效`,`New boundary from ${z.properties.effective}`)) : ''
+  const absent = schools.filter(s=>zones.missing.includes(s.id) && inLevel(s,level)).map(s=>s.name).join(t(l('、',', ')))
+  // 官方文件只给新边界，不给现行边界：查询结果无论是否命中都要提示
+  const upcoming = zones.features.filter(z=>(z.properties.effective??'')>today && inLevel(schoolById.get(z.properties.id)!,level))
+  const clear = 'min-h-10 min-w-10 shrink-0 rounded-lg bg-sunken px-3'
   return <div className="relative text-sm">
     <div ref={host} className="min-h-[480px] [&_.maplibregl-popup-content]:bg-surface! [&_.maplibregl-popup-content]:text-ink"/>
-    <div className="absolute left-2 top-2 right-2 flex flex-wrap gap-3 rounded-xl bg-surface p-3 w-fit">
+    <div className="pointer-events-none absolute inset-x-2 top-2 flex flex-col items-start gap-2 *:pointer-events-auto">
+    <div className="flex flex-wrap gap-3 rounded-xl bg-surface p-3">
       <strong title={metric && t(metric.hint) || undefined}>{title}</strong>
       {groups.map((g,i)=><span key={i}><i className="inline-block size-3 rounded-full" style={{background:'var(--ero-'+(i+1)+')'}}/> {[...new Set([format(g[0]),format(g.at(-1)!)])].join(' – ')}</span>)}
       {failed && <span role="status">{t(l('底图加载失败，仍可选择学校。','Basemap unavailable. You can still select schools.'))}</span>}
+    </div>
+    <section aria-live="polite" className="max-h-80 max-w-sm space-y-1 overflow-auto rounded-xl bg-surface p-3">
+      {one && <div className="flex items-start justify-between gap-3">
+        <p className="py-2"><strong>{one.name}</strong> {zoneById.has(one.id)?t(l('的学区','enrolment zone')):t(l('有学区，但官方文件没有给出边界，请看学校网站。','has a zone, but the official file has no boundary. Check the school website.'))} <span className="text-muted">{later(zoneById.get(one.id))}</span></p>
+        <button className={clear} onClick={()=>set({zoneOf:null})}>{t(l('清除','Clear'))}</button>
+      </div>}
+      {!pin ? <>
+        <p>{t(l('点击地图上的住址，查看它在哪些学校的学区内。','Click a home location to see which school zones it falls in.'))}</p>
+        <button className={clear} onClick={()=>{const c = map.current!.getCenter(); setPin([c.lng,c.lat])}}>{t(l('查询地图中心','Check map centre'))}</button>
+      </> : <>
+        <div className="flex items-start justify-between gap-3">
+          <strong className="py-2">{hits.length?t(l(`这个位置在 ${hits.length} 所学校的学区内`,`In zone for ${hits.length} school${hits.length>1?'s':''}`)):t(l('这个位置没有落在本学段任何已公布的学区边界内','No published zone boundary at this level covers this location'))}</strong>
+          <button className={clear} onClick={()=>{setHover(null); setPin(null)}}>{t(l('清除','Clear'))}</button>
+        </div>
+        <ul>{hits.map(s=><li key={s.id}><button className="min-h-10 text-left font-medium text-sea underline underline-offset-2" onMouseEnter={()=>setHover(s.id)} onMouseLeave={()=>setHover(null)} onFocus={()=>setHover(s.id)} onBlur={()=>setHover(null)} onClick={()=>set({open:s.id})}>{s.name}</button> <span className="text-xs text-muted">{later(zoneById.get(s.id))}</span></li>)}</ul>
+        {upcoming.length>0 && <p className="text-xs">{upcoming.map(z=>t(l(`${schoolById.get(z.properties.id)!.name} 按 ${z.properties.effective} 起的新边界判断，此前是否在学区内请问学校。`,`${schoolById.get(z.properties.id)!.name} uses its new boundary from ${z.properties.effective}. Ask the school about eligibility before then.`))).join(' ')}</p>}
+        <p className="text-xs text-muted">{t(l('按当前学段查询，不受其他筛选影响。没有学区的学校不按住址限制招生，未列在这里。','Shows the current school level; other filters do not apply. Schools without a zone do not limit enrolment by address and are not listed.'))}{absent && ' '+t(l(`${absent} 有学区，但官方文件没有边界。`,`${absent}: zoned, but no boundary in the official file.`))}</p>
+      </>}
+      <p className="text-xs text-muted">{t(l(`教育部学区文件 ${zones.version} 版，报名前请向学校确认。`,`Ministry zone file, ${zones.version}. Confirm with the school before applying.`))}</p>
+    </section>
     </div>
   </div>
 }

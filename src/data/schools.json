@@ -3119,6 +3119,86 @@
    }
   },
   {
+   "id": 764,
+   "name": "Ahutoetoe School",
+   "stage": "primary",
+   "type": "Contributing",
+   "years": [
+    1,
+    6
+   ],
+   "authority": "state",
+   "area": "rodney",
+   "board": "Rodney",
+   "suburb": "Wainui",
+   "address": "89 Maryvale Road, Wainui",
+   "lat": -36.615953,
+   "lng": 174.652689,
+   "gender": "coed",
+   "genderNote": "Co-Educational",
+   "zoned": true,
+   "boarding": false,
+   "language": "All students taught in English/other setting",
+   "donations": "Donations may be requested",
+   "eqi": 384,
+   "roll": 336,
+   "rollDate": "2026-11-01",
+   "ethnicity": {
+    "european": 170,
+    "maori": 26,
+    "pacific": 9,
+    "asian": 147,
+    "melaa": 27,
+    "other": 6
+   },
+   "international": 4,
+   "principal": "Wendy Sandifer",
+   "phone": "09-2428100",
+   "email": "admin@ahutoetoe.school.nz",
+   "website": "https://www.ahutoetoe.school.nz/",
+   "opened": "2023",
+   "attainment": null,
+   "bands": {
+    "date": "2026-02",
+    "url": "https://www.ero.govt.nz/institution/764/",
+    "defined": true,
+    "reading": {
+     "band": 4,
+     "quote": "Reading A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 5,
+     "quote": "Writing Most learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": 4,
+     "quote": "The large majority of learners attend school regularly."
+    }
+   },
+   "bandsPending": false,
+   "ero": {
+    "pageUrl": "https://www.ero.govt.nz/institution/764/",
+    "reportUrl": null,
+    "latest": {
+     "type": "School Report",
+     "date": "2026-02"
+    },
+    "ratings": null,
+    "summary": {
+     "learners": "Success and progress for all learners is increasing.",
+     "teaching": "Learners benefit from high quality teaching practice that improves progress and achievement in reading, writing and mathematics",
+     "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain skills in foundational skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+     "improvement": "School planning and conditions to support ongoing improvement to the quality of education for learners are well established.",
+     "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+     "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions."
+    }
+   }
+  },
+  {
    "id": 767,
    "name": "Nukumea Primary School - Te Kura Tuatahi O Nukumea",
    "stage": "primary",
@@ -4469,6 +4549,112 @@
      "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
      "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions."
     }
+   }
+  },
+  {
+   "id": 1252,
+   "name": "Coatesville School",
+   "stage": "primary",
+   "type": "Contributing",
+   "years": [
+    1,
+    6
+   ],
+   "authority": "state",
+   "area": "rodney",
+   "board": "Rodney",
+   "suburb": "Albany",
+   "address": "24 Mahoenui Valley Road, Albany, Auckland",
+   "lat": -36.717952,
+   "lng": 174.64439,
+   "gender": "coed",
+   "genderNote": "Co-Educational",
+   "zoned": true,
+   "boarding": false,
+   "language": "All students taught in English/other setting",
+   "donations": "Donations may be requested",
+   "eqi": 376,
+   "roll": 270,
+   "rollDate": "2026-11-01",
+   "ethnicity": {
+    "european": 238,
+    "maori": 33,
+    "pacific": 11,
+    "asian": 31,
+    "melaa": 8,
+    "other": 2
+   },
+   "international": 0,
+   "principal": "Richard Johnson",
+   "phone": "09-4159218",
+   "email": "office@coatesvilleschool.nz",
+   "website": "http://www.coatesville.school.nz/",
+   "opened": "1858",
+   "attainment": null,
+   "bands": null,
+   "bandsPending": false,
+   "ero": {
+    "pageUrl": "https://www.ero.govt.nz/institution/1252/",
+    "reportUrl": null,
+    "latest": {
+     "type": "Board Assurance Report",
+     "date": "2023-08"
+    },
+    "ratings": null,
+    "summary": null
+   }
+  },
+  {
+   "id": 1258,
+   "name": "Dairy Flat School",
+   "stage": "primary",
+   "type": "Contributing",
+   "years": [
+    1,
+    6
+   ],
+   "authority": "state",
+   "area": "rodney",
+   "board": "Rodney",
+   "suburb": "Dairy Flat",
+   "address": "1220 Dairy Flat Highway, Dairy Flat, Auckland",
+   "lat": -36.667771,
+   "lng": 174.638892,
+   "gender": "coed",
+   "genderNote": "Co-Educational",
+   "zoned": true,
+   "boarding": false,
+   "language": "All students taught in English/other setting",
+   "donations": "Donations may be requested",
+   "eqi": 425,
+   "roll": 281,
+   "rollDate": "2026-11-01",
+   "ethnicity": {
+    "european": 219,
+    "maori": 28,
+    "pacific": 15,
+    "asian": 46,
+    "melaa": 13,
+    "other": 2
+   },
+   "international": 2,
+   "principal": "Katie Hills",
+   "phone": "09-4159071",
+   "email": "office@dairyflat.school.nz",
+   "website": "http://www.dairyflat.school.nz",
+   "opened": "1878",
+   "attainment": null,
+   "bands": null,
+   "bandsPending": false,
+   "ero": {
+    "pageUrl": "https://www.ero.govt.nz/institution/1258/",
+    "reportUrl": null,
+    "latest": {
+     "type": "Board Assurance Report",
+     "date": "2024-04"
+    },
+    "ratings": null,
+    "summary": null
    }
   },
   {
@@ -7112,6 +7298,79 @@
     "latest": {
      "type": "Evaluation Report",
      "date": "2024-09"
+    },
+    "ratings": null,
+    "summary": null
+   }
+  },
+  {
+   "id": 1552,
+   "name": "Wainui School",
+   "stage": "primary",
+   "type": "Full Primary",
+   "years": [
+    1,
+    8
+   ],
+   "authority": "state",
+   "area": "rodney",
+   "board": "Rodney",
+   "suburb": "Wainui",
+   "address": "492 Waitoki Road, Wainui",
+   "lat": -36.607049,
+   "lng": 174.591915,
+   "gender": "coed",
+   "genderNote": "Co-Educational",
+   "zoned": true,
+   "boarding": false,
+   "language": "All students taught in English/other setting",
+   "donations": "Donations may be requested",
+   "eqi": 419,
+   "roll": 281,
+   "rollDate": "2026-11-01",
+   "ethnicity": {
+    "european": 257,
+    "maori": 38,
+    "pacific": 13,
+    "asian": 7,
+    "melaa": 9,
+    "other": 1
+   },
+   "international": 1,
+   "principal": "Gillian Bray",
+   "phone": "09-4205127",
+   "email": "exo@wainui.school.nz",
+   "website": "http://www.wainui.school.nz",
+   "opened": "1879",
+   "attainment": null,
+   "bands": {
+    "date": "2025-03",
+    "url": "https://www.ero.govt.nz/institution/1552/wainui-school/?reportId=6927802e-634e-40fd-a6e4-d0e892708d76&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
+    "defined": false,
+    "reading": {
+     "band": 4,
+     "quote": "A large majority of learners achieve at or above expected curriculum levels in reading; most learners achieve in mathematics; about half of all learners achieve at expected levels in writing."
+    },
+    "writing": {
+     "band": null,
+     "quote": "A large majority of learners achieve at or above expected curriculum levels in reading; most learners achieve in mathematics; about half of all learners achieve at expected levels in writing."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "A large majority of learners achieve at or above expected curriculum levels in reading; most learners achieve in mathematics; about half of all learners achieve at expected levels in writing."
+    },
+    "attendance": {
+     "band": 5,
+     "quote": "Most learners attend school; attendance rates meet the national Ministry of Education targets."
+    }
+   },
+   "bandsPending": false,
+   "ero": {
+    "pageUrl": "https://www.ero.govt.nz/institution/1552/",
+    "reportUrl": null,
+    "latest": {
+     "type": "Evaluation Report",
+     "date": "2025-03"
     },
     "ratings": null,
     "summary": null

@@ -44,6 +44,15 @@ npm run build
   再与 `ero-bands.json` 比对。不一致的逐条看原文；报告自相矛盾时取较低档，并写 `note`（中英）。
 - 高中成绩盲测：按 `docs/codex/06-secondary-crosscheck.md`。原表里的 "x" 是官方因人数太少而隐去，留空。
 
+## 8. 学区边界（每学期末，教育部更新文件后）
+该站拒绝程序访问。用 CentBrowser 打开下面的链接，浏览器会直接下载（用户的下载目录是 `D:\Download`），再复制到 `data/inbox/`：
+https://www.educationcounts.govt.nz/__data/assets/file/0003/108606/Enrolmentschememaster.zip
+```
+npm run data:zones
+```
+收录学校增减后也要重跑。注意 zip 内 Readme.txt 列出的本期改动，以及尚未生效的新边界（地图会标出生效日期）。
+不要改用 Eagle Technology 的 ArcGIS 图层：它更旧、经过简化，条款还要求配合 ArcGIS 软件使用。
+
 ## 原则
 - 没有数据就留空。不估算、不插值、不凭记忆填。
 - 每个数字都要能追溯到来源链接。

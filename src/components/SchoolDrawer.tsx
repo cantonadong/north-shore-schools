@@ -1,11 +1,12 @@
 import {useLayoutEffect,useRef} from 'react'
 import {l,useI18n} from '../lib/i18n'
-import {MAX_COMPARE} from '../lib/query'
+import {inLevel,levelOf} from '../lib/metrics'
+import {MAX_COMPARE,switchLevel} from '../lib/query'
 import type {School} from '../lib/types'
 import type {ViewProps} from './shared'
 import {Evidence,Tags} from './charts/Evidence'
 
-export function SchoolDrawer({state,toggleCompare,school:s,onClose}:ViewProps & {school:School|null;onClose:()=>void}){
+export function SchoolDrawer({state,set,toggleCompare,school:s,onClose}:ViewProps & {school:School|null;onClose:()=>void}){
   const {t}=useI18n()
   const ref=useRef<HTMLDialogElement>(null)
   useLayoutEffect(()=>{
@@ -30,6 +31,9 @@ export function SchoolDrawer({state,toggleCompare,school:s,onClose}:ViewProps & 
         <button disabled={full} aria-pressed={selected} className="mt-3 min-h-10 rounded-lg bg-accent px-4 text-sm text-on-accent disabled:bg-sunken disabled:text-muted" onClick={()=>toggleCompare(s.id)}>
           {t(selected?l('移出对比','Remove from comparison'):full?l('已选满四所学校','Four schools selected'):l('加入对比','Add to comparison'))}
         </button>
+        {s.zoned && <button className="mt-3 ml-2 min-h-10 rounded-lg bg-sunken px-4 text-sm" onClick={()=>set({...(inLevel(s,state.level)?{}:switchLevel(levelOf(s))),view:'map',zoneOf:s.id,open:null})}>
+          {t(l('在地图上看学区','Show zone on map'))}
+        </button>}
       </header>
       <Evidence list={[s]}/>
     </div>

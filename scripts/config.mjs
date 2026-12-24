@@ -9,15 +9,18 @@ export const path = (...p) => join(ROOT, ...p)
 export const DIRECTORY_RESOURCE = '4b292323-9fcc-41f8-814b-3c7b19cf14b3'
 
 const BOARDS = ['Devonport-Takapuna', 'Kaipātiki', 'Upper Harbour', 'Hibiscus and Bays']
+// 行政上属 Rodney、但紧邻北岸的小学：Ahutoetoe、Coatesville、Dairy Flat、Wainui
+const NEARBY = [764, 1252, 1258, 1552]
 // 公立 = State + State Integrated（特色公立，多为教会学校）。私立与特许学校不收录。
 const AUTHORITIES = { State: 'state', 'State : Integrated': 'integrated' }
 
 export const boardOf = (r) => (r.Territorial_Authority ?? '').replace(/ Local Board Area$/, '')
 export const authorityOf = (r) => AUTHORITIES[r.Authority]
-export const inScope = (r) => r.Status === 'Open' && BOARDS.includes(boardOf(r)) && !!authorityOf(r)
+export const inScope = (r) => r.Status === 'Open' && (BOARDS.includes(boardOf(r)) || NEARBY.includes(r.School_Id)) && !!authorityOf(r)
 
-/** core = 传统北岸；hibiscus = Hibiscus Coast；northwest = 上港桥西侧（Hobsonville / Whenuapai / West Harbour） */
+/** core = 传统北岸；hibiscus = Hibiscus Coast；northwest = 上港桥西侧（Hobsonville / Whenuapai / West Harbour）；rodney = NEARBY */
 export function areaOf(r) {
+  if (NEARBY.includes(r.School_Id)) return 'rodney'
   if (boardOf(r) === 'Hibiscus and Bays' && r.Latitude > -36.67) return 'hibiscus'
   if (boardOf(r) === 'Upper Harbour' && /^(Hobsonville|Whenuapai|West Harbour)/.test(r.Add1_Suburb ?? '')) return 'northwest'
   return 'core'

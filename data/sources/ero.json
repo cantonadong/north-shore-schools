@@ -600,6 +600,30 @@
    "ratings": null,
    "summary": null
   },
+  "764": {
+   "title": "Ahutoetoe School",
+   "pageUrl": "https://www.ero.govt.nz/institution/764/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2026-02"
+    }
+   ],
+   "report": {
+    "date": "2026-02",
+    "url": "https://www.ero.govt.nz/institution/764/"
+   },
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Success and progress for all learners is increasing.",
+    "teaching": "Learners benefit from high quality teaching practice that improves progress and achievement in reading, writing and mathematics",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain skills in foundational skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "School planning and conditions to support ongoing improvement to the quality of education for learners are well established.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions."
+   }
+  },
   "767": {
    "title": "Nukumea Primary School - Te Kura Tuatahi O Nukumea",
    "pageUrl": "https://www.ero.govt.nz/institution/767/",
@@ -1102,6 +1126,42 @@
     "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
     "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions."
    }
+  },
+  "1252": {
+   "title": "Coatesville School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1252/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-08"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-08"
+    }
+   ],
+   "report": null,
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1258": {
+   "title": "Dairy Flat School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1258/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2024-04"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2024-04"
+    }
+   ],
+   "report": null,
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
   },
   "1260": {
    "title": "Devonport Primary School",
@@ -2066,6 +2126,27 @@
    "report": {
     "date": "2024-09",
     "url": "https://www.ero.govt.nz/institution/1543/verran-primary-school/?reportId=895437ee-9882-4e7f-840b-1d71a1423341&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555"
+   },
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1552": {
+   "title": "Wainui School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1552/",
+   "reports": [
+    {
+     "type": "Evaluation Report",
+     "date": "2025-03"
+    },
+    {
+     "type": "School Report",
+     "date": "2025-03"
+    }
+   ],
+   "report": {
+    "date": "2025-03",
+    "url": "https://www.ero.govt.nz/institution/1552/wainui-school/?reportId=6927802e-634e-40fd-a6e4-d0e892708d76&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555"
    },
    "reportUrl": null,
    "ratings": null,

@@ -25,20 +25,22 @@ export interface State {
   weights: Weights
   /** 散点图选中的指标 */
   focus: MetricKey | null
+  /** 地图上要显示学区的学校 */
+  zoneOf: number | null
   compare: number[]
   open: number | null
 }
 export const MAX_COMPARE = 4
 export const defaults: State = {
   view: 'rank', q: '', level: 'primary', upTo: 'any', areas: ['core'], authority: [], gender: [], zone: 'any', hasEro: false, noDonations: false,
-  min: {}, max: {}, sort: 'basics', dir: 'desc', weights: PRESETS.primary[0].weights, focus: null, compare: [], open: null,
+  min: {}, max: {}, sort: 'basics', dir: 'desc', weights: PRESETS.primary[0].weights, focus: null, zoneOf: null, compare: [], open: null,
 }
 
 /** 默认按单项官方数据排（小学、初中看读写数，高中看 NCEA 3 级），而不是综合分：综合分缺项时按其余权重折算，会让少公布一项的学校占便宜 */
 const DEFAULT_SORT: Record<Level, SortKey> = { primary: 'basics', intermediate: 'basics', secondary: 'l3', specialist: 'name' }
 
 /** 切换学段：清掉只适用于旧学段的门槛，权重和排序回到新学段默认 */
-export const switchLevel = (level: Level): Partial<State> => ({ level, upTo: 'any', min: {}, max: {}, gender: [], focus: null, sort: DEFAULT_SORT[level], dir: level === 'specialist' ? 'asc' : 'desc', weights: PRESETS[level][0].weights })
+export const switchLevel = (level: Level): Partial<State> => ({ level, upTo: 'any', min: {}, max: {}, gender: [], focus: null, zoneOf: null, sort: DEFAULT_SORT[level], dir: level === 'specialist' ? 'asc' : 'desc', weights: PRESETS[level][0].weights })
 
 export function filterSchools(list: School[], f: State) {
   const q = f.q.trim().toLowerCase()
@@ -84,7 +86,7 @@ export function rankSchools(list: School[], f: Pick<State, 'sort' | 'dir' | 'wei
 
 // ---- URL ----
 const ALLOWED = {
-  areas: ['core', 'hibiscus', 'northwest'],
+  areas: ['core', 'hibiscus', 'northwest', 'rodney'],
   authority: ['state', 'integrated'],
   gender: ['coed', 'girls', 'boys'],
 }
@@ -109,6 +111,7 @@ export function toQuery(s: State) {
   if (s.sort !== base.sort || s.dir !== base.dir) p.set('sort', `${s.sort}:${s.dir}`)
   if (weightString(s.weights) !== weightString(PRESETS[s.level][0].weights)) p.set('w', weightString(s.weights))
   if (s.focus) p.set('focus', s.focus)
+  if (s.zoneOf) p.set('zoneof', String(s.zoneOf))
   if (s.compare.length) p.set('compare', s.compare.join())
   if (s.open) p.set('school', String(s.open))
   return p.toString()
@@ -128,6 +131,7 @@ export function fromQuery(query: string): State {
   const base = { ...defaults, ...switchLevel(level) }
   const [sort, dir] = (p.get('sort') ?? '').split(':')
   const w = (p.get('w') ?? '').split('-').map(Number)
+  const zoned = schoolById.get(Number(p.get('zoneof')))
   const ids = (p.get('compare') ?? '').split(',').map(Number).filter((n) => schoolById.has(n))
   return {
     view: oneOf(p.get('view'), ['rank', 'map', 'scatter', 'compare'], 'rank'),
@@ -141,6 +145,7 @@ export function fromQuery(query: string): State {
     dir: oneOf(dir, ['asc', 'desc'], base.dir),
     weights: w.length === WEIGHT_KEYS.length && w.every((n) => n >= 0 && n <= 100) ? (Object.fromEntries(WEIGHT_KEYS.map((k, i) => [k, weightKeysFor(level).includes(k) ? w[i] : 0])) as Weights) : base.weights,
     focus: usable(p.get('focus') ?? '') ? (p.get('focus') as MetricKey) : null,
+    zoneOf: zoned?.zoned && inLevel(zoned, level) ? zoned.id : null,
     compare: [...new Set(ids)].slice(0, MAX_COMPARE),
     open: Number(p.get('school')) || null,
   }

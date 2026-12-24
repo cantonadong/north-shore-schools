@@ -7,7 +7,7 @@ scripts/       抓取、解析、合并校验（config.mjs 定义收录范围）
 data/sources/  机器抓取，不要手改
 data/manual/   人工/AI 整理：ERO 档位、高中成绩、中文译文；每条都带来源或原文
 data/inbox/    用户手动下载的官方文件
-src/data/      由 npm run data:build 生成，不要手改
+src/data/      由 npm run data:build（学区 zones.json 由 data:zones）生成，不要手改
 src/lib/       指标、评分、筛选、双语；所有口径在这里，UI 不自行计算
 src/components 界面
 ```

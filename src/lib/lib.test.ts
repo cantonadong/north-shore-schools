@@ -2,6 +2,7 @@ import { expect, test } from 'vitest'
 import { schoolById, schools } from './data'
 import { basicsMean, eqiFit, eroMean, latest, LEVELS, inLevel, levelOf, PRESETS, scoreOf, vsExpected, WEIGHT_KEYS } from './metrics'
 import { defaults, filterSchools, fromQuery, rankSchools, type State, switchLevel, toQuery } from './query'
+import { inZone, zoneById, zones } from './zones'
 
 const by = (id: number) => schoolById.get(id)!
 const at = (level: State['level'], patch: Partial<State> = {}): State => ({ ...defaults, areas: [], ...switchLevel(level), ...patch })
@@ -52,12 +53,20 @@ test('回归：EQI 越高预期越低，残差均值为 0', () => {
   expect(r.reduce((a, b) => a + b, 0) / r.length).toBeCloseTo(0, 6)
 })
 test('URL 往返一致；非法参数回落默认值', () => {
-  const s = at('secondary', { view: 'compare', areas: ['core'], q: 'a&b', min: { l3: 80 }, compare: [28, 38], weights: PRESETS.secondary[1].weights, sort: 'ue' })
+  const s = at('secondary', { view: 'compare', areas: ['core'], q: 'a&b', min: { l3: 80 }, compare: [28, 38], weights: PRESETS.secondary[1].weights, sort: 'ue', zoneOf: 36 })
   expect(fromQuery(toQuery(s))).toEqual(s)
   for (const level of LEVELS) expect(fromQuery(toQuery(at(level)))).toEqual(at(level))
   expect(fromQuery('')).toEqual(defaults)
   expect(fromQuery('sort=constructor:up&min=__proto__:1&areas=x&w=1-2')).toEqual({ ...defaults, areas: [] })
+  // 无学区（30）或不属于该学段（1482）的学校不能作为学区焦点
+  for (const id of [30, 1482]) expect(fromQuery(`level=secondary&zoneof=${id}`).zoneOf).toBeNull()
   expect(WEIGHT_KEYS).toHaveLength(12)
+})
+test('学区：目录标为有学区的学校都有边界或列入 missing；学校都在自己的学区内', () => {
+  expect(schools.filter((s) => s.zoned && !zoneById.has(s.id)).map((s) => s.id).sort()).toEqual([...zones.missing].sort())
+  expect(zones.features.every((z) => by(z.properties.id)?.zoned)).toBe(true)
+  for (const z of zones.features) expect(inZone([by(z.properties.id).lng, by(z.properties.id).lat], z), z.properties.name).toBe(true)
+  expect(inZone([174.6, -41], zoneById.get(36)!)).toBe(false)
 })
 test('默认排名快照（数据更新后请人工核对再用 vitest -u 更新）', () => {
   for (const level of ['primary', 'intermediate', 'secondary'] as const) {

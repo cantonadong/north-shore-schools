@@ -1,5 +1,5 @@
 export type Stage = 'primary' | 'intermediate' | 'secondary' | 'composite' | 'specialist'
-export type Area = 'core' | 'hibiscus' | 'northwest'
+export type Area = 'core' | 'hibiscus' | 'northwest' | 'rodney'
 /** 顶层学段：不同学段口径不同，不放在一起排名 */
 export type Level = 'primary' | 'intermediate' | 'secondary' | 'specialist'
 export type BandKey = 'reading' | 'writing' | 'maths' | 'attendance'

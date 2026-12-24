@@ -12,10 +12,11 @@ export function AboutDialog({ref}:{ref:Ref<HTMLDialogElement>}) {
       <button className="min-h-10 rounded-lg bg-sunken px-4">{t(l('关闭','Close'))}</button>
     </form>
     <div className="space-y-3 py-4">
-      <p>{t(l('收录公立与特色公立学校，不含私立和特许学校。默认显示传统北岸。可另选 Hibiscus Coast（Hibiscus and Bays 南纬 36.67° 以北）和上港桥西侧（Hobsonville、Whenuapai、West Harbour）。','Includes state and state integrated schools, excluding private and charter schools. The default area is the traditional North Shore. Optional areas cover the Hibiscus Coast (Hibiscus and Bays north of 36.67° S) and western Upper Harbour (Hobsonville, Whenuapai and West Harbour).'))}</p>
+      <p>{t(l('收录公立与特色公立学校，不含私立和特许学校。默认显示传统北岸。可另选 Hibiscus Coast（Hibiscus and Bays 南纬 36.67° 以北）、上港桥西侧（Hobsonville、Whenuapai、West Harbour）和 Rodney 邻近的四所小学（Ahutoetoe、Coatesville、Dairy Flat、Wainui）。','Includes state and state integrated schools, excluding private and charter schools. The default area is the traditional North Shore. Optional areas cover the Hibiscus Coast (Hibiscus and Bays north of 36.67° S), western Upper Harbour (Hobsonville, Whenuapai and West Harbour) and four nearby Rodney primary schools (Ahutoetoe, Coatesville, Dairy Flat and Wainui).'))}</p>
       <h3 className="font-semibold">{t(l('来源与采集日期','Sources and collection dates'))}</h3>
       <ul className="list-disc space-y-2 pl-5">
-        <li>{t(l(`${directory} · 教育部学校目录（data.govt.nz），源数据每晚更新。招生分区以学校官网为准。`,`${directory} · Ministry school directory on data.govt.nz, refreshed nightly at source. Check enrolment zones on school websites.`))}</li>
+        <li>{t(l(`${directory} · 教育部学校目录（data.govt.nz），源数据每晚更新。`,`${directory} · Ministry school directory on data.govt.nz, refreshed nightly at source.`))}</li>
+        <li>{t(l('学区边界 · 教育部 Enrolment Scheme Master 文件（CC BY 3.0 NZ），已转换格式并略作简化（容差约 2 米），版本日期见地图。以学校公布为准。','Zone boundaries · Ministry Enrolment Scheme Master file (CC BY 3.0 NZ), converted and simplified to a tolerance of about 2 metres. The map shows the file version. The school has the final say.'))}</li>
         <li>{t(l(`${ero} · 教育评估署（ERO）学校报告。达标档位附逐字原文。中文由 AI 翻译，以英文原文为准。`,`${ero} · Education Review Office (ERO) school reports. Achievement bands include verbatim quotes. English originals take precedence over AI translations into Chinese.`))}</li>
         <li>{t(l(`${attainment} · 教育部 Education Counts 离校生数据取自搜索摘录，用人数反算核对。大学入学资格（UE）数据由 Kiwiblog 转载。`,`${attainment} · Ministry school leaver data from Education Counts search excerpts, checked against student counts. University Entrance data comes via Kiwiblog.`))}</li>
       </ul>
