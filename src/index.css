@@ -1,0 +1,90 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/schibsted-grotesk';
+
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+/* 设计令牌：全站颜色只在这里定义。组件用 bg-surface / text-ink / border-line 等类名。 */
+:root {
+  color-scheme: light;
+  --bg: #f1f6f6;
+  --surface: #ffffff;
+  --sunken: #e6eeef;
+  --ink: #0b2831;
+  --muted: #4f6972;
+  --line: #d6e2e4;
+  --sea: #0b6577;
+  --sea-soft: #d9ecee;
+  --accent: #bf1f3a; /* pōhutukawa 红：只用于"已选入对比"和主操作 */
+  --on-accent: #ffffff;
+  /* ERO 1–4 档：同一色相由浅到深 */
+  --ero-1: #8fbcc4;
+  --ero-2: #5a9ba7;
+  --ero-3: #2a7887;
+  --ero-4: #084957;
+  /* 对比系列色：固定顺序，已通过色盲可辨校验 */
+  --s1: #257de0;
+  --s2: #f47230;
+  --s3: #00b894;
+  --s4: #f2a600;
+}
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #07171c;
+  --surface: #0e242b;
+  --sunken: #15313a;
+  --ink: #e4eff0;
+  --muted: #93adb4;
+  --line: #1f3f49;
+  --sea: #5cc0cf;
+  --sea-soft: #14414c;
+  --accent: #f0607a;
+  --on-accent: #22060c;
+  --ero-1: #2f6570;
+  --ero-2: #42909e;
+  --ero-3: #6fbfcb;
+  --ero-4: #b9ecf2;
+  --s1: #338ced;
+  --s2: #e76624;
+  --s3: #00a888;
+  --s4: #d28e05;
+}
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-sea: var(--sea);
+  --color-sea-soft: var(--sea-soft);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --font-sans: 'Schibsted Grotesk Variable', 'PingFang SC', 'Microsoft YaHei UI', 'Microsoft YaHei', sans-serif;
+}
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+button:not(:disabled),
+[role='button'],
+summary {
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 2px solid var(--sea);
+  outline-offset: 2px;
+}
+input[type='range'],
+input[type='checkbox'] {
+  accent-color: var(--sea);
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
