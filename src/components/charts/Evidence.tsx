@@ -1,0 +1,119 @@
+import type {ReactNode} from 'react'
+import {l,Quote,useI18n} from '../../lib/i18n'
+import {AUTHORITY_LABEL,BAND_KEYS,BAND_LABEL,BAND_RANGE,ERO_KEYS,ERO_LABEL,ERO_LEVEL_LABEL,GENDER_LABEL,latest,levelOf,metricByKey,smallCohort,STAGE_LABEL,SUMMARY_LABEL,type MetricKey} from '../../lib/metrics'
+import type {School,SummaryKey,BandKey,AttainmentKey} from '../../lib/types'
+import {SERIES} from '../shared'
+import {Trend,exams} from './Trend'
+
+export function Link({url,children}:{url?:string|null,children:ReactNode}){
+  return url?<a className="text-sea underline underline-offset-2" href={url} target="_blank" rel="noreferrer">{children}</a>:<>{children}</>
+}
+export function Tags({s}:{s:School}){
+  const {t}=useI18n()
+  return <p className="text-xs font-normal text-muted">{[t(STAGE_LABEL[s.stage]),s.years?.join('–'),t(AUTHORITY_LABEL[s.authority]),t(GENDER_LABEL[s.gender]),smallCohort(s)?t(l('样本小','Small cohort')):null].filter(Boolean).join(' · ')}</p>
+}
+
+const groups={
+  european:l('欧洲裔','European'),maori:l('毛利裔','Māori'),pacific:l('太平洋岛裔','Pacific'),asian:l('亚裔','Asian'),
+  melaa:l('中东、拉美及非洲裔','Middle Eastern, Latin American and African'),other:l('其他','Other')
+}
+export const junior=(s:School)=>['primary','intermediate'].includes(levelOf(s))
+const profile=(s:School)=>'https://www.educationcounts.govt.nz/find-school/school/profile?school='+s.id
+
+export function Evidence({list,header}:{list:School[],header?:(s:School,i:number)=>ReactNode}){
+  const {t,lang}=useI18n()
+  const drawer=!header
+  const na=t(l('不适用','Not applicable'))
+  const n=list.length+1
+  const section=(title:string)=><tr><th colSpan={n} className="pt-7 pb-2 text-lg"><span className="sticky left-2">{title}</span></th></tr>
+  const row=(name:string,cell:(s:School,i:number)=>ReactNode,hint?:string)=><tr key={name} className="border-t border-line align-top">
+    <th scope="row" className="sticky left-0 z-10 bg-surface px-2 py-3 font-medium">{name}{hint && <details className="text-xs font-normal text-muted"><summary className="py-2">{t(l('说明','About'))}</summary>{hint}</details>}</th>
+    {list.map((s,i)=><td key={s.id} className="p-3">{cell(s,i)??'–'}</td>)}
+  </tr>
+  function metric(k:MetricKey){
+    const m=metricByKey[k]
+    const applies=(s:School)=>!m.levels.length||m.levels.includes(levelOf(s))||(drawer&&k==='attendance'&&!!s.bands?.attendance)
+    const vals=list.filter(applies).map(m.get).filter(v=>v!==null)
+    return row(t(m.label),(s,i)=>{
+      if(!applies(s)) return na
+      const v=m.get(s)
+      const best=m.better===1 && v===Math.max(...vals) && Math.min(...vals)<v
+      const band=s.bands?.[k as BandKey]
+      const point=latest(s,(k==='vsExpected'?'l3':k) as AttainmentKey)
+      return <>
+        {m.group==='basics'?band?<><div className="mb-1 flex gap-1">{[1,2,3,4,5,6].map(step=><span key={step} className={'h-2 flex-1 rounded-sm '+(band.band && step<=band.band?'bg-sea':'bg-sunken')}/>)}</div>
+          {band.band?<>{t(BAND_LABEL[band.band])} {s.bands?.defined && BAND_RANGE[band.band]}</>:t(l('报告未给出可比档位','No comparable band in this report'))}
+          <details><summary className="py-2 text-xs text-sea">{t(l('报告摘录','Report excerpt'))}</summary><Quote text={band.quote}/></details>
+        </>:'–':v===null?'–':<>
+          {m.format(v,lang)}{' '}
+          {point && <Link url={point.url}>{point.year}</Link>}
+          {k==='roll' && s.rollDate && <small> · {s.rollDate}</small>}
+          {k==='eroMean' && <small>{s.ero?.latest?.date.slice(0,7)}</small>}
+          {m.group==='attainment' && (!drawer?<div className="relative my-3 h-px bg-line"><span className="absolute size-3 -translate-1/2 rounded-full" style={{left:v+'%',background:SERIES[i]}}/></div>:k!=='retention17' && <Trend list={[s]} mini={k as AttainmentKey}/>)}
+        </>}
+        {best && <span className="ml-1 rounded bg-sea-soft px-1 text-xs text-sea">{t(l('最高','Highest'))}</span>}
+      </>
+    },t(m.hint))
+  }
+  const report=(s:School)=><Link url={s.ero?.reportUrl??s.ero?.pageUrl}>{t(l('ERO 报告','ERO report'))} {s.ero?.latest?.date.slice(0,7)??'–'}</Link>
+  const bandSource=(s:School)=>s.bands?<Link url={s.bands.url}>{s.bands.date.slice(0,7)}</Link>:junior(s)?<>{report(s)} · {t(l('未包含学业达标结论','No attainment judgement reported'))}</>:na
+  const source=t(l('来源','Source'))
+  const hasSenior=list.some(s=>levelOf(s)==='secondary')
+  return <div className={drawer?'':'max-h-[78dvh] overflow-auto'}>
+    <table className="w-full table-fixed text-left text-sm tabular-nums [overflow-wrap:anywhere]" style={{minWidth:drawer?0:160+list.length*228}}>
+      <colgroup><col style={{width:drawer?'34%':160}}/>{list.map(s=><col key={s.id}/>)}</colgroup>
+      {header && <thead className="sticky top-0 z-30 bg-surface"><tr><th className="sticky left-0 bg-surface px-2">{t(l('学校','School'))}</th>{list.map((s,i)=><th scope="col" key={s.id} className="p-3">{header(s,i)}</th>)}</tr></thead>}
+      <tbody>
+        {list.some(junior) && <>
+          {section(t(l('学业达标','Attainment')))}
+          {row(source,bandSource)}
+          {list.some(s=>junior(s)&&!s.bands)&&<tr><td colSpan={n} className="p-2 text-muted">{t(l('早期报告没有这些档位，不代表学校表现较差。','Earlier reports omit these bands. This does not indicate weaker performance.'))}</td></tr>}
+          {BAND_KEYS.map(metric)}
+        </>}
+        {hasSenior && <>
+          {section(t(l('NCEA 与升学','NCEA and pathways')))}
+          {!drawer && <tr><td colSpan={n}>{t(l('各行圆点均按 0–100% 标示。','All dots use a 0–100% scale.'))}</td></tr>}
+          {exams.map(metric)}
+          {drawer?metric('vsExpected'):<tr><td colSpan={n}><Trend list={list}/></td></tr>}
+          {drawer && metric('eroMean')}
+          {drawer && list[0].bands?.attendance && <>{row(source,bandSource)}{metric('attendance')}</>}
+        </>}
+        {section(t(l('ERO 教育评估','ERO review')))}
+        {row(source,report)}
+        {!(drawer&&hasSenior) && list.some(s=>s.ero?.ratings) && metric('eroMean')}
+        {(Object.keys(SUMMARY_LABEL) as SummaryKey[]).filter(k=>list.some(s=>s.ero?.summary?.[k])).map(k=>row(t(SUMMARY_LABEL[k]),s=>{
+          const answer=s.ero?.summary?.[k]
+          return answer && <Quote text={answer}/>
+        }))}
+        {list.some(s=>s.ero?.ratings) && ERO_KEYS.map(k=>row(t(ERO_LABEL[k]),s=>{
+          const r=s.ero?.ratings?.[k]
+          return r && <details onFocus={e=>{if(e.target.matches('summary:focus-visible')) e.currentTarget.open=true}}>
+            <summary style={{background:'var(--ero-'+r.level+')'}} className={'rounded-lg p-2.5 '+(r.level===1?'text-ink':r.level===2?'text-ink dark:text-on-accent':'text-on-accent')}>{t(ERO_LEVEL_LABEL[r.level])}</summary>
+            <Quote text={r.note}/>
+          </details>
+        }))}
+        {section(t(l('背景','Background')))}
+        {row(source,s=><Link url={profile(s)}>{t(l('教育部目录','Education Counts'))}</Link>)}
+        {metric('roll')}{metric('eqi')}{metric('intlPct')}
+        <tr><td colSpan={n} className="p-2 text-muted">{t(l('族裔按人数列出，每人可计入多个族裔。','Ethnicity counts can include each student in more than one group.'))}</td></tr>
+        {(Object.keys(groups) as (keyof typeof groups)[]).map(k=>row(t(groups[k]),s=>{
+          const v=s.ethnicity[k]
+          return v===null?'–':<>{v}{!!s.roll && <div className="h-1 bg-sunken"><div className="h-full bg-sea" style={{width:100*v/s.roll+'%'}}/></div>}</>
+        }))}
+        {drawer && <>
+          {section(t(l('实用信息','Practical information')))}
+          {row(source,s=><Link url={profile(s)}>{t(l('教育部目录','Education Counts'))}</Link>)}
+          {row(t(l('校长','Principal')),s=>s.principal)}
+          {row(t(l('电话','Phone')),s=>s.phone&&<Link url={'tel:'+s.phone}>{s.phone}</Link>)}
+          {row(t(l('邮箱','Email')),s=>s.email&&<Link url={'mailto:'+s.email}>{s.email}</Link>)}
+          {row(t(l('网站','Website')),s=>s.website&&<Link url={s.website}>{s.website}</Link>)}
+        </>}
+        {row(t(l('学区','Enrolment zone')),s=>s.zoned?<Link url={s.website}>{t(s.website?l('有，查看学校网站地图','Yes, see map on school website'):l('有','Yes'))}</Link>:t(l('无','No')))}
+        {row(t(l('捐款','Donations')),s=>t(s.donations.startsWith('Donations should not')?l('仅限学校露营','School camps only'):l('可能征求捐款','Donations may be requested')))}
+        {drawer && row(t(l('建校年份','Opened')),s=>s.opened?.slice(0,4))}
+        {row(t(l('性别','Gender')),s=>t(GENDER_LABEL[s.gender]))}
+        {row(t(l('年级','Years taught')),s=>s.years?.join('–'))}
+      </tbody>
+    </table>
+  </div>
+}

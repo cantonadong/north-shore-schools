@@ -19,10 +19,12 @@ export default function MapView({ rows, state, set }: ViewProps & { rows: Row[] 
   const title = metric ? t(metric.label) : t(sort === 'score' ? l('综合分','Weighted score') : l('校名','School name'))
   const format = (v:number) => metric?.format(v,lang) ?? v.toFixed(1)
   const values = [...new Set(rows.flatMap(r => r.rank ? [r.value!] : []))].sort((a,b)=>a-b)
-  const groups = Array.from({length: Math.min(4,values.length)}, (_,i) => {
-    const size = values.length / Math.min(4,values.length)
-    return values.slice(Math.floor(i*size),Math.floor((i+1)*size))
+  const count = Math.min(4,values.length)
+  const groups = Array.from({length: count}, (_,i) => {
+    return values.slice(Math.floor(i*values.length/count),Math.floor((i+1)*values.length/count))
   })
+  const markerKey = rows.map(r=>[r.school.id,r.rank,r.value].join('/')).join(',')
+  const buttons = useRef(new globalThis.Map<number,HTMLElement>())
   useEffect(()=>{
     const node = host.current!
     const resize = () => { node.style.height = Math.max(480,window.innerHeight-node.getBoundingClientRect().top)+'px'; map.current?.resize() }
@@ -46,7 +48,8 @@ export default function MapView({ rows, state, set }: ViewProps & { rows: Row[] 
       const button = document.createElement('button')
       button.className = 'grid place-items-center size-10 hover:z-10 focus:z-10'
       const dot = document.createElement('span')
-      dot.className = 'grid place-items-center rounded-full text-xs font-bold tabular-nums '+(rank?'size-[26px] ':'size-[10px] ')+(i<0?'bg-sea text-ink':i===0?'text-ink':i===1?'text-ink dark:text-on-accent':'text-on-accent')+(compare.includes(s.id)?' ring-3 ring-accent':'')
+      dot.className = 'grid place-items-center rounded-full text-xs font-bold tabular-nums '+(rank?'size-[26px] ':'size-[10px] ')+(i<0?'bg-sea text-ink':i===0?'text-ink':i===1?'text-ink dark:text-on-accent':'text-on-accent')
+      buttons.current.set(s.id,dot)
       if(i>=0) dot.style.background='var(--ero-'+(i+1)+')'
       dot.textContent=String(rank??'')
       button.append(dot)
@@ -62,8 +65,14 @@ export default function MapView({ rows, state, set }: ViewProps & { rows: Row[] 
     })
     if(ids && ids!==fitted.current) m.fitBounds(bounds,{padding:70,maxZoom:14,duration:0})
     fitted.current=ids
-    return ()=>{popup.remove(); markers.forEach(marker=>marker.remove())}
-  },[rows,compare,set,lang,sort,t])
+    return ()=>{popup.remove(); markers.forEach(marker=>marker.remove()); buttons.current.clear()}
+  },[markerKey,lang,sort])
+  useEffect(()=>{
+    buttons.current.forEach((dot,id)=>{
+      dot.classList.toggle('ring-3',compare.includes(id))
+      dot.classList.toggle('ring-accent',compare.includes(id))
+    })
+  },[markerKey,lang,sort,compare])
   return <div className="relative text-sm">
     <div ref={host} className="min-h-[480px] [&_.maplibregl-popup-content]:bg-surface! [&_.maplibregl-popup-content]:text-ink"/>
     <div className="absolute left-2 top-2 right-2 flex flex-wrap gap-3 rounded-xl bg-surface p-3 w-fit">
