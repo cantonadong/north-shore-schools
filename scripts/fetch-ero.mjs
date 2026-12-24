@@ -72,8 +72,7 @@ async function one(r) {
       report = { date: evaluation.date, url, text: plain(await (await get(url)).text()) }
     }
     // 跨页时页眉里的校名会粘在说明末尾
-    const tail = page.title.replace(/[’']/g, '.').replace(/[()]/g, '\\    if (report) {
-')
+    const tail = page.title.replace(/[^A-Za-z0-9 ]/g, '.')
     for (const x of Object.values(ratings ?? {})) x.note = x.note.replace(new RegExp(`\\s*${tail}// ERO（教育评估署）学校页 + 新版 School Report PDF → data/sources/ero.json
 // 单校失败时保留上一次的数据，并在结尾列出，绝不静默丢数据。
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
