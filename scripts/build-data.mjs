@@ -1,0 +1,85 @@
+﻿// 合并 data/sources + data/manual → src/data/schools.json，并做一致性校验。校验失败即退出非零，不产出坏数据。
+import { areaOf, authorityOf, boardOf, ERO_AREAS, path, readJson, writeJson } from './config.mjs'
+
+const METRICS = ['l1', 'l2', 'l3', 'ue', 'retention17']
+const directory = await readJson(path('data/sources/directory.json'))
+const ero = await readJson(path('data/sources/ero.json'))
+const attainment = await readJson(path('data/manual/attainment.json'))
+const errors = []
+const ids = new Set(directory.records.map((r) => r.School_Id))
+
+const byId = {}
+const seen = new Set()
+for (const a of attainment.records) {
+  const tag = `${a.schoolId}/${a.metric}/${a.year}`
+  if (!ids.has(a.schoolId)) errors.push(`${tag}: 目录里没有这个学校 ID`)
+  if (!METRICS.includes(a.metric)) errors.push(`${tag}: 未知指标`)
+  if (!(a.value >= 0 && a.value <= 100)) errors.push(`${tag}: 百分比越界 ${a.value}`)
+  if (!a.sourceUrl) errors.push(`${tag}: 缺少来源`)
+  if (seen.has(tag)) errors.push(`${tag}: 重复记录`)
+  seen.add(tag)
+  if (a.achieved != null && a.below != null && Math.abs((100 * a.achieved) / (a.achieved + a.below) - a.value) > 0.11)
+    errors.push(`${tag}: ${a.achieved}/${a.achieved + a.below} 与 ${a.value}% 不符`)
+  ;((byId[a.schoolId] ??= {})[a.metric] ??= []).push({
+    year: a.year, value: a.value, source: a.sourceName, url: a.sourceUrl,
+    ...(a.achieved != null && a.below != null ? { cohort: a.achieved + a.below } : {}),
+  })
+}
+for (const [id, m] of Object.entries(byId)) {
+  for (const k of METRICS) m[k]?.sort((a, b) => a.year - b.year)
+  const at = (k, y) => m[k]?.find((p) => p.year === y)?.value
+  for (const y of new Set(METRICS.flatMap((k) => m[k]?.map((p) => p.year) ?? [])))
+    for (const [hi, lo] of [['l1', 'l2'], ['l2', 'l3'], ['l3', 'ue']])
+      if (at(hi, y) < at(lo, y)) errors.push(`${id}/${y}: ${hi} 低于 ${lo}，不可能`)
+}
+
+const stageOf = (type) =>
+  /Specialist/.test(type) ? 'specialist' : /Composite/.test(type) ? 'composite' : /Secondary/.test(type) ? 'secondary' : /Intermediate/.test(type) ? 'intermediate' : 'primary'
+const YEARS = { Contributing: [1, 6], 'Full Primary': [1, 8], Intermediate: [7, 8], Composite: [1, 13] }
+const yearsOf = (type) => {
+  const m = /Year (\d+)-(\d+)/.exec(type)
+  // 目录用 Year 15 表示"含 13 年级以上"，对家长统一显示为 13
+  return m ? [+m[1], Math.min(+m[2], 13)] : YEARS[type] ?? null
+}
+const num = (v) => (Number.isFinite(+v) && v !== null && v !== '' ? +v : null)
+const website = (u) => (!u ? null : /^https?:\/\//.test(u) ? u : `http://${u}`)
+
+const schools = directory.records.map((r) => {
+  const e = ero.schools[r.School_Id]
+  const n = e?.ratings ? Object.keys(e.ratings).length : 0
+  if (e?.ratings && n !== ERO_AREAS.length) errors.push(`${r.School_Id} ${r.Org_Name}: ERO 只有 ${n}/14 项`)
+  if (!r.Latitude || !r.Longitude) errors.push(`${r.School_Id} ${r.Org_Name}: 缺少坐标`)
+  return {
+    id: r.School_Id,
+    name: r.Org_Name.replace(/ \((?:Auckland|Browns Bay|Devonport|Takapuna|Northcote|Mairangi Bay)\)$/, ''),
+    stage: stageOf(r.Org_Type), type: r.Org_Type, years: yearsOf(r.Org_Type),
+    authority: authorityOf(r), area: areaOf(r), board: boardOf(r),
+    suburb: r.Add1_Suburb || r.Add1_City || boardOf(r),
+    address: [r.Add1_Line1, r.Add1_Suburb, r.Add1_City].filter(Boolean).join(', '),
+    lat: r.Latitude, lng: r.Longitude,
+    gender: /Girls/.test(r.CoEd_Status) ? 'girls' : /Boys/.test(r.CoEd_Status) ? 'boys' : 'coed',
+    genderNote: r.CoEd_Status,
+    zoned: r.Enrolment_Scheme === 'Yes',
+    boarding: r.BoardingFacilities === 'Yes',
+    language: r.Language_of_Instruction,
+    donations: r.School_Donations,
+    eqi: num(r.EQi_Index), roll: num(r.Total), rollDate: r.Roll_Date?.slice(0, 10) ?? null,
+    ethnicity: { european: r.European, maori: r.Maori, pacific: r.Pacific, asian: r.Asian, melaa: r.MELAA, other: r.Other },
+    international: num(r.International),
+    principal: r.Contact1_Name, phone: r.Telephone, email: r.Email, website: website(r.URL),
+    opened: r.DateSchoolOpened?.slice(0, 4) ?? null,
+    attainment: byId[r.School_Id] ?? null,
+    ero: e ? { pageUrl: e.pageUrl, reportUrl: e.reportUrl, latest: e.reports[0] ?? null, ratings: e.ratings, summary: e.summary ?? null } : null,
+  }
+})
+
+if (errors.length) {
+  console.error(`数据校验失败（${errors.length}）：\n` + errors.map((x) => '  - ' + x).join('\n'))
+  process.exit(1)
+}
+await writeJson(path('src/data/schools.json'), {
+  updated: { directory: directory.retrieved, ero: ero.retrieved, attainment: attainment.retrieved },
+  schools,
+})
+const c = (f) => schools.filter(f).length
+console.log(`输出 ${schools.length} 所：ERO 评级 ${c((s) => s.ero?.ratings)}，ERO 问答 ${c((s) => s.ero?.summary)}，学业数据 ${c((s) => s.attainment)}`)

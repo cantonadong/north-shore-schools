@@ -1,0 +1,24 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`默认排名快照（数据更新后请人工核对再用 vitest -u 更新） 1`] = `
+[
+  "1 Carmel College 87.0 覆盖85% 超预期5.8 ERO–",
+  "2 KingsWay School 78.6 覆盖85% 超预期3.9 ERO3.71",
+  "3 Westlake Girls' High School 76.2 覆盖100% 超预期5.5 ERO3.50",
+  "4 Westlake Boys High School 74.5 覆盖85% 超预期6.0 ERO–",
+  "5 Rosmini College 63.8 覆盖70% 超预期-1.5 ERO–",
+  "6 Vanguard Military School 63.3 覆盖70% 超预期12.1 ERO–",
+  "7 Rangitoto College 59.7 覆盖100% 超预期-2.2 ERO3.93",
+  "8 Takapuna Grammar School 56.4 覆盖85% 超预期-1.2 ERO–",
+  "9 Long Bay College 55.9 覆盖85% 超预期2.8 ERO–",
+  "10 Glenfield College 43.5 覆盖70% 超预期3.3 ERO–",
+  "11 Northcote College 41.4 覆盖100% 超预期-5.5 ERO3.43",
+  "12 Albany Senior High School 35.0 覆盖70% 超预期-1.6 ERO–",
+  "13 Hobsonville Point Secondary School 30.6 覆盖70% 超预期-7.2 ERO–",
+  "14 Orewa College 25.9 覆盖70% 超预期-6.8 ERO–",
+  "15 Birkenhead College 20.3 覆盖85% 超预期-1.0 ERO–",
+  "16 Whangaparaoa College 0.0 覆盖70% 超预期-12.5 ERO–",
+  "– Albany Junior High School – 覆盖0% 超预期– ERO–",
+  "– TKKM o Te Raki Paewhenua – 覆盖0% 超预期– ERO–",
+]
+`;

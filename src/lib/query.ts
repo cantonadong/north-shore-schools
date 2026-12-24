@@ -1,0 +1,128 @@
+// 筛选 + 排序 + URL 状态（可分享链接）
+import { type MetricKey, metricByKey, PRESETS, type Score, scoreOf, smallCohort, WEIGHT_KEYS, type Weights } from './metrics'
+import type { Area, School, Stage } from './types'
+
+export type View = 'rank' | 'map' | 'scatter' | 'compare'
+export type SortKey = MetricKey | 'score' | 'name'
+export interface State {
+  view: View
+  q: string
+  stages: Stage[]
+  areas: Area[]
+  authority: ('state' | 'integrated')[]
+  gender: ('coed' | 'girls' | 'boys')[]
+  zone: 'any' | 'yes' | 'no'
+  hasEro: boolean
+  noDonations: boolean
+  /** 设了门槛时，缺该项数据的学校会被排除 */
+  min: Partial<Record<MetricKey, number>>
+  max: Partial<Record<MetricKey, number>>
+  sort: SortKey
+  dir: 'asc' | 'desc'
+  weights: Weights
+  compare: number[]
+  open: number | null
+}
+export const MAX_COMPARE = 4
+export const defaults: State = {
+  view: 'rank', q: '', stages: ['secondary', 'composite'], areas: ['core'], authority: [], gender: [], zone: 'any', hasEro: false, noDonations: false,
+  min: {}, max: {}, sort: 'score', dir: 'desc', weights: PRESETS[0].weights, compare: [], open: null,
+}
+
+export function filterSchools(list: School[], f: State) {
+  const q = f.q.trim().toLowerCase()
+  const pick = <T,>(sel: T[], v: T) => !sel.length || sel.includes(v)
+  const within = (s: School, bounds: State['min'], ok: (v: number, b: number) => boolean) =>
+    Object.entries(bounds).every(([k, b]) => {
+      const v = metricByKey[k as MetricKey].get(s)
+      return v !== null && ok(v, b!)
+    })
+  return list.filter(
+    (s) =>
+      (!q || [s.name, s.suburb, s.board, s.address].some((t) => t.toLowerCase().includes(q))) &&
+      pick(f.stages, s.stage) && pick(f.areas, s.area) && pick(f.authority, s.authority) && pick(f.gender, s.gender) &&
+      (f.zone === 'any' || s.zoned === (f.zone === 'yes')) &&
+      (!f.hasEro || !!s.ero?.ratings) &&
+      (!f.noDonations || s.donations.startsWith('Donations should not')) &&
+      within(s, f.min, (v, b) => v >= b) &&
+      within(s, f.max, (v, b) => v <= b),
+  )
+}
+
+export interface Row { school: School; score: Score; value: number | null; rank: number | null }
+/** 排名：缺数据或样本过小的学校始终排在最后且没有名次；同值并列同名次 */
+export function rankSchools(list: School[], f: Pick<State, 'sort' | 'dir' | 'weights'>): Row[] {
+  const { sort, dir, weights } = f
+  const rows: Row[] = list.map((school) => {
+    const score = scoreOf(school, weights)
+    return { school, score, value: sort === 'score' ? score.value : sort === 'name' ? null : metricByKey[sort].get(school), rank: null }
+  })
+  const sign = dir === 'desc' ? -1 : 1
+  const byName = (a: Row, b: Row) => a.school.name.localeCompare(b.school.name)
+  if (sort === 'name') return rows.sort((a, b) => sign * byName(a, b))
+  const attainment = ['ue', 'l3', 'l2', 'l1', 'retention17'].includes(sort)
+  const ranked = (r: Row) => r.value !== null && !(attainment && smallCohort(r.school))
+  rows.sort((a, b) => Number(ranked(b)) - Number(ranked(a)) || (ranked(a) ? sign * (a.value! - b.value!) : 0) || byName(a, b))
+  rows.forEach((r, i) => {
+    if (!ranked(r)) return
+    const prev = rows[i - 1]
+    r.rank = prev && prev.value === r.value ? prev.rank : i + 1
+  })
+  return rows
+}
+
+// ---- URL ----
+const ALLOWED = {
+  stages: ['primary', 'intermediate', 'secondary', 'composite', 'specialist'],
+  areas: ['core', 'hibiscus', 'northwest'],
+  authority: ['state', 'integrated'],
+  gender: ['coed', 'girls', 'boys'],
+}
+const LISTS = ['stages', 'areas', 'authority', 'gender'] as const
+const weightString = (w: Weights) => WEIGHT_KEYS.map((k) => w[k]).join('-')
+
+export function toQuery(s: State) {
+  const p = new URLSearchParams()
+  if (s.view !== defaults.view) p.set('view', s.view)
+  if (s.q) p.set('q', s.q)
+  for (const k of LISTS) if (s[k].join() !== defaults[k].join()) p.set(k, s[k].join())
+  if (s.zone !== 'any') p.set('zone', s.zone)
+  if (s.hasEro) p.set('ero', '1')
+  if (s.noDonations) p.set('nodonation', '1')
+  for (const k of ['min', 'max'] as const) {
+    const e = Object.entries(s[k])
+    if (e.length) p.set(k, e.map(([a, b]) => `${a}:${b}`).join())
+  }
+  if (s.sort !== defaults.sort || s.dir !== defaults.dir) p.set('sort', `${s.sort}:${s.dir}`)
+  if (weightString(s.weights) !== weightString(defaults.weights)) p.set('w', weightString(s.weights))
+  if (s.compare.length) p.set('compare', s.compare.join())
+  if (s.open) p.set('school', String(s.open))
+  return p.toString()
+}
+
+export function fromQuery(query: string): State {
+  const p = new URLSearchParams(query)
+  const oneOf = <T extends string>(v: string | null | undefined, ok: readonly T[], d: T) => (ok.includes(v as T) ? (v as T) : d)
+  const list = <K extends (typeof LISTS)[number]>(k: K) =>
+    (p.has(k) ? p.get(k)!.split(',').filter((x) => ALLOWED[k].includes(x)) : defaults[k]) as State[K]
+  const bounds = (k: string) =>
+    Object.fromEntries(
+      (p.get(k) ?? '').split(',').map((x) => x.split(':')).filter(([a, b]) => Object.hasOwn(metricByKey, a) && b && Number.isFinite(+b)).map(([a, b]) => [a, +b]),
+    )
+  const [sort, dir] = (p.get('sort') ?? '').split(':')
+  const w = (p.get('w') ?? '').split('-').map(Number)
+  const ids = (p.get('compare') ?? '').split(',').map(Number).filter((n) => n > 0)
+  return {
+    view: oneOf(p.get('view'), ['rank', 'map', 'scatter', 'compare'], 'rank'),
+    q: p.get('q') ?? '',
+    stages: list('stages'), areas: list('areas'), authority: list('authority'), gender: list('gender'),
+    zone: oneOf(p.get('zone'), ['any', 'yes', 'no'], 'any'),
+    hasEro: p.get('ero') === '1', noDonations: p.get('nodonation') === '1',
+    min: bounds('min'), max: bounds('max'),
+    sort: (sort === 'score' || sort === 'name' || Object.hasOwn(metricByKey, sort) ? sort : defaults.sort) as SortKey,
+    dir: oneOf(dir, ['asc', 'desc'], defaults.dir),
+    weights: w.length === WEIGHT_KEYS.length && w.every((n) => n >= 0 && n <= 100) ? (Object.fromEntries(WEIGHT_KEYS.map((k, i) => [k, w[i]])) as Weights) : defaults.weights,
+    compare: [...new Set(ids)].slice(0, MAX_COMPARE),
+    open: Number(p.get('school')) || null,
+  }
+}

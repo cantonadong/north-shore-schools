@@ -1,0 +1,14 @@
+Created [data/manual/attainment.json](data/manual/attainment.json) with **219 verified records**. JSON parsing succeeded. No other files were touched.
+
+| Metric | Records |
+|---|---:|
+| NCEA Level 1+ | 50 |
+| NCEA Level 2+ | 50 |
+| NCEA Level 3+ | 50 |
+| University Entrance | 19 |
+| Retention to 17 | 50 |
+| Regular attendance | 0 |
+
+All 200 Education Counts percentages reconcile with their published counts.
+
+Missing and suppressed values are documented in `notFound`. No leaver-based regular attendance figures were verified, and no values were estimated.

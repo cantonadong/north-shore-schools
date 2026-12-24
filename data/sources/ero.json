@@ -1,0 +1,2258 @@
+{
+ "retrieved": "2026-12-25",
+ "schools": {
+  "25": {
+   "title": "Orewa College",
+   "pageUrl": "https://www.ero.govt.nz/institution/25/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-08"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-08"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "27": {
+   "title": "Long Bay College",
+   "pageUrl": "https://www.ero.govt.nz/institution/27/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2024-04"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2024-04"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "28": {
+   "title": "Rangitoto College",
+   "pageUrl": "https://www.ero.govt.nz/institution/28/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2026-07"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-11"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-11"
+    }
+   ],
+   "reportUrl": "https://www.ero.govt.nz/sites/default/files/media-documents/2026-07/School%20Report%20-%20Rangitoto%20College%20-%2028.pdf",
+   "ratings": {
+    "achievement": {
+     "level": 4,
+     "note": "Overall achievement is very strong. Most students experience high levels of success in national qualifications."
+    },
+    "progress": {
+     "level": 4,
+     "note": "Most students, including those who need extra support, make consistent progress and are well prepared for their next learning steps."
+    },
+    "literacy": {
+     "level": 4,
+     "note": "Most students achieve literacy requirements for NCEA in Year 10."
+    },
+    "numeracy": {
+     "level": 4,
+     "note": "Most students achieve numeracy requirements for NCEA in Year 10."
+    },
+    "attendance": {
+     "level": 3,
+     "note": "The school is approaching the target for regular attendance."
+    },
+    "engagement": {
+     "level": 4,
+     "note": "The school effectively promotes student engagement and wellbeing with practices that support participation and success for all students."
+    },
+    "equity": {
+     "level": 4,
+     "note": "Achievement outcomes are similarly high across student groups."
+    },
+    "leadership": {
+     "level": 4,
+     "note": "Leadership is strategic, evidence-informed, and drives sustained improvement in student outcomes and wellbeing."
+    },
+    "teaching": {
+     "level": 4,
+     "note": "High quality teaching practice contributes to high levels of student success across the school."
+    },
+    "curriculum": {
+     "level": 4,
+     "note": "Students have rich opportunities to learn across the breadth and depth of the curriculum and access meaningful pathways that enable success."
+    },
+    "assessment": {
+     "level": 4,
+     "note": "Assessment practices are well established and consistently used to support teaching and learning across the school."
+    },
+    "additionalNeeds": {
+     "level": 4,
+     "note": "Students with additional needs are well supported to make progress and achieve their learning goals."
+    },
+    "improvement": {
+     "level": 4,
+     "note": "School planning and conditions to support and sustain high quality education for students are driving excellent school performance."
+    },
+    "governance": {
+     "level": 4,
+     "note": "The Board sets clear strategic goals and consistently drives ongoing improvement through robust governance systems."
+    }
+   },
+   "summary": null
+  },
+  "30": {
+   "title": "Glenfield College",
+   "pageUrl": "https://www.ero.govt.nz/institution/30/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-10"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-10"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "31": {
+   "title": "Birkenhead College",
+   "pageUrl": "https://www.ero.govt.nz/institution/31/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-07"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-07"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "32": {
+   "title": "Northcote College",
+   "pageUrl": "https://www.ero.govt.nz/institution/32/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2026-09"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-04"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-04"
+    }
+   ],
+   "reportUrl": "https://www.ero.govt.nz/media/n0oe5bpf/school-report-northcote-college-32.pdf",
+   "ratings": {
+    "leadership": {
+     "level": 4,
+     "note": "Leadership is strategic, evidence-informed and drives sustained improvement in student outcomes and wellbeing."
+    },
+    "teaching": {
+     "level": 4,
+     "note": "Teaching practices are consistently high quality and contribute to high levels of student success across the school."
+    },
+    "curriculum": {
+     "level": 4,
+     "note": "Learners have rich opportunities to learn across a broad and deep curriculum and access meaningful pathways that enable success."
+    },
+    "additionalNeeds": {
+     "level": 4,
+     "note": "Students with additional needs are identified early and receive appropriate and useful support that enables them to progress and achieve their learning goals."
+    },
+    "improvement": {
+     "level": 4,
+     "note": "School planning is evidence-based, purposeful and drives ongoing improvement in outcomes and conditions."
+    },
+    "governance": {
+     "level": 4,
+     "note": "Governance is proactive, engaged with the school community and aligned with the school’s vision and priorities to drive continuous improvement."
+    },
+    "assessment": {
+     "level": 3,
+     "note": "Assessment practices are well established across the senior school. The school is strengthening its analysis of Years 9 and 10 assessment information. Outcomes for students"
+    },
+    "engagement": {
+     "level": 4,
+     "note": "Students report feeling valued and supported in a school culture that strongly promotes wellbeing and inclusion."
+    },
+    "achievement": {
+     "level": 3,
+     "note": "Most students across Years 9 to 13 achieve at expected levels, and outcomes are improving over time."
+    },
+    "progress": {
+     "level": 3,
+     "note": "Most students progress and achieve at the expected rate for their year level."
+    },
+    "literacy": {
+     "level": 3,
+     "note": "Most students meet or exceed expected levels in literacy across Years 9 to 13."
+    },
+    "numeracy": {
+     "level": 3,
+     "note": "Most students meet or exceed expected levels in numeracy across Years 9 to 13."
+    },
+    "attendance": {
+     "level": 3,
+     "note": "A large majority of learners attend school regularly. The school is moving towards the Government target of 80%."
+    },
+    "equity": {
+     "level": 2,
+     "note": "Achievement outcomes for all students are not yet equitable; progress is being made towards addressing disparity. Northcote College"
+    }
+   },
+   "summary": null
+  },
+  "35": {
+   "title": "Carmel College",
+   "pageUrl": "https://www.ero.govt.nz/institution/35/",
+   "reports": [
+    {
+     "type": "Evaluation Report",
+     "date": "2025-04"
+    },
+    {
+     "type": "School Report",
+     "date": "2025-04"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "36": {
+   "title": "Takapuna Grammar School",
+   "pageUrl": "https://www.ero.govt.nz/institution/36/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-07"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-07"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "37": {
+   "title": "Westlake Boys High School",
+   "pageUrl": "https://www.ero.govt.nz/institution/37/",
+   "reports": [
+    {
+     "type": "Evaluation Report",
+     "date": "2025-09"
+    },
+    {
+     "type": "School Report",
+     "date": "2025-09"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "38": {
+   "title": "Westlake Girls' High School",
+   "pageUrl": "https://www.ero.govt.nz/institution/38/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2026-06"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-11"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-11"
+    }
+   ],
+   "reportUrl": "https://www.ero.govt.nz/media/mduh3q4f/school-report-westlake-girls-high-school-38.pdf",
+   "ratings": {
+    "leadership": {
+     "level": 4,
+     "note": "Leadership is strategic, evidence-informed, and drives sustained improvement in student outcomes and wellbeing."
+    },
+    "curriculum": {
+     "level": 4,
+     "note": "Students have rich opportunities to learn across the breadth and depth of the curriculum and access meaningful pathways that enable success."
+    },
+    "assessment": {
+     "level": 4,
+     "note": "Leaders and teachers use assessment data effectively to drive continuous improvement and innovation."
+    },
+    "improvement": {
+     "level": 4,
+     "note": "School planning is evidence-based, purposeful and drives ongoing improvement."
+    },
+    "teaching": {
+     "level": 3,
+     "note": "Teaching practice is consistently high quality and grounded in high expectations for all learners, supporting strong progress and high achievement."
+    },
+    "additionalNeeds": {
+     "level": 3,
+     "note": "Systems to identify and support students with additional needs are well established and consistently applied."
+    },
+    "governance": {
+     "level": 3,
+     "note": "The Westlake Girls’ High School Board engages effectively with stakeholders and monitors progress against strategic goals. Outcomes for students"
+    },
+    "achievement": {
+     "level": 4,
+     "note": "Overall achievement is very strong and sustained over time. Almost all learners meet or exceed year-level expectation and/or qualification levels."
+    },
+    "progress": {
+     "level": 4,
+     "note": "Almost all students make progress and are well prepared for the next steps in their learning and access meaningful pathways, to future education, training and employment."
+    },
+    "literacy": {
+     "level": 4,
+     "note": "Almost all students achieve literacy requirements for NCEA by the end of Year 11."
+    },
+    "numeracy": {
+     "level": 4,
+     "note": "Almost all students achieve numeracy requirements for NCEA by the end of Year 11."
+    },
+    "engagement": {
+     "level": 3,
+     "note": "The school includes all learners. Barriers to learning are identified and addressed, and learners are supported to access learning and achieve success."
+    },
+    "equity": {
+     "level": 3,
+     "note": "Differences between some groups remain, but these are reducing over time. The school use targeted support to improve outcomes for all learners."
+    },
+    "attendance": {
+     "level": 2,
+     "note": "A small majority of students meet the 90% regular attendance target. Regular attendance is improving. Westlake Girls’ High School"
+    }
+   },
+   "summary": null
+  },
+  "39": {
+   "title": "Rosmini College",
+   "pageUrl": "https://www.ero.govt.nz/institution/39/",
+   "reports": [
+    {
+     "type": "Evaluation Report",
+     "date": "2024-08"
+    },
+    {
+     "type": "School Report",
+     "date": "2024-08"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "344": {
+   "title": "Westminster Christian School",
+   "pageUrl": "https://www.ero.govt.nz/institution/344/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2026-09"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-01"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-01"
+    }
+   ],
+   "reportUrl": "https://www.ero.govt.nz/media/cx2migvc/school-report-westminster-christian-school-344.pdf",
+   "ratings": {
+    "achievement": {
+     "level": 3,
+     "note": "Most students experience success and achieve well in core areas."
+    },
+    "progress": {
+     "level": 3,
+     "note": "The school is building consistency so that strong progress is evident for all groups."
+    },
+    "literacy": {
+     "level": 3,
+     "note": "A large majority of students are meeting or exceeding curriculum expectations for their year level."
+    },
+    "numeracy": {
+     "level": 3,
+     "note": "Most of the school is meeting Government targets for mathematics."
+    },
+    "attendance": {
+     "level": 4,
+     "note": "Most students are meeting or exceeding the target of 80% regular attendance."
+    },
+    "engagement": {
+     "level": 4,
+     "note": "The school successfully promotes learners’ engagement and wellbeing, with embedded practices that support participation and success for all learners."
+    },
+    "equity": {
+     "level": 3,
+     "note": "Student groups are achieving at similar levels; the school is making progress in lifting outcomes for all students."
+    },
+    "leadership": {
+     "level": 3,
+     "note": "School leadership is strategic and focused on student wellbeing and achievement, using evidence to drive improvement."
+    },
+    "teaching": {
+     "level": 3,
+     "note": "Learners benefit from good teaching practice that improves progress and achievement in reading, writing and mathematics."
+    },
+    "curriculum": {
+     "level": 3,
+     "note": "Students have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain skills in literacy and mathematics."
+    },
+    "assessment": {
+     "level": 3,
+     "note": "Assessment supports teaching and learner progress, and the school is strengthening how it evaluates impact."
+    },
+    "additionalNeeds": {
+     "level": 3,
+     "note": "Learners with additional needs are well supported to achieve their education goals."
+    },
+    "improvement": {
+     "level": 3,
+     "note": "School planning and conditions to support ongoing improvement to quality of education for learners are well established."
+    },
+    "governance": {
+     "level": 3,
+     "note": "The school board supports improvement through informed governance and effective community engagement."
+    }
+   },
+   "summary": null
+  },
+  "432": {
+   "title": "KingsWay School",
+   "pageUrl": "https://www.ero.govt.nz/institution/432/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2026-09"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-05"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-05"
+    }
+   ],
+   "reportUrl": "https://www.ero.govt.nz/media/tzypcgzs/school-report-kingsway-school-432.pdf",
+   "ratings": {
+    "achievement": {
+     "level": 4,
+     "note": "Most students achieve well and meet or exceed year- level expectation. Achievement outcomes are strong and sustained over time."
+    },
+    "progress": {
+     "level": 4,
+     "note": "Most learners, including those who need extra support, make expected or more than expected progress. Progress is sustained across year levels."
+    },
+    "numeracy": {
+     "level": 3,
+     "note": "A large majority of students meet or exceed curriculum expectations for their year-level."
+    },
+    "attendance": {
+     "level": 3,
+     "note": "The school is making good progresses towards the target of 80% regular attendance."
+    },
+    "engagement": {
+     "level": 4,
+     "note": "The school supports all learners to take part in learning and experience success. Staff identify and respond to barriers that may affect learning."
+    },
+    "equity": {
+     "level": 4,
+     "note": "The school consistently identifies and addresses barriers so that all learners’ experience success."
+    },
+    "leadership": {
+     "level": 4,
+     "note": "School leadership is strategic and focused on student wellbeing and achievement, using evidence to drive improvement."
+    },
+    "teaching": {
+     "level": 4,
+     "note": "Teaching practice is consistently high quality and grounded in high expectations for all learners, supporting strong progress and high achievement."
+    },
+    "curriculum": {
+     "level": 4,
+     "note": "Students have rich opportunities to learn across the breadth and depth of the curriculum, with consistent focus on foundational skills."
+    },
+    "assessment": {
+     "level": 4,
+     "note": "Systems for tracking and evaluating progress and achievement are robust and inform planning for improvement."
+    },
+    "additionalNeeds": {
+     "level": 4,
+     "note": "Strong support systems ensure all students progress in their learning goals and experience success."
+    },
+    "improvement": {
+     "level": 4,
+     "note": "School planning is purposeful and based on evidence. Leaders and teachers use it consistently to support excellent school performance."
+    },
+    "governance": {
+     "level": 3,
+     "note": "Governance practices are well established, support ongoing improvement, and enable effective monitoring of progress against strategic goals."
+    },
+    "literacy": {
+     "level": 3,
+     "note": "Reading (3/4): Most students meet or exceed curriculum expectations for their year level. Writing (3/4): A large majority of students meet or exceed curriculum expectations for their year-level."
+    }
+   },
+   "summary": null
+  },
+  "563": {
+   "title": "Albany Senior High School",
+   "pageUrl": "https://www.ero.govt.nz/institution/563/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-10"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-10"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "725": {
+   "title": "Scott Point School",
+   "pageUrl": "https://www.ero.govt.nz/institution/725/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-07"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-07"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "767": {
+   "title": "Nukumea Primary School - Te Kura Tuatahi O Nukumea",
+   "pageUrl": "https://www.ero.govt.nz/institution/767/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2025-09"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Success and progress for all learners is increasing.",
+    "teaching": "Learners benefit from good quality teaching practice that improves progress and achievement in reading, writing and mathematics.",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "School planning and conditions to support ongoing improvement to the quality of education for learners are well established.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school is improving its collection and use of information gathered through community consultation to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety. Achievement in Years 0 to 8"
+   }
+  },
+  "854": {
+   "title": "Vanguard Military School",
+   "pageUrl": "https://www.ero.govt.nz/institution/854/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-11"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-11"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1194": {
+   "title": "Red Beach School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1194/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2024-02"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2024-02"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1202": {
+   "title": "Albany School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1202/",
+   "reports": [
+    {
+     "type": "Evaluation Report",
+     "date": "2024-12"
+    },
+    {
+     "type": "School Report",
+     "date": "2024-12"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-11"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-11"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1221": {
+   "title": "Bayswater School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1221/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-07"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-07"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1222": {
+   "title": "Bayview School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1222/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-04"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-04"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1223": {
+   "title": "Beach Haven School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1223/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-08"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-08"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1225": {
+   "title": "Belmont Intermediate",
+   "pageUrl": "https://www.ero.govt.nz/institution/1225/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2026-09"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-10"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-10"
+    }
+   ],
+   "reportUrl": "https://www.ero.govt.nz/media/redjtm5n/school-report-belmont-intermediate-1225.pdf",
+   "ratings": {
+    "achievement": {
+     "level": 4,
+     "note": "Student achievement outcomes are strong and sustained over time."
+    },
+    "progress": {
+     "level": 4,
+     "note": "Almost all students progress at the expected rate of progress for their year level."
+    },
+    "numeracy": {
+     "level": 3,
+     "note": "Most students achieve well and meet or exceed expectations for their year level, surpassing the government target."
+    },
+    "attendance": {
+     "level": 3,
+     "note": "School attendance exceeds the government target of 80% regular attendance."
+    },
+    "engagement": {
+     "level": 4,
+     "note": "The school excels at including all students. Barriers to learning are proactively identified and diverse needs are met so that all students can participate and succeed."
+    },
+    "equity": {
+     "level": 3,
+     "note": "Differences between some groups remain, but these are reducing over time. The school uses targeted support to improve outcomes for all students."
+    },
+    "leadership": {
+     "level": 4,
+     "note": "Leaders foster a culture of excellence, equity, and collective capability across the school."
+    },
+    "teaching": {
+     "level": 4,
+     "note": "Students benefit from high-quality teaching practice that improves progress and achievement in reading, writing and mathematics."
+    },
+    "curriculum": {
+     "level": 4,
+     "note": "Students have rich opportunities to learn across the breadth and depth of the curriculum, with consistent focus on foundational skills."
+    },
+    "assessment": {
+     "level": 4,
+     "note": "Assessment information is used very well to adjust teaching practices to ensure ongoing improvement in teaching and student progress."
+    },
+    "additionalNeeds": {
+     "level": 4,
+     "note": "Strong support systems ensure all students progress in their learning goals and experience success."
+    },
+    "improvement": {
+     "level": 4,
+     "note": "School planning is evidence-based, purposeful and drives ongoing improvement in outcomes and conditions."
+    },
+    "governance": {
+     "level": 4,
+     "note": "Governance is proactive, engaged with the school community, and aligned with the school’s vision and priorities to drive continuous improvement."
+    },
+    "literacy": {
+     "level": 3,
+     "note": "Reading (3/4): Most students achieve well and meet or exceed expectations for their year level, surpassing the government target. Writing (3/4): A large majority of students experience success and achieve well."
+    }
+   },
+   "summary": null
+  },
+  "1226": {
+   "title": "Belmont School (Auckland)",
+   "pageUrl": "https://www.ero.govt.nz/institution/1226/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2026-02"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-10"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-10"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Success and progress for all learners is increasing.",
+    "teaching": "Learners benefit from high quality teaching practice that improves progress and achievement in reading, writing and mathematics.",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain skills in foundational skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "School planning and conditions to support ongoing improvement to the quality of education for learners are well established.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety. Achievement in Years 0 to 6"
+   }
+  },
+  "1228": {
+   "title": "Birkdale Intermediate",
+   "pageUrl": "https://www.ero.govt.nz/institution/1228/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2026-05"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-10"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-10"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "The school is working towards high levels of success and progress for all learners.",
+    "teaching": "Learners benefit from good quality teaching practice that improves progress and achievement in reading, writing and mathematics.",
+    "curriculum": "Learners have sufficient opportunities to learn across the breadth and depth of the curriculum. There is an increasingly consistent focus on supporting learners to gain skills in foundational skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "The school is establishing planning and conditions that support improvements in the quality of education for learners.",
+    "inclusion": "The school reasonably promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school is improving its reporting to parents / whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety. Achievement in Years 7 to 8"
+   }
+  },
+  "1229": {
+   "title": "Birkdale North School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1229/",
+   "reports": [
+    {
+     "type": "Evaluation Report",
+     "date": "2024-11"
+    },
+    {
+     "type": "School Report",
+     "date": "2024-11"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1230": {
+   "title": "Birkdale Primary School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1230/",
+   "reports": [
+    {
+     "type": "Evaluation Report",
+     "date": "2024-09"
+    },
+    {
+     "type": "School Report",
+     "date": "2024-09"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1231": {
+   "title": "Birkenhead School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1231/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2026-09"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-06"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-06"
+    }
+   ],
+   "reportUrl": "https://www.ero.govt.nz/media/mejjm2tv/school-report-birkenhead-school-1231.pdf",
+   "ratings": {
+    "achievement": {
+     "level": 3,
+     "note": "Overall achievement is generally strong. Most learners achieve at expected levels, and outcomes are improving over time."
+    },
+    "progress": {
+     "level": 3,
+     "note": "Most students make expected progress and are well prepared for the next steps in their learning."
+    },
+    "literacy": {
+     "level": 3,
+     "note": "A large majority of students meet or exceed curriculum expectations for their year-level."
+    },
+    "numeracy": {
+     "level": 3,
+     "note": "A large majority of students are meet or exceed curriculum expectations for their year-level."
+    },
+    "attendance": {
+     "level": 3,
+     "note": "The school consistently exceeds the Government target of 80% regular attendance."
+    },
+    "engagement": {
+     "level": 4,
+     "note": "Students are highly engaged and feel a strong sense of belonging at school. There are high levels of participation in school activities."
+    },
+    "equity": {
+     "level": 3,
+     "note": "Achievement across student groups is broadly consistent. Continued focus is needed to raise overall achievement levels particularly for some groups of learners."
+    },
+    "leadership": {
+     "level": 4,
+     "note": "Leadership is strategic, evidence-informed, and drives sustained improvement in student outcomes and wellbeing."
+    },
+    "teaching": {
+     "level": 4,
+     "note": "Teaching practices are consistently high quality and contribute to high levels of student’s success across the school."
+    },
+    "curriculum": {
+     "level": 3,
+     "note": "Students have good opportunities to learn across the breadth and depth of the curriculum and access meaningful pathways"
+    },
+    "assessment": {
+     "level": 4,
+     "note": "Assessment is regular, reliable, and used well to inform teaching and learning."
+    },
+    "additionalNeeds": {
+     "level": 4,
+     "note": "All learners with additional needs receive appropriate and useful support that enables them to make progress and achieve their learning goals."
+    },
+    "improvement": {
+     "level": 3,
+     "note": "School-wide planning processes are well established and consistently informed by data, supporting ongoing improvement."
+    },
+    "governance": {
+     "level": 3,
+     "note": "The school board supports improvement through informed governance and effective community engagement."
+    }
+   },
+   "summary": null
+  },
+  "1237": {
+   "title": "Browns Bay School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1237/",
+   "reports": [
+    {
+     "type": "Evaluation Report",
+     "date": "2025-02"
+    },
+    {
+     "type": "School Report",
+     "date": "2025-02"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-11"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-11"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1242": {
+   "title": "Campbells Bay School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1242/",
+   "reports": [
+    {
+     "type": "Evaluation Report",
+     "date": "2024-12"
+    },
+    {
+     "type": "School Report",
+     "date": "2024-12"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-11"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-11"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1244": {
+   "title": "Chelsea School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1244/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2026-02"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-10"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-10"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Learners experience high levels of success and make excellent progress; outcomes are similarly high for all groups.",
+    "teaching": "Learners benefit from high quality teaching practice that improves progress and achievement in reading, writing, and mathematics.",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain skills in foundational skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "School planning and conditions to support high quality education for learners are driving excellent school performance.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety. Achievement in Years 0 to 6"
+   }
+  },
+  "1260": {
+   "title": "Devonport Primary School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1260/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2025-04"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Learners experience high levels of success and make excellent progress; outcomes are similarly high for all groups.",
+    "teaching": "Learners benefit from excellent quality teaching practice that improves progress and achievement in reading, writing and mathematics.",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "School planning and conditions to support ongoing improvement to the quality of education for learners are well established.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety."
+   }
+  },
+  "1278": {
+   "title": "Forrest Hill School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1278/",
+   "reports": [
+    {
+     "type": "Evaluation Report",
+     "date": "2025-03"
+    },
+    {
+     "type": "School Report",
+     "date": "2025-03"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1283": {
+   "title": "Glamorgan School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1283/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2025-11"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-10"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-10"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Success and progress for all learners is increasing.",
+    "teaching": "Learners benefit from good quality teaching practice that improves progress and achievement in reading, writing and mathematics.",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain skills in foundational skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "School planning and conditions to support ongoing improvement to the quality of education for learners are well established.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety. Achievement in Years 0 to 8"
+   }
+  },
+  "1295": {
+   "title": "Glenfield Intermediate",
+   "pageUrl": "https://www.ero.govt.nz/institution/1295/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-11"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-11"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1296": {
+   "title": "Glenfield Primary School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1296/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-07"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-07"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1299": {
+   "title": "Greenhithe School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1299/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-07"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-07"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1304": {
+   "title": "Hauraki School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1304/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2025-05"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Learners experience high levels of success and make excellent progress; outcomes are similarly high for all groups.",
+    "teaching": "Learners benefit from excellent quality teaching practice that improves progress and achievement in reading, writing and mathematics.",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "School planning and conditions to support high quality education for learners are driving excellent school performance.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school reports usefully and accurately to parents and whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety."
+   }
+  },
+  "1314": {
+   "title": "Hobsonville School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1314/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2025-05"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-02"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-02"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Success and progress for all learners is increasing.",
+    "teaching": "Learners benefit from high quality teaching practice that improves progress and achievement in reading, writing and mathematics.",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "School planning and conditions to support ongoing improvement to the quality of education for learners are well established.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety."
+   }
+  },
+  "1327": {
+   "title": "Kauri Park School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1327/",
+   "reports": [
+    {
+     "type": "Evaluation Report",
+     "date": "2025-02"
+    },
+    {
+     "type": "School Report",
+     "date": "2025-02"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-10"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-10"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1342": {
+   "title": "Long Bay School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1342/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2025-04"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-08"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-08"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Success and progress for all learners is increasing.",
+    "teaching": "Learners benefit from high quality teaching practice that improves progress and achievement in reading, writing and mathematics.",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is an increasingly consistent focus on supporting learners to gain skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "School planning and conditions to support ongoing improvement to the quality of education for learners are well established.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety."
+   }
+  },
+  "1343": {
+   "title": "Mairangi Bay School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1343/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-12"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-12"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1350": {
+   "title": "Manuka Primary School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1350/",
+   "reports": [
+    {
+     "type": "Evaluation Report",
+     "date": "2025-01"
+    },
+    {
+     "type": "School Report",
+     "date": "2025-01"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1361": {
+   "title": "Marlborough School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1361/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-11"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-11"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1375": {
+   "title": "Milford School (Auckland)",
+   "pageUrl": "https://www.ero.govt.nz/institution/1375/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2025-02"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-11"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-11"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Learners experience high levels of success and make excellent progress; outcomes are similarly high for all groups.",
+    "teaching": "Learners benefit from high quality teaching practice that improves progress and achievement in reading, writing and mathematics.",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "School planning and conditions to support high quality education for learners are driving excellent school performance.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school reports usefully and accurately to parents and whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety."
+   }
+  },
+  "1386": {
+   "title": "Murrays Bay Intermediate",
+   "pageUrl": "https://www.ero.govt.nz/institution/1386/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2026-03"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-12"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-12"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Learners experience high levels of success and make excellent progress; outcomes are similarly high for all groups.",
+    "teaching": "Learners benefit from excellent quality teaching practice that improves progress and achievement in reading, writing and mathematics.",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain skills in foundational skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "School planning and conditions to support high quality education for learners are driving excellent school performance.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety. Achievement in Years 7 to 8"
+   }
+  },
+  "1387": {
+   "title": "Murrays Bay School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1387/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-08"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-08"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1394": {
+   "title": "Northcote Intermediate",
+   "pageUrl": "https://www.ero.govt.nz/institution/1394/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2026-04"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-10"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-10"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Success and progress for all learners is increasing.",
+    "teaching": "Learners benefit from good quality teaching practice that improves progress and achievement in reading, writing and mathematics.",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is an increasingly consistent focus on supporting learners to gain skills in foundational skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "School planning and conditions to support ongoing improvement to the quality of education for learners are well established.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school is improving its reporting to parents / whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety. Achievement in Years 7 to 8"
+   }
+  },
+  "1395": {
+   "title": "Northcote School (Auckland)",
+   "pageUrl": "https://www.ero.govt.nz/institution/1395/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-07"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-07"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1396": {
+   "title": "Northcross Intermediate",
+   "pageUrl": "https://www.ero.govt.nz/institution/1396/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2025-09"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-10"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-10"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Success and progress for all learners is increasing.",
+    "teaching": "Learners benefit from high quality teaching practice that improves progress and achievement in reading, writing and mathematics.",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain skills in foundational skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "School planning and conditions to support ongoing improvement to the quality of education for learners are well established.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety. Achievement in Years 0 to 8"
+   }
+  },
+  "1400": {
+   "title": "Onepoto School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1400/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2024-04"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2024-04"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1406": {
+   "title": "Orewa Beach School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1406/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2024-03"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2024-03"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1407": {
+   "title": "Orewa Primary School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1407/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-06"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-06"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1433": {
+   "title": "Ridgeview School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1433/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-08"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-08"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1481": {
+   "title": "Sherwood School (Auckland)",
+   "pageUrl": "https://www.ero.govt.nz/institution/1481/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2026-07"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-02"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-02"
+    }
+   ],
+   "reportUrl": "https://www.ero.govt.nz/sites/default/files/media-documents/2026-07/School%20Report%20-%20Sherwood%20School%20%28Auckland%29%20-%201481.pdf",
+   "ratings": {
+    "achievement": {
+     "level": 3,
+     "note": "Success and progress for all learners is increasing."
+    },
+    "progress": {
+     "level": 3,
+     "note": "Learners make steady progress over time. Most learners make expected progress, and a large majority of learners who need extra support make more than the expected rate of progress."
+    },
+    "literacy": {
+     "level": 3,
+     "note": "Most learners meet or exceed the year-level expectations in reading and a large majority in writing."
+    },
+    "numeracy": {
+     "level": 3,
+     "note": "Most learners meet or exceed year-level expectations in mathematics."
+    },
+    "attendance": {
+     "level": 3,
+     "note": "A large majority of students attend school regularly. The school is approaching the Government target of 80% for regular attendance."
+    },
+    "engagement": {
+     "level": 3,
+     "note": "School practices help all learners feel included and well supported in their learning and at school."
+    },
+    "equity": {
+     "level": 3,
+     "note": "Most groups of learners achieve similar levels of success, with some disparity for boys in literacy."
+    },
+    "leadership": {
+     "level": 3,
+     "note": "Leaders have good practices in place to drive improvement and raise student outcomes."
+    },
+    "teaching": {
+     "level": 3,
+     "note": "Teaching is effective, consistent and supports the progress and engagement of all learners."
+    },
+    "curriculum": {
+     "level": 3,
+     "note": "Students have sufficient opportunities to learn across the breadth and depth of the curriculum with a consistent focus on supporting them to gain skills in literacy and mathematics."
+    },
+    "assessment": {
+     "level": 3,
+     "note": "Reporting provides parents and whānau with useful information about their child’s learning achievement and progress. Assessment information is used well to ensure ongoing improvement in teaching and student progress."
+    },
+    "additionalNeeds": {
+     "level": 3,
+     "note": "Students with additional needs are well supported to achieve their education goals."
+    },
+    "improvement": {
+     "level": 3,
+     "note": "School planning and well-established school conditions support ongoing improvement to the quality of education for learners."
+    },
+    "governance": {
+     "level": 3,
+     "note": "The school board supports improvement through informed governance and effective community engagement."
+    }
+   },
+   "summary": null
+  },
+  "1482": {
+   "title": "Silverdale School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1482/",
+   "reports": [
+    {
+     "type": "Profile Report",
+     "date": "2024-02"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1492": {
+   "title": "St John's School (Mairangi Bay)",
+   "pageUrl": "https://www.ero.govt.nz/institution/1492/",
+   "reports": [
+    {
+     "type": "Evaluation Report",
+     "date": "2024-12"
+    },
+    {
+     "type": "School Report",
+     "date": "2024-12"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-12"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-12"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1498": {
+   "title": "St Joseph's Catholic School (Takapuna)",
+   "pageUrl": "https://www.ero.govt.nz/institution/1498/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-10"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-10"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1500": {
+   "title": "St Leo's Catholic School (Devonport)",
+   "pageUrl": "https://www.ero.govt.nz/institution/1500/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-06"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-06"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1505": {
+   "title": "St Mary's School (Northcote)",
+   "pageUrl": "https://www.ero.govt.nz/institution/1505/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2025-03"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-12"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-12"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Success and progress for all learners is increasing.",
+    "teaching": "Learners benefit from high quality teaching practice that improves progress and achievement in reading, writing and mathematics",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "School planning and conditions to support ongoing improvement to the quality of education for learners are well established.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school reports usefully and accurately to parents and whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety."
+   }
+  },
+  "1512": {
+   "title": "Stanley Bay School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1512/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2025-02"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-08"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-08"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Success and progress for all learners is increasing.",
+    "teaching": "Learners benefit from high quality teaching practice that improves progress and achievement in reading, writing and mathematics.",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "School planning and conditions to support ongoing improvement to the quality of education for learners are well established.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety."
+   }
+  },
+  "1513": {
+   "title": "Stanmore Bay School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1513/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2025-10"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-12"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-12"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Success and progress for all learners is increasing.",
+    "teaching": "Learners benefit from high quality teaching practice that improves progress and achievement in reading, writing and mathematics.",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "School planning and conditions to support ongoing improvement to the quality of education for learners are well established.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school is improving its collection and use of information gathered through community consultation to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety. Achievement in Years 0 to 8"
+   }
+  },
+  "1516": {
+   "title": "Sunnybrae Normal School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1516/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-07"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-07"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1518": {
+   "title": "Sunnynook School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1518/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-07"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-07"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1524": {
+   "title": "Takapuna Normal Intermediate",
+   "pageUrl": "https://www.ero.govt.nz/institution/1524/",
+   "reports": [
+    {
+     "type": "Evaluation Report",
+     "date": "2025-03"
+    },
+    {
+     "type": "School Report",
+     "date": "2025-03"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-11"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-11"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1525": {
+   "title": "Takapuna School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1525/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-08"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-08"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1528": {
+   "title": "Target Road School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1528/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2024-04"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2024-04"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1538": {
+   "title": "Torbay School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1538/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2025-05"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "The school is working towards high levels of success and progress for all learners.",
+    "teaching": "The school is improving teaching and learning.",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is an increasingly consistent focus on supporting learners to gain skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "School planning and conditions to support ongoing improvement to the quality of education for learners are well established.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety."
+   }
+  },
+  "1541": {
+   "title": "Vauxhall School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1541/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2025-05"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Success and progress for all learners is increasing.",
+    "teaching": "Learners benefit from high quality teaching practice that improves progress and achievement in reading, writing and mathematics.",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "School planning and conditions to support ongoing improvement to the quality of education for learners are well established.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school is improving its reporting to parents / whānau about their child’s learning, achievement and progress. The school is improving its collection and use of information gathered through community consultation to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety."
+   }
+  },
+  "1543": {
+   "title": "Verran Primary School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1543/",
+   "reports": [
+    {
+     "type": "Evaluation Report",
+     "date": "2024-09"
+    },
+    {
+     "type": "School Report",
+     "date": "2024-09"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1555": {
+   "title": "Wairau Intermediate",
+   "pageUrl": "https://www.ero.govt.nz/institution/1555/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2025-08"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Success and progress for all learners is increasing.",
+    "teaching": "Learners benefit from good quality teaching practice that improves progress and achievement in reading, writing and mathematics.",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is an increasingly consistent focus on supporting learners to gain foundational skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "School planning and conditions to support ongoing improvement to the quality of education for learners are well established.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety. Achievement in Years 0 to 8"
+   }
+  },
+  "1556": {
+   "title": "Wairau Valley Special School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1556/",
+   "reports": [
+    {
+     "type": "Profile Report",
+     "date": "2024-04"
+    },
+    {
+     "type": "School Report",
+     "date": "2024-04"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1571": {
+   "title": "Whangaparaoa School (Auckland)",
+   "pageUrl": "https://www.ero.govt.nz/institution/1571/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2026-05"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-12"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-12"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Learners experience high levels of success and make excellent progress; outcomes are similarly high for all groups.",
+    "teaching": "Learners benefit from excellent quality teaching practice that improves progress and achievement in reading, writing and mathematics.",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain skills in foundational skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "School planning and conditions to support high quality education for learners are driving excellent school performance.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety. Achievement in Years 1 to 6"
+   }
+  },
+  "1572": {
+   "title": "Whenuapai School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1572/",
+   "reports": [
+    {
+     "type": "Evaluation Report",
+     "date": "2024-08"
+    },
+    {
+     "type": "School Report",
+     "date": "2024-08"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-12"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-12"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1573": {
+   "title": "Willow Park School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1573/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-03"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-03"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1574": {
+   "title": "Wilson School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1574/",
+   "reports": [
+    {
+     "type": "Profile Report",
+     "date": "2024-04"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1575": {
+   "title": "Windy Ridge School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1575/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2025-05"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Success and progress for all learners is increasing.",
+    "teaching": "The school is improving teaching and learning.",
+    "curriculum": "Learners have sufficient opportunities to learn across the breadth and depth of the curriculum. There is an increasingly consistent focus on supporting learners to gain foundational skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "The school is establishing planning and conditions that support improvements in the quality of education for learners.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school is improving its collection and use of information gathered through community consultation to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety."
+   }
+  },
+  "1584": {
+   "title": "TKKM o Te Raki Paewhenua",
+   "pageUrl": "https://www.ero.govt.nz/institution/1584/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2023-12"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1592": {
+   "title": "Marina View School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1592/",
+   "reports": [
+    {
+     "type": "Evaluation Report",
+     "date": "2024-08"
+    },
+    {
+     "type": "School Report",
+     "date": "2024-08"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "1663": {
+   "title": "Stella Maris Primary School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1663/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-07"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-07"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "4146": {
+   "title": "Timatanga Community School",
+   "pageUrl": "https://www.ero.govt.nz/institution/4146/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2026-03"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-02"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-02"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Success and progress for all learners is increasing.",
+    "teaching": "Learners benefit from high quality teaching practice that improves progress and achievement in reading, writing and mathematics.",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain skills in foundational skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "The school is establishing planning and conditions that support improvements in the quality of education for learners.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety. Achievement in Years 0 to 8"
+   }
+  },
+  "6763": {
+   "title": "Whangaparaoa College",
+   "pageUrl": "https://www.ero.govt.nz/institution/6763/",
+   "reports": [
+    {
+     "type": "Evaluation Report",
+     "date": "2025-11"
+    },
+    {
+     "type": "School Report",
+     "date": "2025-11"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-11"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-11"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "6788": {
+   "title": "Hobsonville Point Primary School",
+   "pageUrl": "https://www.ero.govt.nz/institution/6788/",
+   "reports": [
+    {
+     "type": "Profile Report",
+     "date": "2023-07"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "6920": {
+   "title": "Gulf Harbour School",
+   "pageUrl": "https://www.ero.govt.nz/institution/6920/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2026-01"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-10"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-10"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Success and progress for all learners is increasing.",
+    "teaching": "Learners benefit from high quality teaching practice that improves progress and achievement in reading, writing and mathematics.",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain foundational skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "School planning and conditions to support ongoing improvement to the quality of education for learners are well established.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety. Achievement in Years 1 to 6"
+   }
+  },
+  "6932": {
+   "title": "Pinehill School (Browns Bay)",
+   "pageUrl": "https://www.ero.govt.nz/institution/6932/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-03"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-03"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "6946": {
+   "title": "Oteha Valley School",
+   "pageUrl": "https://www.ero.govt.nz/institution/6946/",
+   "reports": [
+    {
+     "type": "Profile Report",
+     "date": "2023-07"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "6948": {
+   "title": "Albany Junior High School",
+   "pageUrl": "https://www.ero.govt.nz/institution/6948/",
+   "reports": [
+    {
+     "type": "Board Assurance Report",
+     "date": "2024-02"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2024-02"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  },
+  "6955": {
+   "title": "Upper Harbour Primary School",
+   "pageUrl": "https://www.ero.govt.nz/institution/6955/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2025-09"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-10"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-10"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": {
+    "learners": "Success and progress for all learners is increasing.",
+    "teaching": "Learners benefit from high quality teaching practice that improves progress and achievement in reading, writing and mathematics.",
+    "curriculum": "Learners have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain skills in literacy and mathematics. Learners with complex needs are well supported to achieve their education goals.",
+    "improvement": "School planning and conditions to support ongoing improvement to the quality of education for learners are well established.",
+    "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
+    "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions. Student Health and Safety The school board is taking reasonable steps to ensure student health and safety. Achievement in Years 0 to 6"
+   }
+  },
+  "6977": {
+   "title": "Hobsonville Point Secondary School",
+   "pageUrl": "https://www.ero.govt.nz/institution/6977/",
+   "reports": [
+    {
+     "type": "Evaluation Report",
+     "date": "2025-10"
+    },
+    {
+     "type": "School Report",
+     "date": "2025-10"
+    }
+   ],
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
+  }
+ }
+}
