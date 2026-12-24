@@ -1,6 +1,6 @@
 import {useLayoutEffect,useRef} from 'react'
 import {l,useI18n} from '../lib/i18n'
-import {inLevel,levelOf} from '../lib/metrics'
+import {concerns,inLevel,levelOf} from '../lib/metrics'
 import {MAX_COMPARE,switchLevel} from '../lib/query'
 import type {School} from '../lib/types'
 import type {ViewProps} from './shared'
@@ -28,6 +28,7 @@ export function SchoolDrawer({state,set,toggleCompare,school:s,onClose}:ViewProp
         <button className="float-right min-h-10 min-w-10 text-xl" aria-label={t(l('关闭','Close'))} onClick={onClose}>×</button>
         <h2 className="text-2xl font-semibold" id="school-title">{s.name}</h2>
         <p className="my-2 text-sm">{s.address}</p><Tags s={s}/>
+        {concerns(s).length>0 && <div className="mt-3 rounded-lg bg-sunken p-3 text-sm"><strong>{t(l('不推荐，理由：','Not recommended because:'))}</strong><ul className="list-disc pl-5">{concerns(s).map(c=><li key={c.en}>{t(c)}</li>)}</ul></div>}
         <button disabled={full} aria-pressed={selected} className="mt-3 min-h-10 rounded-lg bg-accent px-4 text-sm text-on-accent disabled:bg-sunken disabled:text-muted" onClick={()=>toggleCompare(s.id)}>
           {t(selected?l('移出对比','Remove from comparison'):full?l('已选满四所学校','Four schools selected'):l('加入对比','Add to comparison'))}
         </button>

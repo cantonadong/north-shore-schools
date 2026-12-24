@@ -4,3 +4,4 @@ data/cache
 *.log
 # 官方原始大文件，按 UPDATE.md 重新下载
 data/inbox/*.zip
+data/inbox/*.xlsx

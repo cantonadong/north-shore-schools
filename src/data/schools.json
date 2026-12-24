@@ -1,5 +1,6 @@
 {
  "updated": {
+  "rolls": 2026,
   "directory": "2026-12-25",
   "ero": "2026-12-25",
   "attainment": "2026-12-25"
@@ -27,6 +28,91 @@
    "boarding": false,
    "language": "Some students taught in te reo Māori",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 1778
+    },
+    {
+     "year": 2011,
+     "value": 1871
+    },
+    {
+     "year": 2012,
+     "value": 1967
+    },
+    {
+     "year": 2013,
+     "value": 2017
+    },
+    {
+     "year": 2014,
+     "value": 1953
+    },
+    {
+     "year": 2015,
+     "value": 1892
+    },
+    {
+     "year": 2016,
+     "value": 1938
+    },
+    {
+     "year": 2017,
+     "value": 1941
+    },
+    {
+     "year": 2018,
+     "value": 1987
+    },
+    {
+     "year": 2019,
+     "value": 1960
+    },
+    {
+     "year": 2020,
+     "value": 1919
+    },
+    {
+     "year": 2021,
+     "value": 1897
+    },
+    {
+     "year": 2022,
+     "value": 1858
+    },
+    {
+     "year": 2023,
+     "value": 1977
+    },
+    {
+     "year": 2024,
+     "value": 2061
+    },
+    {
+     "year": 2025,
+     "value": 2164
+    },
+    {
+     "year": 2026,
+     "value": 2273
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    352,
+    352,
+    339,
+    349,
+    333,
+    311,
+    237
+   ],
    "eqi": 432,
    "roll": 2251,
    "rollDate": "2026-11-01",
@@ -219,6 +305,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 1626
+    },
+    {
+     "year": 2011,
+     "value": 1597
+    },
+    {
+     "year": 2012,
+     "value": 1684
+    },
+    {
+     "year": 2013,
+     "value": 1752
+    },
+    {
+     "year": 2014,
+     "value": 1777
+    },
+    {
+     "year": 2015,
+     "value": 1719
+    },
+    {
+     "year": 2016,
+     "value": 1681
+    },
+    {
+     "year": 2017,
+     "value": 1637
+    },
+    {
+     "year": 2018,
+     "value": 1556
+    },
+    {
+     "year": 2019,
+     "value": 1459
+    },
+    {
+     "year": 2020,
+     "value": 1496
+    },
+    {
+     "year": 2021,
+     "value": 1538
+    },
+    {
+     "year": 2022,
+     "value": 1457
+    },
+    {
+     "year": 2023,
+     "value": 1601
+    },
+    {
+     "year": 2024,
+     "value": 1772
+    },
+    {
+     "year": 2025,
+     "value": 1893
+    },
+    {
+     "year": 2026,
+     "value": 1961
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    431,
+    399,
+    422,
+    394,
+    315
+   ],
    "eqi": 422,
    "roll": 1961,
    "rollDate": "2026-11-01",
@@ -431,6 +602,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 3046
+    },
+    {
+     "year": 2011,
+     "value": 3016
+    },
+    {
+     "year": 2012,
+     "value": 3000
+    },
+    {
+     "year": 2013,
+     "value": 2983
+    },
+    {
+     "year": 2014,
+     "value": 3034
+    },
+    {
+     "year": 2015,
+     "value": 3049
+    },
+    {
+     "year": 2016,
+     "value": 3125
+    },
+    {
+     "year": 2017,
+     "value": 3187
+    },
+    {
+     "year": 2018,
+     "value": 3182
+    },
+    {
+     "year": 2019,
+     "value": 3171
+    },
+    {
+     "year": 2020,
+     "value": 3238
+    },
+    {
+     "year": 2021,
+     "value": 3191
+    },
+    {
+     "year": 2022,
+     "value": 3233
+    },
+    {
+     "year": 2023,
+     "value": 3457
+    },
+    {
+     "year": 2024,
+     "value": 3775
+    },
+    {
+     "year": 2025,
+     "value": 4081
+    },
+    {
+     "year": 2026,
+     "value": 4166
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    814,
+    862,
+    852,
+    873,
+    765
+   ],
    "eqi": 397,
    "roll": 4157,
    "rollDate": "2026-11-01",
@@ -696,6 +952,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 828
+    },
+    {
+     "year": 2011,
+     "value": 816
+    },
+    {
+     "year": 2012,
+     "value": 768
+    },
+    {
+     "year": 2013,
+     "value": 744
+    },
+    {
+     "year": 2014,
+     "value": 654
+    },
+    {
+     "year": 2015,
+     "value": 580
+    },
+    {
+     "year": 2016,
+     "value": 507
+    },
+    {
+     "year": 2017,
+     "value": 458
+    },
+    {
+     "year": 2018,
+     "value": 451
+    },
+    {
+     "year": 2019,
+     "value": 441
+    },
+    {
+     "year": 2020,
+     "value": 466
+    },
+    {
+     "year": 2021,
+     "value": 465
+    },
+    {
+     "year": 2022,
+     "value": 486
+    },
+    {
+     "year": 2023,
+     "value": 568
+    },
+    {
+     "year": 2024,
+     "value": 667
+    },
+    {
+     "year": 2025,
+     "value": 731
+    },
+    {
+     "year": 2026,
+     "value": 770
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    159,
+    187,
+    181,
+    132,
+    111
+   ],
    "eqi": 466,
    "roll": 774,
    "rollDate": "2026-11-01",
@@ -888,6 +1229,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 768
+    },
+    {
+     "year": 2011,
+     "value": 779
+    },
+    {
+     "year": 2012,
+     "value": 750
+    },
+    {
+     "year": 2013,
+     "value": 718
+    },
+    {
+     "year": 2014,
+     "value": 702
+    },
+    {
+     "year": 2015,
+     "value": 693
+    },
+    {
+     "year": 2016,
+     "value": 664
+    },
+    {
+     "year": 2017,
+     "value": 668
+    },
+    {
+     "year": 2018,
+     "value": 636
+    },
+    {
+     "year": 2019,
+     "value": 584
+    },
+    {
+     "year": 2020,
+     "value": 534
+    },
+    {
+     "year": 2021,
+     "value": 484
+    },
+    {
+     "year": 2022,
+     "value": 473
+    },
+    {
+     "year": 2023,
+     "value": 465
+    },
+    {
+     "year": 2024,
+     "value": 507
+    },
+    {
+     "year": 2025,
+     "value": 521
+    },
+    {
+     "year": 2026,
+     "value": 479
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    84,
+    90,
+    112,
+    96,
+    97
+   ],
    "eqi": 464,
    "roll": 481,
    "rollDate": "2026-11-01",
@@ -1100,6 +1526,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 1198
+    },
+    {
+     "year": 2011,
+     "value": 1197
+    },
+    {
+     "year": 2012,
+     "value": 1182
+    },
+    {
+     "year": 2013,
+     "value": 1122
+    },
+    {
+     "year": 2014,
+     "value": 1131
+    },
+    {
+     "year": 2015,
+     "value": 1076
+    },
+    {
+     "year": 2016,
+     "value": 1080
+    },
+    {
+     "year": 2017,
+     "value": 1062
+    },
+    {
+     "year": 2018,
+     "value": 1114
+    },
+    {
+     "year": 2019,
+     "value": 1076
+    },
+    {
+     "year": 2020,
+     "value": 1130
+    },
+    {
+     "year": 2021,
+     "value": 1160
+    },
+    {
+     "year": 2022,
+     "value": 1169
+    },
+    {
+     "year": 2023,
+     "value": 1236
+    },
+    {
+     "year": 2024,
+     "value": 1377
+    },
+    {
+     "year": 2025,
+     "value": 1489
+    },
+    {
+     "year": 2026,
+     "value": 1602
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    347,
+    337,
+    332,
+    307,
+    279
+   ],
    "eqi": 428,
    "roll": 1612,
    "rollDate": "2026-11-01",
@@ -1377,6 +1888,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 986
+    },
+    {
+     "year": 2011,
+     "value": 974
+    },
+    {
+     "year": 2012,
+     "value": 1013
+    },
+    {
+     "year": 2013,
+     "value": 1049
+    },
+    {
+     "year": 2014,
+     "value": 1080
+    },
+    {
+     "year": 2015,
+     "value": 1076
+    },
+    {
+     "year": 2016,
+     "value": 1071
+    },
+    {
+     "year": 2017,
+     "value": 1084
+    },
+    {
+     "year": 2018,
+     "value": 1048
+    },
+    {
+     "year": 2019,
+     "value": 1015
+    },
+    {
+     "year": 2020,
+     "value": 985
+    },
+    {
+     "year": 2021,
+     "value": 990
+    },
+    {
+     "year": 2022,
+     "value": 993
+    },
+    {
+     "year": 2023,
+     "value": 1020
+    },
+    {
+     "year": 2024,
+     "value": 1063
+    },
+    {
+     "year": 2025,
+     "value": 1070
+    },
+    {
+     "year": 2026,
+     "value": 1100
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    176,
+    166,
+    169,
+    154,
+    164,
+    141,
+    130
+   ],
    "eqi": 382,
    "roll": 1094,
    "rollDate": "2026-11-01",
@@ -1597,6 +2193,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 1606
+    },
+    {
+     "year": 2011,
+     "value": 1601
+    },
+    {
+     "year": 2012,
+     "value": 1576
+    },
+    {
+     "year": 2013,
+     "value": 1581
+    },
+    {
+     "year": 2014,
+     "value": 1648
+    },
+    {
+     "year": 2015,
+     "value": 1666
+    },
+    {
+     "year": 2016,
+     "value": 1691
+    },
+    {
+     "year": 2017,
+     "value": 1699
+    },
+    {
+     "year": 2018,
+     "value": 1678
+    },
+    {
+     "year": 2019,
+     "value": 1687
+    },
+    {
+     "year": 2020,
+     "value": 1769
+    },
+    {
+     "year": 2021,
+     "value": 1851
+    },
+    {
+     "year": 2022,
+     "value": 1844
+    },
+    {
+     "year": 2023,
+     "value": 2006
+    },
+    {
+     "year": 2024,
+     "value": 2069
+    },
+    {
+     "year": 2025,
+     "value": 2183
+    },
+    {
+     "year": 2026,
+     "value": 2265
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    426,
+    441,
+    471,
+    477,
+    450
+   ],
    "eqi": 393,
    "roll": 2265,
    "rollDate": "2026-11-01",
@@ -1797,6 +2478,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 2164
+    },
+    {
+     "year": 2011,
+     "value": 2219
+    },
+    {
+     "year": 2012,
+     "value": 2290
+    },
+    {
+     "year": 2013,
+     "value": 2283
+    },
+    {
+     "year": 2014,
+     "value": 2272
+    },
+    {
+     "year": 2015,
+     "value": 2269
+    },
+    {
+     "year": 2016,
+     "value": 2276
+    },
+    {
+     "year": 2017,
+     "value": 2312
+    },
+    {
+     "year": 2018,
+     "value": 2345
+    },
+    {
+     "year": 2019,
+     "value": 2351
+    },
+    {
+     "year": 2020,
+     "value": 2357
+    },
+    {
+     "year": 2021,
+     "value": 2412
+    },
+    {
+     "year": 2022,
+     "value": 2467
+    },
+    {
+     "year": 2023,
+     "value": 2585
+    },
+    {
+     "year": 2024,
+     "value": 2693
+    },
+    {
+     "year": 2025,
+     "value": 2771
+    },
+    {
+     "year": 2026,
+     "value": 2773
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    563,
+    556,
+    571,
+    578,
+    505
+   ],
    "eqi": 399,
    "roll": 2760,
    "rollDate": "2026-11-01",
@@ -2011,6 +2777,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 2143
+    },
+    {
+     "year": 2011,
+     "value": 2218
+    },
+    {
+     "year": 2012,
+     "value": 2203
+    },
+    {
+     "year": 2013,
+     "value": 2160
+    },
+    {
+     "year": 2014,
+     "value": 2204
+    },
+    {
+     "year": 2015,
+     "value": 2181
+    },
+    {
+     "year": 2016,
+     "value": 2083
+    },
+    {
+     "year": 2017,
+     "value": 2215
+    },
+    {
+     "year": 2018,
+     "value": 2255
+    },
+    {
+     "year": 2019,
+     "value": 2329
+    },
+    {
+     "year": 2020,
+     "value": 2273
+    },
+    {
+     "year": 2021,
+     "value": 2214
+    },
+    {
+     "year": 2022,
+     "value": 2090
+    },
+    {
+     "year": 2023,
+     "value": 2141
+    },
+    {
+     "year": 2024,
+     "value": 2271
+    },
+    {
+     "year": 2025,
+     "value": 2310
+    },
+    {
+     "year": 2026,
+     "value": 2289
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    426,
+    459,
+    472,
+    480,
+    452
+   ],
    "eqi": 403,
    "roll": 2289,
    "rollDate": "2026-11-01",
@@ -2288,6 +3139,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 989
+    },
+    {
+     "year": 2011,
+     "value": 999
+    },
+    {
+     "year": 2012,
+     "value": 999
+    },
+    {
+     "year": 2013,
+     "value": 1030
+    },
+    {
+     "year": 2014,
+     "value": 1059
+    },
+    {
+     "year": 2015,
+     "value": 1050
+    },
+    {
+     "year": 2016,
+     "value": 1093
+    },
+    {
+     "year": 2017,
+     "value": 1084
+    },
+    {
+     "year": 2018,
+     "value": 1086
+    },
+    {
+     "year": 2019,
+     "value": 1109
+    },
+    {
+     "year": 2020,
+     "value": 1100
+    },
+    {
+     "year": 2021,
+     "value": 1054
+    },
+    {
+     "year": 2022,
+     "value": 1056
+    },
+    {
+     "year": 2023,
+     "value": 1099
+    },
+    {
+     "year": 2024,
+     "value": 1143
+    },
+    {
+     "year": 2025,
+     "value": 1164
+    },
+    {
+     "year": 2026,
+     "value": 1207
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    191,
+    189,
+    185,
+    184,
+    165,
+    164,
+    129
+   ],
    "eqi": 387,
    "roll": 1201,
    "rollDate": "2026-11-01",
@@ -2488,6 +3424,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 196
+    },
+    {
+     "year": 2011,
+     "value": 199
+    },
+    {
+     "year": 2012,
+     "value": 200
+    },
+    {
+     "year": 2013,
+     "value": 225
+    },
+    {
+     "year": 2014,
+     "value": 224
+    },
+    {
+     "year": 2015,
+     "value": 227
+    },
+    {
+     "year": 2016,
+     "value": 254
+    },
+    {
+     "year": 2017,
+     "value": 280
+    },
+    {
+     "year": 2018,
+     "value": 296
+    },
+    {
+     "year": 2019,
+     "value": 319
+    },
+    {
+     "year": 2020,
+     "value": 339
+    },
+    {
+     "year": 2021,
+     "value": 363
+    },
+    {
+     "year": 2022,
+     "value": 354
+    },
+    {
+     "year": 2023,
+     "value": 381
+    },
+    {
+     "year": 2024,
+     "value": 384
+    },
+    {
+     "year": 2025,
+     "value": 375
+    },
+    {
+     "year": 2026,
+     "value": 364
+    }
+   ],
+   "levels": [
+    40,
+    49,
+    49,
+    47,
+    55,
+    38,
+    38,
+    48,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 344,
    "roll": 387,
    "rollDate": "2026-11-01",
@@ -2618,6 +3639,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 1106
+    },
+    {
+     "year": 2011,
+     "value": 1156
+    },
+    {
+     "year": 2012,
+     "value": 1175
+    },
+    {
+     "year": 2013,
+     "value": 1229
+    },
+    {
+     "year": 2014,
+     "value": 1289
+    },
+    {
+     "year": 2015,
+     "value": 1292
+    },
+    {
+     "year": 2016,
+     "value": 1321
+    },
+    {
+     "year": 2017,
+     "value": 1370
+    },
+    {
+     "year": 2018,
+     "value": 1290
+    },
+    {
+     "year": 2019,
+     "value": 1376
+    },
+    {
+     "year": 2020,
+     "value": 1517
+    },
+    {
+     "year": 2021,
+     "value": 1582
+    },
+    {
+     "year": 2022,
+     "value": 1594
+    },
+    {
+     "year": 2023,
+     "value": 1715
+    },
+    {
+     "year": 2024,
+     "value": 1820
+    },
+    {
+     "year": 2025,
+     "value": 2017
+    },
+    {
+     "year": 2026,
+     "value": 2078
+    }
+   ],
+   "levels": [
+    112,
+    122,
+    118,
+    128,
+    137,
+    160,
+    205,
+    169,
+    198,
+    200,
+    192,
+    162,
+    175
+   ],
    "eqi": 388,
    "roll": 2090,
    "rollDate": "2026-11-01",
@@ -2895,6 +4001,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 422
+    },
+    {
+     "year": 2011,
+     "value": 736
+    },
+    {
+     "year": 2012,
+     "value": 743
+    },
+    {
+     "year": 2013,
+     "value": 725
+    },
+    {
+     "year": 2014,
+     "value": 707
+    },
+    {
+     "year": 2015,
+     "value": 759
+    },
+    {
+     "year": 2016,
+     "value": 769
+    },
+    {
+     "year": 2017,
+     "value": 755
+    },
+    {
+     "year": 2018,
+     "value": 762
+    },
+    {
+     "year": 2019,
+     "value": 822
+    },
+    {
+     "year": 2020,
+     "value": 904
+    },
+    {
+     "year": 2021,
+     "value": 830
+    },
+    {
+     "year": 2022,
+     "value": 817
+    },
+    {
+     "year": 2023,
+     "value": 881
+    },
+    {
+     "year": 2024,
+     "value": 835
+    },
+    {
+     "year": 2025,
+     "value": 782
+    },
+    {
+     "year": 2026,
+     "value": 765
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    276,
+    252,
+    237
+   ],
    "eqi": 446,
    "roll": 725,
    "rollDate": "2026-11-01",
@@ -3087,6 +4278,47 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2021,
+     "value": 147
+    },
+    {
+     "year": 2022,
+     "value": 350
+    },
+    {
+     "year": 2023,
+     "value": 567
+    },
+    {
+     "year": 2024,
+     "value": 716
+    },
+    {
+     "year": 2025,
+     "value": 839
+    },
+    {
+     "year": 2026,
+     "value": 895
+    }
+   ],
+   "levels": [
+    111,
+    144,
+    119,
+    111,
+    129,
+    103,
+    97,
+    81,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 362,
    "roll": 930,
    "rollDate": "2026-11-01",
@@ -3140,6 +4372,39 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2023,
+     "value": 97
+    },
+    {
+     "year": 2024,
+     "value": 195
+    },
+    {
+     "year": 2025,
+     "value": 280
+    },
+    {
+     "year": 2026,
+     "value": 314
+    }
+   ],
+   "levels": [
+    61,
+    58,
+    64,
+    45,
+    38,
+    43,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 384,
    "roll": 336,
    "rollDate": "2026-11-01",
@@ -3220,6 +4485,39 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2023,
+     "value": 20
+    },
+    {
+     "year": 2024,
+     "value": 52
+    },
+    {
+     "year": 2025,
+     "value": 72
+    },
+    {
+     "year": 2026,
+     "value": 89
+    }
+   ],
+   "levels": [
+    23,
+    14,
+    15,
+    15,
+    10,
+    11,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 412,
    "roll": 91,
    "rollDate": "2026-11-01",
@@ -3300,6 +4598,55 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2019,
+     "value": 154
+    },
+    {
+     "year": 2020,
+     "value": 140
+    },
+    {
+     "year": 2021,
+     "value": 144
+    },
+    {
+     "year": 2022,
+     "value": 141
+    },
+    {
+     "year": 2023,
+     "value": 117
+    },
+    {
+     "year": 2024,
+     "value": 146
+    },
+    {
+     "year": 2025,
+     "value": 172
+    },
+    {
+     "year": 2026,
+     "value": 165
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    56,
+    57,
+    52
+   ],
    "eqi": 494,
    "roll": 134,
    "rollDate": "2026-11-01",
@@ -3492,6 +4839,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 660
+    },
+    {
+     "year": 2011,
+     "value": 655
+    },
+    {
+     "year": 2012,
+     "value": 621
+    },
+    {
+     "year": 2013,
+     "value": 637
+    },
+    {
+     "year": 2014,
+     "value": 616
+    },
+    {
+     "year": 2015,
+     "value": 607
+    },
+    {
+     "year": 2016,
+     "value": 590
+    },
+    {
+     "year": 2017,
+     "value": 574
+    },
+    {
+     "year": 2018,
+     "value": 574
+    },
+    {
+     "year": 2019,
+     "value": 573
+    },
+    {
+     "year": 2020,
+     "value": 542
+    },
+    {
+     "year": 2021,
+     "value": 532
+    },
+    {
+     "year": 2022,
+     "value": 499
+    },
+    {
+     "year": 2023,
+     "value": 491
+    },
+    {
+     "year": 2024,
+     "value": 491
+    },
+    {
+     "year": 2025,
+     "value": 461
+    },
+    {
+     "year": 2026,
+     "value": 466
+    }
+   ],
+   "levels": [
+    80,
+    75,
+    86,
+    70,
+    65,
+    73,
+    17,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 409,
    "roll": 495,
    "rollDate": "2026-11-01",
@@ -3545,6 +4977,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 642
+    },
+    {
+     "year": 2011,
+     "value": 658
+    },
+    {
+     "year": 2012,
+     "value": 615
+    },
+    {
+     "year": 2013,
+     "value": 620
+    },
+    {
+     "year": 2014,
+     "value": 651
+    },
+    {
+     "year": 2015,
+     "value": 640
+    },
+    {
+     "year": 2016,
+     "value": 666
+    },
+    {
+     "year": 2017,
+     "value": 707
+    },
+    {
+     "year": 2018,
+     "value": 763
+    },
+    {
+     "year": 2019,
+     "value": 792
+    },
+    {
+     "year": 2020,
+     "value": 844
+    },
+    {
+     "year": 2021,
+     "value": 792
+    },
+    {
+     "year": 2022,
+     "value": 717
+    },
+    {
+     "year": 2023,
+     "value": 768
+    },
+    {
+     "year": 2024,
+     "value": 749
+    },
+    {
+     "year": 2025,
+     "value": 667
+    },
+    {
+     "year": 2026,
+     "value": 642
+    }
+   ],
+   "levels": [
+    88,
+    89,
+    94,
+    94,
+    115,
+    133,
+    29,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 378,
    "roll": 669,
    "rollDate": "2026-11-01",
@@ -3618,6 +5135,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 181
+    },
+    {
+     "year": 2011,
+     "value": 172
+    },
+    {
+     "year": 2012,
+     "value": 175
+    },
+    {
+     "year": 2013,
+     "value": 184
+    },
+    {
+     "year": 2014,
+     "value": 198
+    },
+    {
+     "year": 2015,
+     "value": 221
+    },
+    {
+     "year": 2016,
+     "value": 217
+    },
+    {
+     "year": 2017,
+     "value": 210
+    },
+    {
+     "year": 2018,
+     "value": 215
+    },
+    {
+     "year": 2019,
+     "value": 224
+    },
+    {
+     "year": 2020,
+     "value": 192
+    },
+    {
+     "year": 2021,
+     "value": 153
+    },
+    {
+     "year": 2022,
+     "value": 124
+    },
+    {
+     "year": 2023,
+     "value": 139
+    },
+    {
+     "year": 2024,
+     "value": 136
+    },
+    {
+     "year": 2025,
+     "value": 131
+    },
+    {
+     "year": 2026,
+     "value": 116
+    }
+   ],
+   "levels": [
+    15,
+    16,
+    18,
+    25,
+    23,
+    17,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 420,
    "roll": 130,
    "rollDate": "2026-11-01",
@@ -3671,6 +5273,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 334
+    },
+    {
+     "year": 2011,
+     "value": 342
+    },
+    {
+     "year": 2012,
+     "value": 312
+    },
+    {
+     "year": 2013,
+     "value": 342
+    },
+    {
+     "year": 2014,
+     "value": 321
+    },
+    {
+     "year": 2015,
+     "value": 328
+    },
+    {
+     "year": 2016,
+     "value": 355
+    },
+    {
+     "year": 2017,
+     "value": 388
+    },
+    {
+     "year": 2018,
+     "value": 382
+    },
+    {
+     "year": 2019,
+     "value": 403
+    },
+    {
+     "year": 2020,
+     "value": 429
+    },
+    {
+     "year": 2021,
+     "value": 422
+    },
+    {
+     "year": 2022,
+     "value": 427
+    },
+    {
+     "year": 2023,
+     "value": 432
+    },
+    {
+     "year": 2024,
+     "value": 410
+    },
+    {
+     "year": 2025,
+     "value": 395
+    },
+    {
+     "year": 2026,
+     "value": 385
+    }
+   ],
+   "levels": [
+    62,
+    63,
+    61,
+    50,
+    67,
+    68,
+    14,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 404,
    "roll": 402,
    "rollDate": "2026-11-01",
@@ -3724,6 +5411,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 339
+    },
+    {
+     "year": 2011,
+     "value": 333
+    },
+    {
+     "year": 2012,
+     "value": 335
+    },
+    {
+     "year": 2013,
+     "value": 323
+    },
+    {
+     "year": 2014,
+     "value": 316
+    },
+    {
+     "year": 2015,
+     "value": 334
+    },
+    {
+     "year": 2016,
+     "value": 357
+    },
+    {
+     "year": 2017,
+     "value": 347
+    },
+    {
+     "year": 2018,
+     "value": 362
+    },
+    {
+     "year": 2019,
+     "value": 385
+    },
+    {
+     "year": 2020,
+     "value": 417
+    },
+    {
+     "year": 2021,
+     "value": 452
+    },
+    {
+     "year": 2022,
+     "value": 464
+    },
+    {
+     "year": 2023,
+     "value": 474
+    },
+    {
+     "year": 2024,
+     "value": 475
+    },
+    {
+     "year": 2025,
+     "value": 461
+    },
+    {
+     "year": 2026,
+     "value": 420
+    }
+   ],
+   "levels": [
+    66,
+    65,
+    62,
+    73,
+    67,
+    78,
+    9,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 434,
    "roll": 435,
    "rollDate": "2026-11-01",
@@ -3777,6 +5549,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 530
+    },
+    {
+     "year": 2011,
+     "value": 558
+    },
+    {
+     "year": 2012,
+     "value": 568
+    },
+    {
+     "year": 2013,
+     "value": 536
+    },
+    {
+     "year": 2014,
+     "value": 546
+    },
+    {
+     "year": 2015,
+     "value": 564
+    },
+    {
+     "year": 2016,
+     "value": 551
+    },
+    {
+     "year": 2017,
+     "value": 570
+    },
+    {
+     "year": 2018,
+     "value": 600
+    },
+    {
+     "year": 2019,
+     "value": 593
+    },
+    {
+     "year": 2020,
+     "value": 647
+    },
+    {
+     "year": 2021,
+     "value": 627
+    },
+    {
+     "year": 2022,
+     "value": 607
+    },
+    {
+     "year": 2023,
+     "value": 653
+    },
+    {
+     "year": 2024,
+     "value": 641
+    },
+    {
+     "year": 2025,
+     "value": 627
+    },
+    {
+     "year": 2026,
+     "value": 616
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    307,
+    309,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 374,
    "roll": 642,
    "rollDate": "2026-11-01",
@@ -3911,6 +5768,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 319
+    },
+    {
+     "year": 2011,
+     "value": 319
+    },
+    {
+     "year": 2012,
+     "value": 345
+    },
+    {
+     "year": 2013,
+     "value": 370
+    },
+    {
+     "year": 2014,
+     "value": 383
+    },
+    {
+     "year": 2015,
+     "value": 413
+    },
+    {
+     "year": 2016,
+     "value": 439
+    },
+    {
+     "year": 2017,
+     "value": 427
+    },
+    {
+     "year": 2018,
+     "value": 427
+    },
+    {
+     "year": 2019,
+     "value": 418
+    },
+    {
+     "year": 2020,
+     "value": 403
+    },
+    {
+     "year": 2021,
+     "value": 399
+    },
+    {
+     "year": 2022,
+     "value": 417
+    },
+    {
+     "year": 2023,
+     "value": 423
+    },
+    {
+     "year": 2024,
+     "value": 427
+    },
+    {
+     "year": 2025,
+     "value": 411
+    },
+    {
+     "year": 2026,
+     "value": 422
+    }
+   ],
+   "levels": [
+    58,
+    65,
+    70,
+    58,
+    90,
+    75,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 365,
    "roll": 449,
    "rollDate": "2026-11-01",
@@ -3991,6 +5933,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 479
+    },
+    {
+     "year": 2011,
+     "value": 432
+    },
+    {
+     "year": 2012,
+     "value": 464
+    },
+    {
+     "year": 2013,
+     "value": 457
+    },
+    {
+     "year": 2014,
+     "value": 408
+    },
+    {
+     "year": 2015,
+     "value": 399
+    },
+    {
+     "year": 2016,
+     "value": 405
+    },
+    {
+     "year": 2017,
+     "value": 385
+    },
+    {
+     "year": 2018,
+     "value": 394
+    },
+    {
+     "year": 2019,
+     "value": 448
+    },
+    {
+     "year": 2020,
+     "value": 467
+    },
+    {
+     "year": 2021,
+     "value": 457
+    },
+    {
+     "year": 2022,
+     "value": 429
+    },
+    {
+     "year": 2023,
+     "value": 412
+    },
+    {
+     "year": 2024,
+     "value": 339
+    },
+    {
+     "year": 2025,
+     "value": 240
+    },
+    {
+     "year": 2026,
+     "value": 233
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    118,
+    115,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 455,
    "roll": 232,
    "rollDate": "2026-11-01",
@@ -4071,6 +6098,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 119
+    },
+    {
+     "year": 2011,
+     "value": 119
+    },
+    {
+     "year": 2012,
+     "value": 102
+    },
+    {
+     "year": 2013,
+     "value": 132
+    },
+    {
+     "year": 2014,
+     "value": 144
+    },
+    {
+     "year": 2015,
+     "value": 137
+    },
+    {
+     "year": 2016,
+     "value": 134
+    },
+    {
+     "year": 2017,
+     "value": 153
+    },
+    {
+     "year": 2018,
+     "value": 182
+    },
+    {
+     "year": 2019,
+     "value": 177
+    },
+    {
+     "year": 2020,
+     "value": 187
+    },
+    {
+     "year": 2021,
+     "value": 190
+    },
+    {
+     "year": 2022,
+     "value": 169
+    },
+    {
+     "year": 2023,
+     "value": 152
+    },
+    {
+     "year": 2024,
+     "value": 148
+    },
+    {
+     "year": 2025,
+     "value": 137
+    },
+    {
+     "year": 2026,
+     "value": 142
+    }
+   ],
+   "levels": [
+    29,
+    28,
+    21,
+    16,
+    21,
+    27,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 427,
    "roll": 142,
    "rollDate": "2026-11-01",
@@ -4144,6 +6256,91 @@
    "boarding": false,
    "language": "Some students taught in te reo Māori",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 258
+    },
+    {
+     "year": 2011,
+     "value": 223
+    },
+    {
+     "year": 2012,
+     "value": 201
+    },
+    {
+     "year": 2013,
+     "value": 202
+    },
+    {
+     "year": 2014,
+     "value": 207
+    },
+    {
+     "year": 2015,
+     "value": 218
+    },
+    {
+     "year": 2016,
+     "value": 235
+    },
+    {
+     "year": 2017,
+     "value": 245
+    },
+    {
+     "year": 2018,
+     "value": 255
+    },
+    {
+     "year": 2019,
+     "value": 251
+    },
+    {
+     "year": 2020,
+     "value": 238
+    },
+    {
+     "year": 2021,
+     "value": 219
+    },
+    {
+     "year": 2022,
+     "value": 194
+    },
+    {
+     "year": 2023,
+     "value": 215
+    },
+    {
+     "year": 2024,
+     "value": 204
+    },
+    {
+     "year": 2025,
+     "value": 181
+    },
+    {
+     "year": 2026,
+     "value": 195
+    }
+   ],
+   "levels": [
+    33,
+    25,
+    33,
+    41,
+    28,
+    29,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 473,
    "roll": 190,
    "rollDate": "2026-11-01",
@@ -4217,6 +6414,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 373
+    },
+    {
+     "year": 2011,
+     "value": 339
+    },
+    {
+     "year": 2012,
+     "value": 364
+    },
+    {
+     "year": 2013,
+     "value": 379
+    },
+    {
+     "year": 2014,
+     "value": 383
+    },
+    {
+     "year": 2015,
+     "value": 404
+    },
+    {
+     "year": 2016,
+     "value": 411
+    },
+    {
+     "year": 2017,
+     "value": 436
+    },
+    {
+     "year": 2018,
+     "value": 452
+    },
+    {
+     "year": 2019,
+     "value": 473
+    },
+    {
+     "year": 2020,
+     "value": 477
+    },
+    {
+     "year": 2021,
+     "value": 452
+    },
+    {
+     "year": 2022,
+     "value": 423
+    },
+    {
+     "year": 2023,
+     "value": 423
+    },
+    {
+     "year": 2024,
+     "value": 446
+    },
+    {
+     "year": 2025,
+     "value": 452
+    },
+    {
+     "year": 2026,
+     "value": 457
+    }
+   ],
+   "levels": [
+    87,
+    91,
+    73,
+    66,
+    65,
+    63,
+    12,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 366,
    "roll": 481,
    "rollDate": "2026-11-01",
@@ -4347,6 +6629,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 507
+    },
+    {
+     "year": 2011,
+     "value": 540
+    },
+    {
+     "year": 2012,
+     "value": 551
+    },
+    {
+     "year": 2013,
+     "value": 580
+    },
+    {
+     "year": 2014,
+     "value": 621
+    },
+    {
+     "year": 2015,
+     "value": 615
+    },
+    {
+     "year": 2016,
+     "value": 639
+    },
+    {
+     "year": 2017,
+     "value": 649
+    },
+    {
+     "year": 2018,
+     "value": 617
+    },
+    {
+     "year": 2019,
+     "value": 624
+    },
+    {
+     "year": 2020,
+     "value": 680
+    },
+    {
+     "year": 2021,
+     "value": 662
+    },
+    {
+     "year": 2022,
+     "value": 618
+    },
+    {
+     "year": 2023,
+     "value": 622
+    },
+    {
+     "year": 2024,
+     "value": 642
+    },
+    {
+     "year": 2025,
+     "value": 637
+    },
+    {
+     "year": 2026,
+     "value": 616
+    }
+   ],
+   "levels": [
+    88,
+    82,
+    92,
+    90,
+    134,
+    119,
+    11,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 369,
    "roll": 657,
    "rollDate": "2026-11-01",
@@ -4420,6 +6787,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 654
+    },
+    {
+     "year": 2011,
+     "value": 654
+    },
+    {
+     "year": 2012,
+     "value": 666
+    },
+    {
+     "year": 2013,
+     "value": 719
+    },
+    {
+     "year": 2014,
+     "value": 788
+    },
+    {
+     "year": 2015,
+     "value": 820
+    },
+    {
+     "year": 2016,
+     "value": 853
+    },
+    {
+     "year": 2017,
+     "value": 964
+    },
+    {
+     "year": 2018,
+     "value": 984
+    },
+    {
+     "year": 2019,
+     "value": 990
+    },
+    {
+     "year": 2020,
+     "value": 982
+    },
+    {
+     "year": 2021,
+     "value": 922
+    },
+    {
+     "year": 2022,
+     "value": 889
+    },
+    {
+     "year": 2023,
+     "value": 832
+    },
+    {
+     "year": 2024,
+     "value": 791
+    },
+    {
+     "year": 2025,
+     "value": 793
+    },
+    {
+     "year": 2026,
+     "value": 802
+    }
+   ],
+   "levels": [
+    132,
+    125,
+    114,
+    114,
+    151,
+    141,
+    25,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 344,
    "roll": 893,
    "rollDate": "2026-11-01",
@@ -4493,6 +6945,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 332
+    },
+    {
+     "year": 2011,
+     "value": 356
+    },
+    {
+     "year": 2012,
+     "value": 365
+    },
+    {
+     "year": 2013,
+     "value": 364
+    },
+    {
+     "year": 2014,
+     "value": 395
+    },
+    {
+     "year": 2015,
+     "value": 391
+    },
+    {
+     "year": 2016,
+     "value": 399
+    },
+    {
+     "year": 2017,
+     "value": 398
+    },
+    {
+     "year": 2018,
+     "value": 404
+    },
+    {
+     "year": 2019,
+     "value": 379
+    },
+    {
+     "year": 2020,
+     "value": 386
+    },
+    {
+     "year": 2021,
+     "value": 379
+    },
+    {
+     "year": 2022,
+     "value": 361
+    },
+    {
+     "year": 2023,
+     "value": 375
+    },
+    {
+     "year": 2024,
+     "value": 371
+    },
+    {
+     "year": 2025,
+     "value": 381
+    },
+    {
+     "year": 2026,
+     "value": 381
+    }
+   ],
+   "levels": [
+    70,
+    58,
+    57,
+    66,
+    49,
+    60,
+    21,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 352,
    "roll": 406,
    "rollDate": "2026-11-01",
@@ -4573,6 +7110,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 253
+    },
+    {
+     "year": 2011,
+     "value": 228
+    },
+    {
+     "year": 2012,
+     "value": 237
+    },
+    {
+     "year": 2013,
+     "value": 249
+    },
+    {
+     "year": 2014,
+     "value": 267
+    },
+    {
+     "year": 2015,
+     "value": 257
+    },
+    {
+     "year": 2016,
+     "value": 260
+    },
+    {
+     "year": 2017,
+     "value": 271
+    },
+    {
+     "year": 2018,
+     "value": 274
+    },
+    {
+     "year": 2019,
+     "value": 290
+    },
+    {
+     "year": 2020,
+     "value": 301
+    },
+    {
+     "year": 2021,
+     "value": 282
+    },
+    {
+     "year": 2022,
+     "value": 278
+    },
+    {
+     "year": 2023,
+     "value": 277
+    },
+    {
+     "year": 2024,
+     "value": 269
+    },
+    {
+     "year": 2025,
+     "value": 280
+    },
+    {
+     "year": 2026,
+     "value": 252
+    }
+   ],
+   "levels": [
+    40,
+    57,
+    36,
+    31,
+    47,
+    34,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 376,
    "roll": 270,
    "rollDate": "2026-11-01",
@@ -4626,6 +7248,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 188
+    },
+    {
+     "year": 2011,
+     "value": 191
+    },
+    {
+     "year": 2012,
+     "value": 210
+    },
+    {
+     "year": 2013,
+     "value": 244
+    },
+    {
+     "year": 2014,
+     "value": 259
+    },
+    {
+     "year": 2015,
+     "value": 276
+    },
+    {
+     "year": 2016,
+     "value": 277
+    },
+    {
+     "year": 2017,
+     "value": 276
+    },
+    {
+     "year": 2018,
+     "value": 280
+    },
+    {
+     "year": 2019,
+     "value": 291
+    },
+    {
+     "year": 2020,
+     "value": 298
+    },
+    {
+     "year": 2021,
+     "value": 326
+    },
+    {
+     "year": 2022,
+     "value": 352
+    },
+    {
+     "year": 2023,
+     "value": 335
+    },
+    {
+     "year": 2024,
+     "value": 324
+    },
+    {
+     "year": 2025,
+     "value": 311
+    },
+    {
+     "year": 2026,
+     "value": 271
+    }
+   ],
+   "levels": [
+    35,
+    34,
+    51,
+    42,
+    55,
+    44,
+    10,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 425,
    "roll": 281,
    "rollDate": "2026-11-01",
@@ -4679,6 +7386,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 348
+    },
+    {
+     "year": 2011,
+     "value": 350
+    },
+    {
+     "year": 2012,
+     "value": 339
+    },
+    {
+     "year": 2013,
+     "value": 352
+    },
+    {
+     "year": 2014,
+     "value": 312
+    },
+    {
+     "year": 2015,
+     "value": 307
+    },
+    {
+     "year": 2016,
+     "value": 286
+    },
+    {
+     "year": 2017,
+     "value": 265
+    },
+    {
+     "year": 2018,
+     "value": 239
+    },
+    {
+     "year": 2019,
+     "value": 253
+    },
+    {
+     "year": 2020,
+     "value": 248
+    },
+    {
+     "year": 2021,
+     "value": 258
+    },
+    {
+     "year": 2022,
+     "value": 246
+    },
+    {
+     "year": 2023,
+     "value": 233
+    },
+    {
+     "year": 2024,
+     "value": 214
+    },
+    {
+     "year": 2025,
+     "value": 226
+    },
+    {
+     "year": 2026,
+     "value": 234
+    }
+   ],
+   "levels": [
+    37,
+    35,
+    28,
+    29,
+    50,
+    49,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 372,
    "roll": 251,
    "rollDate": "2026-11-01",
@@ -4759,6 +7551,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 398
+    },
+    {
+     "year": 2011,
+     "value": 407
+    },
+    {
+     "year": 2012,
+     "value": 438
+    },
+    {
+     "year": 2013,
+     "value": 432
+    },
+    {
+     "year": 2014,
+     "value": 433
+    },
+    {
+     "year": 2015,
+     "value": 449
+    },
+    {
+     "year": 2016,
+     "value": 466
+    },
+    {
+     "year": 2017,
+     "value": 447
+    },
+    {
+     "year": 2018,
+     "value": 479
+    },
+    {
+     "year": 2019,
+     "value": 456
+    },
+    {
+     "year": 2020,
+     "value": 455
+    },
+    {
+     "year": 2021,
+     "value": 426
+    },
+    {
+     "year": 2022,
+     "value": 401
+    },
+    {
+     "year": 2023,
+     "value": 426
+    },
+    {
+     "year": 2024,
+     "value": 428
+    },
+    {
+     "year": 2025,
+     "value": 470
+    },
+    {
+     "year": 2026,
+     "value": 473
+    }
+   ],
+   "levels": [
+    61,
+    85,
+    74,
+    73,
+    79,
+    86,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 373,
    "roll": 519,
    "rollDate": "2026-11-01",
@@ -4832,6 +7709,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 505
+    },
+    {
+     "year": 2011,
+     "value": 487
+    },
+    {
+     "year": 2012,
+     "value": 493
+    },
+    {
+     "year": 2013,
+     "value": 504
+    },
+    {
+     "year": 2014,
+     "value": 503
+    },
+    {
+     "year": 2015,
+     "value": 529
+    },
+    {
+     "year": 2016,
+     "value": 529
+    },
+    {
+     "year": 2017,
+     "value": 578
+    },
+    {
+     "year": 2018,
+     "value": 555
+    },
+    {
+     "year": 2019,
+     "value": 560
+    },
+    {
+     "year": 2020,
+     "value": 580
+    },
+    {
+     "year": 2021,
+     "value": 563
+    },
+    {
+     "year": 2022,
+     "value": 568
+    },
+    {
+     "year": 2023,
+     "value": 556
+    },
+    {
+     "year": 2024,
+     "value": 546
+    },
+    {
+     "year": 2025,
+     "value": 524
+    },
+    {
+     "year": 2026,
+     "value": 493
+    }
+   ],
+   "levels": [
+    68,
+    62,
+    77,
+    80,
+    83,
+    98,
+    25,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 388,
    "roll": 511,
    "rollDate": "2026-11-01",
@@ -4912,6 +7874,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 438
+    },
+    {
+     "year": 2011,
+     "value": 420
+    },
+    {
+     "year": 2012,
+     "value": 370
+    },
+    {
+     "year": 2013,
+     "value": 321
+    },
+    {
+     "year": 2014,
+     "value": 324
+    },
+    {
+     "year": 2015,
+     "value": 271
+    },
+    {
+     "year": 2016,
+     "value": 263
+    },
+    {
+     "year": 2017,
+     "value": 269
+    },
+    {
+     "year": 2018,
+     "value": 267
+    },
+    {
+     "year": 2019,
+     "value": 268
+    },
+    {
+     "year": 2020,
+     "value": 320
+    },
+    {
+     "year": 2021,
+     "value": 362
+    },
+    {
+     "year": 2022,
+     "value": 393
+    },
+    {
+     "year": 2023,
+     "value": 401
+    },
+    {
+     "year": 2024,
+     "value": 409
+    },
+    {
+     "year": 2025,
+     "value": 436
+    },
+    {
+     "year": 2026,
+     "value": 443
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    215,
+    228,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 434,
    "roll": 449,
    "rollDate": "2026-11-01",
@@ -4965,6 +8012,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 330
+    },
+    {
+     "year": 2011,
+     "value": 339
+    },
+    {
+     "year": 2012,
+     "value": 321
+    },
+    {
+     "year": 2013,
+     "value": 300
+    },
+    {
+     "year": 2014,
+     "value": 277
+    },
+    {
+     "year": 2015,
+     "value": 275
+    },
+    {
+     "year": 2016,
+     "value": 285
+    },
+    {
+     "year": 2017,
+     "value": 318
+    },
+    {
+     "year": 2018,
+     "value": 317
+    },
+    {
+     "year": 2019,
+     "value": 321
+    },
+    {
+     "year": 2020,
+     "value": 304
+    },
+    {
+     "year": 2021,
+     "value": 312
+    },
+    {
+     "year": 2022,
+     "value": 295
+    },
+    {
+     "year": 2023,
+     "value": 292
+    },
+    {
+     "year": 2024,
+     "value": 313
+    },
+    {
+     "year": 2025,
+     "value": 312
+    },
+    {
+     "year": 2026,
+     "value": 293
+    }
+   ],
+   "levels": [
+    43,
+    40,
+    40,
+    50,
+    55,
+    60,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 415,
    "roll": 313,
    "rollDate": "2026-11-01",
@@ -5018,6 +8150,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 514
+    },
+    {
+     "year": 2011,
+     "value": 559
+    },
+    {
+     "year": 2012,
+     "value": 552
+    },
+    {
+     "year": 2013,
+     "value": 563
+    },
+    {
+     "year": 2014,
+     "value": 531
+    },
+    {
+     "year": 2015,
+     "value": 540
+    },
+    {
+     "year": 2016,
+     "value": 544
+    },
+    {
+     "year": 2017,
+     "value": 535
+    },
+    {
+     "year": 2018,
+     "value": 543
+    },
+    {
+     "year": 2019,
+     "value": 529
+    },
+    {
+     "year": 2020,
+     "value": 531
+    },
+    {
+     "year": 2021,
+     "value": 498
+    },
+    {
+     "year": 2022,
+     "value": 499
+    },
+    {
+     "year": 2023,
+     "value": 501
+    },
+    {
+     "year": 2024,
+     "value": 478
+    },
+    {
+     "year": 2025,
+     "value": 472
+    },
+    {
+     "year": 2026,
+     "value": 462
+    }
+   ],
+   "levels": [
+    74,
+    79,
+    71,
+    72,
+    82,
+    68,
+    16,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 358,
    "roll": 494,
    "rollDate": "2026-11-01",
@@ -5071,6 +8288,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 380
+    },
+    {
+     "year": 2011,
+     "value": 394
+    },
+    {
+     "year": 2012,
+     "value": 415
+    },
+    {
+     "year": 2013,
+     "value": 422
+    },
+    {
+     "year": 2014,
+     "value": 428
+    },
+    {
+     "year": 2015,
+     "value": 434
+    },
+    {
+     "year": 2016,
+     "value": 452
+    },
+    {
+     "year": 2017,
+     "value": 491
+    },
+    {
+     "year": 2018,
+     "value": 476
+    },
+    {
+     "year": 2019,
+     "value": 489
+    },
+    {
+     "year": 2020,
+     "value": 503
+    },
+    {
+     "year": 2021,
+     "value": 492
+    },
+    {
+     "year": 2022,
+     "value": 484
+    },
+    {
+     "year": 2023,
+     "value": 495
+    },
+    {
+     "year": 2024,
+     "value": 473
+    },
+    {
+     "year": 2025,
+     "value": 510
+    },
+    {
+     "year": 2026,
+     "value": 505
+    }
+   ],
+   "levels": [
+    73,
+    75,
+    78,
+    74,
+    103,
+    94,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 353,
    "roll": 549,
    "rollDate": "2026-11-01",
@@ -5151,6 +8453,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 609
+    },
+    {
+     "year": 2011,
+     "value": 625
+    },
+    {
+     "year": 2012,
+     "value": 617
+    },
+    {
+     "year": 2013,
+     "value": 592
+    },
+    {
+     "year": 2014,
+     "value": 628
+    },
+    {
+     "year": 2015,
+     "value": 660
+    },
+    {
+     "year": 2016,
+     "value": 626
+    },
+    {
+     "year": 2017,
+     "value": 568
+    },
+    {
+     "year": 2018,
+     "value": 553
+    },
+    {
+     "year": 2019,
+     "value": 561
+    },
+    {
+     "year": 2020,
+     "value": 620
+    },
+    {
+     "year": 2021,
+     "value": 624
+    },
+    {
+     "year": 2022,
+     "value": 567
+    },
+    {
+     "year": 2023,
+     "value": 552
+    },
+    {
+     "year": 2024,
+     "value": 535
+    },
+    {
+     "year": 2025,
+     "value": 510
+    },
+    {
+     "year": 2026,
+     "value": 482
+    }
+   ],
+   "levels": [
+    66,
+    62,
+    49,
+    56,
+    54,
+    65,
+    64,
+    66,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 397,
    "roll": 513,
    "rollDate": "2026-11-01",
@@ -5231,6 +8618,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 341
+    },
+    {
+     "year": 2011,
+     "value": 343
+    },
+    {
+     "year": 2012,
+     "value": 326
+    },
+    {
+     "year": 2013,
+     "value": 313
+    },
+    {
+     "year": 2014,
+     "value": 335
+    },
+    {
+     "year": 2015,
+     "value": 348
+    },
+    {
+     "year": 2016,
+     "value": 355
+    },
+    {
+     "year": 2017,
+     "value": 387
+    },
+    {
+     "year": 2018,
+     "value": 387
+    },
+    {
+     "year": 2019,
+     "value": 403
+    },
+    {
+     "year": 2020,
+     "value": 395
+    },
+    {
+     "year": 2021,
+     "value": 412
+    },
+    {
+     "year": 2022,
+     "value": 393
+    },
+    {
+     "year": 2023,
+     "value": 350
+    },
+    {
+     "year": 2024,
+     "value": 374
+    },
+    {
+     "year": 2025,
+     "value": 365
+    },
+    {
+     "year": 2026,
+     "value": 357
+    }
+   ],
+   "levels": [
+    54,
+    57,
+    67,
+    41,
+    67,
+    67,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 384,
    "roll": 382,
    "rollDate": "2026-11-01",
@@ -5304,6 +8776,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 317
+    },
+    {
+     "year": 2011,
+     "value": 311
+    },
+    {
+     "year": 2012,
+     "value": 278
+    },
+    {
+     "year": 2013,
+     "value": 308
+    },
+    {
+     "year": 2014,
+     "value": 311
+    },
+    {
+     "year": 2015,
+     "value": 322
+    },
+    {
+     "year": 2016,
+     "value": 346
+    },
+    {
+     "year": 2017,
+     "value": 391
+    },
+    {
+     "year": 2018,
+     "value": 422
+    },
+    {
+     "year": 2019,
+     "value": 414
+    },
+    {
+     "year": 2020,
+     "value": 461
+    },
+    {
+     "year": 2021,
+     "value": 503
+    },
+    {
+     "year": 2022,
+     "value": 508
+    },
+    {
+     "year": 2023,
+     "value": 532
+    },
+    {
+     "year": 2024,
+     "value": 534
+    },
+    {
+     "year": 2025,
+     "value": 542
+    },
+    {
+     "year": 2026,
+     "value": 511
+    }
+   ],
+   "levels": [
+    67,
+    65,
+    78,
+    95,
+    99,
+    93,
+    14,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 375,
    "roll": 558,
    "rollDate": "2026-11-01",
@@ -5384,6 +8941,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 421
+    },
+    {
+     "year": 2011,
+     "value": 444
+    },
+    {
+     "year": 2012,
+     "value": 456
+    },
+    {
+     "year": 2013,
+     "value": 457
+    },
+    {
+     "year": 2014,
+     "value": 453
+    },
+    {
+     "year": 2015,
+     "value": 448
+    },
+    {
+     "year": 2016,
+     "value": 426
+    },
+    {
+     "year": 2017,
+     "value": 432
+    },
+    {
+     "year": 2018,
+     "value": 445
+    },
+    {
+     "year": 2019,
+     "value": 446
+    },
+    {
+     "year": 2020,
+     "value": 466
+    },
+    {
+     "year": 2021,
+     "value": 450
+    },
+    {
+     "year": 2022,
+     "value": 433
+    },
+    {
+     "year": 2023,
+     "value": 459
+    },
+    {
+     "year": 2024,
+     "value": 452
+    },
+    {
+     "year": 2025,
+     "value": 430
+    },
+    {
+     "year": 2026,
+     "value": 446
+    }
+   ],
+   "levels": [
+    73,
+    51,
+    55,
+    75,
+    93,
+    75,
+    24,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 358,
    "roll": 497,
    "rollDate": "2026-11-01",
@@ -5437,6 +9079,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 296
+    },
+    {
+     "year": 2011,
+     "value": 277
+    },
+    {
+     "year": 2012,
+     "value": 264
+    },
+    {
+     "year": 2013,
+     "value": 266
+    },
+    {
+     "year": 2014,
+     "value": 266
+    },
+    {
+     "year": 2015,
+     "value": 302
+    },
+    {
+     "year": 2016,
+     "value": 287
+    },
+    {
+     "year": 2017,
+     "value": 299
+    },
+    {
+     "year": 2018,
+     "value": 306
+    },
+    {
+     "year": 2019,
+     "value": 292
+    },
+    {
+     "year": 2020,
+     "value": 295
+    },
+    {
+     "year": 2021,
+     "value": 269
+    },
+    {
+     "year": 2022,
+     "value": 225
+    },
+    {
+     "year": 2023,
+     "value": 257
+    },
+    {
+     "year": 2024,
+     "value": 278
+    },
+    {
+     "year": 2025,
+     "value": 270
+    },
+    {
+     "year": 2026,
+     "value": 235
+    }
+   ],
+   "levels": [
+    29,
+    36,
+    37,
+    42,
+    43,
+    43,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 411,
    "roll": 247,
    "rollDate": "2026-11-01",
@@ -5510,6 +9237,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 290
+    },
+    {
+     "year": 2011,
+     "value": 269
+    },
+    {
+     "year": 2012,
+     "value": 267
+    },
+    {
+     "year": 2013,
+     "value": 263
+    },
+    {
+     "year": 2014,
+     "value": 261
+    },
+    {
+     "year": 2015,
+     "value": 291
+    },
+    {
+     "year": 2016,
+     "value": 299
+    },
+    {
+     "year": 2017,
+     "value": 300
+    },
+    {
+     "year": 2018,
+     "value": 338
+    },
+    {
+     "year": 2019,
+     "value": 380
+    },
+    {
+     "year": 2020,
+     "value": 437
+    },
+    {
+     "year": 2021,
+     "value": 404
+    },
+    {
+     "year": 2022,
+     "value": 384
+    },
+    {
+     "year": 2023,
+     "value": 443
+    },
+    {
+     "year": 2024,
+     "value": 438
+    },
+    {
+     "year": 2025,
+     "value": 421
+    },
+    {
+     "year": 2026,
+     "value": 410
+    }
+   ],
+   "levels": [
+    65,
+    61,
+    72,
+    70,
+    63,
+    66,
+    13,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 379,
    "roll": 438,
    "rollDate": "2026-11-01",
@@ -5563,6 +9375,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 538
+    },
+    {
+     "year": 2011,
+     "value": 543
+    },
+    {
+     "year": 2012,
+     "value": 511
+    },
+    {
+     "year": 2013,
+     "value": 524
+    },
+    {
+     "year": 2014,
+     "value": 509
+    },
+    {
+     "year": 2015,
+     "value": 517
+    },
+    {
+     "year": 2016,
+     "value": 521
+    },
+    {
+     "year": 2017,
+     "value": 528
+    },
+    {
+     "year": 2018,
+     "value": 540
+    },
+    {
+     "year": 2019,
+     "value": 545
+    },
+    {
+     "year": 2020,
+     "value": 561
+    },
+    {
+     "year": 2021,
+     "value": 525
+    },
+    {
+     "year": 2022,
+     "value": 505
+    },
+    {
+     "year": 2023,
+     "value": 530
+    },
+    {
+     "year": 2024,
+     "value": 578
+    },
+    {
+     "year": 2025,
+     "value": 567
+    },
+    {
+     "year": 2026,
+     "value": 563
+    }
+   ],
+   "levels": [
+    75,
+    97,
+    96,
+    96,
+    109,
+    79,
+    11,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 356,
    "roll": 596,
    "rollDate": "2026-11-01",
@@ -5643,6 +9540,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 1001
+    },
+    {
+     "year": 2011,
+     "value": 969
+    },
+    {
+     "year": 2012,
+     "value": 970
+    },
+    {
+     "year": 2013,
+     "value": 948
+    },
+    {
+     "year": 2014,
+     "value": 933
+    },
+    {
+     "year": 2015,
+     "value": 1009
+    },
+    {
+     "year": 2016,
+     "value": 1062
+    },
+    {
+     "year": 2017,
+     "value": 1058
+    },
+    {
+     "year": 2018,
+     "value": 1053
+    },
+    {
+     "year": 2019,
+     "value": 1055
+    },
+    {
+     "year": 2020,
+     "value": 1050
+    },
+    {
+     "year": 2021,
+     "value": 1002
+    },
+    {
+     "year": 2022,
+     "value": 1028
+    },
+    {
+     "year": 2023,
+     "value": 1122
+    },
+    {
+     "year": 2024,
+     "value": 1076
+    },
+    {
+     "year": 2025,
+     "value": 1030
+    },
+    {
+     "year": 2026,
+     "value": 1095
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    553,
+    542,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 372,
    "roll": 1127,
    "rollDate": "2026-11-01",
@@ -5723,6 +9705,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 594
+    },
+    {
+     "year": 2011,
+     "value": 587
+    },
+    {
+     "year": 2012,
+     "value": 606
+    },
+    {
+     "year": 2013,
+     "value": 632
+    },
+    {
+     "year": 2014,
+     "value": 659
+    },
+    {
+     "year": 2015,
+     "value": 678
+    },
+    {
+     "year": 2016,
+     "value": 677
+    },
+    {
+     "year": 2017,
+     "value": 704
+    },
+    {
+     "year": 2018,
+     "value": 713
+    },
+    {
+     "year": 2019,
+     "value": 736
+    },
+    {
+     "year": 2020,
+     "value": 747
+    },
+    {
+     "year": 2021,
+     "value": 730
+    },
+    {
+     "year": 2022,
+     "value": 725
+    },
+    {
+     "year": 2023,
+     "value": 755
+    },
+    {
+     "year": 2024,
+     "value": 777
+    },
+    {
+     "year": 2025,
+     "value": 746
+    },
+    {
+     "year": 2026,
+     "value": 718
+    }
+   ],
+   "levels": [
+    78,
+    84,
+    96,
+    112,
+    149,
+    154,
+    45,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 357,
    "roll": 774,
    "rollDate": "2026-11-01",
@@ -5776,6 +9843,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 216
+    },
+    {
+     "year": 2011,
+     "value": 241
+    },
+    {
+     "year": 2012,
+     "value": 240
+    },
+    {
+     "year": 2013,
+     "value": 231
+    },
+    {
+     "year": 2014,
+     "value": 226
+    },
+    {
+     "year": 2015,
+     "value": 278
+    },
+    {
+     "year": 2016,
+     "value": 325
+    },
+    {
+     "year": 2017,
+     "value": 375
+    },
+    {
+     "year": 2018,
+     "value": 446
+    },
+    {
+     "year": 2019,
+     "value": 500
+    },
+    {
+     "year": 2020,
+     "value": 480
+    },
+    {
+     "year": 2021,
+     "value": 456
+    },
+    {
+     "year": 2022,
+     "value": 461
+    },
+    {
+     "year": 2023,
+     "value": 472
+    },
+    {
+     "year": 2024,
+     "value": 537
+    },
+    {
+     "year": 2025,
+     "value": 625
+    },
+    {
+     "year": 2026,
+     "value": 671
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    346,
+    325,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 404,
    "roll": 672,
    "rollDate": "2026-11-01",
@@ -5856,6 +10008,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 392
+    },
+    {
+     "year": 2011,
+     "value": 430
+    },
+    {
+     "year": 2012,
+     "value": 431
+    },
+    {
+     "year": 2013,
+     "value": 454
+    },
+    {
+     "year": 2014,
+     "value": 467
+    },
+    {
+     "year": 2015,
+     "value": 478
+    },
+    {
+     "year": 2016,
+     "value": 475
+    },
+    {
+     "year": 2017,
+     "value": 461
+    },
+    {
+     "year": 2018,
+     "value": 433
+    },
+    {
+     "year": 2019,
+     "value": 432
+    },
+    {
+     "year": 2020,
+     "value": 444
+    },
+    {
+     "year": 2021,
+     "value": 453
+    },
+    {
+     "year": 2022,
+     "value": 451
+    },
+    {
+     "year": 2023,
+     "value": 441
+    },
+    {
+     "year": 2024,
+     "value": 460
+    },
+    {
+     "year": 2025,
+     "value": 425
+    },
+    {
+     "year": 2026,
+     "value": 406
+    }
+   ],
+   "levels": [
+    62,
+    57,
+    64,
+    71,
+    64,
+    74,
+    14,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 367,
    "roll": 434,
    "rollDate": "2026-11-01",
@@ -5909,6 +10146,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 1097
+    },
+    {
+     "year": 2011,
+     "value": 1083
+    },
+    {
+     "year": 2012,
+     "value": 1080
+    },
+    {
+     "year": 2013,
+     "value": 1033
+    },
+    {
+     "year": 2014,
+     "value": 1008
+    },
+    {
+     "year": 2015,
+     "value": 1027
+    },
+    {
+     "year": 2016,
+     "value": 1045
+    },
+    {
+     "year": 2017,
+     "value": 1019
+    },
+    {
+     "year": 2018,
+     "value": 1086
+    },
+    {
+     "year": 2019,
+     "value": 1238
+    },
+    {
+     "year": 2020,
+     "value": 1256
+    },
+    {
+     "year": 2021,
+     "value": 1349
+    },
+    {
+     "year": 2022,
+     "value": 1302
+    },
+    {
+     "year": 2023,
+     "value": 1346
+    },
+    {
+     "year": 2024,
+     "value": 1472
+    },
+    {
+     "year": 2025,
+     "value": 1477
+    },
+    {
+     "year": 2026,
+     "value": 1512
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    782,
+    730,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 394,
    "roll": 1541,
    "rollDate": "2026-11-01",
@@ -5989,6 +10311,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 97
+    },
+    {
+     "year": 2011,
+     "value": 110
+    },
+    {
+     "year": 2012,
+     "value": 100
+    },
+    {
+     "year": 2013,
+     "value": 111
+    },
+    {
+     "year": 2014,
+     "value": 115
+    },
+    {
+     "year": 2015,
+     "value": 108
+    },
+    {
+     "year": 2016,
+     "value": 89
+    },
+    {
+     "year": 2017,
+     "value": 87
+    },
+    {
+     "year": 2018,
+     "value": 72
+    },
+    {
+     "year": 2019,
+     "value": 64
+    },
+    {
+     "year": 2020,
+     "value": 54
+    },
+    {
+     "year": 2021,
+     "value": 70
+    },
+    {
+     "year": 2022,
+     "value": 86
+    },
+    {
+     "year": 2023,
+     "value": 83
+    },
+    {
+     "year": 2024,
+     "value": 97
+    },
+    {
+     "year": 2025,
+     "value": 138
+    },
+    {
+     "year": 2026,
+     "value": 151
+    }
+   ],
+   "levels": [
+    25,
+    22,
+    19,
+    25,
+    38,
+    11,
+    11,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 512,
    "roll": 157,
    "rollDate": "2026-11-01",
@@ -6042,6 +10449,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 306
+    },
+    {
+     "year": 2011,
+     "value": 296
+    },
+    {
+     "year": 2012,
+     "value": 307
+    },
+    {
+     "year": 2013,
+     "value": 293
+    },
+    {
+     "year": 2014,
+     "value": 276
+    },
+    {
+     "year": 2015,
+     "value": 298
+    },
+    {
+     "year": 2016,
+     "value": 333
+    },
+    {
+     "year": 2017,
+     "value": 338
+    },
+    {
+     "year": 2018,
+     "value": 366
+    },
+    {
+     "year": 2019,
+     "value": 366
+    },
+    {
+     "year": 2020,
+     "value": 403
+    },
+    {
+     "year": 2021,
+     "value": 421
+    },
+    {
+     "year": 2022,
+     "value": 410
+    },
+    {
+     "year": 2023,
+     "value": 415
+    },
+    {
+     "year": 2024,
+     "value": 410
+    },
+    {
+     "year": 2025,
+     "value": 406
+    },
+    {
+     "year": 2026,
+     "value": 398
+    }
+   ],
+   "levels": [
+    44,
+    65,
+    64,
+    67,
+    67,
+    70,
+    21,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 425,
    "roll": 426,
    "rollDate": "2026-11-01",
@@ -6095,6 +10587,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 215
+    },
+    {
+     "year": 2011,
+     "value": 226
+    },
+    {
+     "year": 2012,
+     "value": 237
+    },
+    {
+     "year": 2013,
+     "value": 287
+    },
+    {
+     "year": 2014,
+     "value": 304
+    },
+    {
+     "year": 2015,
+     "value": 347
+    },
+    {
+     "year": 2016,
+     "value": 359
+    },
+    {
+     "year": 2017,
+     "value": 385
+    },
+    {
+     "year": 2018,
+     "value": 433
+    },
+    {
+     "year": 2019,
+     "value": 458
+    },
+    {
+     "year": 2020,
+     "value": 452
+    },
+    {
+     "year": 2021,
+     "value": 450
+    },
+    {
+     "year": 2022,
+     "value": 470
+    },
+    {
+     "year": 2023,
+     "value": 463
+    },
+    {
+     "year": 2024,
+     "value": 415
+    },
+    {
+     "year": 2025,
+     "value": 386
+    },
+    {
+     "year": 2026,
+     "value": 379
+    }
+   ],
+   "levels": [
+    57,
+    46,
+    59,
+    60,
+    66,
+    65,
+    26,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 390,
    "roll": 394,
    "rollDate": "2026-11-01",
@@ -6148,6 +10725,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 83
+    },
+    {
+     "year": 2011,
+     "value": 80
+    },
+    {
+     "year": 2012,
+     "value": 74
+    },
+    {
+     "year": 2013,
+     "value": 76
+    },
+    {
+     "year": 2014,
+     "value": 73
+    },
+    {
+     "year": 2015,
+     "value": 81
+    },
+    {
+     "year": 2016,
+     "value": 70
+    },
+    {
+     "year": 2017,
+     "value": 66
+    },
+    {
+     "year": 2018,
+     "value": 50
+    },
+    {
+     "year": 2019,
+     "value": 55
+    },
+    {
+     "year": 2020,
+     "value": 57
+    },
+    {
+     "year": 2021,
+     "value": 53
+    },
+    {
+     "year": 2022,
+     "value": 54
+    },
+    {
+     "year": 2023,
+     "value": 58
+    },
+    {
+     "year": 2024,
+     "value": 59
+    },
+    {
+     "year": 2025,
+     "value": 48
+    },
+    {
+     "year": 2026,
+     "value": 50
+    }
+   ],
+   "levels": [
+    10,
+    5,
+    8,
+    4,
+    9,
+    9,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 470,
    "roll": 46,
    "rollDate": "2026-11-01",
@@ -6180,6 +10842,221 @@
    }
   },
   {
+   "id": 1464,
+   "name": "Riverhead School",
+   "stage": "primary",
+   "type": "Full Primary",
+   "years": [
+    1,
+    8
+   ],
+   "authority": "state",
+   "area": "rodney",
+   "board": "Rodney",
+   "suburb": "Riverhead",
+   "address": "21 School Road, Riverhead",
+   "lat": -36.753222,
+   "lng": 174.593955,
+   "gender": "coed",
+   "genderNote": "Co-Educational",
+   "zoned": true,
+   "boarding": false,
+   "language": "All students taught in English/other setting",
+   "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 268
+    },
+    {
+     "year": 2011,
+     "value": 276
+    },
+    {
+     "year": 2012,
+     "value": 273
+    },
+    {
+     "year": 2013,
+     "value": 288
+    },
+    {
+     "year": 2014,
+     "value": 292
+    },
+    {
+     "year": 2015,
+     "value": 303
+    },
+    {
+     "year": 2016,
+     "value": 303
+    },
+    {
+     "year": 2017,
+     "value": 342
+    },
+    {
+     "year": 2018,
+     "value": 369
+    },
+    {
+     "year": 2019,
+     "value": 431
+    },
+    {
+     "year": 2020,
+     "value": 453
+    },
+    {
+     "year": 2021,
+     "value": 491
+    },
+    {
+     "year": 2022,
+     "value": 491
+    },
+    {
+     "year": 2023,
+     "value": 478
+    },
+    {
+     "year": 2024,
+     "value": 467
+    },
+    {
+     "year": 2025,
+     "value": 453
+    },
+    {
+     "year": 2026,
+     "value": 468
+    }
+   ],
+   "levels": [
+    53,
+    54,
+    70,
+    45,
+    62,
+    64,
+    71,
+    49,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "eqi": 389,
+   "roll": 479,
+   "rollDate": "2026-11-01",
+   "ethnicity": {
+    "european": 380,
+    "maori": 48,
+    "pacific": 21,
+    "asian": 62,
+    "melaa": 20,
+    "other": 1
+   },
+   "international": 0,
+   "principal": "Kris Hughes",
+   "phone": "09-4129105",
+   "email": "admin@riverhead.school.nz",
+   "website": "http://www.riverhead.school.nz",
+   "opened": "1872",
+   "attainment": null,
+   "bands": {
+    "date": "2026-11",
+    "url": "https://www.ero.govt.nz/media/tstox25u/school-report-riverhead-school-1464.pdf",
+    "defined": true,
+    "reading": {
+     "band": 5,
+     "quote": "Most students meet or exceed curriculum expectations for their year level in reading."
+    },
+    "writing": {
+     "band": 4,
+     "quote": "A large majority of students meet or exceed curriculum expectations for their year level in writing."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Mathematics Doing well Most students meet or exceed curriculum expectations for their year level."
+    },
+    "attendance": {
+     "band": 4,
+     "quote": "A large majority of students attend school regularly. Regular attendance is improving."
+    }
+   },
+   "bandsPending": false,
+   "ero": {
+    "pageUrl": "https://www.ero.govt.nz/institution/1464/",
+    "reportUrl": "https://www.ero.govt.nz/media/tstox25u/school-report-riverhead-school-1464.pdf",
+    "latest": {
+     "type": "School Report",
+     "date": "2026-11"
+    },
+    "ratings": {
+     "leadership": {
+      "level": 4,
+      "note": "Leadership effectively establishes the conditions, systems and culture that support sustained improvement and positive outcomes for learners."
+     },
+     "teaching": {
+      "level": 4,
+      "note": "Teaching practices are consistently high quality and contribute to high levels of student success across the school."
+     },
+     "curriculum": {
+      "level": 4,
+      "note": "Students have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain skills in literacy and mathematics."
+     },
+     "assessment": {
+      "level": 4,
+      "note": "Systems for tracking and evaluating progress and achievement are robust and inform planning for improvement."
+     },
+     "progress": {
+      "level": 4,
+      "note": "School systems effectively monitor and respond to learner progress, resulting in most students making more than expected progress."
+     },
+     "equity": {
+      "level": 4,
+      "note": "Outcomes are equitable for all groups of learners. The school is making very good progress in lifting outcomes for all students."
+     },
+     "additionalNeeds": {
+      "level": 4,
+      "note": "Systems to identify and support students with additional needs are robust and consistently applied."
+     },
+     "improvement": {
+      "level": 4,
+      "note": "School planning is deeply embedded across leadership and teaching teams, driving sustained improvement in learner outcomes and equity-focused practices."
+     },
+     "governance": {
+      "level": 4,
+      "note": "Governance practices are very well established and support ongoing improvement and the monitoring of progress against strategic goals. Outcomes for students"
+     },
+     "engagement": {
+      "level": 4,
+      "note": "An inclusive culture helps learners feel valued and supported in a school culture that strongly promotes wellbeing and inclusion."
+     },
+     "achievement": {
+      "level": 3,
+      "note": "Overall achievement is generally strong. Most learners achieve at expected levels, and outcomes are improving over time."
+     },
+     "literacy": {
+      "level": 3,
+      "note": "Most students meet or exceed curriculum expectations for their year level in reading. A large majority of students meet or exceed curriculum expectations for their year level in writing."
+     },
+     "numeracy": {
+      "level": 3,
+      "note": "Most students meet or exceed curriculum expectations for their year level."
+     },
+     "attendance": {
+      "level": 3,
+      "note": "A large majority of students attend school regularly. Regular attendance is improving."
+     }
+    },
+    "summary": null
+   }
+  },
+  {
    "id": 1481,
    "name": "Sherwood School",
    "stage": "primary",
@@ -6201,6 +11078,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 450
+    },
+    {
+     "year": 2011,
+     "value": 441
+    },
+    {
+     "year": 2012,
+     "value": 442
+    },
+    {
+     "year": 2013,
+     "value": 426
+    },
+    {
+     "year": 2014,
+     "value": 423
+    },
+    {
+     "year": 2015,
+     "value": 423
+    },
+    {
+     "year": 2016,
+     "value": 420
+    },
+    {
+     "year": 2017,
+     "value": 454
+    },
+    {
+     "year": 2018,
+     "value": 450
+    },
+    {
+     "year": 2019,
+     "value": 472
+    },
+    {
+     "year": 2020,
+     "value": 487
+    },
+    {
+     "year": 2021,
+     "value": 473
+    },
+    {
+     "year": 2022,
+     "value": 451
+    },
+    {
+     "year": 2023,
+     "value": 488
+    },
+    {
+     "year": 2024,
+     "value": 491
+    },
+    {
+     "year": 2025,
+     "value": 471
+    },
+    {
+     "year": 2026,
+     "value": 480
+    }
+   ],
+   "levels": [
+    65,
+    76,
+    67,
+    94,
+    84,
+    79,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 372,
    "roll": 500,
    "rollDate": "2026-11-01",
@@ -6335,6 +11297,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 262
+    },
+    {
+     "year": 2011,
+     "value": 293
+    },
+    {
+     "year": 2012,
+     "value": 322
+    },
+    {
+     "year": 2013,
+     "value": 405
+    },
+    {
+     "year": 2014,
+     "value": 498
+    },
+    {
+     "year": 2015,
+     "value": 551
+    },
+    {
+     "year": 2016,
+     "value": 592
+    },
+    {
+     "year": 2017,
+     "value": 645
+    },
+    {
+     "year": 2018,
+     "value": 659
+    },
+    {
+     "year": 2019,
+     "value": 737
+    },
+    {
+     "year": 2020,
+     "value": 784
+    },
+    {
+     "year": 2021,
+     "value": 848
+    },
+    {
+     "year": 2022,
+     "value": 814
+    },
+    {
+     "year": 2023,
+     "value": 794
+    },
+    {
+     "year": 2024,
+     "value": 765
+    },
+    {
+     "year": 2025,
+     "value": 673
+    },
+    {
+     "year": 2026,
+     "value": 629
+    }
+   ],
+   "levels": [
+    84,
+    83,
+    96,
+    114,
+    114,
+    111,
+    27,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 382,
    "roll": 660,
    "rollDate": "2026-11-01",
@@ -6388,6 +11435,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 316
+    },
+    {
+     "year": 2011,
+     "value": 314
+    },
+    {
+     "year": 2012,
+     "value": 312
+    },
+    {
+     "year": 2013,
+     "value": 304
+    },
+    {
+     "year": 2014,
+     "value": 307
+    },
+    {
+     "year": 2015,
+     "value": 305
+    },
+    {
+     "year": 2016,
+     "value": 316
+    },
+    {
+     "year": 2017,
+     "value": 304
+    },
+    {
+     "year": 2018,
+     "value": 315
+    },
+    {
+     "year": 2019,
+     "value": 307
+    },
+    {
+     "year": 2020,
+     "value": 313
+    },
+    {
+     "year": 2021,
+     "value": 312
+    },
+    {
+     "year": 2022,
+     "value": 316
+    },
+    {
+     "year": 2023,
+     "value": 304
+    },
+    {
+     "year": 2024,
+     "value": 292
+    },
+    {
+     "year": 2025,
+     "value": 298
+    },
+    {
+     "year": 2026,
+     "value": 303
+    }
+   ],
+   "levels": [
+    50,
+    46,
+    46,
+    43,
+    57,
+    54,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 350,
    "roll": 324,
    "rollDate": "2026-11-01",
@@ -6461,6 +11593,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 366
+    },
+    {
+     "year": 2011,
+     "value": 362
+    },
+    {
+     "year": 2012,
+     "value": 366
+    },
+    {
+     "year": 2013,
+     "value": 370
+    },
+    {
+     "year": 2014,
+     "value": 374
+    },
+    {
+     "year": 2015,
+     "value": 381
+    },
+    {
+     "year": 2016,
+     "value": 395
+    },
+    {
+     "year": 2017,
+     "value": 393
+    },
+    {
+     "year": 2018,
+     "value": 400
+    },
+    {
+     "year": 2019,
+     "value": 415
+    },
+    {
+     "year": 2020,
+     "value": 428
+    },
+    {
+     "year": 2021,
+     "value": 419
+    },
+    {
+     "year": 2022,
+     "value": 414
+    },
+    {
+     "year": 2023,
+     "value": 417
+    },
+    {
+     "year": 2024,
+     "value": 431
+    },
+    {
+     "year": 2025,
+     "value": 443
+    },
+    {
+     "year": 2026,
+     "value": 418
+    }
+   ],
+   "levels": [
+    61,
+    74,
+    54,
+    66,
+    80,
+    69,
+    14,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 346,
    "roll": 436,
    "rollDate": "2026-11-01",
@@ -6514,6 +11731,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 101
+    },
+    {
+     "year": 2011,
+     "value": 101
+    },
+    {
+     "year": 2012,
+     "value": 100
+    },
+    {
+     "year": 2013,
+     "value": 101
+    },
+    {
+     "year": 2014,
+     "value": 102
+    },
+    {
+     "year": 2015,
+     "value": 102
+    },
+    {
+     "year": 2016,
+     "value": 85
+    },
+    {
+     "year": 2017,
+     "value": 76
+    },
+    {
+     "year": 2018,
+     "value": 79
+    },
+    {
+     "year": 2019,
+     "value": 75
+    },
+    {
+     "year": 2020,
+     "value": 62
+    },
+    {
+     "year": 2021,
+     "value": 65
+    },
+    {
+     "year": 2022,
+     "value": 56
+    },
+    {
+     "year": 2023,
+     "value": 50
+    },
+    {
+     "year": 2024,
+     "value": 48
+    },
+    {
+     "year": 2025,
+     "value": 50
+    },
+    {
+     "year": 2026,
+     "value": 55
+    }
+   ],
+   "levels": [
+    10,
+    12,
+    7,
+    5,
+    9,
+    10,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 380,
    "roll": 49,
    "rollDate": "2026-11-01",
@@ -6567,6 +11869,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 382
+    },
+    {
+     "year": 2011,
+     "value": 407
+    },
+    {
+     "year": 2012,
+     "value": 410
+    },
+    {
+     "year": 2013,
+     "value": 441
+    },
+    {
+     "year": 2014,
+     "value": 419
+    },
+    {
+     "year": 2015,
+     "value": 424
+    },
+    {
+     "year": 2016,
+     "value": 411
+    },
+    {
+     "year": 2017,
+     "value": 387
+    },
+    {
+     "year": 2018,
+     "value": 384
+    },
+    {
+     "year": 2019,
+     "value": 374
+    },
+    {
+     "year": 2020,
+     "value": 364
+    },
+    {
+     "year": 2021,
+     "value": 337
+    },
+    {
+     "year": 2022,
+     "value": 301
+    },
+    {
+     "year": 2023,
+     "value": 295
+    },
+    {
+     "year": 2024,
+     "value": 288
+    },
+    {
+     "year": 2025,
+     "value": 297
+    },
+    {
+     "year": 2026,
+     "value": 327
+    }
+   ],
+   "levels": [
+    55,
+    53,
+    40,
+    48,
+    59,
+    62,
+    10,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 365,
    "roll": 355,
    "rollDate": "2026-11-01",
@@ -6647,6 +12034,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 290
+    },
+    {
+     "year": 2011,
+     "value": 269
+    },
+    {
+     "year": 2012,
+     "value": 275
+    },
+    {
+     "year": 2013,
+     "value": 280
+    },
+    {
+     "year": 2014,
+     "value": 278
+    },
+    {
+     "year": 2015,
+     "value": 273
+    },
+    {
+     "year": 2016,
+     "value": 257
+    },
+    {
+     "year": 2017,
+     "value": 237
+    },
+    {
+     "year": 2018,
+     "value": 218
+    },
+    {
+     "year": 2019,
+     "value": 219
+    },
+    {
+     "year": 2020,
+     "value": 233
+    },
+    {
+     "year": 2021,
+     "value": 232
+    },
+    {
+     "year": 2022,
+     "value": 223
+    },
+    {
+     "year": 2023,
+     "value": 209
+    },
+    {
+     "year": 2024,
+     "value": 212
+    },
+    {
+     "year": 2025,
+     "value": 190
+    },
+    {
+     "year": 2026,
+     "value": 167
+    }
+   ],
+   "levels": [
+    17,
+    28,
+    22,
+    33,
+    36,
+    20,
+    11,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 360,
    "roll": 175,
    "rollDate": "2026-11-01",
@@ -6727,6 +12199,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 419
+    },
+    {
+     "year": 2011,
+     "value": 423
+    },
+    {
+     "year": 2012,
+     "value": 452
+    },
+    {
+     "year": 2013,
+     "value": 463
+    },
+    {
+     "year": 2014,
+     "value": 487
+    },
+    {
+     "year": 2015,
+     "value": 557
+    },
+    {
+     "year": 2016,
+     "value": 599
+    },
+    {
+     "year": 2017,
+     "value": 605
+    },
+    {
+     "year": 2018,
+     "value": 595
+    },
+    {
+     "year": 2019,
+     "value": 632
+    },
+    {
+     "year": 2020,
+     "value": 659
+    },
+    {
+     "year": 2021,
+     "value": 648
+    },
+    {
+     "year": 2022,
+     "value": 619
+    },
+    {
+     "year": 2023,
+     "value": 568
+    },
+    {
+     "year": 2024,
+     "value": 536
+    },
+    {
+     "year": 2025,
+     "value": 516
+    },
+    {
+     "year": 2026,
+     "value": 486
+    }
+   ],
+   "levels": [
+    63,
+    78,
+    73,
+    79,
+    86,
+    97,
+    10,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 426,
    "roll": 528,
    "rollDate": "2026-11-01",
@@ -6807,6 +12364,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 325
+    },
+    {
+     "year": 2011,
+     "value": 345
+    },
+    {
+     "year": 2012,
+     "value": 378
+    },
+    {
+     "year": 2013,
+     "value": 393
+    },
+    {
+     "year": 2014,
+     "value": 406
+    },
+    {
+     "year": 2015,
+     "value": 405
+    },
+    {
+     "year": 2016,
+     "value": 401
+    },
+    {
+     "year": 2017,
+     "value": 425
+    },
+    {
+     "year": 2018,
+     "value": 409
+    },
+    {
+     "year": 2019,
+     "value": 403
+    },
+    {
+     "year": 2020,
+     "value": 387
+    },
+    {
+     "year": 2021,
+     "value": 355
+    },
+    {
+     "year": 2022,
+     "value": 369
+    },
+    {
+     "year": 2023,
+     "value": 357
+    },
+    {
+     "year": 2024,
+     "value": 360
+    },
+    {
+     "year": 2025,
+     "value": 359
+    },
+    {
+     "year": 2026,
+     "value": 377
+    }
+   ],
+   "levels": [
+    71,
+    72,
+    64,
+    49,
+    63,
+    56,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 386,
    "roll": 388,
    "rollDate": "2026-11-01",
@@ -6860,6 +12502,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 424
+    },
+    {
+     "year": 2011,
+     "value": 439
+    },
+    {
+     "year": 2012,
+     "value": 431
+    },
+    {
+     "year": 2013,
+     "value": 439
+    },
+    {
+     "year": 2014,
+     "value": 461
+    },
+    {
+     "year": 2015,
+     "value": 486
+    },
+    {
+     "year": 2016,
+     "value": 503
+    },
+    {
+     "year": 2017,
+     "value": 510
+    },
+    {
+     "year": 2018,
+     "value": 504
+    },
+    {
+     "year": 2019,
+     "value": 518
+    },
+    {
+     "year": 2020,
+     "value": 470
+    },
+    {
+     "year": 2021,
+     "value": 463
+    },
+    {
+     "year": 2022,
+     "value": 466
+    },
+    {
+     "year": 2023,
+     "value": 464
+    },
+    {
+     "year": 2024,
+     "value": 498
+    },
+    {
+     "year": 2025,
+     "value": 500
+    },
+    {
+     "year": 2026,
+     "value": 503
+    }
+   ],
+   "levels": [
+    74,
+    74,
+    80,
+    91,
+    75,
+    93,
+    16,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 392,
    "roll": 520,
    "rollDate": "2026-11-01",
@@ -6913,6 +12640,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 605
+    },
+    {
+     "year": 2011,
+     "value": 606
+    },
+    {
+     "year": 2012,
+     "value": 617
+    },
+    {
+     "year": 2013,
+     "value": 604
+    },
+    {
+     "year": 2014,
+     "value": 606
+    },
+    {
+     "year": 2015,
+     "value": 602
+    },
+    {
+     "year": 2016,
+     "value": 601
+    },
+    {
+     "year": 2017,
+     "value": 602
+    },
+    {
+     "year": 2018,
+     "value": 604
+    },
+    {
+     "year": 2019,
+     "value": 608
+    },
+    {
+     "year": 2020,
+     "value": 603
+    },
+    {
+     "year": 2021,
+     "value": 601
+    },
+    {
+     "year": 2022,
+     "value": 570
+    },
+    {
+     "year": 2023,
+     "value": 622
+    },
+    {
+     "year": 2024,
+     "value": 678
+    },
+    {
+     "year": 2025,
+     "value": 708
+    },
+    {
+     "year": 2026,
+     "value": 720
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    346,
+    374,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 371,
    "roll": 729,
    "rollDate": "2026-11-01",
@@ -6986,6 +12798,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 264
+    },
+    {
+     "year": 2011,
+     "value": 285
+    },
+    {
+     "year": 2012,
+     "value": 318
+    },
+    {
+     "year": 2013,
+     "value": 366
+    },
+    {
+     "year": 2014,
+     "value": 413
+    },
+    {
+     "year": 2015,
+     "value": 442
+    },
+    {
+     "year": 2016,
+     "value": 434
+    },
+    {
+     "year": 2017,
+     "value": 472
+    },
+    {
+     "year": 2018,
+     "value": 479
+    },
+    {
+     "year": 2019,
+     "value": 474
+    },
+    {
+     "year": 2020,
+     "value": 457
+    },
+    {
+     "year": 2021,
+     "value": 438
+    },
+    {
+     "year": 2022,
+     "value": 388
+    },
+    {
+     "year": 2023,
+     "value": 408
+    },
+    {
+     "year": 2024,
+     "value": 398
+    },
+    {
+     "year": 2025,
+     "value": 369
+    },
+    {
+     "year": 2026,
+     "value": 366
+    }
+   ],
+   "levels": [
+    54,
+    51,
+    51,
+    73,
+    73,
+    61,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 375,
    "roll": 407,
    "rollDate": "2026-11-01",
@@ -7039,6 +12936,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 364
+    },
+    {
+     "year": 2011,
+     "value": 346
+    },
+    {
+     "year": 2012,
+     "value": 347
+    },
+    {
+     "year": 2013,
+     "value": 326
+    },
+    {
+     "year": 2014,
+     "value": 333
+    },
+    {
+     "year": 2015,
+     "value": 323
+    },
+    {
+     "year": 2016,
+     "value": 332
+    },
+    {
+     "year": 2017,
+     "value": 362
+    },
+    {
+     "year": 2018,
+     "value": 387
+    },
+    {
+     "year": 2019,
+     "value": 407
+    },
+    {
+     "year": 2020,
+     "value": 400
+    },
+    {
+     "year": 2021,
+     "value": 404
+    },
+    {
+     "year": 2022,
+     "value": 396
+    },
+    {
+     "year": 2023,
+     "value": 395
+    },
+    {
+     "year": 2024,
+     "value": 422
+    },
+    {
+     "year": 2025,
+     "value": 422
+    },
+    {
+     "year": 2026,
+     "value": 451
+    }
+   ],
+   "levels": [
+    89,
+    80,
+    78,
+    68,
+    65,
+    65,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 412,
    "roll": 475,
    "rollDate": "2026-11-01",
@@ -7092,6 +13074,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 436
+    },
+    {
+     "year": 2011,
+     "value": 443
+    },
+    {
+     "year": 2012,
+     "value": 455
+    },
+    {
+     "year": 2013,
+     "value": 476
+    },
+    {
+     "year": 2014,
+     "value": 480
+    },
+    {
+     "year": 2015,
+     "value": 507
+    },
+    {
+     "year": 2016,
+     "value": 530
+    },
+    {
+     "year": 2017,
+     "value": 563
+    },
+    {
+     "year": 2018,
+     "value": 557
+    },
+    {
+     "year": 2019,
+     "value": 596
+    },
+    {
+     "year": 2020,
+     "value": 620
+    },
+    {
+     "year": 2021,
+     "value": 615
+    },
+    {
+     "year": 2022,
+     "value": 572
+    },
+    {
+     "year": 2023,
+     "value": 595
+    },
+    {
+     "year": 2024,
+     "value": 593
+    },
+    {
+     "year": 2025,
+     "value": 613
+    },
+    {
+     "year": 2026,
+     "value": 575
+    }
+   ],
+   "levels": [
+    89,
+    91,
+    86,
+    93,
+    104,
+    96,
+    16,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 391,
    "roll": 623,
    "rollDate": "2026-11-01",
@@ -7172,6 +13239,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 295
+    },
+    {
+     "year": 2011,
+     "value": 282
+    },
+    {
+     "year": 2012,
+     "value": 266
+    },
+    {
+     "year": 2013,
+     "value": 291
+    },
+    {
+     "year": 2014,
+     "value": 287
+    },
+    {
+     "year": 2015,
+     "value": 281
+    },
+    {
+     "year": 2016,
+     "value": 296
+    },
+    {
+     "year": 2017,
+     "value": 298
+    },
+    {
+     "year": 2018,
+     "value": 287
+    },
+    {
+     "year": 2019,
+     "value": 274
+    },
+    {
+     "year": 2020,
+     "value": 263
+    },
+    {
+     "year": 2021,
+     "value": 257
+    },
+    {
+     "year": 2022,
+     "value": 225
+    },
+    {
+     "year": 2023,
+     "value": 206
+    },
+    {
+     "year": 2024,
+     "value": 189
+    },
+    {
+     "year": 2025,
+     "value": 175
+    },
+    {
+     "year": 2026,
+     "value": 157
+    }
+   ],
+   "levels": [
+    21,
+    19,
+    30,
+    21,
+    28,
+    33,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 366,
    "roll": 159,
    "rollDate": "2026-11-01",
@@ -7252,6 +13404,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 249
+    },
+    {
+     "year": 2011,
+     "value": 247
+    },
+    {
+     "year": 2012,
+     "value": 247
+    },
+    {
+     "year": 2013,
+     "value": 298
+    },
+    {
+     "year": 2014,
+     "value": 294
+    },
+    {
+     "year": 2015,
+     "value": 288
+    },
+    {
+     "year": 2016,
+     "value": 298
+    },
+    {
+     "year": 2017,
+     "value": 323
+    },
+    {
+     "year": 2018,
+     "value": 299
+    },
+    {
+     "year": 2019,
+     "value": 270
+    },
+    {
+     "year": 2020,
+     "value": 236
+    },
+    {
+     "year": 2021,
+     "value": 218
+    },
+    {
+     "year": 2022,
+     "value": 212
+    },
+    {
+     "year": 2023,
+     "value": 218
+    },
+    {
+     "year": 2024,
+     "value": 226
+    },
+    {
+     "year": 2025,
+     "value": 214
+    },
+    {
+     "year": 2026,
+     "value": 214
+    }
+   ],
+   "levels": [
+    37,
+    32,
+    41,
+    23,
+    44,
+    34,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 401,
    "roll": 208,
    "rollDate": "2026-11-01",
@@ -7325,6 +13562,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 214
+    },
+    {
+     "year": 2011,
+     "value": 184
+    },
+    {
+     "year": 2012,
+     "value": 184
+    },
+    {
+     "year": 2013,
+     "value": 201
+    },
+    {
+     "year": 2014,
+     "value": 225
+    },
+    {
+     "year": 2015,
+     "value": 240
+    },
+    {
+     "year": 2016,
+     "value": 258
+    },
+    {
+     "year": 2017,
+     "value": 281
+    },
+    {
+     "year": 2018,
+     "value": 297
+    },
+    {
+     "year": 2019,
+     "value": 292
+    },
+    {
+     "year": 2020,
+     "value": 301
+    },
+    {
+     "year": 2021,
+     "value": 319
+    },
+    {
+     "year": 2022,
+     "value": 291
+    },
+    {
+     "year": 2023,
+     "value": 311
+    },
+    {
+     "year": 2024,
+     "value": 305
+    },
+    {
+     "year": 2025,
+     "value": 279
+    },
+    {
+     "year": 2026,
+     "value": 256
+    }
+   ],
+   "levels": [
+    32,
+    34,
+    39,
+    36,
+    43,
+    27,
+    26,
+    19,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 419,
    "roll": 281,
    "rollDate": "2026-11-01",
@@ -7398,6 +13720,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 261
+    },
+    {
+     "year": 2011,
+     "value": 256
+    },
+    {
+     "year": 2012,
+     "value": 262
+    },
+    {
+     "year": 2013,
+     "value": 278
+    },
+    {
+     "year": 2014,
+     "value": 289
+    },
+    {
+     "year": 2015,
+     "value": 293
+    },
+    {
+     "year": 2016,
+     "value": 305
+    },
+    {
+     "year": 2017,
+     "value": 274
+    },
+    {
+     "year": 2018,
+     "value": 237
+    },
+    {
+     "year": 2019,
+     "value": 238
+    },
+    {
+     "year": 2020,
+     "value": 281
+    },
+    {
+     "year": 2021,
+     "value": 259
+    },
+    {
+     "year": 2022,
+     "value": 245
+    },
+    {
+     "year": 2023,
+     "value": 292
+    },
+    {
+     "year": 2024,
+     "value": 355
+    },
+    {
+     "year": 2025,
+     "value": 345
+    },
+    {
+     "year": 2026,
+     "value": 339
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    172,
+    167,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 421,
    "roll": 348,
    "rollDate": "2026-11-01",
@@ -7475,6 +13882,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 113
+    },
+    {
+     "year": 2011,
+     "value": 122
+    },
+    {
+     "year": 2012,
+     "value": 124
+    },
+    {
+     "year": 2013,
+     "value": 134
+    },
+    {
+     "year": 2014,
+     "value": 138
+    },
+    {
+     "year": 2015,
+     "value": 143
+    },
+    {
+     "year": 2016,
+     "value": 150
+    },
+    {
+     "year": 2017,
+     "value": 165
+    },
+    {
+     "year": 2018,
+     "value": 179
+    },
+    {
+     "year": 2019,
+     "value": 181
+    },
+    {
+     "year": 2020,
+     "value": 192
+    },
+    {
+     "year": 2021,
+     "value": 197
+    },
+    {
+     "year": 2022,
+     "value": 221
+    },
+    {
+     "year": 2023,
+     "value": 235
+    },
+    {
+     "year": 2024,
+     "value": 255
+    },
+    {
+     "year": 2025,
+     "value": 271
+    },
+    {
+     "year": 2026,
+     "value": 296
+    }
+   ],
+   "levels": [
+    30,
+    20,
+    29,
+    22,
+    15,
+    14,
+    21,
+    15,
+    16,
+    19,
+    21,
+    20,
+    54
+   ],
    "eqi": 434,
    "roll": 306,
    "rollDate": "2026-11-01",
@@ -7528,6 +14020,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 683
+    },
+    {
+     "year": 2011,
+     "value": 694
+    },
+    {
+     "year": 2012,
+     "value": 703
+    },
+    {
+     "year": 2013,
+     "value": 698
+    },
+    {
+     "year": 2014,
+     "value": 731
+    },
+    {
+     "year": 2015,
+     "value": 750
+    },
+    {
+     "year": 2016,
+     "value": 740
+    },
+    {
+     "year": 2017,
+     "value": 732
+    },
+    {
+     "year": 2018,
+     "value": 707
+    },
+    {
+     "year": 2019,
+     "value": 715
+    },
+    {
+     "year": 2020,
+     "value": 736
+    },
+    {
+     "year": 2021,
+     "value": 767
+    },
+    {
+     "year": 2022,
+     "value": 750
+    },
+    {
+     "year": 2023,
+     "value": 800
+    },
+    {
+     "year": 2024,
+     "value": 822
+    },
+    {
+     "year": 2025,
+     "value": 828
+    },
+    {
+     "year": 2026,
+     "value": 809
+    }
+   ],
+   "levels": [
+    115,
+    124,
+    154,
+    140,
+    132,
+    129,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 417,
    "roll": 859,
    "rollDate": "2026-11-01",
@@ -7608,6 +14185,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 462
+    },
+    {
+     "year": 2011,
+     "value": 465
+    },
+    {
+     "year": 2012,
+     "value": 467
+    },
+    {
+     "year": 2013,
+     "value": 475
+    },
+    {
+     "year": 2014,
+     "value": 486
+    },
+    {
+     "year": 2015,
+     "value": 444
+    },
+    {
+     "year": 2016,
+     "value": 402
+    },
+    {
+     "year": 2017,
+     "value": 390
+    },
+    {
+     "year": 2018,
+     "value": 352
+    },
+    {
+     "year": 2019,
+     "value": 377
+    },
+    {
+     "year": 2020,
+     "value": 428
+    },
+    {
+     "year": 2021,
+     "value": 480
+    },
+    {
+     "year": 2022,
+     "value": 494
+    },
+    {
+     "year": 2023,
+     "value": 519
+    },
+    {
+     "year": 2024,
+     "value": 610
+    },
+    {
+     "year": 2025,
+     "value": 687
+    },
+    {
+     "year": 2026,
+     "value": 682
+    }
+   ],
+   "levels": [
+    108,
+    117,
+    89,
+    78,
+    67,
+    79,
+    76,
+    68,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 400,
    "roll": 731,
    "rollDate": "2026-11-01",
@@ -7681,6 +14343,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 600
+    },
+    {
+     "year": 2011,
+     "value": 616
+    },
+    {
+     "year": 2012,
+     "value": 601
+    },
+    {
+     "year": 2013,
+     "value": 596
+    },
+    {
+     "year": 2014,
+     "value": 596
+    },
+    {
+     "year": 2015,
+     "value": 629
+    },
+    {
+     "year": 2016,
+     "value": 619
+    },
+    {
+     "year": 2017,
+     "value": 637
+    },
+    {
+     "year": 2018,
+     "value": 668
+    },
+    {
+     "year": 2019,
+     "value": 655
+    },
+    {
+     "year": 2020,
+     "value": 679
+    },
+    {
+     "year": 2021,
+     "value": 676
+    },
+    {
+     "year": 2022,
+     "value": 627
+    },
+    {
+     "year": 2023,
+     "value": 644
+    },
+    {
+     "year": 2024,
+     "value": 634
+    },
+    {
+     "year": 2025,
+     "value": 643
+    },
+    {
+     "year": 2026,
+     "value": 633
+    }
+   ],
+   "levels": [
+    106,
+    94,
+    103,
+    103,
+    106,
+    92,
+    29,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 365,
    "roll": 663,
    "rollDate": "2026-11-01",
@@ -7731,6 +14478,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 70
+    },
+    {
+     "year": 2011,
+     "value": 72
+    },
+    {
+     "year": 2012,
+     "value": 76
+    },
+    {
+     "year": 2013,
+     "value": 93
+    },
+    {
+     "year": 2014,
+     "value": 96
+    },
+    {
+     "year": 2015,
+     "value": 90
+    },
+    {
+     "year": 2016,
+     "value": 82
+    },
+    {
+     "year": 2017,
+     "value": 79
+    },
+    {
+     "year": 2018,
+     "value": 84
+    },
+    {
+     "year": 2019,
+     "value": 95
+    },
+    {
+     "year": 2020,
+     "value": 114
+    },
+    {
+     "year": 2021,
+     "value": 109
+    },
+    {
+     "year": 2022,
+     "value": 109
+    },
+    {
+     "year": 2023,
+     "value": 120
+    },
+    {
+     "year": 2024,
+     "value": 116
+    },
+    {
+     "year": 2025,
+     "value": 125
+    },
+    {
+     "year": 2026,
+     "value": 136
+    }
+   ],
+   "levels": [
+    13,
+    5,
+    5,
+    6,
+    6,
+    8,
+    17,
+    14,
+    10,
+    4,
+    8,
+    10,
+    30
+   ],
    "eqi": 440,
    "roll": 140,
    "rollDate": "2026-11-01",
@@ -7784,6 +14616,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 211
+    },
+    {
+     "year": 2011,
+     "value": 188
+    },
+    {
+     "year": 2012,
+     "value": 208
+    },
+    {
+     "year": 2013,
+     "value": 219
+    },
+    {
+     "year": 2014,
+     "value": 226
+    },
+    {
+     "year": 2015,
+     "value": 223
+    },
+    {
+     "year": 2016,
+     "value": 251
+    },
+    {
+     "year": 2017,
+     "value": 288
+    },
+    {
+     "year": 2018,
+     "value": 298
+    },
+    {
+     "year": 2019,
+     "value": 299
+    },
+    {
+     "year": 2020,
+     "value": 283
+    },
+    {
+     "year": 2021,
+     "value": 254
+    },
+    {
+     "year": 2022,
+     "value": 219
+    },
+    {
+     "year": 2023,
+     "value": 222
+    },
+    {
+     "year": 2024,
+     "value": 226
+    },
+    {
+     "year": 2025,
+     "value": 214
+    },
+    {
+     "year": 2026,
+     "value": 198
+    }
+   ],
+   "levels": [
+    29,
+    35,
+    33,
+    40,
+    24,
+    35,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 387,
    "roll": 225,
    "rollDate": "2026-11-01",
@@ -7864,6 +14781,91 @@
    "boarding": false,
    "language": "All students taught in te reo Māori",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 81
+    },
+    {
+     "year": 2011,
+     "value": 87
+    },
+    {
+     "year": 2012,
+     "value": 81
+    },
+    {
+     "year": 2013,
+     "value": 77
+    },
+    {
+     "year": 2014,
+     "value": 91
+    },
+    {
+     "year": 2015,
+     "value": 99
+    },
+    {
+     "year": 2016,
+     "value": 99
+    },
+    {
+     "year": 2017,
+     "value": 111
+    },
+    {
+     "year": 2018,
+     "value": 94
+    },
+    {
+     "year": 2019,
+     "value": 75
+    },
+    {
+     "year": 2020,
+     "value": 81
+    },
+    {
+     "year": 2021,
+     "value": 91
+    },
+    {
+     "year": 2022,
+     "value": 97
+    },
+    {
+     "year": 2023,
+     "value": 105
+    },
+    {
+     "year": 2024,
+     "value": 118
+    },
+    {
+     "year": 2025,
+     "value": 144
+    },
+    {
+     "year": 2026,
+     "value": 148
+    }
+   ],
+   "levels": [
+    22,
+    26,
+    10,
+    12,
+    13,
+    10,
+    10,
+    11,
+    7,
+    6,
+    11,
+    5,
+    5
+   ],
    "eqi": 504,
    "roll": 143,
    "rollDate": "2026-11-01",
@@ -7982,6 +14984,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 675
+    },
+    {
+     "year": 2011,
+     "value": 657
+    },
+    {
+     "year": 2012,
+     "value": 668
+    },
+    {
+     "year": 2013,
+     "value": 700
+    },
+    {
+     "year": 2014,
+     "value": 688
+    },
+    {
+     "year": 2015,
+     "value": 715
+    },
+    {
+     "year": 2016,
+     "value": 739
+    },
+    {
+     "year": 2017,
+     "value": 739
+    },
+    {
+     "year": 2018,
+     "value": 741
+    },
+    {
+     "year": 2019,
+     "value": 745
+    },
+    {
+     "year": 2020,
+     "value": 730
+    },
+    {
+     "year": 2021,
+     "value": 653
+    },
+    {
+     "year": 2022,
+     "value": 629
+    },
+    {
+     "year": 2023,
+     "value": 611
+    },
+    {
+     "year": 2024,
+     "value": 603
+    },
+    {
+     "year": 2025,
+     "value": 607
+    },
+    {
+     "year": 2026,
+     "value": 579
+    }
+   ],
+   "levels": [
+    63,
+    84,
+    74,
+    77,
+    85,
+    81,
+    68,
+    47,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 386,
    "roll": 617,
    "rollDate": "2026-11-01",
@@ -8055,6 +15142,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 323
+    },
+    {
+     "year": 2011,
+     "value": 346
+    },
+    {
+     "year": 2012,
+     "value": 354
+    },
+    {
+     "year": 2013,
+     "value": 311
+    },
+    {
+     "year": 2014,
+     "value": 289
+    },
+    {
+     "year": 2015,
+     "value": 275
+    },
+    {
+     "year": 2016,
+     "value": 281
+    },
+    {
+     "year": 2017,
+     "value": 268
+    },
+    {
+     "year": 2018,
+     "value": 265
+    },
+    {
+     "year": 2019,
+     "value": 273
+    },
+    {
+     "year": 2020,
+     "value": 290
+    },
+    {
+     "year": 2021,
+     "value": 306
+    },
+    {
+     "year": 2022,
+     "value": 300
+    },
+    {
+     "year": 2023,
+     "value": 298
+    },
+    {
+     "year": 2024,
+     "value": 322
+    },
+    {
+     "year": 2025,
+     "value": 340
+    },
+    {
+     "year": 2026,
+     "value": 384
+    }
+   ],
+   "levels": [
+    62,
+    53,
+    61,
+    62,
+    67,
+    59,
+    19,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 380,
    "roll": 398,
    "rollDate": "2026-11-01",
@@ -8108,6 +15280,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 18
+    },
+    {
+     "year": 2011,
+     "value": 14
+    },
+    {
+     "year": 2012,
+     "value": 20
+    },
+    {
+     "year": 2013,
+     "value": 18
+    },
+    {
+     "year": 2014,
+     "value": 20
+    },
+    {
+     "year": 2015,
+     "value": 20
+    },
+    {
+     "year": 2016,
+     "value": 18
+    },
+    {
+     "year": 2017,
+     "value": 20
+    },
+    {
+     "year": 2018,
+     "value": 21
+    },
+    {
+     "year": 2019,
+     "value": 26
+    },
+    {
+     "year": 2020,
+     "value": 26
+    },
+    {
+     "year": 2021,
+     "value": 26
+    },
+    {
+     "year": 2022,
+     "value": 22
+    },
+    {
+     "year": 2023,
+     "value": 18
+    },
+    {
+     "year": 2024,
+     "value": 28
+    },
+    {
+     "year": 2025,
+     "value": 26
+    },
+    {
+     "year": 2026,
+     "value": 24
+    }
+   ],
+   "levels": [
+    3,
+    8,
+    2,
+    3,
+    5,
+    1,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 413,
    "roll": 28,
    "rollDate": "2026-11-01",
@@ -8167,6 +15424,164 @@
    }
   },
   {
+   "id": 4204,
+   "name": "Hare Krishna School",
+   "stage": "composite",
+   "type": "Composite",
+   "years": [
+    1,
+    13
+   ],
+   "authority": "integrated",
+   "area": "rodney",
+   "board": "Rodney",
+   "suburb": "Riverhead",
+   "address": "1229 Coatesville-Riverhead Highway 28, Riverhead",
+   "lat": -36.769884,
+   "lng": 174.588686,
+   "gender": "coed",
+   "genderNote": "Co-Educational",
+   "zoned": false,
+   "boarding": false,
+   "language": "All students taught in English/other setting",
+   "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 84
+    },
+    {
+     "year": 2011,
+     "value": 103
+    },
+    {
+     "year": 2012,
+     "value": 89
+    },
+    {
+     "year": 2013,
+     "value": 93
+    },
+    {
+     "year": 2014,
+     "value": 88
+    },
+    {
+     "year": 2015,
+     "value": 78
+    },
+    {
+     "year": 2016,
+     "value": 66
+    },
+    {
+     "year": 2017,
+     "value": 82
+    },
+    {
+     "year": 2018,
+     "value": 78
+    },
+    {
+     "year": 2019,
+     "value": 95
+    },
+    {
+     "year": 2020,
+     "value": 111
+    },
+    {
+     "year": 2021,
+     "value": 119
+    },
+    {
+     "year": 2022,
+     "value": 93
+    },
+    {
+     "year": 2023,
+     "value": 128
+    },
+    {
+     "year": 2024,
+     "value": 165
+    },
+    {
+     "year": 2025,
+     "value": 194
+    },
+    {
+     "year": 2026,
+     "value": 206
+    }
+   ],
+   "levels": [
+    16,
+    20,
+    21,
+    20,
+    23,
+    17,
+    29,
+    22,
+    17,
+    10,
+    6,
+    5,
+    0
+   ],
+   "eqi": 371,
+   "roll": 210,
+   "rollDate": "2026-11-01",
+   "ethnicity": {
+    "european": 35,
+    "maori": 2,
+    "pacific": 6,
+    "asian": 183,
+    "melaa": 1,
+    "other": 0
+   },
+   "international": 0,
+   "principal": "Dharma Dasa",
+   "phone": "09-4126325",
+   "email": "admin@harekrishna.school.nz",
+   "website": "http://www.harekrishna.school.nz",
+   "opened": "1983",
+   "attainment": null,
+   "bands": {
+    "date": "2024-11",
+    "url": "https://www.ero.govt.nz/institution/4204/hare-krishna-school/?reportId=376c06c6-22de-44b2-a84a-9f9733aa9de2&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
+    "defined": false,
+    "reading": {
+     "band": 5,
+     "quote": "Most students achieve at or above expected curriculum levels in reading, writing and mathematics; achievement information shows that this has been sustained since 2021."
+    },
+    "writing": {
+     "band": 5,
+     "quote": "Most students achieve at or above expected curriculum levels in reading, writing and mathematics; achievement information shows that this has been sustained since 2021."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Most students achieve at or above expected curriculum levels in reading, writing and mathematics; achievement information shows that this has been sustained since 2021."
+    },
+    "attendance": {
+     "band": null,
+     "quote": "The majority of learners attend school regularly; school attendance rates do not yet meet the Ministry of Education’s target for regular attendance."
+    }
+   },
+   "bandsPending": false,
+   "ero": {
+    "pageUrl": "https://www.ero.govt.nz/institution/4204/",
+    "reportUrl": null,
+    "latest": {
+     "type": "Evaluation Report",
+     "date": "2024-11"
+    },
+    "ratings": null,
+    "summary": null
+   }
+  },
+  {
    "id": 6763,
    "name": "Whangaparaoa College",
    "stage": "secondary",
@@ -8188,6 +15603,91 @@
    "boarding": false,
    "language": "Some students taught in te reo Māori",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 1417
+    },
+    {
+     "year": 2011,
+     "value": 1418
+    },
+    {
+     "year": 2012,
+     "value": 1414
+    },
+    {
+     "year": 2013,
+     "value": 1401
+    },
+    {
+     "year": 2014,
+     "value": 1361
+    },
+    {
+     "year": 2015,
+     "value": 1313
+    },
+    {
+     "year": 2016,
+     "value": 1336
+    },
+    {
+     "year": 2017,
+     "value": 1439
+    },
+    {
+     "year": 2018,
+     "value": 1472
+    },
+    {
+     "year": 2019,
+     "value": 1500
+    },
+    {
+     "year": 2020,
+     "value": 1609
+    },
+    {
+     "year": 2021,
+     "value": 1582
+    },
+    {
+     "year": 2022,
+     "value": 1608
+    },
+    {
+     "year": 2023,
+     "value": 1732
+    },
+    {
+     "year": 2024,
+     "value": 1797
+    },
+    {
+     "year": 2025,
+     "value": 1844
+    },
+    {
+     "year": 2026,
+     "value": 1899
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    283,
+    313,
+    297,
+    282,
+    275,
+    221,
+    228
+   ],
    "eqi": 447,
    "roll": 1902,
    "rollDate": "2026-11-01",
@@ -8388,6 +15888,79 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2013,
+     "value": 35
+    },
+    {
+     "year": 2014,
+     "value": 87
+    },
+    {
+     "year": 2015,
+     "value": 170
+    },
+    {
+     "year": 2016,
+     "value": 234
+    },
+    {
+     "year": 2017,
+     "value": 302
+    },
+    {
+     "year": 2018,
+     "value": 462
+    },
+    {
+     "year": 2019,
+     "value": 632
+    },
+    {
+     "year": 2020,
+     "value": 796
+    },
+    {
+     "year": 2021,
+     "value": 820
+    },
+    {
+     "year": 2022,
+     "value": 761
+    },
+    {
+     "year": 2023,
+     "value": 753
+    },
+    {
+     "year": 2024,
+     "value": 726
+    },
+    {
+     "year": 2025,
+     "value": 710
+    },
+    {
+     "year": 2026,
+     "value": 686
+    }
+   ],
+   "levels": [
+    77,
+    70,
+    77,
+    68,
+    105,
+    92,
+    115,
+    82,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 370,
    "roll": 723,
    "rollDate": "2026-11-01",
@@ -8441,6 +16014,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 483
+    },
+    {
+     "year": 2011,
+     "value": 459
+    },
+    {
+     "year": 2012,
+     "value": 427
+    },
+    {
+     "year": 2013,
+     "value": 390
+    },
+    {
+     "year": 2014,
+     "value": 382
+    },
+    {
+     "year": 2015,
+     "value": 382
+    },
+    {
+     "year": 2016,
+     "value": 398
+    },
+    {
+     "year": 2017,
+     "value": 461
+    },
+    {
+     "year": 2018,
+     "value": 456
+    },
+    {
+     "year": 2019,
+     "value": 488
+    },
+    {
+     "year": 2020,
+     "value": 540
+    },
+    {
+     "year": 2021,
+     "value": 560
+    },
+    {
+     "year": 2022,
+     "value": 551
+    },
+    {
+     "year": 2023,
+     "value": 573
+    },
+    {
+     "year": 2024,
+     "value": 567
+    },
+    {
+     "year": 2025,
+     "value": 541
+    },
+    {
+     "year": 2026,
+     "value": 534
+    }
+   ],
+   "levels": [
+    79,
+    79,
+    70,
+    99,
+    85,
+    93,
+    28,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 414,
    "roll": 562,
    "rollDate": "2026-11-01",
@@ -8521,6 +16179,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 504
+    },
+    {
+     "year": 2011,
+     "value": 494
+    },
+    {
+     "year": 2012,
+     "value": 482
+    },
+    {
+     "year": 2013,
+     "value": 493
+    },
+    {
+     "year": 2014,
+     "value": 457
+    },
+    {
+     "year": 2015,
+     "value": 485
+    },
+    {
+     "year": 2016,
+     "value": 450
+    },
+    {
+     "year": 2017,
+     "value": 432
+    },
+    {
+     "year": 2018,
+     "value": 439
+    },
+    {
+     "year": 2019,
+     "value": 454
+    },
+    {
+     "year": 2020,
+     "value": 457
+    },
+    {
+     "year": 2021,
+     "value": 449
+    },
+    {
+     "year": 2022,
+     "value": 441
+    },
+    {
+     "year": 2023,
+     "value": 452
+    },
+    {
+     "year": 2024,
+     "value": 452
+    },
+    {
+     "year": 2025,
+     "value": 447
+    },
+    {
+     "year": 2026,
+     "value": 388
+    }
+   ],
+   "levels": [
+    43,
+    55,
+    56,
+    48,
+    73,
+    98,
+    14,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 359,
    "roll": 431,
    "rollDate": "2026-11-01",
@@ -8574,6 +16317,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 325
+    },
+    {
+     "year": 2011,
+     "value": 329
+    },
+    {
+     "year": 2012,
+     "value": 334
+    },
+    {
+     "year": 2013,
+     "value": 354
+    },
+    {
+     "year": 2014,
+     "value": 357
+    },
+    {
+     "year": 2015,
+     "value": 383
+    },
+    {
+     "year": 2016,
+     "value": 414
+    },
+    {
+     "year": 2017,
+     "value": 468
+    },
+    {
+     "year": 2018,
+     "value": 511
+    },
+    {
+     "year": 2019,
+     "value": 538
+    },
+    {
+     "year": 2020,
+     "value": 593
+    },
+    {
+     "year": 2021,
+     "value": 594
+    },
+    {
+     "year": 2022,
+     "value": 548
+    },
+    {
+     "year": 2023,
+     "value": 558
+    },
+    {
+     "year": 2024,
+     "value": 523
+    },
+    {
+     "year": 2025,
+     "value": 534
+    },
+    {
+     "year": 2026,
+     "value": 510
+    }
+   ],
+   "levels": [
+    69,
+    82,
+    67,
+    77,
+    85,
+    115,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 357,
    "roll": 537,
    "rollDate": "2026-11-01",
@@ -8627,6 +16455,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 1174
+    },
+    {
+     "year": 2011,
+     "value": 1185
+    },
+    {
+     "year": 2012,
+     "value": 1197
+    },
+    {
+     "year": 2013,
+     "value": 1123
+    },
+    {
+     "year": 2014,
+     "value": 1048
+    },
+    {
+     "year": 2015,
+     "value": 1137
+    },
+    {
+     "year": 2016,
+     "value": 1159
+    },
+    {
+     "year": 2017,
+     "value": 1149
+    },
+    {
+     "year": 2018,
+     "value": 1255
+    },
+    {
+     "year": 2019,
+     "value": 1298
+    },
+    {
+     "year": 2020,
+     "value": 1246
+    },
+    {
+     "year": 2021,
+     "value": 1172
+    },
+    {
+     "year": 2022,
+     "value": 1145
+    },
+    {
+     "year": 2023,
+     "value": 1146
+    },
+    {
+     "year": 2024,
+     "value": 1212
+    },
+    {
+     "year": 2025,
+     "value": 1231
+    },
+    {
+     "year": 2026,
+     "value": 1126
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    313,
+    329,
+    264,
+    220,
+    0,
+    0,
+    0
+   ],
    "eqi": 408,
    "roll": 1151,
    "rollDate": "2026-11-01",
@@ -8680,6 +16593,91 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations may be requested",
+   "rolls": [
+    {
+     "year": 2010,
+     "value": 391
+    },
+    {
+     "year": 2011,
+     "value": 435
+    },
+    {
+     "year": 2012,
+     "value": 427
+    },
+    {
+     "year": 2013,
+     "value": 461
+    },
+    {
+     "year": 2014,
+     "value": 435
+    },
+    {
+     "year": 2015,
+     "value": 430
+    },
+    {
+     "year": 2016,
+     "value": 446
+    },
+    {
+     "year": 2017,
+     "value": 473
+    },
+    {
+     "year": 2018,
+     "value": 492
+    },
+    {
+     "year": 2019,
+     "value": 494
+    },
+    {
+     "year": 2020,
+     "value": 510
+    },
+    {
+     "year": 2021,
+     "value": 485
+    },
+    {
+     "year": 2022,
+     "value": 459
+    },
+    {
+     "year": 2023,
+     "value": 417
+    },
+    {
+     "year": 2024,
+     "value": 402
+    },
+    {
+     "year": 2025,
+     "value": 399
+    },
+    {
+     "year": 2026,
+     "value": 360
+    }
+   ],
+   "levels": [
+    66,
+    69,
+    55,
+    46,
+    56,
+    61,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "eqi": 351,
    "roll": 383,
    "rollDate": "2026-11-01",
@@ -8760,6 +16758,75 @@
    "boarding": false,
    "language": "All students taught in English/other setting",
    "donations": "Donations should not be requested, unless for a school camp",
+   "rolls": [
+    {
+     "year": 2014,
+     "value": 124
+    },
+    {
+     "year": 2015,
+     "value": 248
+    },
+    {
+     "year": 2016,
+     "value": 343
+    },
+    {
+     "year": 2017,
+     "value": 436
+    },
+    {
+     "year": 2018,
+     "value": 544
+    },
+    {
+     "year": 2019,
+     "value": 625
+    },
+    {
+     "year": 2020,
+     "value": 689
+    },
+    {
+     "year": 2021,
+     "value": 707
+    },
+    {
+     "year": 2022,
+     "value": 718
+    },
+    {
+     "year": 2023,
+     "value": 769
+    },
+    {
+     "year": 2024,
+     "value": 852
+    },
+    {
+     "year": 2025,
+     "value": 950
+    },
+    {
+     "year": 2026,
+     "value": 1056
+    }
+   ],
+   "levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    241,
+    238,
+    196,
+    203,
+    178
+   ],
    "eqi": 430,
    "roll": 1045,
    "rollDate": "2026-11-01",

@@ -17,6 +17,7 @@ export interface School {
   authority: 'state' | 'integrated'; area: Area; board: string; suburb: string; address: string
   lat: number; lng: number; gender: 'coed' | 'girls' | 'boys'; genderNote: string
   zoned: boolean; boarding: boolean; language: string; donations: string
+  rolls: { year: number; value: number }[]; levels: number[] | null
   eqi: number | null; roll: number | null; rollDate: string | null
   ethnicity: Record<'european' | 'maori' | 'pacific' | 'asian' | 'melaa' | 'other', number | null>
   international: number | null
@@ -31,4 +32,4 @@ export interface School {
     summary: Partial<Record<SummaryKey, string>> | null
   } | null
 }
-export interface Dataset { updated: { directory: string; ero: string; attainment: string }; schools: School[] }
+export interface Dataset { updated: { rolls: number; directory: string; ero: string; attainment: string }; schools: School[] }

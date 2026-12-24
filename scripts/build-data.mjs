@@ -7,6 +7,7 @@ const directory = await readJson(path('data/sources/directory.json'))
 const ero = await readJson(path('data/sources/ero.json'))
 const bandFile = await readJson(path('data/manual/ero-bands.json'), { records: [] })
 const attainment = await readJson(path('data/manual/attainment.json'))
+const rolls = await readJson(path('data/sources/rolls.json'))
 const errors = []
 const ids = new Set(directory.records.map((r) => r.School_Id))
 
@@ -86,6 +87,8 @@ const schools = directory.records.map((r) => {
     boarding: r.BoardingFacilities === 'Yes',
     language: r.Language_of_Instruction,
     donations: r.School_Donations,
+    // 每年 7 月 1 日的人数，以及最近一年 1–13 年级各多少人（按拨款年级）
+    rolls: rolls.schools[r.School_Id]?.rolls ?? [], levels: rolls.schools[r.School_Id]?.levels ?? null,
     eqi: num(r.EQi_Index), roll: num(r.Total), rollDate: r.Roll_Date?.slice(0, 10) ?? null,
     ethnicity: { european: r.European, maori: r.Maori, pacific: r.Pacific, asian: r.Asian, melaa: r.MELAA, other: r.Other },
     international: num(r.International),
@@ -104,9 +107,11 @@ if (errors.length) {
   process.exit(1)
 }
 await writeJson(path('src/data/schools.json'), {
-  updated: { directory: directory.retrieved, ero: ero.retrieved, attainment: attainment.retrieved },
+  updated: { rolls: rolls.latest, directory: directory.retrieved, ero: ero.retrieved, attainment: attainment.retrieved },
   schools,
 })
+const noRolls = schools.filter((s) => !s.rolls.length)
+if (noRolls.length) console.warn(`待办：没有历年人数的学校 ${noRolls.map((s) => s.id).join(', ')}（见 UPDATE.md 第 9 步）`)
 const c = (f) => schools.filter(f).length
 console.log(`输出 ${schools.length} 所：ERO 评级 ${c((s) => s.ero?.ratings)}，ERO 问答 ${c((s) => s.ero?.summary)}，ERO 达标档位 ${c((s) => s.bands?.reading?.band)}，NCEA ${c((s) => s.attainment)}`)
 if (stale.length || unextracted.length) console.warn(`待办：报告已更新或未提取档位的学校 ${[...new Set([...stale, ...unextracted])].join(', ')}（让 Claude/Codex 按 UPDATE.md 第 3 步处理）`)

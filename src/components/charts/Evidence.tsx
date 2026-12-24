@@ -1,8 +1,10 @@
 import type {ReactNode} from 'react'
+import {dataset} from '../../lib/data'
 import {l,Quote,useI18n} from '../../lib/i18n'
 import {AUTHORITY_LABEL,BAND_KEYS,BAND_LABEL,BAND_RANGE,ERO_KEYS,ERO_LABEL,ERO_LEVEL_LABEL,GENDER_LABEL,inLevel,latest,levelOf,metricByKey,smallCohort,STAGE_LABEL,SUMMARY_LABEL,type MetricKey} from '../../lib/metrics'
 import type {School,SummaryKey,BandKey,AttainmentKey} from '../../lib/types'
 import {SERIES} from '../shared'
+import {Bars} from './Bars'
 import {Trend,exams} from './Trend'
 
 export function Link({url,children}:{url?:string|null,children:ReactNode}){
@@ -26,6 +28,8 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
   const na=t(l('不适用','Not applicable'))
   const n=list.length+1
   const section=(title:string)=><tr><th colSpan={n} className="pt-7 pb-2 text-lg"><span className="sticky left-2">{title}</span></th></tr>
+  // 对比时所有学校用同一比例尺，柱高才可比
+  const most=(get:(s:School)=>number[])=>Math.max(1,...list.flatMap(get))
   let rowId=0
   const row=(name:string,cell:(s:School,i:number)=>ReactNode,hint?:string)=><tr key={rowId++} className="border-t border-line align-top">
     <th scope="row" className="sticky left-0 z-10 bg-surface px-2 py-3 font-medium">{name}{hint && <details className="text-xs font-normal text-muted"><summary className="py-2">{t(l('说明','About'))}</summary>{hint}</details>}</th>
@@ -33,7 +37,7 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
   </tr>
   function metric(k:MetricKey){
     const m=metricByKey[k]
-    const applies=(s:School)=>!m.levels.length||m.levels.some(k=>inLevel(s,k))||(drawer&&k==='attendance'&&!!s.bands?.attendance)
+    const applies=(s:School)=>!m.levels.length||m.levels.some(k=>inLevel(s,k))||(k==='attendance'&&!!s.bands?.attendance)
     const vals=list.filter(applies).map(m.get).filter(v=>v!==null)
     return row(t(m.label),(s,i)=>{
       if(!applies(s)) return na
@@ -78,7 +82,7 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
           {exams.map(metric)}
           {drawer?metric('vsExpected'):<tr><td colSpan={n}><Trend list={list}/></td></tr>}
           {drawer && metric('eroMean')}
-          {drawer && !junior(list[0]) && list[0].bands?.attendance && <>{row(source,bandSource)}{metric('attendance')}</>}
+          {!list.some(junior) && list.some(s=>s.bands?.attendance) && <>{row(source,bandSource)}{metric('attendance')}</>}
         </>}
         {section(t(l('ERO 教育评估','ERO review')))}
         {row(source,report)}
@@ -96,7 +100,11 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
         }))}
         {section(t(l('背景','Background')))}
         {row(source,s=><Link url={profile(s)}>{t(l('教育部目录','Education Counts'))}</Link>)}
-        {metric('roll')}{metric('eqi')}{metric('intlPct')}
+        {metric('roll')}
+        {row(t(l('历年人数','Roll history')),(s,i)=>s.rolls.length>1 && <Bars max={most(s=>s.rolls.map(p=>p.value))} data={s.rolls.map(p=>[String(p.year),p.value])} color={drawer?'var(--sea)':SERIES[i]}/>,t(l('每年 7 月 1 日的在校人数，来源：教育部。','Students on 1 July each year. Source: Ministry of Education.')))}
+        {metric('rollGrowth')}{metric('yearSize')}
+        {row(t(l('各年级人数','Students by year level')),(s,i)=>s.levels && s.stage!=='specialist' && <Bars max={most(s=>s.levels??[])} data={s.levels.flatMap((n,y):[string,number][]=>n?[[y===12?t(l('13 年级及以上','Year 13+')):t(l(`${y+1} 年级`,`Year ${y+1}`)),n]]:[])} color={drawer?'var(--sea)':SERIES[i]}/>,t(l(`${dataset.updated.rolls} 年 7 月，按教育部拨款年级统计，与实际分班略有出入：读到 6 年级的学校可能显示少量 7 年级学生。`,`July ${dataset.updated.rolls}, by Ministry funding year level. This can differ from actual classes: schools ending at Year 6 may show a few Year 7 students.`)))}
+        {metric('eqi')}{metric('intlPct')}
         <tr><td colSpan={n} className="p-2 text-muted">{t(l('族裔按人数列出，每人可计入多个族裔。','Ethnicity counts can include each student in more than one group.'))}</td></tr>
         {(Object.keys(groups) as (keyof typeof groups)[]).map(k=>row(t(groups[k]),s=>{
           const v=s.ethnicity[k]

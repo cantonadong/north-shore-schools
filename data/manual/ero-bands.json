@@ -573,6 +573,26 @@
    }
   },
   {
+   "schoolId": 1464,
+   "reportDate": "2026-11",
+   "reading": {
+    "band": 5,
+    "quote": "Most students meet or exceed curriculum expectations for their year level in reading."
+   },
+   "writing": {
+    "band": 4,
+    "quote": "A large majority of students meet or exceed curriculum expectations for their year level in writing."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Mathematics Doing well Most students meet or exceed curriculum expectations for their year level."
+   },
+   "attendance": {
+    "band": 4,
+    "quote": "A large majority of students attend school regularly. Regular attendance is improving."
+   }
+  },
+  {
    "schoolId": 1481,
    "reportDate": "2026-07",
    "reading": {
@@ -894,6 +914,26 @@
    "attendance": {
     "band": 3,
     "quote": "A small majority of students attend school regularly."
+   }
+  },
+  {
+   "schoolId": 4204,
+   "reportDate": "2024-11",
+   "reading": {
+    "band": 5,
+    "quote": "Most students achieve at or above expected curriculum levels in reading, writing and mathematics; achievement information shows that this has been sustained since 2021."
+   },
+   "writing": {
+    "band": 5,
+    "quote": "Most students achieve at or above expected curriculum levels in reading, writing and mathematics; achievement information shows that this has been sustained since 2021."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Most students achieve at or above expected curriculum levels in reading, writing and mathematics; achievement information shows that this has been sustained since 2021."
+   },
+   "attendance": {
+    "band": null,
+    "quote": "The majority of learners attend school regularly; school attendance rates do not yet meet the Ministry of Education’s target for regular attendance."
    }
   },
   {

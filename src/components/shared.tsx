@@ -1,4 +1,4 @@
-import { ERO_KEYS, ERO_LABEL, ERO_LEVEL_LABEL } from '../lib/metrics'
+import { concerns, ERO_KEYS, ERO_LABEL, ERO_LEVEL_LABEL } from '../lib/metrics'
 import { l, useI18n } from '../lib/i18n'
 import type { State } from '../lib/query'
 import type { School } from '../lib/types'
@@ -31,6 +31,13 @@ export function TideStrip({ school, height = 26, className = '' }: { school: Sch
       ))}
     </span>
   )
+}
+
+/** 低于质量底线的标记；悬停可看理由 */
+export function LowBadge({ school }: { school: School }) {
+  const { t } = useI18n()
+  const why = concerns(school)
+  return why.length ? <span title={why.map(t).join('; ')} className="rounded bg-sunken px-1.5 py-0.5 text-xs font-medium text-ink ring-1 ring-muted">{t(l('不推荐', 'Not recommended'))}</span> : null
 }
 
 export const EmptyNote = ({ children }: { children: React.ReactNode }) => (

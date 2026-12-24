@@ -1704,6 +1704,88 @@
    "ratings": null,
    "summary": null
   },
+  "1464": {
+   "title": "Riverhead School",
+   "pageUrl": "https://www.ero.govt.nz/institution/1464/",
+   "reports": [
+    {
+     "type": "School Report",
+     "date": "2026-11"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2023-05"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2023-05"
+    }
+   ],
+   "report": {
+    "date": "2026-11",
+    "url": "https://www.ero.govt.nz/media/tstox25u/school-report-riverhead-school-1464.pdf"
+   },
+   "reportUrl": "https://www.ero.govt.nz/media/tstox25u/school-report-riverhead-school-1464.pdf",
+   "ratings": {
+    "leadership": {
+     "level": 4,
+     "note": "Leadership effectively establishes the conditions, systems and culture that support sustained improvement and positive outcomes for learners."
+    },
+    "teaching": {
+     "level": 4,
+     "note": "Teaching practices are consistently high quality and contribute to high levels of student success across the school."
+    },
+    "curriculum": {
+     "level": 4,
+     "note": "Students have rich opportunities to learn across the breadth and depth of the curriculum. There is a consistent focus on supporting learners to gain skills in literacy and mathematics."
+    },
+    "assessment": {
+     "level": 4,
+     "note": "Systems for tracking and evaluating progress and achievement are robust and inform planning for improvement."
+    },
+    "progress": {
+     "level": 4,
+     "note": "School systems effectively monitor and respond to learner progress, resulting in most students making more than expected progress."
+    },
+    "equity": {
+     "level": 4,
+     "note": "Outcomes are equitable for all groups of learners. The school is making very good progress in lifting outcomes for all students."
+    },
+    "additionalNeeds": {
+     "level": 4,
+     "note": "Systems to identify and support students with additional needs are robust and consistently applied."
+    },
+    "improvement": {
+     "level": 4,
+     "note": "School planning is deeply embedded across leadership and teaching teams, driving sustained improvement in learner outcomes and equity-focused practices."
+    },
+    "governance": {
+     "level": 4,
+     "note": "Governance practices are very well established and support ongoing improvement and the monitoring of progress against strategic goals. Outcomes for students"
+    },
+    "engagement": {
+     "level": 4,
+     "note": "An inclusive culture helps learners feel valued and supported in a school culture that strongly promotes wellbeing and inclusion."
+    },
+    "achievement": {
+     "level": 3,
+     "note": "Overall achievement is generally strong. Most learners achieve at expected levels, and outcomes are improving over time."
+    },
+    "literacy": {
+     "level": 3,
+     "note": "Most students meet or exceed curriculum expectations for their year level in reading. A large majority of students meet or exceed curriculum expectations for their year level in writing."
+    },
+    "numeracy": {
+     "level": 3,
+     "note": "Most students meet or exceed curriculum expectations for their year level."
+    },
+    "attendance": {
+     "level": 3,
+     "note": "A large majority of students attend school regularly. Regular attendance is improving."
+    }
+   },
+   "summary": null
+  },
   "1481": {
    "title": "Sherwood School (Auckland)",
    "pageUrl": "https://www.ero.govt.nz/institution/1481/",
@@ -2395,6 +2477,35 @@
     "inclusion": "The school successfully promotes learners’ engagement, wellbeing and inclusion.",
     "community": "The school reports usefully and accurately to parents / whānau about their child’s learning, achievement and progress. The school responds well to a wide range of information gathered through community consultation, to inform strategic planning and curriculum decisions."
    }
+  },
+  "4204": {
+   "title": "Hare Krishna School",
+   "pageUrl": "https://www.ero.govt.nz/institution/4204/",
+   "reports": [
+    {
+     "type": "Evaluation Report",
+     "date": "2024-11"
+    },
+    {
+     "type": "School Report",
+     "date": "2024-11"
+    },
+    {
+     "type": "Board Assurance Report",
+     "date": "2022-09"
+    },
+    {
+     "type": "Profile Report",
+     "date": "2022-09"
+    }
+   ],
+   "report": {
+    "date": "2024-11",
+    "url": "https://www.ero.govt.nz/institution/4204/hare-krishna-school/?reportId=376c06c6-22de-44b2-a84a-9f9733aa9de2&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555"
+   },
+   "reportUrl": null,
+   "ratings": null,
+   "summary": null
   },
   "6763": {
    "title": "Whangaparaoa College",

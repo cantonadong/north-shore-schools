@@ -5,8 +5,10 @@ import type { Area, AttainmentKey, Band, BandKey, EroKey, EroLevel, Level, Schoo
 
 export const LEVEL_LABEL: Record<Level, L> = { primary: l('小学', 'Primary'), intermediate: l('初中', 'Intermediate'), secondary: l('高中', 'Secondary'), specialist: l('特教', 'Specialist') }
 export const levelOf = (s: School): Level => (s.stage === 'composite' ? 'secondary' : s.stage)
-/** 一贯制学校（1–13 年级）也招小学生，因此同时出现在小学和高中两栏 */
-export const inLevel = (s: School, level: Level) => levelOf(s) === level || (level === 'primary' && s.stage === 'composite')
+export const LEVEL_YEARS: Partial<Record<Level, string>> = { primary: '1–6', intermediate: '7–8', secondary: '9–13' }
+/** 一所学校可以出现在多栏：一贯制学校也招小学生；初中栏包含所有开设 7–8 年级的学校，不只是独立初中 */
+export const inLevel = (s: School, level: Level) =>
+  levelOf(s) === level || (level === 'primary' && s.stage === 'composite') || (level === 'intermediate' && s.stage !== 'specialist' && !!s.years && s.years[0] <= 7 && s.years[1] >= 8)
 export const STAGE_LABEL: Record<Stage, L> = { primary: l('小学', 'Primary'), intermediate: l('初中', 'Intermediate'), secondary: l('高中', 'Secondary'), composite: l('一贯制', 'Composite'), specialist: l('特教', 'Specialist') }
 export const AREA_LABEL: Record<Area, L> = { core: l('北岸核心', 'North Shore'), hibiscus: l('Hibiscus Coast', 'Hibiscus Coast'), northwest: l('Hobsonville 一带', 'Hobsonville area'), rodney: l('Rodney 邻近', 'Nearby Rodney') }
 export const AUTHORITY_LABEL = { state: l('公立', 'State'), integrated: l('特色公立（多为教会学校）', 'State integrated') } as const
@@ -60,6 +62,37 @@ export const l3Trend = (s: School) => {
   return p && p.length > 1 && !smallCohort(s) ? p[p.length - 1].value - p[0].value : null
 }
 
+/** 全国 2025 年离校生达成率（%）。来源：RNZ 引用教育部数据，2026-07-30，见 UPDATE.md 第 5 步 */
+export const NATIONAL = { year: 2025, l2: 78, l3: 59 }
+/** 学校数据不变，每所只判断一次 */
+const judged = new WeakMap<School, L[]>()
+const CORE_ERO: EroKey[] = ['achievement', 'progress', 'literacy', 'numeracy', 'teaching', 'leadership']
+/** 不推荐的理由；空数组 = 没有理由。只看官方数据，缺数据绝不算理由，也不采用网络评论 */
+export function concerns(s: School): L[] {
+  const known = judged.get(s)
+  if (known) return known
+  const out: L[] = []
+  judged.set(s, out)
+  const mean = basicsMean(s)
+  if (mean !== null && mean < 4) out.push(l(`读写数三科平均档位 ${mean.toFixed(1)}/6，低于本站设定的 4/6（第 4 档是“大部分学生达标”）`, `Average band for reading, writing and maths is ${mean.toFixed(1)}/6, below our threshold of 4/6 (band 4 means a “large majority” at the expected level)`))
+  if (!smallCohort(s))
+    for (const k of ['l2', 'l3'] as const) {
+      const v = latest(s, k)?.value
+      if (v !== undefined && v < NATIONAL[k]) out.push(l(`${ATTAINMENT_LABEL[k].zh}达成率 ${v}%，低于全国的 ${NATIONAL[k]}%`, `${ATTAINMENT_LABEL[k].en} rate of ${v}% is below the national ${NATIONAL[k]}%`))
+    }
+  for (const k of CORE_ERO) if (s.ero?.ratings?.[k].level === 1) out.push(l(`ERO 将“${ERO_LABEL[k].zh}”评为“需改进”`, `ERO rated ${ERO_LABEL[k].en.toLowerCase()} “Improvement required”`))
+  return out
+}
+
+/** 最近一次 7 月人数相对五年前的变化（%）。基数不足 50 人时百分比没有意义 */
+export const rollGrowth = (s: School) => {
+  const now = s.rolls.at(-1)
+  const then = now && s.rolls.find((p) => p.year === now.year - 5)
+  return now && then && then.value >= 50 ? (100 * (now.value - then.value)) / then.value : null
+}
+/** 平均每个年级多少人 */
+export const yearSize = (s: School) => (s.years && s.rolls.length && s.stage !== 'specialist' ? s.rolls.at(-1)!.value / (s.years[1] - s.years[0] + 1) : null)
+
 export function fitLine(pts: [number, number][]) {
   const n = pts.length
   const mx = pts.reduce((a, p) => a + p[0], 0) / n
@@ -77,7 +110,7 @@ export const eqiFit = fitLine(eligible.map((s) => [s.eqi!, latest(s, 'l3')!.valu
 export const vsExpected = (s: School) =>
   s.eqi !== null && latest(s, 'l3') && !smallCohort(s) ? latest(s, 'l3')!.value - (eqiFit.intercept + eqiFit.slope * s.eqi) : null
 
-export type MetricKey = AttainmentKey | BandKey | 'basics' | 'eroMean' | 'l3Trend' | 'vsExpected' | 'eqi' | 'roll' | 'intlPct'
+export type MetricKey = AttainmentKey | BandKey | 'basics' | 'eroMean' | 'l3Trend' | 'vsExpected' | 'eqi' | 'roll' | 'intlPct' | 'rollGrowth' | 'yearSize'
 export interface Metric {
   key: MetricKey
   label: L
@@ -111,8 +144,8 @@ export const METRICS: Metric[] = [
   band('maths', l('数学达标', 'Maths'), '达到或超过课程标准水平的学生比例档位。' + bandNote.zh, 'Share of learners at or above the expected curriculum level in maths.' + bandNote.en),
   band('attendance', l('正常出勤', 'Regular attendance'), '正常出勤的学生比例档位。' + bandNote.zh, 'Share of learners attending regularly.' + bandNote.en),
   att('ue', l('UE', 'UE'), '离校生中获得大学入学资格的比例。部分学校无公开数据。', 'Share of leavers with University Entrance. Not published for some schools.', l('来源：Kiwiblog 转载的教育部数据。', 'Source: Ministry data republished by Kiwiblog.')),
-  att('l3', l('L3', 'L3'), '离校生中至少达到 NCEA 3 级或同等水平的比例。', 'Share of leavers with at least NCEA Level 3 or equivalent.'),
-  att('l2', l('L2', 'L2'), '离校生中至少达到 NCEA 2 级或同等水平的比例。', 'Share of leavers with at least NCEA Level 2 or equivalent.'),
+  att('l3', l('L3', 'L3'), `离校生中至少达到 NCEA 3 级或同等水平的比例。全国 ${NATIONAL.year} 年为 ${NATIONAL.l3}%。`, `Share of leavers with at least NCEA Level 3 or equivalent. National ${NATIONAL.year}: ${NATIONAL.l3}%.`),
+  att('l2', l('L2', 'L2'), `离校生中至少达到 NCEA 2 级或同等水平的比例。全国 ${NATIONAL.year} 年为 ${NATIONAL.l2}%。`, `Share of leavers with at least NCEA Level 2 or equivalent. National ${NATIONAL.year}: ${NATIONAL.l2}%.`),
   att('l1', l('L1', 'L1'), '离校生中至少达到 NCEA 1 级或同等水平的比例。', 'Share of leavers with at least NCEA Level 1 or equivalent.'),
   att('retention17', l('留校', 'Retention'), '离校生中读到 17 岁或以上才离校的比例。', 'Share of leavers who stayed to age 17 or older.'),
   att('degree', l('读学位', 'Degree'), '离校一年后在新西兰就读学士或以上课程的比例。最新一届是 2024 年离校生；出国留学或间隔年的学生不计入。', 'Share of leavers studying at bachelor level or above in New Zealand one year after leaving. Latest cohort: 2024 leavers. Study overseas and gap years are not counted.'),
@@ -122,13 +155,15 @@ export const METRICS: Metric[] = [
   { key: 'l3Trend', label: l('三年变化', 'Three-year change'), short: l('变化', 'Change'), group: 'derived', levels: ['secondary'], better: 1, scale: null, get: l3Trend, format: pp, hint: l('NCEA 3 级达成率从最早到最新一年的变化（百分点），通常为 2023 至 2025 年。', 'Change in the NCEA Level 3 rate from the first to the latest year (percentage points), usually 2023 to 2025.') },
   { key: 'eqi', label: l('公平指数 EQI', 'Equity Index (EQI)'), short: l('EQI', 'EQI'), group: 'context', levels: [], better: 0, scale: [344, 569], get: (s) => s.eqi, format: (v) => String(v), hint: l('344–569，越高表示学生面临的社会经济障碍越多。它不衡量学校质量。', '344–569. Higher means students face more socio-economic barriers. It does not measure school quality.') },
   { key: 'roll', label: l('在校人数', 'Roll'), short: l('人数', 'Roll'), group: 'context', levels: [], better: 0, scale: null, get: (s) => s.roll, format: (v) => v.toLocaleString('en-NZ'), hint: l('教育部目录中的最新在册人数。', 'Latest roll in the Ministry directory.') },
+  { key: 'yearSize', label: l('平均每年级人数', 'Students per year level'), short: l('每年级', 'Per year'), group: 'context', levels: ['primary', 'intermediate', 'secondary'], better: 0, scale: null, get: yearSize, format: (v) => Math.round(v).toLocaleString('en-NZ'), hint: l('7 月在校人数除以开设的年级数，反映同龄人规模。不是班级人数，教育部不公布每校班级人数。', 'July roll divided by the number of year levels taught: the size of the peer group. This is not class size, which the Ministry does not publish by school.') },
+  { key: 'rollGrowth', label: l('五年人数变化', 'Five-year roll change'), short: l('五年增减', '5-yr roll'), group: 'context', levels: ['primary', 'intermediate', 'secondary'], better: 0, scale: null, get: rollGrowth, format: (v) => `${pp(v)}%`, hint: l('最近一次 7 月人数与五年前相比。增减可能来自社区人口、学区调整或新建学校，不代表好坏。建校不足五年或当时不足 50 人的学校不计算。', 'Latest July roll compared with five years earlier. Changes can reflect local population, zone changes or new schools, not quality. Not calculated for schools under five years old or with fewer than 50 students then.') },
   { key: 'intlPct', label: l('国际生占比', 'International students'), short: l('国际生', 'Intl'), group: 'context', levels: [], better: 0, scale: null, get: (s) => (s.roll && s.international !== null ? (100 * s.international) / s.roll : null), format: pct, hint: l('国际付费学生占在校人数的比例。', 'International fee-paying students as a share of the roll.') },
 ]
 export const metricsFor = (level: Level) => METRICS.filter((m) => !m.levels.length || m.levels.includes(level))
 export const metricByKey = Object.fromEntries(METRICS.map((m) => [m.key, m])) as Record<MetricKey, Metric>
 
 // ---- 综合分：用户自定权重 ----
-export type WeightKey = Exclude<MetricKey, 'basics' | 'l1' | 'tertiary' | 'eqi' | 'roll' | 'intlPct'>
+export type WeightKey = Exclude<MetricKey, 'basics' | 'l1' | 'tertiary' | 'eqi' | 'roll' | 'intlPct' | 'rollGrowth' | 'yearSize'>
 export type Weights = Record<WeightKey, number>
 export const WEIGHT_KEYS: WeightKey[] = ['reading', 'writing', 'maths', 'attendance', 'ue', 'l3', 'l2', 'retention17', 'degree', 'eroMean', 'vsExpected', 'l3Trend']
 const weights = (w: Partial<Weights>) => Object.fromEntries(WEIGHT_KEYS.map((k) => [k, w[k] ?? 0])) as Weights

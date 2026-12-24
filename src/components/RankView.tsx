@@ -4,7 +4,7 @@ import { l, Quote, useI18n } from '../lib/i18n'
 import { AUTHORITY_LABEL, BAND_KEYS, BAND_LABEL, BAND_RANGE, metricByKey, metricsFor, smallCohort, type MetricKey } from '../lib/metrics'
 import type { Row, SortKey } from '../lib/query'
 import type { BandKey, School } from '../lib/types'
-import { TideStrip, type ViewProps } from './shared'
+import { LowBadge, TideStrip, type ViewProps } from './shared'
 import { activeFilters, clearFilters } from './FilterPanel'
 import { WeightPanel } from './WeightPanel'
 import { Distribution } from './Distribution'
@@ -41,7 +41,7 @@ export function RankView(props:ViewProps & {rows:Row[]}) {
   const junior = level==='primary' || level==='intermediate'
   const columns:MetricKey[] = junior ? BAND_KEYS : ['l3','ue','degree','eqi']
   const metric = sort==='score'||sort==='name'?null:metricByKey[sort]
-  const diverges = sort==='l3Trend'||sort==='vsExpected'
+  const diverges = sort==='l3Trend'||sort==='vsExpected'||sort==='rollGrowth'
   const extent = Math.max(1,...rows.map(r=>Math.abs(r.value ?? 0)))
   const [lo,hi] = metric?.scale ?? [diverges?-extent:0,sort==='score'?100:extent]
   const choose = (key:SortKey)=>set({sort:key,dir:key===sort?(dir==='asc'?'desc':'asc'):key==='name'?'asc':'desc'})
@@ -63,13 +63,13 @@ export function RankView(props:ViewProps & {rows:Row[]}) {
     const end = 100*((value ?? lo)-lo)/(hi-lo)
     const action = selected?l(`从对比移除 ${s.name}`,`Remove ${s.name} from comparison`):l(`加入对比 ${s.name}`,`Add ${s.name} to comparison`)
     return <motion.article key={s.id} layout={reduced?false:'position'} transition={{duration:0.2}}
-      onClick={()=>set({open:s.id})} className={grid+' grid cursor-pointer grid-cols-[2.5rem_minmax(0,1fr)_40px] border-t border-line py-5 hover:bg-bg @min-[940px]:py-3.5'}>
+      onClick={()=>set({open:s.id})} className={grid+' grid cursor-pointer [content-visibility:auto] [contain-intrinsic-size:auto_110px] grid-cols-[2.5rem_minmax(0,1fr)_40px] border-t border-line py-5 hover:bg-bg @min-[940px]:py-3.5'}>
       <div className="self-start text-center tabular-nums @min-[940px]:row-span-2 @min-[940px]:self-center">
         <span className="text-2xl font-semibold tracking-tight text-sea">{rank ?? (sort==='name'?'':'–')}</span>
         {tied && <span className="block text-xs text-muted">{t(l('并列','Tied'))}</span>}
       </div>
       <div className="min-w-0">
-        <button className="min-h-10 text-left text-base font-semibold leading-snug hover:text-sea @min-[940px]:min-h-0">{s.name}</button>
+        <button className="min-h-10 text-left text-base font-semibold leading-snug hover:text-sea @min-[940px]:min-h-0">{s.name}</button> <LowBadge school={s}/>
         <p className="text-xs leading-5 text-muted">{[s.suburb,s.years && t(l(`${s.years.join('–')} 年级`,`Years ${s.years.join('–')}`)),t(s.authority==='integrated'?l('特色公立','State integrated'):AUTHORITY_LABEL.state),t(l(`${s.roll ?? '–'} 人`,`Roll ${s.roll ?? '–'}`)),small && t(l('样本小','Small cohort'))].filter(Boolean).join(' · ')}</p>
       </div>
       <button aria-label={t(action)} title={t(action)} aria-pressed={selected} onClick={e=>{e.stopPropagation();toggleCompare(s.id)}}

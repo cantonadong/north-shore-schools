@@ -1,10 +1,10 @@
 import {useState} from 'react'
 import {schoolById,schools} from '../lib/data'
 import {l,useI18n} from '../lib/i18n'
-import {LEVELS,LEVEL_LABEL,inLevel,levelOf,metricsFor,metricByKey,smallCohort} from '../lib/metrics'
+import {LEVELS,LEVEL_LABEL,concerns,inLevel,levelOf,metricsFor,metricByKey,smallCohort} from '../lib/metrics'
 import {MAX_COMPARE} from '../lib/query'
 import type {School} from '../lib/types'
-import {SERIES,type ViewProps} from './shared'
+import {LowBadge,SERIES,type ViewProps} from './shared'
 import {Evidence,Tags} from './charts/Evidence'
 
 const presets={primary:[[1242,1387,1343],[1231,1244,1573],[1226,1541,1260]],intermediate:[[1386,1396,1524]],secondary:[[28,38,37,36]],specialist:[]}
@@ -18,8 +18,10 @@ export default function CompareView({state,set,toggleCompare}:ViewProps){
   // 一贯制学校属于两个学段：优先用当前栏目的学段作共同口径
   const shared=[level,...LEVELS].find(k=>list.every(s=>inLevel(s,k)))
   const mixed=list.length>0 && !shared
-  const pool=schools.filter(s=>levelOf(s)===level)
-  const sets=presets[level].map(resolve).filter(group=>group.length>1)
+  // 已选中或从链接带来的学校保留；建议和搜索遵守“不推荐默认隐藏”
+  const visible=schools.filter(s=>state.showLow||!concerns(s).length)
+  const pool=visible.filter(s=>levelOf(s)===level)
+  const sets=presets[level].map(ids=>resolve(ids).filter(s=>visible.includes(s))).filter(group=>group.length>1)
   for(let i=0;sets.length<3 && i<pool.length;i++){
     const group=pool.slice(i,i+3)
     if(group.length>1 && !sets.some(g=>g.length===group.length && group.every(s=>g.includes(s)))) sets.push(group)
@@ -56,13 +58,13 @@ export default function CompareView({state,set,toggleCompare}:ViewProps){
       <summary className="py-3 font-medium text-sea">{t(l('添加学校（最多四所）','Add schools (up to four)'))}</summary>
       <input type="search" value={q} onChange={e=>search(e.target.value)} aria-label={t(l('搜索学校','Search schools'))} placeholder={t(l('校名或街区','School or suburb'))} className="min-h-10 w-full rounded-lg bg-surface px-3"/>
       <div className="max-h-56 overflow-auto">{LEVELS.map(k=>{
-        const matches=schools.filter(s=>levelOf(s)===k&&!list.includes(s)&&(s.name+' '+s.suburb).toLowerCase().includes(q.trim().toLowerCase()))
-        return matches.length>0 && <div key={k}><h3 className="py-2 font-semibold">{t(LEVEL_LABEL[k])}</h3>{matches.map(s=><button key={s.id} className="min-h-10 px-2 text-left hover:bg-sea-soft" onClick={()=>{toggleCompare(s.id);search('')}}>+ {s.name}</button>)}</div>
+        const matches=visible.filter(s=>levelOf(s)===k&&!list.includes(s)&&(s.name+' '+s.suburb).toLowerCase().includes(q.trim().toLowerCase()))
+        return matches.length>0 && <div key={k}><h3 className="py-2 font-semibold">{t(LEVEL_LABEL[k])}</h3>{matches.map(s=><button key={s.id} className="min-h-10 px-2 text-left hover:bg-sea-soft" onClick={()=>{toggleCompare(s.id);search('')}}>+ {s.name} <LowBadge school={s}/></button>)}</div>
       })}</div>
     </details>}
     {!!list.length && <Evidence list={list} header={(s,i)=><>
       <button className="float-right size-10" aria-label={t(l('移除 '+s.name,'Remove '+s.name))} onClick={()=>toggleCompare(s.id)}>×</button>
-      <button className="min-h-10 text-left" onClick={()=>set({open:s.id})}><i className="inline-block size-3 rounded-full" style={{background:SERIES[i]}}/> {s.name}</button>
+      <button className="min-h-10 text-left" onClick={()=>set({open:s.id})}><i className="inline-block size-3 rounded-full" style={{background:SERIES[i]}}/> {s.name}</button> <LowBadge school={s}/>
       <Tags s={s}/>
     </>}/>}
   </section>

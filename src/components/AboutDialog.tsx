@@ -1,7 +1,7 @@
 import type { Ref } from 'react'
 import { dataset } from '../lib/data'
 import { l, useI18n } from '../lib/i18n'
-import { BAND_LABEL, BAND_RANGE, METRICS } from '../lib/metrics'
+import { BAND_LABEL, BAND_RANGE, METRICS, NATIONAL } from '../lib/metrics'
 
 export function AboutDialog({ref}:{ref:Ref<HTMLDialogElement>}) {
   const {t} = useI18n()
@@ -12,10 +12,13 @@ export function AboutDialog({ref}:{ref:Ref<HTMLDialogElement>}) {
       <button className="min-h-10 rounded-lg bg-sunken px-4">{t(l('关闭','Close'))}</button>
     </form>
     <div className="space-y-3 py-4">
-      <p>{t(l('收录公立与特色公立学校，不含私立和特许学校。默认显示传统北岸。可另选 Hibiscus Coast（Hibiscus and Bays 南纬 36.67° 以北）、上港桥西侧（Hobsonville、Whenuapai、West Harbour）和 Rodney 邻近的四所小学（Ahutoetoe、Coatesville、Dairy Flat、Wainui）。','Includes state and state integrated schools, excluding private and charter schools. The default area is the traditional North Shore. Optional areas cover the Hibiscus Coast (Hibiscus and Bays north of 36.67° S), western Upper Harbour (Hobsonville, Whenuapai and West Harbour) and four nearby Rodney primary schools (Ahutoetoe, Coatesville, Dairy Flat and Wainui).'))}</p>
+      <p>{t(l('收录公立与特色公立学校，不含私立和特许学校。区域包括传统北岸、Hibiscus Coast（Hibiscus and Bays 南纬 36.67° 以北）、上港桥西侧（Hobsonville、Whenuapai、West Harbour）和 Rodney 邻近的六所学校（Ahutoetoe、Coatesville、Dairy Flat、Riverhead、Wainui、Hare Krishna）。','Includes state and state integrated schools, excluding private and charter schools. Areas cover the traditional North Shore, the Hibiscus Coast (Hibiscus and Bays north of 36.67° S), western Upper Harbour (Hobsonville, Whenuapai and West Harbour) and six nearby Rodney schools (Ahutoetoe, Coatesville, Dairy Flat, Riverhead, Wainui and Hare Krishna).'))}</p>
+      <h3 className="font-semibold">{t(l('“不推荐”是怎么定的','How “not recommended” is decided'))}</h3>
+      <p>{t(l(`这是本站的判断，不是官方结论。满足任意一条就会标记，并默认隐藏：读写数三科平均低于 4/6；NCEA 2 级低于全国的 ${NATIONAL.l2}% 或 3 级低于 ${NATIONAL.l3}%（离校生不足 20 人的不判断）；ERO 在学业、进步、读写、数学、教学或领导力上评为“需改进”。缺少数据不会被标记。网络评论零散且无法核实，没有采用。`,`This is our judgement, not an official finding. A school is marked and hidden by default if any of these apply: reading, writing and maths average below 4/6; NCEA Level 2 below the national ${NATIONAL.l2}% or Level 3 below ${NATIONAL.l3}% (not judged with fewer than 20 leavers); or ERO rates achievement, progress, literacy, numeracy, teaching or leadership “Improvement required”. Missing data never counts against a school. Online comments are scattered and unverifiable, so they are not used.`))}</p>
       <h3 className="font-semibold">{t(l('来源与采集日期','Sources and collection dates'))}</h3>
       <ul className="list-disc space-y-2 pl-5">
         <li>{t(l(`${directory} · 教育部学校目录（data.govt.nz），源数据每晚更新。`,`${directory} · Ministry school directory on data.govt.nz, refreshed nightly at source.`))}</li>
+        <li>{t(l(`${dataset.updated.rolls} 年 7 月 · 教育部“每校在校人数”文件（2010 年起），用于历年人数和各年级人数。在校总人数取自学校目录，日期更新，所以两者略有不同。`,`July ${dataset.updated.rolls} · Ministry Student Rolls by School file (from 2010), used for roll history and year levels. The headline roll comes from the more recent school directory, so the two differ slightly.`))}</li>
         <li>{t(l('学区边界 · 教育部 Enrolment Scheme Master 文件（CC BY 3.0 NZ），已转换格式并略作简化（容差约 2 米），版本日期见地图。以学校公布为准。','Zone boundaries · Ministry Enrolment Scheme Master file (CC BY 3.0 NZ), converted and simplified to a tolerance of about 2 metres. The map shows the file version. The school has the final say.'))}</li>
         <li>{t(l(`${ero} · 教育评估署（ERO）学校报告。达标档位附逐字原文。中文由 AI 翻译，以英文原文为准。`,`${ero} · Education Review Office (ERO) school reports. Achievement bands include verbatim quotes. English originals take precedence over AI translations into Chinese.`))}</li>
         <li>{t(l(`${attainment} · 教育部 Education Counts 离校生数据取自搜索摘录，用人数反算核对。大学入学资格（UE）数据由 Kiwiblog 转载。`,`${attainment} · Ministry school leaver data from Education Counts search excerpts, checked against student counts. University Entrance data comes via Kiwiblog.`))}</li>

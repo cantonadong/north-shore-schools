@@ -9,8 +9,8 @@ export const path = (...p) => join(ROOT, ...p)
 export const DIRECTORY_RESOURCE = '4b292323-9fcc-41f8-814b-3c7b19cf14b3'
 
 const BOARDS = ['Devonport-Takapuna', 'Kaipātiki', 'Upper Harbour', 'Hibiscus and Bays']
-// 行政上属 Rodney、但紧邻北岸的小学：Ahutoetoe、Coatesville、Dairy Flat、Wainui
-const NEARBY = [764, 1252, 1258, 1552]
+// 行政上属 Rodney、但紧邻北岸的公立学校：Ahutoetoe、Coatesville、Dairy Flat、Riverhead、Wainui、Hare Krishna（特色公立）
+const NEARBY = [764, 1252, 1258, 1464, 1552, 4204]
 // 公立 = State + State Integrated（特色公立，多为教会学校）。私立与特许学校不收录。
 const AUTHORITIES = { State: 'state', 'State : Integrated': 'integrated' }
 

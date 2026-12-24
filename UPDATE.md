@@ -29,6 +29,9 @@ node scripts/list-untranslated.mjs
 按 `docs/codex/01-attainment.md` 更新 `data/manual/attainment.json`。
 Education Counts 会拒绝自动请求（403）：不要伪装浏览器绕过，用搜索摘录，或请用户在浏览器里打开后把数据存到 `data/inbox/`。
 
+同时更新 `src/lib/metrics.ts` 里的 `NATIONAL`（全国 2 级、3 级达成率，“不推荐”的判定线）。2025 年数值来源：
+https://www.odt.co.nz/news/national/rise-in-school-leavers-with-no-qualifications-gurbtnkl
+
 ## 6. 校验并构建
 ```
 npm run data:build
@@ -52,6 +55,15 @@ npm run data:zones
 ```
 收录学校增减后也要重跑。注意 zip 内 Readme.txt 列出的本期改动，以及尚未生效的新边界（地图会标出生效日期）。
 不要改用 Eagle Technology 的 ArcGIS 图层：它更旧、经过简化，条款还要求配合 ArcGIS 软件使用。
+
+## 9. 历年人数（每年约 9–10 月，教育部公布 7 月人数后）
+同样用 CentBrowser 打开链接下载，再复制为 `data/inbox/student-rolls-by-school.xlsx`：
+https://www.educationcounts.govt.nz/statistics/school-rolls/downloads/student-rolls-by-school.xlsx
+```
+npm run data:rolls
+npm run data:build
+```
+脚本会与目录人数比较。目录日期更晚，小学略少、中学略多属正常；差距超过两成要核实（Vanguard Military School 年中离校多，2026 年差 23%，属已知情况）。
 
 ## 原则
 - 没有数据就留空。不估算、不插值、不凭记忆填。

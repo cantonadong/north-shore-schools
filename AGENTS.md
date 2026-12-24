@@ -15,4 +15,6 @@ src/components 界面
 - 开发：`npm run dev`（端口 5199）；测试：`npm test`；构建：`npm run build`
 - 界面文字一律写成 `t(l('中文', 'English'))`；ERO 英文原文用 `<Quote>` 显示
 - 颜色只用 `src/index.css` 里的令牌
+- 初中栏 = 所有开设 7–8 年级的学校，不只是独立初中；一所学校可以出现在多栏（`inLevel`）
+- “不推荐”规则只在 `concerns()`：只用官方数据，缺数据不算理由，不采用网络评论
 - 数据缺失显示"–"，绝不显示 0，也绝不编造

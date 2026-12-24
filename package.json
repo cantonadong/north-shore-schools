@@ -13,6 +13,7 @@
     "data:audit": "node scripts/audit.mjs",
     "data:build": "node scripts/build-data.mjs",
     "data:zones": "node scripts/build-zones.mjs",
+    "data:rolls": "node scripts/build-rolls.mjs",
     "data:update": "npm run data:directory && npm run data:ero && npm run data:build"
   },
   "dependencies": {
@@ -21,14 +22,14 @@
     "maplibre-gl": "^6.23.1",
     "motion": "^15.0.3",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1",
-    "recharts": "^3.11.3"
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.4.0",
+    "fflate": "^0.8.4",
     "gdal3.js": "^2.8.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.1.2",

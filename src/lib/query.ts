@@ -1,6 +1,6 @@
 // 筛选 + 排序 + URL 状态（可分享链接）
 import { schoolById } from './data'
-import { inLevel, LEVELS, type MetricKey, metricByKey, metricsFor, PRESETS, type Score, scoreOf, smallCohort, WEIGHT_KEYS, weightKeysFor, type Weights } from './metrics'
+import { concerns, inLevel, LEVELS, type MetricKey, metricByKey, metricsFor, PRESETS, type Score, scoreOf, smallCohort, WEIGHT_KEYS, weightKeysFor, type Weights } from './metrics'
 import type { Area, Level, School } from './types'
 
 export type View = 'rank' | 'map' | 'scatter' | 'compare'
@@ -9,14 +9,16 @@ export interface State {
   view: View
   q: string
   level: Level
-  /** 小学读到几年级：6 = Contributing，8 = Full Primary 或一贯制 */
-  upTo: 'any' | '6' | '8'
+  /** 年级范围。小学：6 = 读到 6 年级，8 = 读到 8 年级或更高；初中：mid = 只有 7–8 年级，low = 从小学读上来，high = 可继续读高年级 */
+  upTo: 'any' | '6' | '8' | 'mid' | 'low' | 'high'
   areas: Area[]
   authority: ('state' | 'integrated')[]
   gender: ('coed' | 'girls' | 'boys')[]
   zone: 'any' | 'yes' | 'no'
   hasEro: boolean
   noDonations: boolean
+  /** 显示“不推荐”的学校（默认隐藏） */
+  showLow: boolean
   /** 设了门槛时，缺该项数据的学校会被排除 */
   min: Partial<Record<MetricKey, number>>
   max: Partial<Record<MetricKey, number>>
@@ -32,7 +34,7 @@ export interface State {
 }
 export const MAX_COMPARE = 4
 export const defaults: State = {
-  view: 'rank', q: '', level: 'primary', upTo: 'any', areas: ['core'], authority: [], gender: [], zone: 'any', hasEro: false, noDonations: false,
+  view: 'rank', q: '', level: 'primary', upTo: 'any', areas: [], authority: [], gender: [], zone: 'any', hasEro: false, noDonations: false, showLow: false,
   min: {}, max: {}, sort: 'basics', dir: 'desc', weights: PRESETS.primary[0].weights, focus: null, zoneOf: null, compare: [], open: null,
 }
 
@@ -41,6 +43,12 @@ const DEFAULT_SORT: Record<Level, SortKey> = { primary: 'basics', intermediate: 
 
 /** 切换学段：清掉只适用于旧学段的门槛，权重和排序回到新学段默认 */
 export const switchLevel = (level: Level): Partial<State> => ({ level, upTo: 'any', min: {}, max: {}, gender: [], focus: null, zoneOf: null, sort: DEFAULT_SORT[level], dir: level === 'specialist' ? 'asc' : 'desc', weights: PRESETS[level][0].weights })
+
+export const UPTO: Record<Level, State['upTo'][]> = { primary: ['any', '6', '8'], intermediate: ['any', 'mid', 'low', 'high'], secondary: ['any'], specialist: ['any'] }
+const matchesYears = (s: School, upTo: State['upTo']) => {
+  const [from, to] = s.years ?? [0, 0]
+  return { any: true, '6': to === 6, '8': to >= 8, mid: from === 7 && to === 8, low: from < 7, high: to > 8 }[upTo]
+}
 
 export function filterSchools(list: School[], f: State) {
   const q = f.q.trim().toLowerCase()
@@ -53,8 +61,9 @@ export function filterSchools(list: School[], f: State) {
   return list.filter(
     (s) =>
       (!q || [s.name, s.suburb, s.board, s.address].some((t) => t.toLowerCase().includes(q))) &&
-      inLevel(s, f.level) && (f.level !== 'primary' || f.upTo === 'any' || (f.upTo === '8' ? (s.years?.[1] ?? 0) >= 8 : s.years?.[1] === 6)) && pick(f.areas, s.area) && pick(f.authority, s.authority) && pick(f.gender, s.gender) &&
+      inLevel(s, f.level) && matchesYears(s, f.upTo) && pick(f.areas, s.area) && pick(f.authority, s.authority) && pick(f.gender, s.gender) &&
       (f.zone === 'any' || s.zoned === (f.zone === 'yes')) &&
+      (f.showLow || !concerns(s).length) &&
       (!f.hasEro || !!s.ero?.ratings) &&
       (!f.noDonations || s.donations.startsWith('Donations should not')) &&
       within(s, f.min, (v, b) => v >= b) &&
@@ -103,6 +112,7 @@ export function toQuery(s: State) {
   if (s.zone !== 'any') p.set('zone', s.zone)
   if (s.hasEro) p.set('ero', '1')
   if (s.noDonations) p.set('nodonation', '1')
+  if (s.showLow) p.set('low', '1')
   for (const k of ['min', 'max'] as const) {
     const e = Object.entries(s[k])
     if (e.length) p.set(k, e.map(([a, b]) => `${a}:${b}`).join())
@@ -136,10 +146,10 @@ export function fromQuery(query: string): State {
   return {
     view: oneOf(p.get('view'), ['rank', 'map', 'scatter', 'compare'], 'rank'),
     q: p.get('q') ?? '',
-    level, upTo: oneOf(p.get('upto'), ['any', '6', '8'], 'any'),
+    level, upTo: oneOf(p.get('upto'), UPTO[level], 'any'),
     areas: list('areas'), authority: list('authority'), gender: list('gender'),
     zone: oneOf(p.get('zone'), ['any', 'yes', 'no'], 'any'),
-    hasEro: p.get('ero') === '1', noDonations: p.get('nodonation') === '1',
+    hasEro: p.get('ero') === '1', noDonations: p.get('nodonation') === '1', showLow: p.get('low') === '1',
     min: bounds('min'), max: bounds('max'),
     sort: (sort === 'score' || sort === 'name' || Object.hasOwn(metricByKey, sort) ? sort : base.sort) as SortKey,
     dir: oneOf(dir, ['asc', 'desc'], base.dir),

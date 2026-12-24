@@ -1,7 +1,7 @@
 import { schools } from '../lib/data'
 import { l, useI18n, type L } from '../lib/i18n'
 import { AREA_LABEL, AUTHORITY_LABEL, BAND_KEYS, BAND_LABEL, GENDER_LABEL, metricByKey, type MetricKey } from '../lib/metrics'
-import { defaults, filterSchools, type State } from '../lib/query'
+import { defaults, filterSchools, UPTO, type State } from '../lib/query'
 import type { ViewProps } from './shared'
 
 export const clearFilters = {
@@ -10,7 +10,8 @@ export const clearFilters = {
 }
 const any = l('不限','Any')
 const zone = {any, yes:l('有','Yes'), no:l('无','No')}
-const years = {any, '6':l('读到 6 年级','To Year 6'), '8':l('读到 8 年级或更高','To Year 8 or above')}
+const years = {any, '6':l('读到 6 年级','To Year 6'), '8':l('读到 8 年级或更高','To Year 8 or above'),
+  mid:l('独立初中（只有 7–8 年级）','Years 7–8 only'), low:l('从小学一路读上来','Starts in primary'), high:l('可继续读 9 年级以上','Continues past Year 8')}
 const ero = l('只看有 ERO 14 项评级','With all 14 ERO ratings')
 const donations = l('除学校露营外不征求捐款','No donation requests except school camps')
 const maxRoll = Math.max(...schools.map(s => s.roll ?? 0))
@@ -58,20 +59,19 @@ export function FilterPanel({state:s,set}:ViewProps) {
     </label>
   }
   return <div className="space-y-5 rounded-xl bg-surface p-4 text-sm">
-    <div className="flex flex-wrap justify-between text-sea">
+    <div className="text-sea">
       <button className="min-h-10" onClick={()=>set(clearFilters)}>{t(l('清除全部','Clear all'))}</button>
-      <button className="min-h-10" onClick={()=>set({...clearFilters,areas:defaults.areas})}>{t(l('恢复默认','Restore defaults'))}</button>
     </div>
     <input type="search" className={select+' w-full'} value={s.q} onChange={e=>set({q:e.target.value})}
       aria-label={t(l('搜索学校','Search schools'))} placeholder={t(l('学校、地区或地址','School, suburb or address'))}/>
-    {s.level==='primary' && <label className="flex items-center justify-between">{t(l('年级范围','Years'))}
-      <select className={select} value={s.upTo} onChange={e=>set({upTo:e.target.value as State['upTo']})}>
-        {(['any','6','8'] as const).map(k=><option key={k} value={k}>{t(years[k])}</option>)}
+    {UPTO[s.level].length>1 && <label className="flex items-center justify-between gap-2"><span className="shrink-0">{t(l('年级范围','Years'))}</span>
+      <select className={select+' min-w-0'} value={s.upTo} onChange={e=>set({upTo:e.target.value as State['upTo']})}>
+        {UPTO[s.level].map(k=><option key={k} value={k}>{t(years[k])}</option>)}
       </select>
     </label>}
     {choices('areas',l('区域','Area'),AREA_LABEL)}
     {choices('authority',l('性质','Authority'),AUTHORITY_LABEL)}
-    {s.level==='secondary' && choices('gender',l('性别','Gender'),GENDER_LABEL)}
+    {(s.level==='secondary'||s.level==='intermediate') && choices('gender',l('性别','Gender'),GENDER_LABEL)}
     <label className="flex items-center justify-between">{t(l('招生分区','Enrolment zone'))}
       <select className={select} value={s.zone} onChange={e=>set({zone:e.target.value as State['zone']})}>
         {Object.entries(zone).map(([k,v])=><option key={k} value={k}>{t(v)}</option>)}

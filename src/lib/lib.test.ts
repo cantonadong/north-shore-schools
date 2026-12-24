@@ -1,21 +1,47 @@
 import { expect, test } from 'vitest'
 import { schoolById, schools } from './data'
-import { basicsMean, eqiFit, eroMean, latest, LEVELS, inLevel, levelOf, PRESETS, scoreOf, vsExpected, WEIGHT_KEYS } from './metrics'
+import { basicsMean, concerns, eqiFit, eroMean, latest, LEVELS, inLevel, levelOf, PRESETS, rollGrowth, scoreOf, vsExpected, WEIGHT_KEYS } from './metrics'
 import { defaults, filterSchools, fromQuery, rankSchools, type State, switchLevel, toQuery } from './query'
 import { inZone, zoneById, zones } from './zones'
 
 const by = (id: number) => schoolById.get(id)!
-const at = (level: State['level'], patch: Partial<State> = {}): State => ({ ...defaults, areas: [], ...switchLevel(level), ...patch })
+const at = (level: State['level'], patch: Partial<State> = {}): State => ({ ...defaults, showLow: true, ...switchLevel(level), ...patch })
 
-test('默认是小学；每所学校属于一个学段，一贯制学校另外出现在小学', () => {
+test('默认是小学；一所学校可以出现在多栏', () => {
   expect(defaults.level).toBe('primary')
-  const total = LEVELS.reduce((n, level) => n + filterSchools(schools, at(level)).length, 0)
-  expect(total).toBe(schools.length + schools.filter((s) => s.stage === 'composite').length)
+  expect(schools.every((s) => inLevel(s, levelOf(s)) && LEVELS.some((level) => filterSchools([s], at(level)).length))).toBe(true)
   expect(filterSchools(schools, at('primary')).every((s) => inLevel(s, 'primary') || levelOf(s) === 'primary')).toBe(true)
 })
 test('小学年级筛选：读到 6 年级 + 读到 8 年级 = 全部小学', () => {
   const n = (upTo: State['upTo']) => filterSchools(schools, at('primary', { upTo })).length
   expect(n('6') + n('8')).toBe(n('any'))
+})
+test('初中包含所有开设 7–8 年级的学校；三种类型覆盖全部', () => {
+  const pick = (upTo: State['upTo']) => filterSchools(schools, at('intermediate', { upTo })).map((s) => s.id)
+  const all = pick('any')
+  // 独立初中、读到 8 年级的小学、7–13 年级中学、7–10 年级、一贯制
+  for (const id of [1225, 344, 25, 6948, 432]) expect(all).toContain(id)
+  for (const id of [28, 1242]) expect(all).not.toContain(id)
+  expect(pick('mid').every((id) => by(id).stage === 'intermediate')).toBe(true)
+  expect(new Set([...pick('mid'), ...pick('low'), ...pick('high')]).size).toBe(all.length)
+  expect(fromQuery('upto=mid').upTo).toBe('any')
+})
+test('不推荐：默认隐藏；缺数据和小样本不算理由；名单变化需人工核对', () => {
+  const low = schools.filter((s) => concerns(s).length)
+  expect(filterSchools(schools, defaults).some((s) => low.includes(s))).toBe(false)
+  expect(low.every((s) => s.bands || s.attainment || s.ero?.ratings)).toBe(true)
+  expect(concerns(by(1584))).toEqual([])
+  expect(low.map((s) => s.name)).toMatchSnapshot()
+})
+test('历年人数：每校都有、年份连续、各年级之和等于总数，与目录人数相差不超过四分之一', () => {
+  for (const s of schools) {
+    const last = s.rolls.at(-1)!
+    s.rolls.slice(1).forEach((p, i) => expect(p.year, s.name).toBe(s.rolls[i].year + 1))
+    expect(s.levels!.reduce((a, b) => a + b, 0), s.name).toBe(last.value)
+    if (s.roll! >= 50) expect(Math.abs(last.value / s.roll! - 1), s.name).toBeLessThan(0.25)
+  }
+  expect(rollGrowth(by(28))).toBeCloseTo((100 * (4166 - 3191)) / 3191, 6)
+  expect(rollGrowth(by(764))).toBeNull()
 })
 test('设了门槛时，缺数据的学校被排除', () => {
   const r = filterSchools(schools, at('secondary', { min: { l3: 85 } }))
