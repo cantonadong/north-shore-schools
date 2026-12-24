@@ -1,0 +1,97 @@
+import { schools } from '../lib/data'
+import { l, useI18n, type L } from '../lib/i18n'
+import { AREA_LABEL, AUTHORITY_LABEL, BAND_KEYS, BAND_LABEL, GENDER_LABEL, metricByKey, type MetricKey } from '../lib/metrics'
+import { defaults, filterSchools, type State } from '../lib/query'
+import type { ViewProps } from './shared'
+
+export const clearFilters = {
+  q:'', upTo:defaults.upTo, areas:[], authority:[], gender:[], zone:defaults.zone,
+  hasEro:false, noDonations:false, min:{}, max:{},
+}
+const any = l('不限','Any')
+const zone = {any, yes:l('有','Yes'), no:l('无','No')}
+const years = {any, '6':l('读到 6 年级','To Year 6'), '8':l('读到 8 年级','To Year 8')}
+const ero = l('只看有 ERO 14 项评级','With all 14 ERO ratings')
+const donations = l('不收捐款的学校','No donations requested')
+const maxRoll = Math.max(...schools.map(s => s.roll ?? 0))
+
+export function activeFilters(s:State,t:(v:L)=>string) {
+  return [s.q.trim(), s.upTo !== 'any' && t(years[s.upTo]), ...s.areas.map(a=>t(AREA_LABEL[a])),
+    ...s.authority.map(a=>t(AUTHORITY_LABEL[a])), ...s.gender.map(g=>t(GENDER_LABEL[g])),
+    s.zone !== 'any' && t(l(`招生分区：${zone[s.zone].zh}`,`Enrolment zone: ${zone[s.zone].en}`)),
+    s.hasEro && t(ero), s.noDonations && t(donations),
+    ...(['min','max'] as const).flatMap(b => Object.entries(s[b]).map(([k,v]) =>
+      t(metricByKey[k as MetricKey].short) + (b==='min'?' ≥ ':' ≤ ') + v))
+  ].filter(Boolean)
+}
+
+const select = 'min-h-10 max-w-full rounded-lg border border-line bg-surface px-2'
+export function FilterPanel({state:s,set}:ViewProps) {
+  const {t,lang} = useI18n()
+  function choices(key:'areas'|'authority'|'gender', title:L, labels:Record<string,L>) {
+    const selected:string[] = s[key]
+    return <fieldset><legend className="mb-1 font-semibold">{t(title)}</legend>
+      {Object.entries(labels).map(([id,label]) => {
+        const checked = selected.includes(id)
+        const count = filterSchools(schools,{...s,[key]:[id]}).length
+        return <label key={id} className="my-1 flex min-h-10 cursor-pointer items-center gap-2 rounded-lg px-2 hover:bg-sunken has-checked:bg-sea-soft">
+          <input type="checkbox" checked={checked} onChange={() => set({[key]:checked ? selected.filter(x=>x!==id) : [...selected,id]})}/>
+          {t(label)}<span className="ml-auto text-muted">{count}</span>
+        </label>
+      })}
+    </fieldset>
+  }
+  function bound(side:'min'|'max',key:MetricKey,v:number) {
+    const next = {...s[side]}
+    if (v) next[key]=v
+    else delete next[key]
+    set({[side]:next})
+  }
+  function slider(key:MetricKey,side:'min'|'max'='min') {
+    const m = metricByKey[key]
+    const v = s[side][key]
+    const floor = key==='eqi' ? 343 : 0
+    return <label className="block" title={t(m.hint)}>
+      <span className="flex justify-between gap-1"><span>{t(m.short)} {side==='min'?'≥':'≤'}</span>{v == null?t(any):m.format(v,lang)}</span>
+      <input className="h-10 w-full" type="range" min={floor} max={m.scale?.[1] ?? maxRoll} step={key==='eroMean'?0.1:1}
+        value={v ?? floor} onChange={e=>bound(side,key,+e.target.value===floor?0:+e.target.value)}/>
+    </label>
+  }
+  return <div className="space-y-5 rounded-xl bg-surface p-4 text-sm">
+    <div className="flex flex-wrap justify-between text-sea">
+      <button className="min-h-10" onClick={()=>set(clearFilters)}>{t(l('清除全部','Clear all'))}</button>
+      <button className="min-h-10" onClick={()=>set({...clearFilters,areas:defaults.areas})}>{t(l('恢复默认','Restore defaults'))}</button>
+    </div>
+    <input type="search" className={select+' w-full'} value={s.q} onChange={e=>set({q:e.target.value})}
+      aria-label={t(l('搜索学校','Search schools'))} placeholder={t(l('学校、地区或地址','School, suburb or address'))}/>
+    {s.level==='primary' && <label className="flex items-center justify-between">{t(l('年级范围','Years'))}
+      <select className={select} value={s.upTo} onChange={e=>set({upTo:e.target.value as State['upTo']})}>
+        {(['any','6','8'] as const).map(k=><option key={k} value={k}>{t(years[k])}</option>)}
+      </select>
+    </label>}
+    {choices('areas',l('区域','Area'),AREA_LABEL)}
+    {choices('authority',l('性质','Authority'),AUTHORITY_LABEL)}
+    {s.level==='secondary' && choices('gender',l('性别','Gender'),GENDER_LABEL)}
+    <label className="flex items-center justify-between">{t(l('招生分区','Enrolment zone'))}
+      <select className={select} value={s.zone} onChange={e=>set({zone:e.target.value as State['zone']})}>
+        {Object.entries(zone).map(([k,v])=><option key={k} value={k}>{t(v)}</option>)}
+      </select>
+    </label>
+    <div>{(['hasEro','noDonations'] as const).map(k=><label key={k} className="flex min-h-10 items-center gap-2">
+      <input type="checkbox" checked={s[k]} onChange={()=>set({[k]:!s[k]})}/>{t(k==='hasEro'?ero:donations)}
+    </label>)}</div>
+    <section className="space-y-2 border-t border-line pt-4">
+      <h3 className="font-semibold">{t(l('数据门槛','Thresholds'))}</h3>
+      <p className="text-xs text-muted">{t(l('设了门槛后，没有该项数据的学校会被隐藏。','Setting a threshold hides schools missing that measure.'))}</p>
+      {s.level==='secondary' ? (['l3','ue','l2','retention17'] as const).map(k=><div key={k}>{slider(k)}</div>) :
+        s.level!=='specialist' && BAND_KEYS.map(k=><label key={k} className="block">{t(l(`${metricByKey[k].label.zh}至少`,`Minimum for ${metricByKey[k].label.en.toLowerCase()}`))}
+          <select className={select+' mt-1 w-full'} value={s.min[k] ?? 0} onChange={e=>bound('min',k,+e.target.value)}>
+            <option value="0">{t(any)}</option>
+            {([3,4,5,6] as const).map(n=><option key={n} value={n}>{t(BAND_LABEL[n])}</option>)}
+          </select>
+        </label>)}
+      {s.level!=='specialist' && slider('eroMean')}
+      {slider('eqi','max')}{slider('roll')}{slider('roll','max')}
+    </section>
+  </div>
+}
