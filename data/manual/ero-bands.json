@@ -1,0 +1,908 @@
+{
+ "records": [
+  {
+   "schoolId": 28,
+   "reportDate": "2026-07",
+   "attendance": {
+    "band": 4,
+    "quote": "A large majority of students attend regularly, and the school is approaching the Government’s regular attendance target."
+   }
+  },
+  {
+   "schoolId": 32,
+   "reportDate": "2026-09",
+   "attendance": {
+    "band": 4,
+    "quote": "A large majority of students attend regularly."
+   }
+  },
+  {
+   "schoolId": 35,
+   "reportDate": "2025-04",
+   "attendance": {
+    "band": 3,
+    "quote": "A small majority of students attend school regularly and the school is improving towards the Government’s target for regular attendance; thorough school processes for monitoring and following up on unexplained absences are evident."
+   }
+  },
+  {
+   "schoolId": 37,
+   "reportDate": "2025-09",
+   "attendance": {
+    "band": 4,
+    "quote": "A large majority of students attend school regularly; the school is progressing towards the Government’s attendance targets."
+   }
+  },
+  {
+   "schoolId": 38,
+   "reportDate": "2026-06",
+   "attendance": {
+    "band": 3,
+    "quote": "A small majority of students attend school regularly."
+   }
+  },
+  {
+   "schoolId": 39,
+   "reportDate": "2024-08",
+   "attendance": {
+    "band": 5,
+    "quote": "Most students achieve high academic outcomes, attend regularly and are purposefully engaged in learning, with a large majority of Māori students achieving the same."
+   }
+  },
+  {
+   "schoolId": 344,
+   "reportDate": "2026-09",
+   "reading": {
+    "band": 4,
+    "quote": "A large majority of students meet or exceed curriculum expectations for their year-levels in reading and writing, and most do so in mathematics."
+   },
+   "writing": {
+    "band": 4,
+    "quote": "A large majority of students meet or exceed curriculum expectations for their year-levels in reading and writing, and most do so in mathematics."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "A large majority of students meet or exceed curriculum expectations for their year-levels in reading and writing, and most do so in mathematics."
+   },
+   "attendance": {
+    "band": 5,
+    "quote": "Most students attend regularly and meet the Government target of 80% regular attendance."
+   }
+  },
+  {
+   "schoolId": 432,
+   "reportDate": "2026-09",
+   "reading": {
+    "band": 5,
+    "quote": "Reading Doing well Most students meet or exceed curriculum expectations for their year level."
+   },
+   "writing": {
+    "band": 4,
+    "quote": "Writing Doing well A large majority of students meet or exceed curriculum expectations for their year-level."
+   },
+   "maths": {
+    "band": 4,
+    "quote": "Mathematics Doing well A large majority of students meet or exceed curriculum expectations for their year-level."
+   },
+   "attendance": {
+    "band": null,
+    "quote": "Attendance Doing well The school is making good progresses towards the target of 80% regular attendance."
+   }
+  },
+  {
+   "schoolId": 767,
+   "reportDate": "2025-09",
+   "reading": {
+    "band": 4,
+    "quote": "Reading A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 3,
+    "quote": "Writing A small majority of learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 4,
+    "quote": "Mathematics A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": 4,
+    "quote": "The large majority of learners attend school regularly."
+   }
+  },
+  {
+   "schoolId": 1202,
+   "reportDate": "2024-12",
+   "reading": {
+    "band": 5,
+    "quote": "School achievement information shows that most students achieve at expected curriculum levels in reading and mathematics and a large majority in writing."
+   },
+   "writing": {
+    "band": 4,
+    "quote": "School achievement information shows that most students achieve at expected curriculum levels in reading and mathematics and a large majority in writing."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "School achievement information shows that most students achieve at expected curriculum levels in reading and mathematics and a large majority in writing."
+   },
+   "attendance": {
+    "band": 4,
+    "quote": "The large majority of students attend school regularly; the school is yet to reach the 2024 Ministry of Education regular attendance target."
+   }
+  },
+  {
+   "schoolId": 1225,
+   "reportDate": "2026-09",
+   "reading": {
+    "band": 5,
+    "quote": "Reading Doing well Most students achieve well and meet or exceed expectations for their year level, surpassing the government target."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Mathematics Doing well Most students achieve well and meet or exceed expectations for their year level, surpassing the government target."
+   },
+   "attendance": {
+    "band": 5,
+    "quote": "Most student attend school regularly and the school is meeting the Government target of 80% regular attendance, reflecting sustained improvement over time."
+   },
+   "writing": {
+    "band": null,
+    "quote": "Writing Doing well A large majority of students experience success and achieve well."
+   }
+  },
+  {
+   "schoolId": 1226,
+   "reportDate": "2026-02",
+   "reading": {
+    "band": 6,
+    "quote": "Reading Almost all learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 4,
+    "quote": "Writing A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": 4,
+    "quote": "The large majority of learners attend school regularly."
+   }
+  },
+  {
+   "schoolId": 1228,
+   "reportDate": "2026-05",
+   "reading": {
+    "band": 4,
+    "quote": "Reading A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 3,
+    "quote": "Writing A small majority of learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 3,
+    "quote": "Mathematics A small majority of learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": 3,
+    "quote": "The small majority of students attend school regularly."
+   }
+  },
+  {
+   "schoolId": 1229,
+   "reportDate": "2024-11",
+   "reading": {
+    "band": 5,
+    "quote": "Most students achieve at or above expected curriculum levels in reading and mathematics and the large majority in writing."
+   },
+   "writing": {
+    "band": 4,
+    "quote": "Most students achieve at or above expected curriculum levels in reading and mathematics and the large majority in writing."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Most students achieve at or above expected curriculum levels in reading and mathematics and the large majority in writing."
+   },
+   "attendance": {
+    "band": 4,
+    "quote": "The large majority of students attend school regularly; the school is working towards meeting the Ministry of Education’s target for regular attendance."
+   }
+  },
+  {
+   "schoolId": 1230,
+   "reportDate": "2024-09",
+   "reading": {
+    "band": 4,
+    "quote": "Schoolwide information shows the large majority of learners, achieve at expected curriculum levels in reading and mathematics and a small majority of learners in writing; the school has yet to get equitable outcomes for Māori and Pacific learners."
+   },
+   "writing": {
+    "band": 3,
+    "quote": "Schoolwide information shows the large majority of learners, achieve at expected curriculum levels in reading and mathematics and a small majority of learners in writing; the school has yet to get equitable outcomes for Māori and Pacific learners."
+   },
+   "maths": {
+    "band": 4,
+    "quote": "Schoolwide information shows the large majority of learners, achieve at expected curriculum levels in reading and mathematics and a small majority of learners in writing; the school has yet to get equitable outcomes for Māori and Pacific learners."
+   },
+   "attendance": {
+    "band": null,
+    "quote": "Attendance information shows the school is not yet meeting the Ministry of Education targets"
+   }
+  },
+  {
+   "schoolId": 1231,
+   "reportDate": "2026-09",
+   "reading": {
+    "band": 4,
+    "quote": "A large majority of learners meet or exceed curriculum expectations for their year-levels in reading, writing and mathematics."
+   },
+   "writing": {
+    "band": 4,
+    "quote": "A large majority of learners meet or exceed curriculum expectations for their year-levels in reading, writing and mathematics."
+   },
+   "maths": {
+    "band": 4,
+    "quote": "A large majority of learners meet or exceed curriculum expectations for their year-levels in reading, writing and mathematics."
+   },
+   "attendance": {
+    "band": null,
+    "quote": "Attendance Doing well The school consistently exceeds the Government target of 80% regular attendance."
+   }
+  },
+  {
+   "schoolId": 1237,
+   "reportDate": "2025-02",
+   "reading": {
+    "band": 5,
+    "quote": "Most learners achieve at or above the appropriate curriculum level for reading, writing and mathematics."
+   },
+   "writing": {
+    "band": 5,
+    "quote": "Most learners achieve at or above the appropriate curriculum level for reading, writing and mathematics."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Most learners achieve at or above the appropriate curriculum level for reading, writing and mathematics."
+   },
+   "attendance": {
+    "band": null,
+    "quote": "Regular attendance is approaching the Ministry of Education 2024 target"
+   }
+  },
+  {
+   "schoolId": 1242,
+   "reportDate": "2024-12",
+   "reading": {
+    "band": 5,
+    "quote": "Most learners achieve at or above the expected curriculum level in reading, writing and mathematics."
+   },
+   "writing": {
+    "band": 5,
+    "quote": "Most learners achieve at or above the expected curriculum level in reading, writing and mathematics."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Most learners achieve at or above the expected curriculum level in reading, writing and mathematics."
+   },
+   "attendance": {
+    "band": 4,
+    "quote": "The large majority of learners attend school regularly; regular attendance exceeds the 2024 Ministry of Education target."
+   }
+  },
+  {
+   "schoolId": 1244,
+   "reportDate": "2026-02",
+   "reading": {
+    "band": 6,
+    "quote": "Reading Almost all learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 4,
+    "quote": "Writing A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 6,
+    "quote": "Mathematics Almost all learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": 4,
+    "quote": "The large majority of students attend school regularly."
+   }
+  },
+  {
+   "schoolId": 1260,
+   "reportDate": "2025-04",
+   "reading": {
+    "band": 5,
+    "quote": "Reading Most learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 5,
+    "quote": "Writing Most learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": null,
+    "quote": "Attendance The school is approaching the target of 80% regular attendance."
+   }
+  },
+  {
+   "schoolId": 1278,
+   "reportDate": "2025-03",
+   "reading": {
+    "band": 5,
+    "quote": "Most learners achieve at or above curriculum expectations in reading, writing and mathematics."
+   },
+   "writing": {
+    "band": 5,
+    "quote": "Most learners achieve at or above curriculum expectations in reading, writing and mathematics."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Most learners achieve at or above curriculum expectations in reading, writing and mathematics."
+   },
+   "attendance": {
+    "band": 4,
+    "quote": "A large majority of learners attend school regularly; the school is approaching the Government’s target for regular attendance."
+   }
+  },
+  {
+   "schoolId": 1283,
+   "reportDate": "2025-11",
+   "reading": {
+    "band": 5,
+    "quote": "Reading Most learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 4,
+    "quote": "Writing A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 4,
+    "quote": "Mathematics A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": 4,
+    "quote": "The large majority of learners attend school regularly."
+   }
+  },
+  {
+   "schoolId": 1304,
+   "reportDate": "2025-05",
+   "reading": {
+    "band": 5,
+    "quote": "Reading Most learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 5,
+    "quote": "Writing Most learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 6,
+    "quote": "Mathematics Almost all learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": null,
+    "quote": "Attendance The school is approaching the target of 80% regular attendance."
+   }
+  },
+  {
+   "schoolId": 1314,
+   "reportDate": "2025-05",
+   "reading": {
+    "band": 5,
+    "quote": "Reading Most learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 4,
+    "quote": "Writing A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": null,
+    "quote": "Attendance The school is approaching the target of 80% regular attendance."
+   }
+  },
+  {
+   "schoolId": 1327,
+   "reportDate": "2025-02",
+   "reading": {
+    "band": 5,
+    "quote": "Achievement information shows that most students achieve at or above the expected curriculum levels in reading, writing and mathematics."
+   },
+   "writing": {
+    "band": 5,
+    "quote": "Achievement information shows that most students achieve at or above the expected curriculum levels in reading, writing and mathematics."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Achievement information shows that most students achieve at or above the expected curriculum levels in reading, writing and mathematics."
+   },
+   "attendance": {
+    "band": 4,
+    "quote": "The large majority of students attend school regularly; the school has met the Ministry of Education’s 2024 target for regular attendance."
+   }
+  },
+  {
+   "schoolId": 1342,
+   "reportDate": "2025-04",
+   "reading": {
+    "band": 4,
+    "quote": "Reading A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 4,
+    "quote": "Writing A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": null,
+    "quote": "Attendance The school is behind the target of 80% regular attendance."
+   }
+  },
+  {
+   "schoolId": 1350,
+   "reportDate": "2025-01",
+   "reading": {
+    "band": 4,
+    "quote": "Most learners achieve at and above expected curriculum levels for mathematics, and the large majority of learners achieve these expectations in reading and writing."
+   },
+   "writing": {
+    "band": 4,
+    "quote": "Most learners achieve at and above expected curriculum levels for mathematics, and the large majority of learners achieve these expectations in reading and writing."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Most learners achieve at and above expected curriculum levels for mathematics, and the large majority of learners achieve these expectations in reading and writing."
+   },
+   "attendance": {
+    "band": null,
+    "quote": "The majority of learners attend school regularly; the school is not yet meeting the 2024 Ministry of Education target for regular attendance."
+   }
+  },
+  {
+   "schoolId": 1375,
+   "reportDate": "2025-02",
+   "reading": {
+    "band": 5,
+    "quote": "Reading Most learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 4,
+    "quote": "Writing A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": null,
+    "quote": "Attendance The school is approaching the target of 80% regular attendance."
+   }
+  },
+  {
+   "schoolId": 1386,
+   "reportDate": "2026-03",
+   "reading": {
+    "band": 4,
+    "quote": "Reading A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 5,
+    "quote": "Writing Most learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 6,
+    "quote": "Mathematics Almost all learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": 4,
+    "quote": "The large majority of students attend school regularly."
+   }
+  },
+  {
+   "schoolId": 1394,
+   "reportDate": "2026-04",
+   "reading": {
+    "band": 5,
+    "quote": "Reading Most learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 4,
+    "quote": "Writing A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 4,
+    "quote": "Mathematics A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": 4,
+    "quote": "The large majority of learners attend school regularly."
+   }
+  },
+  {
+   "schoolId": 1396,
+   "reportDate": "2025-09",
+   "reading": {
+    "band": 4,
+    "quote": "Reading A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 4,
+    "quote": "Writing A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 4,
+    "quote": "Mathematics A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": 4,
+    "quote": "The large majority of learners attend school regularly."
+   }
+  },
+  {
+   "schoolId": 1481,
+   "reportDate": "2026-07",
+   "reading": {
+    "band": 5,
+    "quote": "Most learners meet or exceed year-level expectations in reading, and a large majority do so in writing and mathematics."
+   },
+   "writing": {
+    "band": 4,
+    "quote": "Most learners meet or exceed year-level expectations in reading, and a large majority do so in writing and mathematics."
+   },
+   "maths": {
+    "band": 4,
+    "quote": "Most learners meet or exceed year-level expectations in reading, and a large majority do so in writing and mathematics."
+   },
+   "attendance": {
+    "band": 4,
+    "quote": "Attendance Doing well A large majority of students attend school regularly."
+   }
+  },
+  {
+   "schoolId": 1492,
+   "reportDate": "2024-12",
+   "reading": {
+    "band": 6,
+    "quote": "Almost all learners achieve at or above the appropriate curriculum level for reading, writing and mathematics."
+   },
+   "writing": {
+    "band": 6,
+    "quote": "Almost all learners achieve at or above the appropriate curriculum level for reading, writing and mathematics."
+   },
+   "maths": {
+    "band": 6,
+    "quote": "Almost all learners achieve at or above the appropriate curriculum level for reading, writing and mathematics."
+   },
+   "attendance": {
+    "band": null,
+    "quote": "Regular attendance is lower than the Ministry of Education 2024 target"
+   }
+  },
+  {
+   "schoolId": 1505,
+   "reportDate": "2025-03",
+   "reading": {
+    "band": 5,
+    "quote": "Reading Most learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 4,
+    "quote": "Writing A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": null,
+    "quote": "Attendance The school is approaching the target of 80% regular attendance."
+   }
+  },
+  {
+   "schoolId": 1512,
+   "reportDate": "2025-02",
+   "reading": {
+    "band": 5,
+    "quote": "Reading Most learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 5,
+    "quote": "Writing Most learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": null,
+    "quote": "Attendance The school is approaching the target of 80% regular attendance."
+   }
+  },
+  {
+   "schoolId": 1513,
+   "reportDate": "2025-10",
+   "reading": {
+    "band": 5,
+    "quote": "Reading Most learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 5,
+    "quote": "Writing Most learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": 4,
+    "quote": "The large majority of learners attend school regularly."
+   }
+  },
+  {
+   "schoolId": 1524,
+   "reportDate": "2025-03",
+   "reading": {
+    "band": 5,
+    "quote": "Most learners achieve at or above expected curriculum levels in reading, writing and mathematics by the end of Years 7 and 8."
+   },
+   "writing": {
+    "band": 5,
+    "quote": "Most learners achieve at or above expected curriculum levels in reading, writing and mathematics by the end of Years 7 and 8."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Most learners achieve at or above expected curriculum levels in reading, writing and mathematics by the end of Years 7 and 8."
+   },
+   "attendance": {
+    "band": 5,
+    "quote": "Most learners attend school regularly, exceeding the Ministry of Education’s 2024 targets for attendance; attendance remains a school wide priority and continues to improve over time."
+   }
+  },
+  {
+   "schoolId": 1538,
+   "reportDate": "2025-05",
+   "reading": {
+    "band": 4,
+    "quote": "Reading A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 3,
+    "quote": "Writing A small majority of learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 4,
+    "quote": "Mathematics A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": null,
+    "quote": "Attendance The school is approaching the target of 80% regular attendance."
+   }
+  },
+  {
+   "schoolId": 1541,
+   "reportDate": "2025-05",
+   "reading": {
+    "band": 5,
+    "quote": "Reading Most learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 4,
+    "quote": "Writing A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": null,
+    "quote": "Attendance The school is behind the target of 80% regular attendance."
+   }
+  },
+  {
+   "schoolId": 1543,
+   "reportDate": "2024-09",
+   "reading": {
+    "band": 5,
+    "quote": "Most students, including Māori and Pacific learners, achieve at or above the expected curriculum level in reading and mathematics, while a majority achieve at or above the expected level in writing."
+   },
+   "writing": {
+    "band": null,
+    "quote": "Most students, including Māori and Pacific learners, achieve at or above the expected curriculum level in reading and mathematics, while a majority achieve at or above the expected level in writing."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Most students, including Māori and Pacific learners, achieve at or above the expected curriculum level in reading and mathematics, while a majority achieve at or above the expected level in writing."
+   },
+   "attendance": {
+    "band": 5,
+    "quote": "Attendance rates meet the Ministry of Education 2024 target as most students attend regularly and engage in meaningful learning."
+   }
+  },
+  {
+   "schoolId": 1555,
+   "reportDate": "2025-08",
+   "reading": {
+    "band": 4,
+    "quote": "Reading A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 4,
+    "quote": "Writing A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 4,
+    "quote": "Mathematics A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": 4,
+    "quote": "The large majority of learners attend school regularly."
+   }
+  },
+  {
+   "schoolId": 1571,
+   "reportDate": "2026-05",
+   "reading": {
+    "band": 5,
+    "quote": "Reading Most learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 5,
+    "quote": "Writing Most learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": 4,
+    "quote": "The large majority of learners attend school regularly."
+   }
+  },
+  {
+   "schoolId": 1572,
+   "reportDate": "2024-08",
+   "reading": {
+    "band": 5,
+    "quote": "Most learners achieve or exceed curriculum level expectations in reading, writing and mathematics."
+   },
+   "writing": {
+    "band": 5,
+    "quote": "Most learners achieve or exceed curriculum level expectations in reading, writing and mathematics."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Most learners achieve or exceed curriculum level expectations in reading, writing and mathematics."
+   },
+   "attendance": {
+    "band": 4,
+    "quote": "The large majority of learners attend regularly; the school has achieved the Ministry of Education’s 2024 attendance target."
+   }
+  },
+  {
+   "schoolId": 1575,
+   "reportDate": "2025-05",
+   "reading": {
+    "band": 4,
+    "quote": "Reading A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 3,
+    "quote": "Writing A small majority of learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 4,
+    "quote": "Mathematics A large majority of learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": null,
+    "quote": "Attendance The school is approaching the target of 80% regular attendance."
+   }
+  },
+  {
+   "schoolId": 1592,
+   "reportDate": "2024-08",
+   "reading": {
+    "band": 5,
+    "quote": "School achievement information shows that most students achieve at or above expected curriculum levels in reading, writing and mathematics."
+   },
+   "writing": {
+    "band": 5,
+    "quote": "School achievement information shows that most students achieve at or above expected curriculum levels in reading, writing and mathematics."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "School achievement information shows that most students achieve at or above expected curriculum levels in reading, writing and mathematics."
+   },
+   "attendance": {
+    "band": 5,
+    "quote": "Most learners attend school regularly, and the school meets the Ministry of Education targets."
+   }
+  },
+  {
+   "schoolId": 4146,
+   "reportDate": "2026-03",
+   "reading": {
+    "band": 5,
+    "quote": "Reading Most learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 3,
+    "quote": "Writing A small majority of learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 3,
+    "quote": "Mathematics A small majority of learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": 3,
+    "quote": "A small majority of students attend school regularly."
+   }
+  },
+  {
+   "schoolId": 6763,
+   "reportDate": "2025-11",
+   "attendance": {
+    "band": 3,
+    "quote": "A small majority of learners attend school regularly."
+   }
+  },
+  {
+   "schoolId": 6920,
+   "reportDate": "2026-01",
+   "reading": {
+    "band": 5,
+    "quote": "Reading Most learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 5,
+    "quote": "Writing Most learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 5,
+    "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": 3,
+    "quote": "The small majority of learners attend school regularly."
+   }
+  },
+  {
+   "schoolId": 6955,
+   "reportDate": "2025-09",
+   "reading": {
+    "band": 5,
+    "quote": "Reading Most learners meet or exceed the expected curriculum level."
+   },
+   "writing": {
+    "band": 5,
+    "quote": "Writing Most learners meet or exceed the expected curriculum level."
+   },
+   "maths": {
+    "band": 6,
+    "quote": "Mathematics Almost all learners meet or exceed the expected curriculum level."
+   },
+   "attendance": {
+    "band": 4,
+    "quote": "The large majority of learners attend school regularly."
+   }
+  },
+  {
+   "schoolId": 6977,
+   "reportDate": "2025-10",
+   "attendance": {
+    "band": 3,
+    "quote": "A small majority of students attend school regularly; the school is behind the Government’s 80% target for regular attendance."
+   }
+  }
+ ]
+}

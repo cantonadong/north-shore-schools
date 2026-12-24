@@ -1,9 +1,11 @@
 ﻿// 合并 data/sources + data/manual → src/data/schools.json，并做一致性校验。校验失败即退出非零，不产出坏数据。
+import { readFile } from 'node:fs/promises'
 import { areaOf, authorityOf, boardOf, ERO_AREAS, path, readJson, writeJson } from './config.mjs'
 
 const METRICS = ['l1', 'l2', 'l3', 'ue', 'retention17']
 const directory = await readJson(path('data/sources/directory.json'))
 const ero = await readJson(path('data/sources/ero.json'))
+const bandFile = await readJson(path('data/manual/ero-bands.json'), { records: [] })
 const attainment = await readJson(path('data/manual/attainment.json'))
 const errors = []
 const ids = new Set(directory.records.map((r) => r.School_Id))
@@ -32,6 +34,27 @@ for (const [id, m] of Object.entries(byId)) {
     for (const [hi, lo] of [['l1', 'l2'], ['l2', 'l3'], ['l3', 'ue']])
       if (at(hi, y) < at(lo, y)) errors.push(`${id}/${y}: ${hi} 低于 ${lo}，不可能`)
 }
+
+// ERO 档位：引文必须逐字存在于官方报告；报告换新后旧提取自动作废
+const QUANTIFIER = { 1: /less than (?:a|one) third|a third or less/i, 2: /less than half/i, 3: /small majority/i, 4: /large majority/i, 5: /\bmost\b/i, 6: /almost all/i }
+const bands = {}
+const stale = []
+for (const b of bandFile.records) {
+  const report = ero.schools[b.schoolId]?.report
+  if (!report) { errors.push(`档位 ${b.schoolId}: 没有对应的评估报告`); continue }
+  if (report.date !== b.reportDate) { stale.push(b.schoolId); continue }
+  const text = await readFile(path('data/sources/ero-text', `${b.schoolId}.txt`), 'utf8')
+  const entry = { date: report.date, url: report.url, defined: /Less than a third Less than half/i.test(text) }
+  for (const k of ['reading', 'writing', 'maths', 'attendance']) {
+    const v = b[k]
+    if (!v) continue
+    if (!text.includes(v.quote)) errors.push(`档位 ${b.schoolId}/${k}: 引文不在报告原文中`)
+    if (v.band !== null && !QUANTIFIER[v.band]?.test(v.quote)) errors.push(`档位 ${b.schoolId}/${k}: 引文里没有第 ${v.band} 档的量词`)
+    entry[k] = { band: v.band, quote: v.quote }
+  }
+  bands[b.schoolId] = entry
+}
+const unextracted = directory.records.filter((r) => ero.schools[r.School_Id]?.report && !bands[r.School_Id]).map((r) => r.School_Id)
 
 const stageOf = (type) =>
   /Specialist/.test(type) ? 'specialist' : /Composite/.test(type) ? 'composite' : /Secondary/.test(type) ? 'secondary' : /Intermediate/.test(type) ? 'intermediate' : 'primary'
@@ -69,6 +92,7 @@ const schools = directory.records.map((r) => {
     principal: r.Contact1_Name, phone: r.Telephone, email: r.Email, website: website(r.URL),
     opened: r.DateSchoolOpened?.slice(0, 4) ?? null,
     attainment: byId[r.School_Id] ?? null,
+    bands: bands[r.School_Id] ?? null,
     ero: e ? { pageUrl: e.pageUrl, reportUrl: e.reportUrl, latest: e.reports[0] ?? null, ratings: e.ratings, summary: e.summary ?? null } : null,
   }
 })
@@ -82,4 +106,5 @@ await writeJson(path('src/data/schools.json'), {
   schools,
 })
 const c = (f) => schools.filter(f).length
-console.log(`输出 ${schools.length} 所：ERO 评级 ${c((s) => s.ero?.ratings)}，ERO 问答 ${c((s) => s.ero?.summary)}，学业数据 ${c((s) => s.attainment)}`)
+console.log(`输出 ${schools.length} 所：ERO 评级 ${c((s) => s.ero?.ratings)}，ERO 问答 ${c((s) => s.ero?.summary)}，ERO 达标档位 ${c((s) => s.bands?.reading?.band)}，NCEA ${c((s) => s.attainment)}`)
+if (stale.length || unextracted.length) console.warn(`待办：报告已更新或未提取档位的学校 ${[...new Set([...stale, ...unextracted])].join(', ')}（让 Claude/Codex 按 UPDATE.md 第 3 步处理）`)

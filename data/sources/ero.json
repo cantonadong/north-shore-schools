@@ -14,6 +14,7 @@
      "date": "2023-08"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -31,6 +32,7 @@
      "date": "2024-04"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -52,6 +54,10 @@
      "date": "2022-11"
     }
    ],
+   "report": {
+    "date": "2026-07",
+    "url": "https://www.ero.govt.nz/sites/default/files/media-documents/2026-07/School%20Report%20-%20Rangitoto%20College%20-%2028.pdf"
+   },
    "reportUrl": "https://www.ero.govt.nz/sites/default/files/media-documents/2026-07/School%20Report%20-%20Rangitoto%20College%20-%2028.pdf",
    "ratings": {
     "achievement": {
@@ -126,6 +132,7 @@
      "date": "2023-10"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -143,6 +150,7 @@
      "date": "2023-07"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -164,6 +172,10 @@
      "date": "2023-04"
     }
    ],
+   "report": {
+    "date": "2026-09",
+    "url": "https://www.ero.govt.nz/media/n0oe5bpf/school-report-northcote-college-32.pdf"
+   },
    "reportUrl": "https://www.ero.govt.nz/media/n0oe5bpf/school-report-northcote-college-32.pdf",
    "ratings": {
     "leadership": {
@@ -238,6 +250,10 @@
      "date": "2025-04"
     }
    ],
+   "report": {
+    "date": "2025-04",
+    "url": "https://www.ero.govt.nz/institution/35/carmel-college/?reportId=109cbbcc-3660-4fdf-8bc1-211c9ce5de7c&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -255,6 +271,7 @@
      "date": "2023-07"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -272,6 +289,10 @@
      "date": "2025-09"
     }
    ],
+   "report": {
+    "date": "2025-09",
+    "url": "https://www.ero.govt.nz/institution/37/westlake-boys-high-school/?reportId=25cccec1-0541-4eac-ba5e-5156d5e98775&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -293,6 +314,10 @@
      "date": "2022-11"
     }
    ],
+   "report": {
+    "date": "2026-06",
+    "url": "https://www.ero.govt.nz/media/mduh3q4f/school-report-westlake-girls-high-school-38.pdf"
+   },
    "reportUrl": "https://www.ero.govt.nz/media/mduh3q4f/school-report-westlake-girls-high-school-38.pdf",
    "ratings": {
     "leadership": {
@@ -367,6 +392,10 @@
      "date": "2024-08"
     }
    ],
+   "report": {
+    "date": "2024-08",
+    "url": "https://www.ero.govt.nz/institution/39/rosmini-college/?reportId=2dc3d734-badd-4dfe-830f-10b485cabcd9&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -388,6 +417,10 @@
      "date": "2023-01"
     }
    ],
+   "report": {
+    "date": "2026-09",
+    "url": "https://www.ero.govt.nz/media/cx2migvc/school-report-westminster-christian-school-344.pdf"
+   },
    "reportUrl": "https://www.ero.govt.nz/media/cx2migvc/school-report-westminster-christian-school-344.pdf",
    "ratings": {
     "achievement": {
@@ -466,6 +499,10 @@
      "date": "2023-05"
     }
    ],
+   "report": {
+    "date": "2026-09",
+    "url": "https://www.ero.govt.nz/media/tzypcgzs/school-report-kingsway-school-432.pdf"
+   },
    "reportUrl": "https://www.ero.govt.nz/media/tzypcgzs/school-report-kingsway-school-432.pdf",
    "ratings": {
     "achievement": {
@@ -540,6 +577,7 @@
      "date": "2023-10"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -557,6 +595,7 @@
      "date": "2023-07"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -570,6 +609,10 @@
      "date": "2025-09"
     }
    ],
+   "report": {
+    "date": "2025-09",
+    "url": "https://www.ero.govt.nz/institution/767/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -594,6 +637,7 @@
      "date": "2023-11"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -611,6 +655,7 @@
      "date": "2024-02"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -636,6 +681,10 @@
      "date": "2022-11"
     }
    ],
+   "report": {
+    "date": "2024-12",
+    "url": "https://www.ero.govt.nz/institution/1202/albany-school/?reportId=aa21f739-9a04-4547-97b2-d0e069bf5e26&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -653,6 +702,7 @@
      "date": "2023-07"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -670,6 +720,7 @@
      "date": "2023-04"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -687,6 +738,7 @@
      "date": "2023-08"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -708,6 +760,10 @@
      "date": "2022-10"
     }
    ],
+   "report": {
+    "date": "2026-09",
+    "url": "https://www.ero.govt.nz/media/redjtm5n/school-report-belmont-intermediate-1225.pdf"
+   },
    "reportUrl": "https://www.ero.govt.nz/media/redjtm5n/school-report-belmont-intermediate-1225.pdf",
    "ratings": {
     "achievement": {
@@ -786,6 +842,10 @@
      "date": "2022-10"
     }
    ],
+   "report": {
+    "date": "2026-02",
+    "url": "https://www.ero.govt.nz/institution/1226/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -814,6 +874,10 @@
      "date": "2022-10"
     }
    ],
+   "report": {
+    "date": "2026-05",
+    "url": "https://www.ero.govt.nz/institution/1228/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -838,6 +902,10 @@
      "date": "2024-11"
     }
    ],
+   "report": {
+    "date": "2024-11",
+    "url": "https://www.ero.govt.nz/institution/1229/birkdale-north-school/?reportId=24b27ae8-ad29-4d83-8852-3b4f8c126c2c&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -855,6 +923,10 @@
      "date": "2024-09"
     }
    ],
+   "report": {
+    "date": "2024-09",
+    "url": "https://www.ero.govt.nz/institution/1230/birkdale-primary-school/?reportId=9ee96630-1e73-4342-9675-70516baa1767&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -876,6 +948,10 @@
      "date": "2023-06"
     }
    ],
+   "report": {
+    "date": "2026-09",
+    "url": "https://www.ero.govt.nz/media/mejjm2tv/school-report-birkenhead-school-1231.pdf"
+   },
    "reportUrl": "https://www.ero.govt.nz/media/mejjm2tv/school-report-birkenhead-school-1231.pdf",
    "ratings": {
     "achievement": {
@@ -958,6 +1034,10 @@
      "date": "2022-11"
     }
    ],
+   "report": {
+    "date": "2025-02",
+    "url": "https://www.ero.govt.nz/institution/1237/browns-bay-school/?reportId=020167ec-5437-4824-9eec-dd9257520e63&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -983,6 +1063,10 @@
      "date": "2022-11"
     }
    ],
+   "report": {
+    "date": "2024-12",
+    "url": "https://www.ero.govt.nz/institution/1242/campbells-bay-school/?reportId=5ca5b68f-e413-4af0-a01f-69d68ab9481f&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1004,6 +1088,10 @@
      "date": "2022-10"
     }
    ],
+   "report": {
+    "date": "2026-02",
+    "url": "https://www.ero.govt.nz/institution/1244/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -1024,6 +1112,10 @@
      "date": "2025-04"
     }
    ],
+   "report": {
+    "date": "2025-04",
+    "url": "https://www.ero.govt.nz/institution/1260/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -1048,6 +1140,10 @@
      "date": "2025-03"
     }
    ],
+   "report": {
+    "date": "2025-03",
+    "url": "https://www.ero.govt.nz/institution/1278/forrest-hill-school/?reportId=039555fd-fb97-4544-b1ed-3e33a6f40ff2&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1069,6 +1165,10 @@
      "date": "2022-10"
     }
    ],
+   "report": {
+    "date": "2025-11",
+    "url": "https://www.ero.govt.nz/institution/1283/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -1093,6 +1193,7 @@
      "date": "2023-11"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1110,6 +1211,7 @@
      "date": "2023-07"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1127,6 +1229,7 @@
      "date": "2023-07"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1140,6 +1243,10 @@
      "date": "2025-05"
     }
    ],
+   "report": {
+    "date": "2025-05",
+    "url": "https://www.ero.govt.nz/institution/1304/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -1168,6 +1275,10 @@
      "date": "2023-02"
     }
    ],
+   "report": {
+    "date": "2025-05",
+    "url": "https://www.ero.govt.nz/institution/1314/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -1200,6 +1311,10 @@
      "date": "2022-10"
     }
    ],
+   "report": {
+    "date": "2025-02",
+    "url": "https://www.ero.govt.nz/institution/1327/kauri-park-school/?reportId=3c608670-016e-49d5-a98c-e588745e7657&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1221,6 +1336,10 @@
      "date": "2023-08"
     }
    ],
+   "report": {
+    "date": "2025-04",
+    "url": "https://www.ero.govt.nz/institution/1342/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -1245,6 +1364,7 @@
      "date": "2023-12"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1262,6 +1382,10 @@
      "date": "2025-01"
     }
    ],
+   "report": {
+    "date": "2025-01",
+    "url": "https://www.ero.govt.nz/institution/1350/manuka-primary-school/?reportId=559d2e0b-44f1-4e12-8be9-a0c401b37b89&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1279,6 +1403,7 @@
      "date": "2023-11"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1300,6 +1425,10 @@
      "date": "2022-11"
     }
    ],
+   "report": {
+    "date": "2025-02",
+    "url": "https://www.ero.govt.nz/institution/1375/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -1328,6 +1457,10 @@
      "date": "2022-12"
     }
    ],
+   "report": {
+    "date": "2026-03",
+    "url": "https://www.ero.govt.nz/institution/1386/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -1352,6 +1485,7 @@
      "date": "2023-08"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1373,6 +1507,10 @@
      "date": "2022-10"
     }
    ],
+   "report": {
+    "date": "2026-04",
+    "url": "https://www.ero.govt.nz/institution/1394/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -1397,6 +1535,7 @@
      "date": "2023-07"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1418,6 +1557,10 @@
      "date": "2022-10"
     }
    ],
+   "report": {
+    "date": "2025-09",
+    "url": "https://www.ero.govt.nz/institution/1396/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -1442,6 +1585,7 @@
      "date": "2024-04"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1459,6 +1603,7 @@
      "date": "2024-03"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1476,6 +1621,7 @@
      "date": "2023-06"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1493,6 +1639,7 @@
      "date": "2023-08"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1514,6 +1661,10 @@
      "date": "2023-02"
     }
    ],
+   "report": {
+    "date": "2026-07",
+    "url": "https://www.ero.govt.nz/sites/default/files/media-documents/2026-07/School%20Report%20-%20Sherwood%20School%20%28Auckland%29%20-%201481.pdf"
+   },
    "reportUrl": "https://www.ero.govt.nz/sites/default/files/media-documents/2026-07/School%20Report%20-%20Sherwood%20School%20%28Auckland%29%20-%201481.pdf",
    "ratings": {
     "achievement": {
@@ -1584,6 +1735,7 @@
      "date": "2024-02"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1609,6 +1761,10 @@
      "date": "2022-12"
     }
    ],
+   "report": {
+    "date": "2024-12",
+    "url": "https://www.ero.govt.nz/institution/1492/st-johns-school-mairangi-bay/?reportId=b7f91b0b-325d-4bfe-9d1e-dc3ad415bc16&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1626,6 +1782,7 @@
      "date": "2023-10"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1643,6 +1800,7 @@
      "date": "2023-06"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1664,6 +1822,10 @@
      "date": "2022-12"
     }
    ],
+   "report": {
+    "date": "2025-03",
+    "url": "https://www.ero.govt.nz/institution/1505/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -1692,6 +1854,10 @@
      "date": "2022-08"
     }
    ],
+   "report": {
+    "date": "2025-02",
+    "url": "https://www.ero.govt.nz/institution/1512/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -1720,6 +1886,10 @@
      "date": "2022-12"
     }
    ],
+   "report": {
+    "date": "2025-10",
+    "url": "https://www.ero.govt.nz/institution/1513/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -1744,6 +1914,7 @@
      "date": "2023-07"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1761,6 +1932,7 @@
      "date": "2023-07"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1786,6 +1958,10 @@
      "date": "2022-11"
     }
    ],
+   "report": {
+    "date": "2025-03",
+    "url": "https://www.ero.govt.nz/institution/1524/takapuna-normal-intermediate/?reportId=cd8380c0-bd12-4a8f-82c6-3fc3ec9089fd&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1803,6 +1979,7 @@
      "date": "2023-08"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1820,6 +1997,7 @@
      "date": "2024-04"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1833,6 +2011,10 @@
      "date": "2025-05"
     }
    ],
+   "report": {
+    "date": "2025-05",
+    "url": "https://www.ero.govt.nz/institution/1538/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -1853,6 +2035,10 @@
      "date": "2025-05"
     }
    ],
+   "report": {
+    "date": "2025-05",
+    "url": "https://www.ero.govt.nz/institution/1541/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -1877,6 +2063,10 @@
      "date": "2024-09"
     }
    ],
+   "report": {
+    "date": "2024-09",
+    "url": "https://www.ero.govt.nz/institution/1543/verran-primary-school/?reportId=895437ee-9882-4e7f-840b-1d71a1423341&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1890,6 +2080,10 @@
      "date": "2025-08"
     }
    ],
+   "report": {
+    "date": "2025-08",
+    "url": "https://www.ero.govt.nz/institution/1555/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -1914,6 +2108,7 @@
      "date": "2024-04"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1935,6 +2130,10 @@
      "date": "2022-12"
     }
    ],
+   "report": {
+    "date": "2026-05",
+    "url": "https://www.ero.govt.nz/institution/1571/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -1967,6 +2166,10 @@
      "date": "2022-12"
     }
    ],
+   "report": {
+    "date": "2024-08",
+    "url": "https://www.ero.govt.nz/institution/1572/whenuapai-school/?reportId=7b84ffc7-67db-4a17-9307-38bb33c55338&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1984,6 +2187,7 @@
      "date": "2023-03"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -1997,6 +2201,7 @@
      "date": "2024-04"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -2010,6 +2215,10 @@
      "date": "2025-05"
     }
    ],
+   "report": {
+    "date": "2025-05",
+    "url": "https://www.ero.govt.nz/institution/1575/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -2030,6 +2239,7 @@
      "date": "2023-12"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -2047,6 +2257,10 @@
      "date": "2024-08"
     }
    ],
+   "report": {
+    "date": "2024-08",
+    "url": "https://www.ero.govt.nz/institution/1592/marina-view-school/?reportId=1acce212-5810-4bbb-95ee-d50f8667e8a2&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -2064,6 +2278,7 @@
      "date": "2023-07"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -2085,6 +2300,10 @@
      "date": "2023-02"
     }
    ],
+   "report": {
+    "date": "2026-03",
+    "url": "https://www.ero.govt.nz/institution/4146/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -2117,6 +2336,10 @@
      "date": "2022-11"
     }
    ],
+   "report": {
+    "date": "2025-11",
+    "url": "https://www.ero.govt.nz/institution/6763/whangaparaoa-college/?reportId=e22cef23-aa78-492a-8fe9-a9a7d7a427cb&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -2130,6 +2353,7 @@
      "date": "2023-07"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -2151,6 +2375,10 @@
      "date": "2022-10"
     }
    ],
+   "report": {
+    "date": "2026-01",
+    "url": "https://www.ero.govt.nz/institution/6920/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -2175,6 +2403,7 @@
      "date": "2023-03"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -2188,6 +2417,7 @@
      "date": "2023-07"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -2205,6 +2435,7 @@
      "date": "2024-02"
     }
    ],
+   "report": null,
    "reportUrl": null,
    "ratings": null,
    "summary": null
@@ -2226,6 +2457,10 @@
      "date": "2022-10"
     }
    ],
+   "report": {
+    "date": "2025-09",
+    "url": "https://www.ero.govt.nz/institution/6955/"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": {
@@ -2250,6 +2485,10 @@
      "date": "2025-10"
     }
    ],
+   "report": {
+    "date": "2025-10",
+    "url": "https://www.ero.govt.nz/institution/6977/hobsonville-point-secondary-school/?reportId=f3bf7223-7e43-4476-b0ae-7faf6d2381ee&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555"
+   },
    "reportUrl": null,
    "ratings": null,
    "summary": null

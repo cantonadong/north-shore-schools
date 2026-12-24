@@ -138,6 +138,7 @@
      }
     ]
    },
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/25/",
     "reportUrl": null,
@@ -302,6 +303,7 @@
      }
     ]
    },
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/27/",
     "reportUrl": null,
@@ -453,6 +455,15 @@
       "url": "https://www.kiwiblog.co.nz/2026/09/top_70_schools_university_entrance_ue_for_leavers.html"
      }
     ]
+   },
+   "bands": {
+    "date": "2026-07",
+    "url": "https://www.ero.govt.nz/sites/default/files/media-documents/2026-07/School%20Report%20-%20Rangitoto%20College%20-%2028.pdf",
+    "defined": true,
+    "attendance": {
+     "band": 4,
+     "quote": "A large majority of students attend regularly, and the school is approaching the Government’s regular attendance target."
+    }
    },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/28/",
@@ -655,6 +666,7 @@
      }
     ]
    },
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/30/",
     "reportUrl": null,
@@ -819,6 +831,7 @@
      }
     ]
    },
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/31/",
     "reportUrl": null,
@@ -982,6 +995,15 @@
       "url": "https://www.kiwiblog.co.nz/2026/09/impressive_ue_for_leavers_school_2025.html"
      }
     ]
+   },
+   "bands": {
+    "date": "2026-09",
+    "url": "https://www.ero.govt.nz/media/n0oe5bpf/school-report-northcote-college-32.pdf",
+    "defined": true,
+    "attendance": {
+     "band": 4,
+     "quote": "A large majority of students attend regularly."
+    }
    },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/32/",
@@ -1204,6 +1226,15 @@
      }
     ]
    },
+   "bands": {
+    "date": "2025-04",
+    "url": "https://www.ero.govt.nz/institution/35/carmel-college/?reportId=109cbbcc-3660-4fdf-8bc1-211c9ce5de7c&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
+    "defined": false,
+    "attendance": {
+     "band": 3,
+     "quote": "A small majority of students attend school regularly and the school is improving towards the Government’s target for regular attendance; thorough school processes for monitoring and following up on unexplained absences are evident."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/35/",
     "reportUrl": null,
@@ -1356,6 +1387,7 @@
      }
     ]
    },
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/36/",
     "reportUrl": null,
@@ -1513,6 +1545,15 @@
       "url": "https://www.kiwiblog.co.nz/2026/09/top_70_schools_university_entrance_ue_for_leavers.html"
      }
     ]
+   },
+   "bands": {
+    "date": "2025-09",
+    "url": "https://www.ero.govt.nz/institution/37/westlake-boys-high-school/?reportId=25cccec1-0541-4eac-ba5e-5156d5e98775&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
+    "defined": true,
+    "attendance": {
+     "band": 4,
+     "quote": "A large majority of students attend school regularly; the school is progressing towards the Government’s attendance targets."
+    }
    },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/37/",
@@ -1677,6 +1718,15 @@
       "url": "https://www.kiwiblog.co.nz/2026/09/impressive_ue_for_leavers_school_2025.html"
      }
     ]
+   },
+   "bands": {
+    "date": "2026-06",
+    "url": "https://www.ero.govt.nz/media/mduh3q4f/school-report-westlake-girls-high-school-38.pdf",
+    "defined": true,
+    "attendance": {
+     "band": 3,
+     "quote": "A small majority of students attend school regularly."
+    }
    },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/38/",
@@ -1879,6 +1929,15 @@
      }
     ]
    },
+   "bands": {
+    "date": "2024-08",
+    "url": "https://www.ero.govt.nz/institution/39/rosmini-college/?reportId=2dc3d734-badd-4dfe-830f-10b485cabcd9&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
+    "defined": false,
+    "attendance": {
+     "band": 5,
+     "quote": "Most students achieve high academic outcomes, attend regularly and are purposefully engaged in learning, with a large majority of Māori students achieving the same."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/39/",
     "reportUrl": null,
@@ -1930,6 +1989,27 @@
    "website": "http://www.westminster.school.nz/",
    "opened": "1994",
    "attainment": null,
+   "bands": {
+    "date": "2026-09",
+    "url": "https://www.ero.govt.nz/media/cx2migvc/school-report-westminster-christian-school-344.pdf",
+    "defined": true,
+    "reading": {
+     "band": 4,
+     "quote": "A large majority of students meet or exceed curriculum expectations for their year-levels in reading and writing, and most do so in mathematics."
+    },
+    "writing": {
+     "band": 4,
+     "quote": "A large majority of students meet or exceed curriculum expectations for their year-levels in reading and writing, and most do so in mathematics."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "A large majority of students meet or exceed curriculum expectations for their year-levels in reading and writing, and most do so in mathematics."
+    },
+    "attendance": {
+     "band": 5,
+     "quote": "Most students attend regularly and meet the Government target of 80% regular attendance."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/344/",
     "reportUrl": "https://www.ero.govt.nz/media/cx2migvc/school-report-westminster-christian-school-344.pdf",
@@ -2130,6 +2210,27 @@
       "cohort": 148
      }
     ]
+   },
+   "bands": {
+    "date": "2026-09",
+    "url": "https://www.ero.govt.nz/media/tzypcgzs/school-report-kingsway-school-432.pdf",
+    "defined": true,
+    "reading": {
+     "band": 5,
+     "quote": "Reading Doing well Most students meet or exceed curriculum expectations for their year level."
+    },
+    "writing": {
+     "band": 4,
+     "quote": "Writing Doing well A large majority of students meet or exceed curriculum expectations for their year-level."
+    },
+    "maths": {
+     "band": 4,
+     "quote": "Mathematics Doing well A large majority of students meet or exceed curriculum expectations for their year-level."
+    },
+    "attendance": {
+     "band": null,
+     "quote": "Attendance Doing well The school is making good progresses towards the target of 80% regular attendance."
+    }
    },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/432/",
@@ -2332,6 +2433,7 @@
      }
     ]
    },
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/563/",
     "reportUrl": null,
@@ -2383,6 +2485,7 @@
    "website": "https://www.scottpointschool.nz/",
    "opened": "2021",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/725/",
     "reportUrl": null,
@@ -2434,6 +2537,27 @@
    "website": "https://www.nukumea.school.nz/",
    "opened": "2023",
    "attainment": null,
+   "bands": {
+    "date": "2025-09",
+    "url": "https://www.ero.govt.nz/institution/767/",
+    "defined": true,
+    "reading": {
+     "band": 4,
+     "quote": "Reading A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 3,
+     "quote": "Writing A small majority of learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 4,
+     "quote": "Mathematics A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": 4,
+     "quote": "The large majority of learners attend school regularly."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/767/",
     "reportUrl": null,
@@ -2585,6 +2709,7 @@
      }
     ]
    },
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/854/",
     "reportUrl": null,
@@ -2636,6 +2761,7 @@
    "website": "http://www.redbeach.school.nz/",
    "opened": "1989",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1194/",
     "reportUrl": null,
@@ -2687,6 +2813,27 @@
    "website": "http://www.albany.school.nz",
    "opened": "1976",
    "attainment": null,
+   "bands": {
+    "date": "2024-12",
+    "url": "https://www.ero.govt.nz/institution/1202/albany-school/?reportId=aa21f739-9a04-4547-97b2-d0e069bf5e26&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
+    "defined": false,
+    "reading": {
+     "band": 5,
+     "quote": "School achievement information shows that most students achieve at expected curriculum levels in reading and mathematics and a large majority in writing."
+    },
+    "writing": {
+     "band": 4,
+     "quote": "School achievement information shows that most students achieve at expected curriculum levels in reading and mathematics and a large majority in writing."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "School achievement information shows that most students achieve at expected curriculum levels in reading and mathematics and a large majority in writing."
+    },
+    "attendance": {
+     "band": 4,
+     "quote": "The large majority of students attend school regularly; the school is yet to reach the 2024 Ministry of Education regular attendance target."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1202/",
     "reportUrl": null,
@@ -2738,6 +2885,7 @@
    "website": "http://www.bayswater.school.nz",
    "opened": "1953",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1221/",
     "reportUrl": null,
@@ -2789,6 +2937,7 @@
    "website": "http://www.bayview.school.nz/",
    "opened": "1979",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1222/",
     "reportUrl": null,
@@ -2840,6 +2989,7 @@
    "website": "http://www.beachhaven.school.nz/",
    "opened": "1960",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1223/",
     "reportUrl": null,
@@ -2891,6 +3041,27 @@
    "website": "http://www.belmontint.school.nz",
    "opened": "1957",
    "attainment": null,
+   "bands": {
+    "date": "2026-09",
+    "url": "https://www.ero.govt.nz/media/redjtm5n/school-report-belmont-intermediate-1225.pdf",
+    "defined": true,
+    "reading": {
+     "band": 5,
+     "quote": "Reading Doing well Most students achieve well and meet or exceed expectations for their year level, surpassing the government target."
+    },
+    "writing": {
+     "band": null,
+     "quote": "Writing Doing well A large majority of students experience success and achieve well."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Mathematics Doing well Most students achieve well and meet or exceed expectations for their year level, surpassing the government target."
+    },
+    "attendance": {
+     "band": 5,
+     "quote": "Most student attend school regularly and the school is meeting the Government target of 80% regular attendance, reflecting sustained improvement over time."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1225/",
     "reportUrl": "https://www.ero.govt.nz/media/redjtm5n/school-report-belmont-intermediate-1225.pdf",
@@ -2999,6 +3170,27 @@
    "website": "http://www.belmont.school.nz",
    "opened": "1912",
    "attainment": null,
+   "bands": {
+    "date": "2026-02",
+    "url": "https://www.ero.govt.nz/institution/1226/",
+    "defined": true,
+    "reading": {
+     "band": 6,
+     "quote": "Reading Almost all learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 4,
+     "quote": "Writing A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": 4,
+     "quote": "The large majority of learners attend school regularly."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1226/",
     "reportUrl": null,
@@ -3057,6 +3249,27 @@
    "website": "http://www.bis.school.nz",
    "opened": "1965",
    "attainment": null,
+   "bands": {
+    "date": "2026-05",
+    "url": "https://www.ero.govt.nz/institution/1228/",
+    "defined": true,
+    "reading": {
+     "band": 4,
+     "quote": "Reading A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 3,
+     "quote": "Writing A small majority of learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 3,
+     "quote": "Mathematics A small majority of learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": 3,
+     "quote": "The small majority of students attend school regularly."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1228/",
     "reportUrl": null,
@@ -3115,6 +3328,27 @@
    "website": "http://www.birkdalenorth.school.nz/",
    "opened": "1965",
    "attainment": null,
+   "bands": {
+    "date": "2024-11",
+    "url": "https://www.ero.govt.nz/institution/1229/birkdale-north-school/?reportId=24b27ae8-ad29-4d83-8852-3b4f8c126c2c&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
+    "defined": false,
+    "reading": {
+     "band": 5,
+     "quote": "Most students achieve at or above expected curriculum levels in reading and mathematics and the large majority in writing."
+    },
+    "writing": {
+     "band": 4,
+     "quote": "Most students achieve at or above expected curriculum levels in reading and mathematics and the large majority in writing."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Most students achieve at or above expected curriculum levels in reading and mathematics and the large majority in writing."
+    },
+    "attendance": {
+     "band": 4,
+     "quote": "The large majority of students attend school regularly; the school is working towards meeting the Ministry of Education’s target for regular attendance."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1229/",
     "reportUrl": null,
@@ -3166,6 +3400,27 @@
    "website": "http://www.birkdaleprimary.school.nz",
    "opened": "1894",
    "attainment": null,
+   "bands": {
+    "date": "2024-09",
+    "url": "https://www.ero.govt.nz/institution/1230/birkdale-primary-school/?reportId=9ee96630-1e73-4342-9675-70516baa1767&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
+    "defined": false,
+    "reading": {
+     "band": 4,
+     "quote": "Schoolwide information shows the large majority of learners, achieve at expected curriculum levels in reading and mathematics and a small majority of learners in writing; the school has yet to get equitable outcomes for Māori and Pacific learners."
+    },
+    "writing": {
+     "band": 3,
+     "quote": "Schoolwide information shows the large majority of learners, achieve at expected curriculum levels in reading and mathematics and a small majority of learners in writing; the school has yet to get equitable outcomes for Māori and Pacific learners."
+    },
+    "maths": {
+     "band": 4,
+     "quote": "Schoolwide information shows the large majority of learners, achieve at expected curriculum levels in reading and mathematics and a small majority of learners in writing; the school has yet to get equitable outcomes for Māori and Pacific learners."
+    },
+    "attendance": {
+     "band": null,
+     "quote": "Attendance information shows the school is not yet meeting the Ministry of Education targets"
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1230/",
     "reportUrl": null,
@@ -3217,6 +3472,27 @@
    "website": "http://www.birkenheadprimary.school.nz/",
    "opened": "1919",
    "attainment": null,
+   "bands": {
+    "date": "2026-09",
+    "url": "https://www.ero.govt.nz/media/mejjm2tv/school-report-birkenhead-school-1231.pdf",
+    "defined": true,
+    "reading": {
+     "band": 4,
+     "quote": "A large majority of learners meet or exceed curriculum expectations for their year-levels in reading, writing and mathematics."
+    },
+    "writing": {
+     "band": 4,
+     "quote": "A large majority of learners meet or exceed curriculum expectations for their year-levels in reading, writing and mathematics."
+    },
+    "maths": {
+     "band": 4,
+     "quote": "A large majority of learners meet or exceed curriculum expectations for their year-levels in reading, writing and mathematics."
+    },
+    "attendance": {
+     "band": null,
+     "quote": "Attendance Doing well The school consistently exceeds the Government target of 80% regular attendance."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1231/",
     "reportUrl": "https://www.ero.govt.nz/media/mejjm2tv/school-report-birkenhead-school-1231.pdf",
@@ -3325,6 +3601,27 @@
    "website": "http://www.brownsbay.school.nz/",
    "opened": "1888",
    "attainment": null,
+   "bands": {
+    "date": "2025-02",
+    "url": "https://www.ero.govt.nz/institution/1237/browns-bay-school/?reportId=020167ec-5437-4824-9eec-dd9257520e63&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
+    "defined": false,
+    "reading": {
+     "band": 5,
+     "quote": "Most learners achieve at or above the appropriate curriculum level for reading, writing and mathematics."
+    },
+    "writing": {
+     "band": 5,
+     "quote": "Most learners achieve at or above the appropriate curriculum level for reading, writing and mathematics."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Most learners achieve at or above the appropriate curriculum level for reading, writing and mathematics."
+    },
+    "attendance": {
+     "band": null,
+     "quote": "Regular attendance is approaching the Ministry of Education 2024 target"
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1237/",
     "reportUrl": null,
@@ -3376,6 +3673,27 @@
    "website": "http://www.campbellsbay.school.nz/",
    "opened": "1925",
    "attainment": null,
+   "bands": {
+    "date": "2024-12",
+    "url": "https://www.ero.govt.nz/institution/1242/campbells-bay-school/?reportId=5ca5b68f-e413-4af0-a01f-69d68ab9481f&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
+    "defined": false,
+    "reading": {
+     "band": 5,
+     "quote": "Most learners achieve at or above the expected curriculum level in reading, writing and mathematics."
+    },
+    "writing": {
+     "band": 5,
+     "quote": "Most learners achieve at or above the expected curriculum level in reading, writing and mathematics."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Most learners achieve at or above the expected curriculum level in reading, writing and mathematics."
+    },
+    "attendance": {
+     "band": 4,
+     "quote": "The large majority of learners attend school regularly; regular attendance exceeds the 2024 Ministry of Education target."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1242/",
     "reportUrl": null,
@@ -3427,6 +3745,27 @@
    "website": "http://www.chelsea.school.nz/",
    "opened": "1981",
    "attainment": null,
+   "bands": {
+    "date": "2026-02",
+    "url": "https://www.ero.govt.nz/institution/1244/",
+    "defined": true,
+    "reading": {
+     "band": 6,
+     "quote": "Reading Almost all learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 4,
+     "quote": "Writing A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 6,
+     "quote": "Mathematics Almost all learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": 4,
+     "quote": "The large majority of students attend school regularly."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1244/",
     "reportUrl": null,
@@ -3485,6 +3824,27 @@
    "website": "http://www.devonport.school.nz/",
    "opened": "1870",
    "attainment": null,
+   "bands": {
+    "date": "2025-04",
+    "url": "https://www.ero.govt.nz/institution/1260/",
+    "defined": false,
+    "reading": {
+     "band": 5,
+     "quote": "Reading Most learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 5,
+     "quote": "Writing Most learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": null,
+     "quote": "Attendance The school is approaching the target of 80% regular attendance."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1260/",
     "reportUrl": null,
@@ -3543,6 +3903,27 @@
    "website": "http://www.forresthill.school.nz",
    "opened": "1959",
    "attainment": null,
+   "bands": {
+    "date": "2025-03",
+    "url": "https://www.ero.govt.nz/institution/1278/forrest-hill-school/?reportId=039555fd-fb97-4544-b1ed-3e33a6f40ff2&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
+    "defined": false,
+    "reading": {
+     "band": 5,
+     "quote": "Most learners achieve at or above curriculum expectations in reading, writing and mathematics."
+    },
+    "writing": {
+     "band": 5,
+     "quote": "Most learners achieve at or above curriculum expectations in reading, writing and mathematics."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Most learners achieve at or above curriculum expectations in reading, writing and mathematics."
+    },
+    "attendance": {
+     "band": 4,
+     "quote": "A large majority of learners attend school regularly; the school is approaching the Government’s target for regular attendance."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1278/",
     "reportUrl": null,
@@ -3594,6 +3975,27 @@
    "website": "http://www.glamorgan.school.nz",
    "opened": "1973",
    "attainment": null,
+   "bands": {
+    "date": "2025-11",
+    "url": "https://www.ero.govt.nz/institution/1283/",
+    "defined": true,
+    "reading": {
+     "band": 5,
+     "quote": "Reading Most learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 4,
+     "quote": "Writing A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 4,
+     "quote": "Mathematics A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": 4,
+     "quote": "The large majority of learners attend school regularly."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1283/",
     "reportUrl": null,
@@ -3652,6 +4054,7 @@
    "website": "http://glenfieldint.school.nz",
    "opened": "1972",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1295/",
     "reportUrl": null,
@@ -3703,6 +4106,7 @@
    "website": "http://www.glenfield.school.nz",
    "opened": "1958",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1296/",
     "reportUrl": null,
@@ -3754,6 +4158,7 @@
    "website": "http://www.greenhithe.school.nz",
    "opened": "1892",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1299/",
     "reportUrl": null,
@@ -3805,6 +4210,27 @@
    "website": "http://www.hauraki.school.nz/",
    "opened": "1954",
    "attainment": null,
+   "bands": {
+    "date": "2025-05",
+    "url": "https://www.ero.govt.nz/institution/1304/",
+    "defined": false,
+    "reading": {
+     "band": 5,
+     "quote": "Reading Most learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 5,
+     "quote": "Writing Most learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 6,
+     "quote": "Mathematics Almost all learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": null,
+     "quote": "Attendance The school is approaching the target of 80% regular attendance."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1304/",
     "reportUrl": null,
@@ -3863,6 +4289,27 @@
    "website": "http://www.hobsonville.school.nz",
    "opened": "1875",
    "attainment": null,
+   "bands": {
+    "date": "2025-05",
+    "url": "https://www.ero.govt.nz/institution/1314/",
+    "defined": false,
+    "reading": {
+     "band": 5,
+     "quote": "Reading Most learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 4,
+     "quote": "Writing A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": null,
+     "quote": "Attendance The school is approaching the target of 80% regular attendance."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1314/",
     "reportUrl": null,
@@ -3921,6 +4368,27 @@
    "website": "http://www.kauripark.school.nz",
    "opened": "1970",
    "attainment": null,
+   "bands": {
+    "date": "2025-02",
+    "url": "https://www.ero.govt.nz/institution/1327/kauri-park-school/?reportId=3c608670-016e-49d5-a98c-e588745e7657&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
+    "defined": false,
+    "reading": {
+     "band": 5,
+     "quote": "Achievement information shows that most students achieve at or above the expected curriculum levels in reading, writing and mathematics."
+    },
+    "writing": {
+     "band": 5,
+     "quote": "Achievement information shows that most students achieve at or above the expected curriculum levels in reading, writing and mathematics."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Achievement information shows that most students achieve at or above the expected curriculum levels in reading, writing and mathematics."
+    },
+    "attendance": {
+     "band": 4,
+     "quote": "The large majority of students attend school regularly; the school has met the Ministry of Education’s 2024 target for regular attendance."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1327/",
     "reportUrl": null,
@@ -3972,6 +4440,27 @@
    "website": "http://www.longbayprimary.ac.nz/",
    "opened": "1979",
    "attainment": null,
+   "bands": {
+    "date": "2025-04",
+    "url": "https://www.ero.govt.nz/institution/1342/",
+    "defined": false,
+    "reading": {
+     "band": 4,
+     "quote": "Reading A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 4,
+     "quote": "Writing A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": null,
+     "quote": "Attendance The school is behind the target of 80% regular attendance."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1342/",
     "reportUrl": null,
@@ -4030,6 +4519,7 @@
    "website": "http://www.mairangibay.school.nz",
    "opened": "1967",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1343/",
     "reportUrl": null,
@@ -4081,6 +4571,27 @@
    "website": "http://www.manuka.school.nz/",
    "opened": "1968",
    "attainment": null,
+   "bands": {
+    "date": "2025-01",
+    "url": "https://www.ero.govt.nz/institution/1350/manuka-primary-school/?reportId=559d2e0b-44f1-4e12-8be9-a0c401b37b89&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
+    "defined": false,
+    "reading": {
+     "band": 4,
+     "quote": "Most learners achieve at and above expected curriculum levels for mathematics, and the large majority of learners achieve these expectations in reading and writing."
+    },
+    "writing": {
+     "band": 4,
+     "quote": "Most learners achieve at and above expected curriculum levels for mathematics, and the large majority of learners achieve these expectations in reading and writing."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Most learners achieve at and above expected curriculum levels for mathematics, and the large majority of learners achieve these expectations in reading and writing."
+    },
+    "attendance": {
+     "band": null,
+     "quote": "The majority of learners attend school regularly; the school is not yet meeting the 2024 Ministry of Education target for regular attendance."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1350/",
     "reportUrl": null,
@@ -4132,6 +4643,7 @@
    "website": "http://www.marlboroughprimary.school.nz",
    "opened": "1966",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1361/",
     "reportUrl": null,
@@ -4183,6 +4695,27 @@
    "website": "http://www.milford.school.nz",
    "opened": "1926",
    "attainment": null,
+   "bands": {
+    "date": "2025-02",
+    "url": "https://www.ero.govt.nz/institution/1375/",
+    "defined": false,
+    "reading": {
+     "band": 5,
+     "quote": "Reading Most learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 4,
+     "quote": "Writing A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": null,
+     "quote": "Attendance The school is approaching the target of 80% regular attendance."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1375/",
     "reportUrl": null,
@@ -4241,6 +4774,27 @@
    "website": "http://www.mbi.school.nz",
    "opened": "1958",
    "attainment": null,
+   "bands": {
+    "date": "2026-03",
+    "url": "https://www.ero.govt.nz/institution/1386/",
+    "defined": true,
+    "reading": {
+     "band": 4,
+     "quote": "Reading A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 5,
+     "quote": "Writing Most learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 6,
+     "quote": "Mathematics Almost all learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": 4,
+     "quote": "The large majority of students attend school regularly."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1386/",
     "reportUrl": null,
@@ -4299,6 +4853,7 @@
    "website": "http://www.murraysbay.school.nz",
    "opened": "1957",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1387/",
     "reportUrl": null,
@@ -4350,6 +4905,27 @@
    "website": "http://www.northcoteint.school.nz",
    "opened": "1958",
    "attainment": null,
+   "bands": {
+    "date": "2026-04",
+    "url": "https://www.ero.govt.nz/institution/1394/",
+    "defined": true,
+    "reading": {
+     "band": 5,
+     "quote": "Reading Most learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 4,
+     "quote": "Writing A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 4,
+     "quote": "Mathematics A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": 4,
+     "quote": "The large majority of learners attend school regularly."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1394/",
     "reportUrl": null,
@@ -4408,6 +4984,7 @@
    "website": "http://www.northcoteprimary.school.nz",
    "opened": "1918",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1395/",
     "reportUrl": null,
@@ -4459,6 +5036,27 @@
    "website": "http://www.northcross.school.nz",
    "opened": "1970",
    "attainment": null,
+   "bands": {
+    "date": "2025-09",
+    "url": "https://www.ero.govt.nz/institution/1396/",
+    "defined": true,
+    "reading": {
+     "band": 4,
+     "quote": "Reading A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 4,
+     "quote": "Writing A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 4,
+     "quote": "Mathematics A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": 4,
+     "quote": "The large majority of learners attend school regularly."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1396/",
     "reportUrl": null,
@@ -4517,6 +5115,7 @@
    "website": "http://www.onepoto.school.nz",
    "opened": "1961",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1400/",
     "reportUrl": null,
@@ -4568,6 +5167,7 @@
    "website": "http://www.orewabeach.school.nz",
    "opened": "1978",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1406/",
     "reportUrl": null,
@@ -4619,6 +5219,7 @@
    "website": "http://www.orewaprimary.school.nz",
    "opened": "1956",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1407/",
     "reportUrl": null,
@@ -4670,6 +5271,7 @@
    "website": "http://www.ridgeview.school.nz",
    "opened": "1969",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1433/",
     "reportUrl": null,
@@ -4721,6 +5323,27 @@
    "website": "http://www.sherwoodprimary.school.nz",
    "opened": "1976",
    "attainment": null,
+   "bands": {
+    "date": "2026-07",
+    "url": "https://www.ero.govt.nz/sites/default/files/media-documents/2026-07/School%20Report%20-%20Sherwood%20School%20%28Auckland%29%20-%201481.pdf",
+    "defined": true,
+    "reading": {
+     "band": 5,
+     "quote": "Most learners meet or exceed year-level expectations in reading, and a large majority do so in writing and mathematics."
+    },
+    "writing": {
+     "band": 4,
+     "quote": "Most learners meet or exceed year-level expectations in reading, and a large majority do so in writing and mathematics."
+    },
+    "maths": {
+     "band": 4,
+     "quote": "Most learners meet or exceed year-level expectations in reading, and a large majority do so in writing and mathematics."
+    },
+    "attendance": {
+     "band": 4,
+     "quote": "Attendance Doing well A large majority of students attend school regularly."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1481/",
     "reportUrl": "https://www.ero.govt.nz/sites/default/files/media-documents/2026-07/School%20Report%20-%20Sherwood%20School%20%28Auckland%29%20-%201481.pdf",
@@ -4829,6 +5452,7 @@
    "website": "http://www.silverdaleprimary.school.nz",
    "opened": "1869",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1482/",
     "reportUrl": null,
@@ -4880,6 +5504,27 @@
    "website": "http://www.stjohnsmairangibay.school.nz",
    "opened": "1962",
    "attainment": null,
+   "bands": {
+    "date": "2024-12",
+    "url": "https://www.ero.govt.nz/institution/1492/st-johns-school-mairangi-bay/?reportId=b7f91b0b-325d-4bfe-9d1e-dc3ad415bc16&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
+    "defined": false,
+    "reading": {
+     "band": 6,
+     "quote": "Almost all learners achieve at or above the appropriate curriculum level for reading, writing and mathematics."
+    },
+    "writing": {
+     "band": 6,
+     "quote": "Almost all learners achieve at or above the appropriate curriculum level for reading, writing and mathematics."
+    },
+    "maths": {
+     "band": 6,
+     "quote": "Almost all learners achieve at or above the appropriate curriculum level for reading, writing and mathematics."
+    },
+    "attendance": {
+     "band": null,
+     "quote": "Regular attendance is lower than the Ministry of Education 2024 target"
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1492/",
     "reportUrl": null,
@@ -4931,6 +5576,7 @@
    "website": "http://www.sj.school.nz",
    "opened": "1858",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1498/",
     "reportUrl": null,
@@ -4982,6 +5628,7 @@
    "website": "http://www.stleos.school.nz",
    "opened": "1895",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1500/",
     "reportUrl": null,
@@ -5033,6 +5680,27 @@
    "website": "http://www.sms.school.nz/",
    "opened": "1934",
    "attainment": null,
+   "bands": {
+    "date": "2025-03",
+    "url": "https://www.ero.govt.nz/institution/1505/",
+    "defined": false,
+    "reading": {
+     "band": 5,
+     "quote": "Reading Most learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 4,
+     "quote": "Writing A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": null,
+     "quote": "Attendance The school is approaching the target of 80% regular attendance."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1505/",
     "reportUrl": null,
@@ -5091,6 +5759,27 @@
    "website": "http://www.stanleybay.school.nz/",
    "opened": "1909",
    "attainment": null,
+   "bands": {
+    "date": "2025-02",
+    "url": "https://www.ero.govt.nz/institution/1512/",
+    "defined": false,
+    "reading": {
+     "band": 5,
+     "quote": "Reading Most learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 5,
+     "quote": "Writing Most learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": null,
+     "quote": "Attendance The school is approaching the target of 80% regular attendance."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1512/",
     "reportUrl": null,
@@ -5149,6 +5838,27 @@
    "website": "http://www.stanmore.school.nz",
    "opened": "1979",
    "attainment": null,
+   "bands": {
+    "date": "2025-10",
+    "url": "https://www.ero.govt.nz/institution/1513/",
+    "defined": true,
+    "reading": {
+     "band": 5,
+     "quote": "Reading Most learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 5,
+     "quote": "Writing Most learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": 4,
+     "quote": "The large majority of learners attend school regularly."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1513/",
     "reportUrl": null,
@@ -5207,6 +5917,7 @@
    "website": "http://www.sunnybrae.school.nz",
    "opened": "1966",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1516/",
     "reportUrl": null,
@@ -5258,6 +5969,7 @@
    "website": "http://www.sunnynook.school.nz",
    "opened": "1968",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1518/",
     "reportUrl": null,
@@ -5309,6 +6021,27 @@
    "website": "http://www.tnis.school.nz/",
    "opened": "1970",
    "attainment": null,
+   "bands": {
+    "date": "2025-03",
+    "url": "https://www.ero.govt.nz/institution/1524/takapuna-normal-intermediate/?reportId=cd8380c0-bd12-4a8f-82c6-3fc3ec9089fd&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
+    "defined": false,
+    "reading": {
+     "band": 5,
+     "quote": "Most learners achieve at or above expected curriculum levels in reading, writing and mathematics by the end of Years 7 and 8."
+    },
+    "writing": {
+     "band": 5,
+     "quote": "Most learners achieve at or above expected curriculum levels in reading, writing and mathematics by the end of Years 7 and 8."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Most learners achieve at or above expected curriculum levels in reading, writing and mathematics by the end of Years 7 and 8."
+    },
+    "attendance": {
+     "band": 5,
+     "quote": "Most learners attend school regularly, exceeding the Ministry of Education’s 2024 targets for attendance; attendance remains a school wide priority and continues to improve over time."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1524/",
     "reportUrl": null,
@@ -5360,6 +6093,7 @@
    "website": "https://www.tps.school.nz/",
    "opened": "1877",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1525/",
     "reportUrl": null,
@@ -5411,6 +6145,7 @@
    "website": "http://www.target.school.nz/",
    "opened": "1968",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1528/",
     "reportUrl": null,
@@ -5462,6 +6197,27 @@
    "website": "http://www.torbay.school.nz",
    "opened": "1956",
    "attainment": null,
+   "bands": {
+    "date": "2025-05",
+    "url": "https://www.ero.govt.nz/institution/1538/",
+    "defined": false,
+    "reading": {
+     "band": 4,
+     "quote": "Reading A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 3,
+     "quote": "Writing A small majority of learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 4,
+     "quote": "Mathematics A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": null,
+     "quote": "Attendance The school is approaching the target of 80% regular attendance."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1538/",
     "reportUrl": null,
@@ -5520,6 +6276,27 @@
    "website": "http://www.vauxhall.school.nz",
    "opened": "1920",
    "attainment": null,
+   "bands": {
+    "date": "2025-05",
+    "url": "https://www.ero.govt.nz/institution/1541/",
+    "defined": false,
+    "reading": {
+     "band": 5,
+     "quote": "Reading Most learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 4,
+     "quote": "Writing A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": null,
+     "quote": "Attendance The school is behind the target of 80% regular attendance."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1541/",
     "reportUrl": null,
@@ -5578,6 +6355,27 @@
    "website": "http://www.verranprimary.school.nz",
    "opened": "1964",
    "attainment": null,
+   "bands": {
+    "date": "2024-09",
+    "url": "https://www.ero.govt.nz/institution/1543/verran-primary-school/?reportId=895437ee-9882-4e7f-840b-1d71a1423341&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
+    "defined": false,
+    "reading": {
+     "band": 5,
+     "quote": "Most students, including Māori and Pacific learners, achieve at or above the expected curriculum level in reading and mathematics, while a majority achieve at or above the expected level in writing."
+    },
+    "writing": {
+     "band": null,
+     "quote": "Most students, including Māori and Pacific learners, achieve at or above the expected curriculum level in reading and mathematics, while a majority achieve at or above the expected level in writing."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Most students, including Māori and Pacific learners, achieve at or above the expected curriculum level in reading and mathematics, while a majority achieve at or above the expected level in writing."
+    },
+    "attendance": {
+     "band": 5,
+     "quote": "Attendance rates meet the Ministry of Education 2024 target as most students attend regularly and engage in meaningful learning."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1543/",
     "reportUrl": null,
@@ -5629,6 +6427,27 @@
    "website": "http://www.wairau.school.nz/",
    "opened": "1980",
    "attainment": null,
+   "bands": {
+    "date": "2025-08",
+    "url": "https://www.ero.govt.nz/institution/1555/",
+    "defined": true,
+    "reading": {
+     "band": 4,
+     "quote": "Reading A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 4,
+     "quote": "Writing A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 4,
+     "quote": "Mathematics A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": 4,
+     "quote": "The large majority of learners attend school regularly."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1555/",
     "reportUrl": null,
@@ -5684,6 +6503,7 @@
    "website": "http://www.wvss.school.nz",
    "opened": "1975",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1556/",
     "reportUrl": null,
@@ -5735,6 +6555,27 @@
    "website": "http://www.wgp.school.nz",
    "opened": "1900",
    "attainment": null,
+   "bands": {
+    "date": "2026-05",
+    "url": "https://www.ero.govt.nz/institution/1571/",
+    "defined": true,
+    "reading": {
+     "band": 5,
+     "quote": "Reading Most learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 5,
+     "quote": "Writing Most learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": 4,
+     "quote": "The large majority of learners attend school regularly."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1571/",
     "reportUrl": null,
@@ -5793,6 +6634,27 @@
    "website": "http://www.whenuapai.school.nz",
    "opened": "1957",
    "attainment": null,
+   "bands": {
+    "date": "2024-08",
+    "url": "https://www.ero.govt.nz/institution/1572/whenuapai-school/?reportId=7b84ffc7-67db-4a17-9307-38bb33c55338&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
+    "defined": false,
+    "reading": {
+     "band": 5,
+     "quote": "Most learners achieve or exceed curriculum level expectations in reading, writing and mathematics."
+    },
+    "writing": {
+     "band": 5,
+     "quote": "Most learners achieve or exceed curriculum level expectations in reading, writing and mathematics."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Most learners achieve or exceed curriculum level expectations in reading, writing and mathematics."
+    },
+    "attendance": {
+     "band": 4,
+     "quote": "The large majority of learners attend regularly; the school has achieved the Ministry of Education’s 2024 attendance target."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1572/",
     "reportUrl": null,
@@ -5844,6 +6706,7 @@
    "website": "http://www.willowpark.school.nz/",
    "opened": "1963",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1573/",
     "reportUrl": null,
@@ -5892,6 +6755,7 @@
    "website": "http://www.wilson.school.nz",
    "opened": "1939",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1574/",
     "reportUrl": null,
@@ -5943,6 +6807,27 @@
    "website": "http://www.windyridge.school.nz",
    "opened": "1967",
    "attainment": null,
+   "bands": {
+    "date": "2025-05",
+    "url": "https://www.ero.govt.nz/institution/1575/",
+    "defined": false,
+    "reading": {
+     "band": 4,
+     "quote": "Reading A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 3,
+     "quote": "Writing A small majority of learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 4,
+     "quote": "Mathematics A large majority of learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": null,
+     "quote": "Attendance The school is approaching the target of 80% regular attendance."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1575/",
     "reportUrl": null,
@@ -6066,6 +6951,7 @@
      }
     ]
    },
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1584/",
     "reportUrl": null,
@@ -6117,6 +7003,27 @@
    "website": "http://www.marinav.school.nz",
    "opened": "1987",
    "attainment": null,
+   "bands": {
+    "date": "2024-08",
+    "url": "https://www.ero.govt.nz/institution/1592/marina-view-school/?reportId=1acce212-5810-4bbb-95ee-d50f8667e8a2&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
+    "defined": false,
+    "reading": {
+     "band": 5,
+     "quote": "School achievement information shows that most students achieve at or above expected curriculum levels in reading, writing and mathematics."
+    },
+    "writing": {
+     "band": 5,
+     "quote": "School achievement information shows that most students achieve at or above expected curriculum levels in reading, writing and mathematics."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "School achievement information shows that most students achieve at or above expected curriculum levels in reading, writing and mathematics."
+    },
+    "attendance": {
+     "band": 5,
+     "quote": "Most learners attend school regularly, and the school meets the Ministry of Education targets."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1592/",
     "reportUrl": null,
@@ -6168,6 +7075,7 @@
    "website": "http://www.stellamaris.school.nz",
    "opened": "2005",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1663/",
     "reportUrl": null,
@@ -6219,6 +7127,27 @@
    "website": "http://timatanga.school.nz/",
    "opened": "1972",
    "attainment": null,
+   "bands": {
+    "date": "2026-03",
+    "url": "https://www.ero.govt.nz/institution/4146/",
+    "defined": true,
+    "reading": {
+     "band": 5,
+     "quote": "Reading Most learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 3,
+     "quote": "Writing A small majority of learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 3,
+     "quote": "Mathematics A small majority of learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": 3,
+     "quote": "A small majority of students attend school regularly."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/4146/",
     "reportUrl": null,
@@ -6370,6 +7299,15 @@
      }
     ]
    },
+   "bands": {
+    "date": "2025-11",
+    "url": "https://www.ero.govt.nz/institution/6763/whangaparaoa-college/?reportId=e22cef23-aa78-492a-8fe9-a9a7d7a427cb&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
+    "defined": true,
+    "attendance": {
+     "band": 3,
+     "quote": "A small majority of learners attend school regularly."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6763/",
     "reportUrl": null,
@@ -6421,6 +7359,7 @@
    "website": "http://www.hobsonvillepoint.school.nz",
    "opened": "2013",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6788/",
     "reportUrl": null,
@@ -6472,6 +7411,27 @@
    "website": "http://www.gulfharbour.school.nz",
    "opened": "1998",
    "attainment": null,
+   "bands": {
+    "date": "2026-01",
+    "url": "https://www.ero.govt.nz/institution/6920/",
+    "defined": true,
+    "reading": {
+     "band": 5,
+     "quote": "Reading Most learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 5,
+     "quote": "Writing Most learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 5,
+     "quote": "Mathematics Most learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": 3,
+     "quote": "The small majority of learners attend school regularly."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6920/",
     "reportUrl": null,
@@ -6530,6 +7490,7 @@
    "website": "http://www.pinehill.school.nz/",
    "opened": "1997",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6932/",
     "reportUrl": null,
@@ -6581,6 +7542,7 @@
    "website": "http://www.oteha.school.nz",
    "opened": "2004",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6946/",
     "reportUrl": null,
@@ -6632,6 +7594,7 @@
    "website": "http://www.ajhs.school.nz",
    "opened": "2005",
    "attainment": null,
+   "bands": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6948/",
     "reportUrl": null,
@@ -6683,6 +7646,27 @@
    "website": "http://www.upperharbour.school.nz",
    "opened": "2005",
    "attainment": null,
+   "bands": {
+    "date": "2025-09",
+    "url": "https://www.ero.govt.nz/institution/6955/",
+    "defined": true,
+    "reading": {
+     "band": 5,
+     "quote": "Reading Most learners meet or exceed the expected curriculum level."
+    },
+    "writing": {
+     "band": 5,
+     "quote": "Writing Most learners meet or exceed the expected curriculum level."
+    },
+    "maths": {
+     "band": 6,
+     "quote": "Mathematics Almost all learners meet or exceed the expected curriculum level."
+    },
+    "attendance": {
+     "band": 4,
+     "quote": "The large majority of learners attend school regularly."
+    }
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6955/",
     "reportUrl": null,
@@ -6833,6 +7817,15 @@
       "cohort": 159
      }
     ]
+   },
+   "bands": {
+    "date": "2025-10",
+    "url": "https://www.ero.govt.nz/institution/6977/hobsonville-point-secondary-school/?reportId=f3bf7223-7e43-4476-b0ae-7faf6d2381ee&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
+    "defined": true,
+    "attendance": {
+     "band": 3,
+     "quote": "A small majority of students attend school regularly; the school is behind the Government’s 80% target for regular attendance."
+    }
    },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6977/",

@@ -65,6 +65,28 @@ export function parseSummary(text) {
   return out
 }
 
+/** 去标签的纯文本。行内标签（毛利语词会单独包 span）不产生多余空格 */
+export const plain = (html) =>
+  flat(
+    html
+      .replace(/<(script|style|nav|header|footer)[\s\S]*?<\/\1>/gi, ' ')
+      .replace(/<\/?(?:span|em|strong|b|i|a)\b[^>]*>/gi, '')
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/&(?:amp;)?nbsp;|&#xA0;/gi, ' ')
+      .replace(/\u200b/g, '')
+      .replace(/&#39;|&#x27;/gi, "'")
+      .replace(/&amp;/g, '&'),
+  ).replace(/ ([.,;:])/g, '$1')
+
+/** 其他报告里最新的 Evaluation Report（主页面有时只放合规声明，评估在二级链接里） */
+export function evaluationLink(html) {
+  for (const m of html.matchAll(/<a[^>]*href="([^"]*reportId=[^"]*)"[^>]*>([\s\S]*?)<\/a>/g)) {
+    const d = new RegExp(`Evaluation Report (${MONTHS}) (\\d{4})`).exec(plain(m[2]))
+    if (d) return { href: m[1].replace(/&amp;/g, '&'), date: isoMonth(d[1], d[2]) }
+  }
+  return null
+}
+
 /** ERO 学校页：标题、所有带日期的报告、新版 PDF 链接 */
 export function parsePage(html) {
   const text = flat(html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#xA0;|\u200b/gi, ' ').replace(/&#39;|&#x27;/gi, "'"))

@@ -3,7 +3,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { extractText, getDocumentProxy } from 'unpdf'
 import { ERO_AREAS, path, readJson, today, writeJson } from './config.mjs'
-import { parsePage, parseRatings } from './ero-parse.mjs'
+import { evaluationLink, parsePage, parseRatings, plain } from './ero-parse.mjs'
 
 const BASE = 'https://www.ero.govt.nz'
 const CONCURRENCY = 4
@@ -13,6 +13,7 @@ const previous = (await readJson(out, { schools: {} })).schools
 const schools = {}
 const problems = []
 await mkdir(path('data/cache/ero'), { recursive: true })
+await mkdir(path('data/sources/ero-text'), { recursive: true })
 
 // ERO 站点偶发 404/5xx，间隔后重试
 async function get(url, tries = 3) {
@@ -42,14 +43,18 @@ async function one(r) {
   const id = r.School_Id
   try {
     const res = await get(`${BASE}/institution/${id}/x`)
-    const page = parsePage(await res.text())
+    const html = await res.text()
+    const page = parsePage(html)
+    let report = null // 最新一份含质量判断的报告：{ date, url, text }
     let ratings = null
     let reportUrl = null
     for (const href of page.pdfs) {
       const url = new URL(href, BASE).href
       let parsed = null
       try {
-        parsed = parseRatings(await pdfText(url, id))
+        const text = await pdfText(url, id)
+        parsed = parseRatings(text)
+        if (parsed) report = { date: page.reports[0]?.date, url, text: text.replace(/\s+/g, ' ') }
       } catch (e) {
         problems.push(`${id} ${r.Org_Name}: 附件无法读取（${e.message}）${url}`)
       }
@@ -60,9 +65,20 @@ async function one(r) {
       }
     }
     if (page.pdfs.length && !ratings && page.reports[0]?.date >= '2026-05') problems.push(`${id} ${r.Org_Name}: 有 PDF 但未解析出评级`)
+    const evaluation = evaluationLink(html)
+    if (!report && page.summary) report = { date: page.reports[0].date, url: `${BASE}/institution/${id}/`, text: plain(html) }
+    if (!report && evaluation) {
+      const url = new URL(evaluation.href, BASE).href
+      report = { date: evaluation.date, url, text: plain(await (await get(url)).text()) }
+    }
+    if (report) {
+      await writeFile(path('data/sources/ero-text', `${id}.txt`), report.text + '\n')
+      // 报告换新后，旧的人工提取会在 build 时被识别为过期
+      report = { date: report.date, url: report.url }
+    }
     const n = ratings ? Object.keys(ratings).length : 0
     if (ratings && n !== ERO_AREAS.length) problems.push(`${id} ${r.Org_Name}: 只解析出 ${n}/14 项`)
-    schools[id] = { title: page.title, pageUrl: `${BASE}/institution/${id}/`, reports: page.reports, reportUrl, ratings, summary: ratings ? null : page.summary }
+    schools[id] = { title: page.title, pageUrl: `${BASE}/institution/${id}/`, reports: page.reports, report, reportUrl, ratings, summary: ratings ? null : page.summary }
   } catch (e) {
     problems.push(`${id} ${r.Org_Name}: ${e.message}（沿用旧数据：${previous[id] ? '是' : '无'}）`)
     if (previous[id]) schools[id] = previous[id]

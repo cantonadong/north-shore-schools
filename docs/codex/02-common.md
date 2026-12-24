@@ -1,13 +1,26 @@
 # North Shore Schools UI: common rules (read fully before coding)
 
 Vite 8 + React 19 + TypeScript strict + Tailwind 4 + recharts 3 + maplibre-gl 6 + lucide-react + motion (`motion/react`).
-A Chinese-language tool helping parents compare public schools on Auckland's North Shore. School names stay English.
+A bilingual (Chinese default, English) tool helping parents compare public schools on Auckland's North Shore. School names stay English.
 
-Read first: src/lib/types.ts, src/lib/metrics.ts, src/lib/query.ts, src/components/shared.tsx, src/index.css.
+PRIORITY: primary schools are the main use case and the default screen. Primary and intermediate schools have no NCEA; their evidence is
+ERO: `bands` (reading/writing/maths/attendance with verbatim quote), `ero.ratings` (14 judgements), `ero.summary` (standard Q&A).
+
+Read first: src/lib/i18n.tsx, src/lib/types.ts, src/lib/metrics.ts, src/lib/query.ts, src/components/shared.tsx, src/index.css.
 Those files are the CONTRACT. Do not edit them, src/data, scripts/, or package.json. Do not install packages. Do not commit.
 Another Codex is writing the other half at the same time: create/edit ONLY the files your task lists.
 
 ## Rules
+- Bilingual: EVERY visible string and aria-label goes through `const { t, lang } = useI18n()` with `t(l('中文', 'English'))`. Labels in metrics.ts are
+  already `L` objects: render with t(). Metric.format(v, lang). English is NZ English, sentence case. Never concatenate half-translated
+  fragments; build whole sentences per language. Layout must survive English being ~2x longer than Chinese.
+- English ERO text is always rendered with <Quote text={...}/> (shows Chinese translation plus the original on demand).
+- Level = state.level (primary/intermediate/secondary/specialist). Offer only metricsFor(level); change level only via
+  set(switchLevel(level)). Presets: PRESETS[level]; weight sliders: weightKeysFor(level).
+- Bands: show BAND_LABEL; append BAND_RANGE only when school.bands.defined is true (older reports do not define the ranges).
+  band null with a quote = "报告未给出可比档位" + Quote. ALWAYS show the report date (year-month) next to ERO evidence: reports are 2024-2026.
+- A primary school without `bands` was last reviewed before ERO reported these results: say "最近一次 ERO 报告为 2023-07，未包含学业达标结论"
+  with a link. That is not a negative signal; say so once.
 - All numbers, labels and ranks come from src/lib. Never recompute a metric, never invent data.
 - Missing data shows "–" or "暂无数据", never 0. smallCohort(school) values get a "样本小" tag.
 - ERO, EQI etc. are explained with Metric.hint. EQI is background, never "good/bad"; no red/green for it.
