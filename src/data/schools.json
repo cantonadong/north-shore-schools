@@ -3598,6 +3598,16 @@
       "url": "https://www.birkenhead.school.nz/facilities-2/fields-and-multi-sport-turf"
      },
      {
+      "key": "theatre",
+      "note": {
+       "zh": "Brian Gerrard 剧场",
+       "en": "Brian Gerrard Theatre"
+      },
+      "year": null,
+      "quote": "Brian Gerrard Theatre",
+      "url": "https://www.birkenhead.school.nz/"
+     },
+     {
       "key": "gym",
       "note": {
        "zh": "体育馆（含新馆）",
@@ -12396,6 +12406,16 @@
       "year": null,
       "quote": "We also have a library, resource area, and multi-use spacious hall",
       "url": "https://www.nukumea.school.nz/schoolfacilities-1"
+     },
+     {
+      "key": "hall",
+      "note": {
+       "zh": "新建宽敞多功能礼堂",
+       "en": "New spacious multi-use hall"
+      },
+      "year": null,
+      "quote": "Our newly-built spacious school hall is available for hire.",
+      "url": "https://www.nukumea.school.nz/schoolfacilities-1"
      }
     ],
     "clubs": [],
@@ -13541,6 +13561,16 @@
      }
     ],
     "facilities": [
+     {
+      "key": "hall",
+      "note": {
+       "zh": "新礼堂，原定2026年4月启用",
+       "en": "New hall, due April 2026"
+      },
+      "year": 2026,
+      "quote": "In August work began on our new hall / multi-purpose space. This space is due to open April 2026.",
+      "url": "http://www.albany.school.nz"
+     },
      {
       "key": "library",
       "note": {
@@ -19656,10 +19686,150 @@
    "principal": "John Marwick",
    "phone": "09-4108939",
    "email": "admin@forresthill.school.nz",
-   "website": "http://www.forresthill.school.nz",
+   "website": "https://forresthill.school.nz",
    "opened": "1959",
    "attainment": null,
-   "profile": null,
+   "profile": {
+    "retrieved": "2026-12-25",
+    "costs": [
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 45,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "校服衬衫（4–12 码）",
+       "en": "School shirt (sizes 4–12)"
+      },
+      "quote": "School Shirts (Smaller sizes) $45.00",
+      "url": "https://forresthill.school.nz/our-school"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 40,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "运动衫",
+       "en": "Sport shirt"
+      },
+      "quote": "Sport Shirt $40.00",
+      "url": "https://forresthill.school.nz/our-school"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 70,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "抓绒衣",
+       "en": "Polar fleece"
+      },
+      "quote": "Polar Fleeces $70.00",
+      "url": "https://forresthill.school.nz/our-school"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 55,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "背心",
+       "en": "Vest"
+      },
+      "quote": "Vests $55.00",
+      "url": "https://forresthill.school.nz/our-school"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 40,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "短裤",
+       "en": "Shorts"
+      },
+      "quote": "Shorts $40.00",
+      "url": "https://forresthill.school.nz/our-school"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 40,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "裙裤",
+       "en": "Skort"
+      },
+      "quote": "Skortz $40.00",
+      "url": "https://forresthill.school.nz/our-school"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 17,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "渔夫帽",
+       "en": "Bucket hat"
+      },
+      "quote": "Bucket Hats $17.00",
+      "url": "https://forresthill.school.nz/our-school"
+     }
+    ],
+    "uniform": {
+     "value": "yes",
+     "quote": "To purchase a uniform item please ask at the office.",
+     "url": "https://forresthill.school.nz/our-school"
+    },
+    "lunch": [],
+    "facilities": [],
+    "clubs": [],
+    "camps": [],
+    "care": [
+     {
+      "kind": "before",
+      "note": {
+       "zh": "校内 Kids Klub",
+       "en": "Kids Klub on site"
+      },
+      "quote": "Kids Klub operate at Forrest Hill School before and after school.",
+      "url": "https://forresthill.school.nz/our-school"
+     },
+     {
+      "kind": "after",
+      "note": {
+       "zh": "校内 Kids Klub",
+       "en": "Kids Klub on site"
+      },
+      "quote": "Kids Klub operate at Forrest Hill School before and after school.",
+      "url": "https://forresthill.school.nz/our-school"
+     }
+    ],
+    "teachers": null,
+    "destinations": []
+   },
    "nzqa": null,
    "campus": {
     "hectares": 2.44,
@@ -30082,6 +30252,16 @@
       },
       "year": null,
       "quote": "fully-drained fields, a swimming pool, playgrounds, an animal corner",
+      "url": "https://www.sms.school.nz/history-of-our-school/"
+     },
+     {
+      "key": "building",
+      "note": {
+       "zh": "十间新教室，同期建人工草场和球场",
+       "en": "Ten new classrooms, plus turf and courts"
+      },
+      "year": 2016,
+      "quote": "was rebuilt in October 2016. The equivalent of ten new classrooms (Catherine Block) was erected",
       "url": "https://www.sms.school.nz/history-of-our-school/"
      },
      {
@@ -41463,6 +41643,16 @@
       },
       "year": null,
       "quote": "• Photography Studio",
+      "url": "https://www.ajhs.school.nz/wp-content/uploads/2025/07/Single-Page-AJHS_Prospectus2025_26_July25_.pdf"
+     },
+     {
+      "key": "building",
+      "note": {
+       "zh": "教室全空调，2022 年加通风",
+       "en": "Air-conditioned; ventilation added 2022"
+      },
+      "year": 2022,
+      "quote": "Classrooms are fully air conditioned with ventilation systems added in 2022.",
       "url": "https://www.ajhs.school.nz/wp-content/uploads/2025/07/Single-Page-AJHS_Prospectus2025_26_July25_.pdf"
      }
     ],

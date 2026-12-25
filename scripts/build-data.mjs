@@ -118,7 +118,9 @@ const yearsOf = (type) => {
   return m ? [+m[1], Math.min(+m[2], 13)] : YEARS[type] ?? null
 }
 const num = (v) => (Number.isFinite(+v) && v !== null && v !== '' ? +v : null)
-const website = (u) => (!u ? null : /^https?:\/\//.test(u) ? u : `http://${u}`)
+/** 目录里登记的网址打不开（证书只对不带 www 的地址有效），换成能打开的 */
+const SITE_FIX = { 'www.forresthill.school.nz': 'https://forresthill.school.nz' }
+const website = (u) => SITE_FIX[u?.replace(/^https?:\/\/|\/$/g, '')] ?? (!u ? null : /^https?:\/\//.test(u) ? u : `http://${u}`)
 
 const schools = directory.records.map((r) => {
   const e = ero.schools[r.School_Id]

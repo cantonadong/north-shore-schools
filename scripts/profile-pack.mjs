@@ -25,7 +25,7 @@ if (mode === 'pack') {
       // PDF 没有换行：按句子断开
       const lines = (p.kind === 'pdf' ? p.text.replace(/([.!?:;])\s+(?=[A-Z$•])|\s+(?=[•●▪])/g, '$1\n') : p.text).split('\n').map((x) => x.trim()).filter(Boolean)
       const hit = lines.map((x) => KEEP.test(x))
-      const picked = lines.filter((x, i) => (hit[i] || hit[i - 1] || hit[i + 1]) && !seen.has(x) && (seen.add(x), true)).map((x) => x.slice(0, 700))
+      const picked = lines.filter((x, i) => (hit[i] || hit[i - 1] || hit[i + 1]) && (x.length < 40 || (!seen.has(x) && seen.add(x)))) // 短行可能是价目表里相同的价格，不能去重.map((x) => x.slice(0, 700))
       if (picked.length) text += `\n### ${p.url}\n${picked.join('\n').slice(0, p.kind === 'html' && p.text.length > 20000 ? 25000 : 7000)}\n`
       if (text.length > 60000) break
     }
@@ -45,7 +45,8 @@ if (mode === 'pack') {
     const id = f.replace('.json', '')
     const x = JSON.parse(readFileSync(join(dir, 'out', f), 'utf8'))
     const j = await site(id)
-    const pages = Object.fromEntries(j.pages.map((p) => [p.url, flat(p.text)]))
+    const pages = {}
+    for (const p of j.pages) pages[p.url] = `${pages[p.url] ?? ''} ${flat(p.text)}`.trim()
     const both = (n) => !!n?.zh && !!n?.en
     const ok = (label, v, extra = true) => {
       const why = !v.url || !pages[v.url] ? '网址不在缓存里' : !v.quote || !pages[v.url].includes(flat(v.quote)) ? '原文对不上' : extra === true ? null : extra
