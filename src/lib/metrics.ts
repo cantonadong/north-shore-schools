@@ -140,6 +140,14 @@ export function concerns(s: School): L[] {
 }
 
 /** 最近一次 7 月人数相对五年前的变化（%）。基数不足 50 人时百分比没有意义 */
+/** 巡回辅导老师（RTLB）服务的牵头学校：编制里可能有服务整片区域的老师，算师生比会虚低。名单见教育部 Find an RTLB service */
+export const RTLB_LEAD = new Set([1194, 1223])
+/** 每位全职教师对应多少学生：最新教师数据那一年的 FTTE，配同一年 7 月的人数 */
+export const perTeacher = (s: School) => {
+  const x = s.teachers.at(-1)
+  const roll = s.rolls.find((r) => r.year === x?.year)?.value
+  return x?.ftte && roll && !RTLB_LEAD.has(s.id) ? roll / x.ftte : null
+}
 export const rollGrowth = (s: School) => {
   const now = s.rolls.at(-1)
   const then = now && s.rolls.find((p) => p.year === now.year - 5)
@@ -275,7 +283,7 @@ export const eqiFit = fitLine(eligible.map((s) => [s.eqi!, latest(s, 'l3')!.valu
 export const vsExpected = (s: School) =>
   s.eqi !== null && latest(s, 'l3') && !smallCohort(s) ? latest(s, 'l3')!.value - (eqiFit.intercept + eqiFit.slope * s.eqi) : null
 
-export type MetricKey = 'donation' | AttainmentKey | NzqaKey | BandKey | 'landPer' | 'basics' | 'eroMean' | 'eroOld' | 'eroBoth' | 'l3Trend' | 'vsExpected' | 'eqi' | 'roll' | 'intlPct' | 'rollGrowth' | 'yearSize' | 'voice'
+export type MetricKey = 'donation' | 'perTeacher' | 'teachers' | AttainmentKey | NzqaKey | BandKey | 'landPer' | 'basics' | 'eroMean' | 'eroOld' | 'eroBoth' | 'l3Trend' | 'vsExpected' | 'eqi' | 'roll' | 'intlPct' | 'rollGrowth' | 'yearSize' | 'voice'
 export interface Metric {
   key: MetricKey
   label: L
@@ -333,6 +341,8 @@ export const METRICS: Metric[] = [
   { key: 'roll', label: l('在校人数', 'Roll'), short: l('人数', 'Roll'), group: 'context', levels: [], better: 0, scale: null, get: (s) => s.roll, format: (v) => v.toLocaleString('en-NZ'), hint: l('教育部目录中的最新在册人数。', 'Latest roll in the Ministry directory.') },
   { key: 'yearSize', label: l('平均每年级人数', 'Students per year level'), short: l('每年级', 'Per year'), group: 'context', levels: ['primary', 'intermediate', 'secondary'], better: 0, scale: null, get: yearSize, format: (v) => Math.round(v).toLocaleString('en-NZ'), hint: l('7 月在校人数除以开设的年级数，反映同龄人规模。不是班级人数，教育部不公布每校班级人数。', 'July roll divided by the number of year levels taught: the size of the peer group. This is not class size, which the Ministry does not publish by school.') },
   { key: 'rollGrowth', label: l('五年人数变化', 'Five-year roll change'), short: l('五年增减', '5-yr roll'), group: 'context', levels: ['primary', 'intermediate', 'secondary'], better: 0, scale: null, get: rollGrowth, format: (v) => `${pp(v)}%`, hint: l('最近一次 7 月人数与五年前相比。增减可能来自社区人口、学区调整或新建学校，不代表好坏。建校不足五年或当时不足 50 人的学校不计算。', 'Latest July roll compared with five years earlier. Changes can reflect local population, zone changes or new schools, not quality. Not calculated for schools under five years old or with fewer than 50 students then.') },
+  { key: 'teachers', label: l('教师人数', 'Teachers'), short: l('教师', 'Teachers'), group: 'context', levels: [], better: 0, scale: null, get: (s) => s.teachers.at(-1)?.head ?? null, format: (v) => String(v), hint: l('在职教师人头数，含兼职，不含临时代课。来源：教育部。', 'Number of teachers employed, including part-time, excluding day relief. Source: Ministry of Education.') },
+  { key: 'perTeacher', label: l('每位老师对应学生数', 'Students per teacher'), short: l('生师比', 'Per teacher'), group: 'context', levels: ['primary', 'intermediate', 'secondary'], better: 0, scale: null, get: perTeacher, format: (v) => v.toFixed(1), hint: l('在校人数除以折合全职的教师人数，两者取同一年。越小，老师相对越充足。这不是班级人数：不是每位老师都带班。高中分科教学，数字通常比小学低，宜在同类学校之间比较。区域巡回辅导老师的牵头学校不计算。', 'Roll divided by full-time-equivalent teachers in the same year. Lower means more teachers per student. This is not class size, because not every teacher takes a class. Secondary schools teach by subject and usually have lower figures, so compare similar schools. Not calculated for lead schools of the regional learning and behaviour service.') },
   { key: 'landPer', label: l('人均校园面积', 'Campus area per student'), short: l('人均面积', 'Area each'), group: 'context', levels: [], better: 0, scale: null, get: (s) => (s.campus && s.roll ? (s.campus.hectares * 1e4) / s.roll : null), format: (v) => `${Math.round(v)} m²`, hint: l('校园占地（含操场和建筑）除以在校人数。边界来自 OpenStreetMap，由志愿者绘制，只作大致比较。', 'Site area, including fields and buildings, divided by roll. Boundaries are drawn by OpenStreetMap volunteers, so treat this as approximate.') },
   { key: 'donation', label: l('一个孩子一年交给学校的钱', 'Paid to the school per child per year'), short: l('一年交费', 'Yearly cost'), group: 'context', levels: ['primary', 'intermediate', 'secondary'], better: 0, scale: null, get: schoolPays, format: dollars, hint: l('来自学校官网；各年级不同时取最高的，不含校服、文具和营地。普通公立学校只有捐款，自愿交。特色公立学校还有必交的校产费，所以只用学校写明的全年总额。参加政府捐款替代计划的学校不能要捐款，记 0。只按家庭收取或没有公布的显示“–”。', 'From the school website; the highest if year levels differ. Excludes uniform, stationery and camps. Ordinary state schools only ask for a voluntary donation. State integrated schools also charge compulsory attendance dues, so only their stated yearly total is used. Schools in the government donations scheme may not ask, so they show 0. Schools that charge per family or publish no figure show “–”.') },
   { key: 'intlPct', label: l('国际生占比', 'International students'), short: l('国际生', 'Intl'), group: 'context', levels: [], better: 0, scale: null, get: (s) => (s.roll && s.international !== null ? (100 * s.international) / s.roll : null), format: pct, hint: l('国际付费学生占在校人数的比例。', 'International fee-paying students as a share of the roll.') },

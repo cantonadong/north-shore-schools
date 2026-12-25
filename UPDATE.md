@@ -96,7 +96,10 @@ npm run data:build
 2. `node scripts/profile-pack.mjs pack <工作目录>` 打包，让 Claude 子代理按 `docs/codex/12-profile.md` 逐校提取。
 3. `node scripts/profile-pack.mjs merge <工作目录>` 逐条核对原文和金额，对不上的剔除并列出；人工通读全部捐款和校产费后再 `npm run data:build`。
 以下没有公开的每校统一数据（2026-12-25 查过），不要用别的数字代替：升奥克兰大学、AUT 或海外大学的比例，教师族裔，校舍新旧和质量评级，班级人数。
-教育部有“每校教师人数”Excel（https://www.educationcounts.govt.nz/statistics/teacher-numbers），该站拒绝程序访问，需要用户自己在浏览器下载到 `data/inbox/`。
+
+## 15. 教师人数（每年约 5–6 月，教育部公布上一年数据后）
+
+用户把 “Teacher numbers by school” Excel（https://www.educationcounts.govt.nz/statistics/teacher-numbers ，该站拒绝程序访问）放到 `data/inbox/Teacher-Numbers-By-School.xlsx`，再运行 `npm run data:teachers && npm run data:build`。RTLB 牵头学校（`metrics.ts` 的 `RTLB_LEAD`）不算师生比，更新时到教育部 Find an RTLB service 页核对名单。现用文件来自该文件 2026-11-05 的公开存档。师生比 = 同一年 7 月人数 ÷ FTTE，所以历年人数（第 9 步）也要更新到同一年。
 
 ## 11. ERO 新版与旧版评级
 - 新版（2026 年第 2 学期起）直接给 14 项级别，`npm run data:ero` 会自动解析，不用手工处理。学校换了新版报告后，会自动从旧版榜移到新版榜。

@@ -44,6 +44,11 @@ test('历年人数：每校都有、年份连续、各年级之和等于总数�
   }
   expect(rollGrowth(by(28))).toBeCloseTo((100 * (4166 - 3191)) / 3191, 6)
   expect(rollGrowth(by(764))).toBeNull()
+    // 每位老师对应学生数：同一年的人数 ÷ FTTE
+    const rc = by(28).teachers.at(-1)!
+    expect([rc.year, rc.head, rc.ftte]).toEqual([2025, 267, 245.5441])
+    expect(metricByKey.perTeacher.get(by(28))).toBeCloseTo(by(28).rolls.find((r) => r.year === 2025)!.value / 245.5441, 6)
+    expect(metricByKey.perTeacher.get(by(1194))).toBeNull()
 })
 test('区域：每个小区只属于一个大区且都有学校；旧的大区链接仍可用', () => {
   expect(Object.values(DISTRICTS_OF).flat().sort()).toEqual([...DISTRICT_KEYS].sort())

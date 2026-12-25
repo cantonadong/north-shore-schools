@@ -70,6 +70,8 @@ export interface School {
   profile: Profile | null
   /** 校园面积（公顷），按 OpenStreetMap 边界计算 */
   campus: { hectares: number; url: string } | null
+  /** 历年教师人数 head 和折合全职人数 ftte（2014 年起），不含临时代课 */
+  teachers: { year: number; head: number; ftte?: number }[]
   /** 最近一份 ERO 评估报告中的全校达标/出勤档位，附逐字原文 */
   bands: ({ date: string; url: string; defined: boolean } & Partial<Record<BandKey, { band: Band | null; quote: string; note?: { zh: string; en: string } }>>) | null
   bandsPending: boolean
@@ -81,4 +83,4 @@ export interface School {
     summary: Partial<Record<SummaryKey, string>> | null
   } | null
 }
-export interface Dataset { updated: { rolls: number; directory: string; ero: string; attainment: string; feedback: string; profiles: string; nzqa: string; nzqaUrls: { senior: string; litnum: string } }; schools: School[] }
+export interface Dataset { updated: { teachers: number; rolls: number; directory: string; ero: string; attainment: string; feedback: string; profiles: string; nzqa: string; nzqaUrls: { senior: string; litnum: string } }; schools: School[] }

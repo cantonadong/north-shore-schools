@@ -1,7 +1,7 @@
 import type {ReactNode} from 'react'
 import {dataset} from '../../lib/data'
 import {l,Quote,useI18n} from '../../lib/i18n'
-import {AUTHORITY_LABEL,BAND_KEYS,BAND_LABEL,BAND_RANGE,COST_KEYS,COST_LABEL,ERO_KEYS,ERO_LABEL,ERO_LEVEL_LABEL,GENDER_LABEL,inLevel,latest,latestNzqa,levelOf,metricByKey,RECENCY_TEXT,REPORT_LABEL,reportKind,sharedKeyOf,sharedLevel,smallCohort,tagsOf,THEME_KEYS,THEME_LABEL,STAGE_LABEL,SUMMARY_LABEL,type MetricKey} from '../../lib/metrics'
+import {AUTHORITY_LABEL,BAND_KEYS,BAND_LABEL,BAND_RANGE,COST_KEYS,COST_LABEL,ERO_KEYS,ERO_LABEL,ERO_LEVEL_LABEL,GENDER_LABEL,inLevel,latest,latestNzqa,levelOf,metricByKey,RECENCY_TEXT,RTLB_LEAD,REPORT_LABEL,reportKind,sharedKeyOf,sharedLevel,smallCohort,tagsOf,THEME_KEYS,THEME_LABEL,STAGE_LABEL,SUMMARY_LABEL,type MetricKey} from '../../lib/metrics'
 import type {School,SummaryKey,BandKey,AttainmentKey,EroLevel,NzqaKey} from '../../lib/types'
 import {FeedbackTags,SERIES} from '../shared'
 import {Reviews} from '../Reviews'
@@ -136,7 +136,6 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
           {row(t(l('设施','Facilities')),s=><Life s={s} k="facilities"/>,t(l('只列官网提到的。教育部不公布每所学校的校舍新旧和质量评级。','Only what the website mentions. The Ministry does not publish building age or condition by school.')))}
           {row(t(l('社团和活动','Clubs and activities')),s=><Life s={s} k="clubs"/>)}
           {row(t(l('营地和出行','Camps and trips')),s=><Life s={s} k="camps"/>)}
-          {list.some(s=>s.profile?.teachers) && row(t(l('教师人数','Teachers')),s=><Life s={s} k="teachers"/>,t(l('官网写明的人数，口径由学校自定，可能含兼职。','As stated on the website. Schools define this differently and may include part-time staff.')))}
           {list.some(s=>s.profile?.destinations.length) && row(t(l('毕业去向（学校自述）','Leaver destinations (school’s own account)')),s=><Life s={s} k="destinations"/>,t(l('学校自己公布的内容，口径不一，不宜直接比较。升奥克兰大学、AUT 或海外大学的比例，没有公开的每校统一数据。','Published by the school in its own terms, so not directly comparable. No consistent school-level figures are published for entry to the University of Auckland, AUT or overseas universities.')))}
         </>}
         {section(t(l('背景','Background')))}
@@ -144,6 +143,9 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
         {metric('roll')}
         {row(t(l('历年人数','Roll history')),(s,i)=>s.rolls.length>1 && <Bars max={most(s=>s.rolls.map(p=>p.value))} data={s.rolls.map(p=>[String(p.year),p.value])} color={drawer?'var(--sea)':SERIES[i]}/>,t(l('每年 7 月 1 日的在校人数，来源：教育部。','Students on 1 July each year. Source: Ministry of Education.')))}
         {metric('rollGrowth')}{metric('yearSize')}
+        {row(t(l('教师人数','Teachers')),s=>{const x=s.teachers.at(-1);return x?<>{x.head} <span className="text-muted">{x.ftte!==undefined && t(l(`· 折合全职 ${x.ftte.toFixed(1)} 人 `,`· ${x.ftte.toFixed(1)} full-time equivalent `))}</span><Link url="https://www.educationcounts.govt.nz/statistics/teacher-numbers">{x.year}</Link>{RTLB_LEAD.has(s.id) && <p className="text-xs text-muted">{t(l('这所学校是区域巡回辅导老师（RTLB）的牵头学校，人数里可能有不在本校任教的老师。','This is the lead school for the regional learning and behaviour service (RTLB), so the count may include teachers who work in other schools.'))} <Link url="https://www.education.govt.nz/education-professionals/schools-year-0-13/learning-support/resource-teachers-learning-and-behaviour/find-rtlb-service">{t(l('来源','Source'))}</Link></p>}</>:'–'},t(metricByKey.teachers.hint))}
+        {row(t(l('历年教师人数','Teacher history')),(s,i)=>s.teachers.length>1 && <Bars max={most(s=>s.teachers.map(p=>p.head))} data={s.teachers.map(p=>[String(p.year),p.head])} color={drawer?'var(--sea)':SERIES[i]}/>)}
+        {metric('perTeacher')}
         {row(t(l('校园面积','Campus area')),s=>s.campus && <Link url={s.campus.url}>{t(l(`${s.campus.hectares} 公顷`,`${s.campus.hectares} ha`))}</Link>)}{metric('landPer')}
         {row(t(l('各年级人数','Students by year level')),(s,i)=>s.levels && s.stage!=='specialist' && <Bars max={most(s=>s.levels??[])} data={s.levels.flatMap((n,y):[string,number][]=>n?[[y===12?t(l('13 年级及以上','Year 13+')):t(l(`${y+1} 年级`,`Year ${y+1}`)),n]]:[])} color={drawer?'var(--sea)':SERIES[i]}/>,t(l(`${dataset.updated.rolls} 年 7 月，按教育部拨款年级统计，与实际分班略有出入：读到 6 年级的学校可能显示少量 7 年级学生。`,`July ${dataset.updated.rolls}, by Ministry funding year level. This can differ from actual classes: schools ending at Year 6 may show a few Year 7 students.`)))}
         {metric('eqi')}{metric('intlPct')}

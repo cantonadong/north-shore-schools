@@ -23,12 +23,11 @@ export function Costs({s,item}:{s:School,item:CostItem}){
     {c.note?.zh && <span className="text-muted"> · {t(c.note)}</span>} <Cite from={c} year={c.asOf}/>
   </li>)}</List>
 }
-export function Life({s,k}:{s:School,k:'uniform'|'lunch'|'care'|'facilities'|'clubs'|'camps'|'teachers'|'destinations'}){
+export function Life({s,k}:{s:School,k:'uniform'|'lunch'|'care'|'facilities'|'clubs'|'camps'|'destinations'}){
   const {t}=useI18n()
   const p=s.profile
   if(!p) return <>–</>
   if(k==='uniform') return p.uniform?<>{t(UNIFORM_LABEL[p.uniform.value])} <Cite from={p.uniform}/></>:<>–</>
-  if(k==='teachers') return p.teachers?<>{p.teachers.count} <Cite from={p.teachers} year={p.teachers.asOf}/></>:<>–</>
   if(!p[k].length) return <>–</>
   return <List>
     {k==='lunch' && p.lunch.map((x,i)=><li key={i}>{t(LUNCH_LABEL[x.kind])}{x.note?.zh && <span className="text-muted"> · {t(x.note)}</span>} <Cite from={x}/></li>)}

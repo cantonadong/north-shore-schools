@@ -1,5 +1,6 @@
 {
  "updated": {
+  "teachers": 2025,
   "rolls": 2026,
   "directory": "2026-12-25",
   "ero": "2026-12-25",
@@ -584,6 +585,88 @@
     "hectares": 11.15,
     "url": "https://www.openstreetmap.org/way/85130322"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 117
+    },
+    {
+     "year": 2010,
+     "head": 117
+    },
+    {
+     "year": 2011,
+     "head": 124
+    },
+    {
+     "year": 2012,
+     "head": 132
+    },
+    {
+     "year": 2013,
+     "head": 143
+    },
+    {
+     "year": 2014,
+     "head": 145,
+     "ftte": 125.0527
+    },
+    {
+     "year": 2015,
+     "head": 139,
+     "ftte": 122.472
+    },
+    {
+     "year": 2016,
+     "head": 138,
+     "ftte": 121.1759
+    },
+    {
+     "year": 2017,
+     "head": 142,
+     "ftte": 127.7345
+    },
+    {
+     "year": 2018,
+     "head": 151,
+     "ftte": 128.2651
+    },
+    {
+     "year": 2019,
+     "head": 150,
+     "ftte": 128.9058
+    },
+    {
+     "year": 2020,
+     "head": 149,
+     "ftte": 130.3177
+    },
+    {
+     "year": 2021,
+     "head": 145,
+     "ftte": 127.8158
+    },
+    {
+     "year": 2022,
+     "head": 142,
+     "ftte": 124.6852
+    },
+    {
+     "year": 2023,
+     "head": 152,
+     "ftte": 128.9692
+    },
+    {
+     "year": 2024,
+     "head": 151,
+     "ftte": 133.0241
+    },
+    {
+     "year": 2025,
+     "head": 158,
+     "ftte": 141.6088
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -1414,6 +1497,88 @@
     "hectares": 8.06,
     "url": "https://www.openstreetmap.org/way/55546365"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 108
+    },
+    {
+     "year": 2010,
+     "head": 112
+    },
+    {
+     "year": 2011,
+     "head": 113
+    },
+    {
+     "year": 2012,
+     "head": 115
+    },
+    {
+     "year": 2013,
+     "head": 114
+    },
+    {
+     "year": 2014,
+     "head": 124,
+     "ftte": 112.6325
+    },
+    {
+     "year": 2015,
+     "head": 125,
+     "ftte": 111.0264
+    },
+    {
+     "year": 2016,
+     "head": 125,
+     "ftte": 107.9361
+    },
+    {
+     "year": 2017,
+     "head": 126,
+     "ftte": 108.7094
+    },
+    {
+     "year": 2018,
+     "head": 118,
+     "ftte": 101.4927
+    },
+    {
+     "year": 2019,
+     "head": 117,
+     "ftte": 100.4462
+    },
+    {
+     "year": 2020,
+     "head": 108,
+     "ftte": 95.6553
+    },
+    {
+     "year": 2021,
+     "head": 110,
+     "ftte": 99.2624
+    },
+    {
+     "year": 2022,
+     "head": 113,
+     "ftte": 92.8294
+    },
+    {
+     "year": 2023,
+     "head": 113,
+     "ftte": 100.1736
+    },
+    {
+     "year": 2024,
+     "head": 125,
+     "ftte": 105.5343
+    },
+    {
+     "year": 2025,
+     "head": 128,
+     "ftte": 110.3396
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -2283,6 +2448,88 @@
     "hectares": 16.76,
     "url": "https://www.openstreetmap.org/way/55546177"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 213
+    },
+    {
+     "year": 2010,
+     "head": 212
+    },
+    {
+     "year": 2011,
+     "head": 209
+    },
+    {
+     "year": 2012,
+     "head": 213
+    },
+    {
+     "year": 2013,
+     "head": 206
+    },
+    {
+     "year": 2014,
+     "head": 202,
+     "ftte": 189.8272
+    },
+    {
+     "year": 2015,
+     "head": 208,
+     "ftte": 191.2396
+    },
+    {
+     "year": 2016,
+     "head": 215,
+     "ftte": 195.5159
+    },
+    {
+     "year": 2017,
+     "head": 218,
+     "ftte": 201.9937
+    },
+    {
+     "year": 2018,
+     "head": 221,
+     "ftte": 203.8687
+    },
+    {
+     "year": 2019,
+     "head": 230,
+     "ftte": 203.7647
+    },
+    {
+     "year": 2020,
+     "head": 226,
+     "ftte": 205.6367
+    },
+    {
+     "year": 2021,
+     "head": 211,
+     "ftte": 198.779
+    },
+    {
+     "year": 2022,
+     "head": 223,
+     "ftte": 198.5433
+    },
+    {
+     "year": 2023,
+     "head": 245,
+     "ftte": 210.6497
+    },
+    {
+     "year": 2024,
+     "head": 252,
+     "ftte": 233.5889
+    },
+    {
+     "year": 2025,
+     "head": 267,
+     "ftte": 245.5441
+    }
+   ],
    "bands": {
     "date": "2026-07",
     "url": "https://www.ero.govt.nz/sites/default/files/media-documents/2026-07/School%20Report%20-%20Rangitoto%20College%20-%2028.pdf",
@@ -3120,6 +3367,88 @@
     "hectares": 7.27,
     "url": "https://www.openstreetmap.org/way/24383513"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 73
+    },
+    {
+     "year": 2010,
+     "head": 73
+    },
+    {
+     "year": 2011,
+     "head": 67
+    },
+    {
+     "year": 2012,
+     "head": 66
+    },
+    {
+     "year": 2013,
+     "head": 58
+    },
+    {
+     "year": 2014,
+     "head": 57,
+     "ftte": 50.464
+    },
+    {
+     "year": 2015,
+     "head": 55,
+     "ftte": 46.2239
+    },
+    {
+     "year": 2016,
+     "head": 48,
+     "ftte": 42.6066
+    },
+    {
+     "year": 2017,
+     "head": 41,
+     "ftte": 35.6171
+    },
+    {
+     "year": 2018,
+     "head": 37,
+     "ftte": 32.7097
+    },
+    {
+     "year": 2019,
+     "head": 40,
+     "ftte": 33.9551
+    },
+    {
+     "year": 2020,
+     "head": 41,
+     "ftte": 35.9367
+    },
+    {
+     "year": 2021,
+     "head": 42,
+     "ftte": 37.0926
+    },
+    {
+     "year": 2022,
+     "head": 40,
+     "ftte": 37.566
+    },
+    {
+     "year": 2023,
+     "head": 44,
+     "ftte": 40.9247
+    },
+    {
+     "year": 2024,
+     "head": 53,
+     "ftte": 47.9946
+    },
+    {
+     "year": 2025,
+     "head": 59,
+     "ftte": 54.1008
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -3781,6 +4110,88 @@
     "hectares": 11.27,
     "url": "https://www.openstreetmap.org/way/174998341"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 71
+    },
+    {
+     "year": 2010,
+     "head": 69
+    },
+    {
+     "year": 2011,
+     "head": 65
+    },
+    {
+     "year": 2012,
+     "head": 64
+    },
+    {
+     "year": 2013,
+     "head": 67
+    },
+    {
+     "year": 2014,
+     "head": 62,
+     "ftte": 53.4939
+    },
+    {
+     "year": 2015,
+     "head": 61,
+     "ftte": 52.1473
+    },
+    {
+     "year": 2016,
+     "head": 56,
+     "ftte": 47.8752
+    },
+    {
+     "year": 2017,
+     "head": 54,
+     "ftte": 48.9074
+    },
+    {
+     "year": 2018,
+     "head": 58,
+     "ftte": 49.4779
+    },
+    {
+     "year": 2019,
+     "head": 49,
+     "ftte": 45.9981
+    },
+    {
+     "year": 2020,
+     "head": 49,
+     "ftte": 46.3368
+    },
+    {
+     "year": 2021,
+     "head": 45,
+     "ftte": 42.1175
+    },
+    {
+     "year": 2022,
+     "head": 45,
+     "ftte": 38.8438
+    },
+    {
+     "year": 2023,
+     "head": 43,
+     "ftte": 38.3746
+    },
+    {
+     "year": 2024,
+     "head": 43,
+     "ftte": 38.9908
+    },
+    {
+     "year": 2025,
+     "head": 45,
+     "ftte": 40.1127
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -4555,6 +4966,88 @@
     "hectares": 8.85,
     "url": "https://www.openstreetmap.org/relation/16306838"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 97
+    },
+    {
+     "year": 2010,
+     "head": 101
+    },
+    {
+     "year": 2011,
+     "head": 101
+    },
+    {
+     "year": 2012,
+     "head": 96
+    },
+    {
+     "year": 2013,
+     "head": 95
+    },
+    {
+     "year": 2014,
+     "head": 96,
+     "ftte": 84.4967
+    },
+    {
+     "year": 2015,
+     "head": 94,
+     "ftte": 83.3134
+    },
+    {
+     "year": 2016,
+     "head": 89,
+     "ftte": 79.6782
+    },
+    {
+     "year": 2017,
+     "head": 90,
+     "ftte": 80.0967
+    },
+    {
+     "year": 2018,
+     "head": 102,
+     "ftte": 83.3049
+    },
+    {
+     "year": 2019,
+     "head": 95,
+     "ftte": 83.0081
+    },
+    {
+     "year": 2020,
+     "head": 94,
+     "ftte": 85.3775
+    },
+    {
+     "year": 2021,
+     "head": 98,
+     "ftte": 86.0747
+    },
+    {
+     "year": 2022,
+     "head": 98,
+     "ftte": 85.7997
+    },
+    {
+     "year": 2023,
+     "head": 102,
+     "ftte": 87.6875
+    },
+    {
+     "year": 2024,
+     "head": 106,
+     "ftte": 94.312
+    },
+    {
+     "year": 2025,
+     "head": 111,
+     "ftte": 101.7245
+    }
+   ],
    "bands": {
     "date": "2026-09",
     "url": "https://www.ero.govt.nz/media/n0oe5bpf/school-report-northcote-college-32.pdf",
@@ -5433,6 +5926,88 @@
     "hectares": 4.61,
     "url": "https://www.openstreetmap.org/way/71890360"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 76
+    },
+    {
+     "year": 2010,
+     "head": 74
+    },
+    {
+     "year": 2011,
+     "head": 73
+    },
+    {
+     "year": 2012,
+     "head": 79
+    },
+    {
+     "year": 2013,
+     "head": 85
+    },
+    {
+     "year": 2014,
+     "head": 88,
+     "ftte": 66.3959
+    },
+    {
+     "year": 2015,
+     "head": 81,
+     "ftte": 66.9161
+    },
+    {
+     "year": 2016,
+     "head": 83,
+     "ftte": 69.7182
+    },
+    {
+     "year": 2017,
+     "head": 79,
+     "ftte": 67.3284
+    },
+    {
+     "year": 2018,
+     "head": 78,
+     "ftte": 68.4869
+    },
+    {
+     "year": 2019,
+     "head": 73,
+     "ftte": 63.791
+    },
+    {
+     "year": 2020,
+     "head": 73,
+     "ftte": 63.3286
+    },
+    {
+     "year": 2021,
+     "head": 70,
+     "ftte": 63.4912
+    },
+    {
+     "year": 2022,
+     "head": 77,
+     "ftte": 64.3712
+    },
+    {
+     "year": 2023,
+     "head": 72,
+     "ftte": 65.7736
+    },
+    {
+     "year": 2024,
+     "head": 77,
+     "ftte": 66.97
+    },
+    {
+     "year": 2025,
+     "head": 77,
+     "ftte": 68.571
+    }
+   ],
    "bands": {
     "date": "2025-04",
     "url": "https://www.ero.govt.nz/institution/35/carmel-college/?reportId=109cbbcc-3660-4fdf-8bc1-211c9ce5de7c&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
@@ -6096,6 +6671,88 @@
     "hectares": 12.54,
     "url": "https://www.openstreetmap.org/way/130638618"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 124
+    },
+    {
+     "year": 2010,
+     "head": 119
+    },
+    {
+     "year": 2011,
+     "head": 117
+    },
+    {
+     "year": 2012,
+     "head": 118
+    },
+    {
+     "year": 2013,
+     "head": 118
+    },
+    {
+     "year": 2014,
+     "head": 129,
+     "ftte": 109.3571
+    },
+    {
+     "year": 2015,
+     "head": 134,
+     "ftte": 110.7693
+    },
+    {
+     "year": 2016,
+     "head": 131,
+     "ftte": 112.6566
+    },
+    {
+     "year": 2017,
+     "head": 127,
+     "ftte": 111.7222
+    },
+    {
+     "year": 2018,
+     "head": 128,
+     "ftte": 110.2034
+    },
+    {
+     "year": 2019,
+     "head": 129,
+     "ftte": 109.3757
+    },
+    {
+     "year": 2020,
+     "head": 136,
+     "ftte": 115.8039
+    },
+    {
+     "year": 2021,
+     "head": 134,
+     "ftte": 114.8225
+    },
+    {
+     "year": 2022,
+     "head": 139,
+     "ftte": 118.2997
+    },
+    {
+     "year": 2023,
+     "head": 149,
+     "ftte": 123.1129
+    },
+    {
+     "year": 2024,
+     "head": 151,
+     "ftte": 129.4484
+    },
+    {
+     "year": 2025,
+     "head": 155,
+     "ftte": 136.2207
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -7108,6 +7765,88 @@
     "hectares": 7.31,
     "url": "https://www.openstreetmap.org/way/55581150"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 141
+    },
+    {
+     "year": 2010,
+     "head": 144
+    },
+    {
+     "year": 2011,
+     "head": 145
+    },
+    {
+     "year": 2012,
+     "head": 148
+    },
+    {
+     "year": 2013,
+     "head": 150
+    },
+    {
+     "year": 2014,
+     "head": 156,
+     "ftte": 143.2167
+    },
+    {
+     "year": 2015,
+     "head": 152,
+     "ftte": 141.9644
+    },
+    {
+     "year": 2016,
+     "head": 157,
+     "ftte": 144.3781
+    },
+    {
+     "year": 2017,
+     "head": 165,
+     "ftte": 145.8489
+    },
+    {
+     "year": 2018,
+     "head": 177,
+     "ftte": 156.4751
+    },
+    {
+     "year": 2019,
+     "head": 177,
+     "ftte": 153.0524
+    },
+    {
+     "year": 2020,
+     "head": 171,
+     "ftte": 153.8926
+    },
+    {
+     "year": 2021,
+     "head": 162,
+     "ftte": 145.5966
+    },
+    {
+     "year": 2022,
+     "head": 176,
+     "ftte": 150.1157
+    },
+    {
+     "year": 2023,
+     "head": 177,
+     "ftte": 154.1234
+    },
+    {
+     "year": 2024,
+     "head": 188,
+     "ftte": 165.7622
+    },
+    {
+     "year": 2025,
+     "head": 182,
+     "ftte": 163.7328
+    }
+   ],
    "bands": {
     "date": "2025-09",
     "url": "https://www.ero.govt.nz/institution/37/westlake-boys-high-school/?reportId=25cccec1-0541-4eac-ba5e-5156d5e98775&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
@@ -8084,6 +8823,88 @@
     "hectares": 7.36,
     "url": "https://www.openstreetmap.org/way/33105070"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 159
+    },
+    {
+     "year": 2010,
+     "head": 164
+    },
+    {
+     "year": 2011,
+     "head": 166
+    },
+    {
+     "year": 2012,
+     "head": 162
+    },
+    {
+     "year": 2013,
+     "head": 162
+    },
+    {
+     "year": 2014,
+     "head": 171,
+     "ftte": 146.8283
+    },
+    {
+     "year": 2015,
+     "head": 163,
+     "ftte": 143.8763
+    },
+    {
+     "year": 2016,
+     "head": 166,
+     "ftte": 143.7462
+    },
+    {
+     "year": 2017,
+     "head": 176,
+     "ftte": 146.97
+    },
+    {
+     "year": 2018,
+     "head": 173,
+     "ftte": 147.4707
+    },
+    {
+     "year": 2019,
+     "head": 181,
+     "ftte": 149.954
+    },
+    {
+     "year": 2020,
+     "head": 171,
+     "ftte": 152.5329
+    },
+    {
+     "year": 2021,
+     "head": 158,
+     "ftte": 138.9372
+    },
+    {
+     "year": 2022,
+     "head": 156,
+     "ftte": 132.3335
+    },
+    {
+     "year": 2023,
+     "head": 163,
+     "ftte": 138.2891
+    },
+    {
+     "year": 2024,
+     "head": 166,
+     "ftte": 144.4825
+    },
+    {
+     "year": 2025,
+     "head": 170,
+     "ftte": 149.8589
+    }
+   ],
    "bands": {
     "date": "2026-06",
     "url": "https://www.ero.govt.nz/media/mduh3q4f/school-report-westlake-girls-high-school-38.pdf",
@@ -9027,6 +9848,88 @@
     "hectares": 9.33,
     "url": "https://www.openstreetmap.org/way/67588402"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 62
+    },
+    {
+     "year": 2010,
+     "head": 68
+    },
+    {
+     "year": 2011,
+     "head": 72
+    },
+    {
+     "year": 2012,
+     "head": 73
+    },
+    {
+     "year": 2013,
+     "head": 70
+    },
+    {
+     "year": 2014,
+     "head": 71,
+     "ftte": 66.7708
+    },
+    {
+     "year": 2015,
+     "head": 79,
+     "ftte": 70.353
+    },
+    {
+     "year": 2016,
+     "head": 78,
+     "ftte": 71.129
+    },
+    {
+     "year": 2017,
+     "head": 79,
+     "ftte": 72.5228
+    },
+    {
+     "year": 2018,
+     "head": 75,
+     "ftte": 71.0389
+    },
+    {
+     "year": 2019,
+     "head": 78,
+     "ftte": 73.5432
+    },
+    {
+     "year": 2020,
+     "head": 80,
+     "ftte": 74.7058
+    },
+    {
+     "year": 2021,
+     "head": 83,
+     "ftte": 74.6309
+    },
+    {
+     "year": 2022,
+     "head": 79,
+     "ftte": 70.7866
+    },
+    {
+     "year": 2023,
+     "head": 83,
+     "ftte": 73.0512
+    },
+    {
+     "year": 2024,
+     "head": 88,
+     "ftte": 76.8514
+    },
+    {
+     "year": 2025,
+     "head": 91,
+     "ftte": 79.9063
+    }
+   ],
    "bands": {
     "date": "2024-08",
     "url": "https://www.ero.govt.nz/institution/39/rosmini-college/?reportId=2dc3d734-badd-4dfe-830f-10b485cabcd9&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
@@ -9588,6 +10491,88 @@
     "hectares": 1.88,
     "url": "https://www.openstreetmap.org/way/80566536"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 10
+    },
+    {
+     "year": 2010,
+     "head": 13
+    },
+    {
+     "year": 2011,
+     "head": 13
+    },
+    {
+     "year": 2012,
+     "head": 12
+    },
+    {
+     "year": 2013,
+     "head": 17
+    },
+    {
+     "year": 2014,
+     "head": 14,
+     "ftte": 10.9364
+    },
+    {
+     "year": 2015,
+     "head": 16,
+     "ftte": 14.0211
+    },
+    {
+     "year": 2016,
+     "head": 15,
+     "ftte": 14.0673
+    },
+    {
+     "year": 2017,
+     "head": 18,
+     "ftte": 15.0428
+    },
+    {
+     "year": 2018,
+     "head": 22,
+     "ftte": 17.2267
+    },
+    {
+     "year": 2019,
+     "head": 23,
+     "ftte": 18.2438
+    },
+    {
+     "year": 2020,
+     "head": 26,
+     "ftte": 19.782
+    },
+    {
+     "year": 2021,
+     "head": 31,
+     "ftte": 23.7975
+    },
+    {
+     "year": 2022,
+     "head": 22,
+     "ftte": 20.6097
+    },
+    {
+     "year": 2023,
+     "head": 26,
+     "ftte": 21.4913
+    },
+    {
+     "year": 2024,
+     "head": 27,
+     "ftte": 23.1915
+    },
+    {
+     "year": 2025,
+     "head": 27,
+     "ftte": 24.4451
+    }
+   ],
    "bands": {
     "date": "2026-09",
     "url": "https://www.ero.govt.nz/media/cx2migvc/school-report-westminster-christian-school-344.pdf",
@@ -10504,6 +11489,88 @@
     ]
    },
    "campus": null,
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 74
+    },
+    {
+     "year": 2010,
+     "head": 79
+    },
+    {
+     "year": 2011,
+     "head": 82
+    },
+    {
+     "year": 2012,
+     "head": 86
+    },
+    {
+     "year": 2013,
+     "head": 89
+    },
+    {
+     "year": 2014,
+     "head": 92,
+     "ftte": 81.5304
+    },
+    {
+     "year": 2015,
+     "head": 96,
+     "ftte": 83.6759
+    },
+    {
+     "year": 2016,
+     "head": 91,
+     "ftte": 83.0008
+    },
+    {
+     "year": 2017,
+     "head": 99,
+     "ftte": 85.3264
+    },
+    {
+     "year": 2018,
+     "head": 93,
+     "ftte": 79.7942
+    },
+    {
+     "year": 2019,
+     "head": 111,
+     "ftte": 88.4516
+    },
+    {
+     "year": 2020,
+     "head": 115,
+     "ftte": 99.2805
+    },
+    {
+     "year": 2021,
+     "head": 122,
+     "ftte": 101.9586
+    },
+    {
+     "year": 2022,
+     "head": 125,
+     "ftte": 104.1472
+    },
+    {
+     "year": 2023,
+     "head": 128,
+     "ftte": 107.6112
+    },
+    {
+     "year": 2024,
+     "head": 134,
+     "ftte": 114.9352
+    },
+    {
+     "year": 2025,
+     "head": 145,
+     "ftte": 121.2933
+    }
+   ],
    "bands": {
     "date": "2026-09",
     "url": "https://www.ero.govt.nz/media/tzypcgzs/school-report-kingsway-school-432.pdf",
@@ -11251,6 +12318,88 @@
     "hectares": 2.43,
     "url": "https://www.openstreetmap.org/way/51949647"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 26
+    },
+    {
+     "year": 2010,
+     "head": 50
+    },
+    {
+     "year": 2011,
+     "head": 59
+    },
+    {
+     "year": 2012,
+     "head": 64
+    },
+    {
+     "year": 2013,
+     "head": 62
+    },
+    {
+     "year": 2014,
+     "head": 61,
+     "ftte": 53.1506
+    },
+    {
+     "year": 2015,
+     "head": 68,
+     "ftte": 53.6785
+    },
+    {
+     "year": 2016,
+     "head": 67,
+     "ftte": 57.2601
+    },
+    {
+     "year": 2017,
+     "head": 69,
+     "ftte": 57.1854
+    },
+    {
+     "year": 2018,
+     "head": 64,
+     "ftte": 57.806
+    },
+    {
+     "year": 2019,
+     "head": 70,
+     "ftte": 57.4209
+    },
+    {
+     "year": 2020,
+     "head": 70,
+     "ftte": 61.2858
+    },
+    {
+     "year": 2021,
+     "head": 79,
+     "ftte": 64.3392
+    },
+    {
+     "year": 2022,
+     "head": 73,
+     "ftte": 61.7708
+    },
+    {
+     "year": 2023,
+     "head": 70,
+     "ftte": 60.4828
+    },
+    {
+     "year": 2024,
+     "head": 77,
+     "ftte": 64.2483
+    },
+    {
+     "year": 2025,
+     "head": 74,
+     "ftte": 61.9882
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -11836,6 +12985,38 @@
     "hectares": 3.71,
     "url": "https://www.openstreetmap.org/way/815159301"
    },
+   "teachers": [
+    {
+     "year": 2020,
+     "head": 4,
+     "ftte": 3.1719
+    },
+    {
+     "year": 2021,
+     "head": 12,
+     "ftte": 10.9246
+    },
+    {
+     "year": 2022,
+     "head": 25,
+     "ftte": 20.7521
+    },
+    {
+     "year": 2023,
+     "head": 36,
+     "ftte": 32.9568
+    },
+    {
+     "year": 2024,
+     "head": 56,
+     "ftte": 42.274
+    },
+    {
+     "year": 2025,
+     "head": 58,
+     "ftte": 51.4846
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -12252,6 +13433,28 @@
     "hectares": 3.62,
     "url": "https://www.openstreetmap.org/way/872069139"
    },
+   "teachers": [
+    {
+     "year": 2022,
+     "head": 3,
+     "ftte": 3
+    },
+    {
+     "year": 2023,
+     "head": 11,
+     "ftte": 9.9312
+    },
+    {
+     "year": 2024,
+     "head": 22,
+     "ftte": 18.5635
+    },
+    {
+     "year": 2025,
+     "head": 24,
+     "ftte": 20.7992
+    }
+   ],
    "bands": {
     "date": "2026-02",
     "url": "https://www.ero.govt.nz/institution/764/",
@@ -12448,6 +13651,28 @@
     "hectares": 2.9,
     "url": "https://www.openstreetmap.org/way/974597752"
    },
+   "teachers": [
+    {
+     "year": 2022,
+     "head": 6,
+     "ftte": 3.3627
+    },
+    {
+     "year": 2023,
+     "head": 9,
+     "ftte": 8.9448
+    },
+    {
+     "year": 2024,
+     "head": 8,
+     "ftte": 7.9586
+    },
+    {
+     "year": 2025,
+     "head": 9,
+     "ftte": 8.6406
+    }
+   ],
    "bands": {
     "date": "2025-09",
     "url": "https://www.ero.govt.nz/institution/767/",
@@ -12958,6 +14183,48 @@
     "hectares": 0.68,
     "url": "https://www.openstreetmap.org/way/999818091"
    },
+   "teachers": [
+    {
+     "year": 2018,
+     "head": 10,
+     "ftte": 1.2353
+    },
+    {
+     "year": 2019,
+     "head": 19,
+     "ftte": 16.4371
+    },
+    {
+     "year": 2020,
+     "head": 19,
+     "ftte": 17.568
+    },
+    {
+     "year": 2021,
+     "head": 20,
+     "ftte": 18.2548
+    },
+    {
+     "year": 2022,
+     "head": 19,
+     "ftte": 16.7621
+    },
+    {
+     "year": 2023,
+     "head": 20,
+     "ftte": 17.8016
+    },
+    {
+     "year": 2024,
+     "head": 19,
+     "ftte": 17.6522
+    },
+    {
+     "year": 2025,
+     "head": 21,
+     "ftte": 19.0788
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -13297,6 +14564,88 @@
     "hectares": 3.34,
     "url": "https://www.openstreetmap.org/way/70537792"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 58
+    },
+    {
+     "year": 2010,
+     "head": 63
+    },
+    {
+     "year": 2011,
+     "head": 58
+    },
+    {
+     "year": 2012,
+     "head": 59
+    },
+    {
+     "year": 2013,
+     "head": 70
+    },
+    {
+     "year": 2014,
+     "head": 68,
+     "ftte": 52.2948
+    },
+    {
+     "year": 2015,
+     "head": 65,
+     "ftte": 48.5794
+    },
+    {
+     "year": 2016,
+     "head": 63,
+     "ftte": 48.7925
+    },
+    {
+     "year": 2017,
+     "head": 65,
+     "ftte": 48.1214
+    },
+    {
+     "year": 2018,
+     "head": 65,
+     "ftte": 51.0703
+    },
+    {
+     "year": 2019,
+     "head": 62,
+     "ftte": 49.62
+    },
+    {
+     "year": 2020,
+     "head": 61,
+     "ftte": 48.3911
+    },
+    {
+     "year": 2021,
+     "head": 58,
+     "ftte": 46.5441
+    },
+    {
+     "year": 2022,
+     "head": 59,
+     "ftte": 46.8376
+    },
+    {
+     "year": 2023,
+     "head": 56,
+     "ftte": 45.32
+    },
+    {
+     "year": 2024,
+     "head": 54,
+     "ftte": 45.7849
+    },
+    {
+     "year": 2025,
+     "head": 60,
+     "ftte": 50.4845
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -13702,6 +15051,88 @@
     "hectares": 2.97,
     "url": "https://www.openstreetmap.org/way/62098111"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 42
+    },
+    {
+     "year": 2010,
+     "head": 36
+    },
+    {
+     "year": 2011,
+     "head": 40
+    },
+    {
+     "year": 2012,
+     "head": 37
+    },
+    {
+     "year": 2013,
+     "head": 36
+    },
+    {
+     "year": 2014,
+     "head": 33,
+     "ftte": 30.5188
+    },
+    {
+     "year": 2015,
+     "head": 38,
+     "ftte": 33.2256
+    },
+    {
+     "year": 2016,
+     "head": 37,
+     "ftte": 33.2145
+    },
+    {
+     "year": 2017,
+     "head": 43,
+     "ftte": 37.4043
+    },
+    {
+     "year": 2018,
+     "head": 44,
+     "ftte": 39.2155
+    },
+    {
+     "year": 2019,
+     "head": 47,
+     "ftte": 40.772
+    },
+    {
+     "year": 2020,
+     "head": 51,
+     "ftte": 46.5588
+    },
+    {
+     "year": 2021,
+     "head": 47,
+     "ftte": 43.5885
+    },
+    {
+     "year": 2022,
+     "head": 50,
+     "ftte": 42.7333
+    },
+    {
+     "year": 2023,
+     "head": 48,
+     "ftte": 40.4582
+    },
+    {
+     "year": 2024,
+     "head": 57,
+     "ftte": 47.0127
+    },
+    {
+     "year": 2025,
+     "head": 43,
+     "ftte": 38.4827
+    }
+   ],
    "bands": {
     "date": "2024-12",
     "url": "https://www.ero.govt.nz/institution/1202/albany-school/?reportId=aa21f739-9a04-4547-97b2-d0e069bf5e26&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
@@ -14060,6 +15491,88 @@
     "hectares": 2.61,
     "url": "https://www.openstreetmap.org/way/24161273"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 10
+    },
+    {
+     "year": 2010,
+     "head": 11
+    },
+    {
+     "year": 2011,
+     "head": 11
+    },
+    {
+     "year": 2012,
+     "head": 13
+    },
+    {
+     "year": 2013,
+     "head": 14
+    },
+    {
+     "year": 2014,
+     "head": 15,
+     "ftte": 11.9304
+    },
+    {
+     "year": 2015,
+     "head": 18,
+     "ftte": 13.9746
+    },
+    {
+     "year": 2016,
+     "head": 17,
+     "ftte": 13.6594
+    },
+    {
+     "year": 2017,
+     "head": 17,
+     "ftte": 12.7742
+    },
+    {
+     "year": 2018,
+     "head": 16,
+     "ftte": 13.4636
+    },
+    {
+     "year": 2019,
+     "head": 17,
+     "ftte": 13.9563
+    },
+    {
+     "year": 2020,
+     "head": 19,
+     "ftte": 14.3489
+    },
+    {
+     "year": 2021,
+     "head": 17,
+     "ftte": 11.8533
+    },
+    {
+     "year": 2022,
+     "head": 12,
+     "ftte": 7.7624
+    },
+    {
+     "year": 2023,
+     "head": 12,
+     "ftte": 8.5817
+    },
+    {
+     "year": 2024,
+     "head": 11,
+     "ftte": 9.3456
+    },
+    {
+     "year": 2025,
+     "head": 13,
+     "ftte": 9.8471
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -14422,6 +15935,88 @@
     "hectares": 2.42,
     "url": "https://www.openstreetmap.org/way/70398041"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 21
+    },
+    {
+     "year": 2010,
+     "head": 24
+    },
+    {
+     "year": 2011,
+     "head": 23
+    },
+    {
+     "year": 2012,
+     "head": 20
+    },
+    {
+     "year": 2013,
+     "head": 22
+    },
+    {
+     "year": 2014,
+     "head": 23,
+     "ftte": 19.2226
+    },
+    {
+     "year": 2015,
+     "head": 23,
+     "ftte": 19.4452
+    },
+    {
+     "year": 2016,
+     "head": 25,
+     "ftte": 19.1413
+    },
+    {
+     "year": 2017,
+     "head": 23,
+     "ftte": 18.725
+    },
+    {
+     "year": 2018,
+     "head": 24,
+     "ftte": 20.5295
+    },
+    {
+     "year": 2019,
+     "head": 24,
+     "ftte": 20.5203
+    },
+    {
+     "year": 2020,
+     "head": 27,
+     "ftte": 22.7333
+    },
+    {
+     "year": 2021,
+     "head": 28,
+     "ftte": 23.443
+    },
+    {
+     "year": 2022,
+     "head": 32,
+     "ftte": 25.2092
+    },
+    {
+     "year": 2023,
+     "head": 25,
+     "ftte": 22.1544
+    },
+    {
+     "year": 2024,
+     "head": 27,
+     "ftte": 23.9766
+    },
+    {
+     "year": 2025,
+     "head": 26,
+     "ftte": 23.5849
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -14746,6 +16341,88 @@
     "hectares": 2.57,
     "url": "https://www.openstreetmap.org/way/61725679"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 25
+    },
+    {
+     "year": 2010,
+     "head": 24
+    },
+    {
+     "year": 2011,
+     "head": 22
+    },
+    {
+     "year": 2012,
+     "head": 25
+    },
+    {
+     "year": 2013,
+     "head": 23
+    },
+    {
+     "year": 2014,
+     "head": 19,
+     "ftte": 17.9742
+    },
+    {
+     "year": 2015,
+     "head": 21,
+     "ftte": 18.2881
+    },
+    {
+     "year": 2016,
+     "head": 21,
+     "ftte": 19.0037
+    },
+    {
+     "year": 2017,
+     "head": 25,
+     "ftte": 20.8606
+    },
+    {
+     "year": 2018,
+     "head": 22,
+     "ftte": 21.1918
+    },
+    {
+     "year": 2019,
+     "head": 22,
+     "ftte": 20.321
+    },
+    {
+     "year": 2020,
+     "head": 60,
+     "ftte": 55.7131
+    },
+    {
+     "year": 2021,
+     "head": 65,
+     "ftte": 58.2331
+    },
+    {
+     "year": 2022,
+     "head": 65,
+     "ftte": 58.77
+    },
+    {
+     "year": 2023,
+     "head": 66,
+     "ftte": 60.0967
+    },
+    {
+     "year": 2024,
+     "head": 68,
+     "ftte": 62.17
+    },
+    {
+     "year": 2025,
+     "head": 65,
+     "ftte": 59.8636
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -15331,6 +17008,88 @@
     "hectares": 5,
     "url": "https://www.openstreetmap.org/way/130638614"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 29
+    },
+    {
+     "year": 2010,
+     "head": 30
+    },
+    {
+     "year": 2011,
+     "head": 36
+    },
+    {
+     "year": 2012,
+     "head": 35
+    },
+    {
+     "year": 2013,
+     "head": 32
+    },
+    {
+     "year": 2014,
+     "head": 35,
+     "ftte": 29.6753
+    },
+    {
+     "year": 2015,
+     "head": 36,
+     "ftte": 30.7738
+    },
+    {
+     "year": 2016,
+     "head": 35,
+     "ftte": 30.3094
+    },
+    {
+     "year": 2017,
+     "head": 34,
+     "ftte": 31.0835
+    },
+    {
+     "year": 2018,
+     "head": 34,
+     "ftte": 30.9778
+    },
+    {
+     "year": 2019,
+     "head": 38,
+     "ftte": 31.8746
+    },
+    {
+     "year": 2020,
+     "head": 37,
+     "ftte": 32.259
+    },
+    {
+     "year": 2021,
+     "head": 38,
+     "ftte": 33.442
+    },
+    {
+     "year": 2022,
+     "head": 38,
+     "ftte": 33.4081
+    },
+    {
+     "year": 2023,
+     "head": 39,
+     "ftte": 35.5771
+    },
+    {
+     "year": 2024,
+     "head": 40,
+     "ftte": 34.6517
+    },
+    {
+     "year": 2025,
+     "head": 39,
+     "ftte": 33.8102
+    }
+   ],
    "bands": {
     "date": "2026-09",
     "url": "https://www.ero.govt.nz/media/redjtm5n/school-report-belmont-intermediate-1225.pdf",
@@ -15786,6 +17545,88 @@
     "hectares": 2.05,
     "url": "https://www.openstreetmap.org/way/24203699"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 18
+    },
+    {
+     "year": 2010,
+     "head": 16
+    },
+    {
+     "year": 2011,
+     "head": 19
+    },
+    {
+     "year": 2012,
+     "head": 19
+    },
+    {
+     "year": 2013,
+     "head": 23
+    },
+    {
+     "year": 2014,
+     "head": 25,
+     "ftte": 21.4927
+    },
+    {
+     "year": 2015,
+     "head": 24,
+     "ftte": 20.9273
+    },
+    {
+     "year": 2016,
+     "head": 27,
+     "ftte": 21.9946
+    },
+    {
+     "year": 2017,
+     "head": 28,
+     "ftte": 22.7343
+    },
+    {
+     "year": 2018,
+     "head": 27,
+     "ftte": 22.4307
+    },
+    {
+     "year": 2019,
+     "head": 29,
+     "ftte": 21.8641
+    },
+    {
+     "year": 2020,
+     "head": 27,
+     "ftte": 21.3201
+    },
+    {
+     "year": 2021,
+     "head": 27,
+     "ftte": 21.1906
+    },
+    {
+     "year": 2022,
+     "head": 29,
+     "ftte": 22.1619
+    },
+    {
+     "year": 2023,
+     "head": 26,
+     "ftte": 21.3392
+    },
+    {
+     "year": 2024,
+     "head": 28,
+     "ftte": 23.8303
+    },
+    {
+     "year": 2025,
+     "head": 29,
+     "ftte": 24.136
+    }
+   ],
    "bands": {
     "date": "2026-02",
     "url": "https://www.ero.govt.nz/institution/1226/",
@@ -16096,6 +17937,88 @@
     "hectares": 4.61,
     "url": "https://www.openstreetmap.org/way/174998342"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 32
+    },
+    {
+     "year": 2010,
+     "head": 29
+    },
+    {
+     "year": 2011,
+     "head": 27
+    },
+    {
+     "year": 2012,
+     "head": 29
+    },
+    {
+     "year": 2013,
+     "head": 28
+    },
+    {
+     "year": 2014,
+     "head": 23,
+     "ftte": 20.8644
+    },
+    {
+     "year": 2015,
+     "head": 27,
+     "ftte": 23.7021
+    },
+    {
+     "year": 2016,
+     "head": 25,
+     "ftte": 22.5197
+    },
+    {
+     "year": 2017,
+     "head": 24,
+     "ftte": 21.7435
+    },
+    {
+     "year": 2018,
+     "head": 27,
+     "ftte": 22.1397
+    },
+    {
+     "year": 2019,
+     "head": 32,
+     "ftte": 25.6181
+    },
+    {
+     "year": 2020,
+     "head": 31,
+     "ftte": 27.6528
+    },
+    {
+     "year": 2021,
+     "head": 27,
+     "ftte": 25.1148
+    },
+    {
+     "year": 2022,
+     "head": 29,
+     "ftte": 25.525
+    },
+    {
+     "year": 2023,
+     "head": 25,
+     "ftte": 22.4835
+    },
+    {
+     "year": 2024,
+     "head": 24,
+     "ftte": 22.5348
+    },
+    {
+     "year": 2025,
+     "head": 22,
+     "ftte": 20.5531
+    }
+   ],
    "bands": {
     "date": "2026-05",
     "url": "https://www.ero.govt.nz/institution/1228/",
@@ -16441,6 +18364,88 @@
     "hectares": 2.39,
     "url": "https://www.openstreetmap.org/way/71867132"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 11
+    },
+    {
+     "year": 2010,
+     "head": 10
+    },
+    {
+     "year": 2011,
+     "head": 11
+    },
+    {
+     "year": 2012,
+     "head": 10
+    },
+    {
+     "year": 2013,
+     "head": 12
+    },
+    {
+     "year": 2014,
+     "head": 12,
+     "ftte": 10.3934
+    },
+    {
+     "year": 2015,
+     "head": 11,
+     "ftte": 8.842
+    },
+    {
+     "year": 2016,
+     "head": 12,
+     "ftte": 9.5381
+    },
+    {
+     "year": 2017,
+     "head": 11,
+     "ftte": 9.5439
+    },
+    {
+     "year": 2018,
+     "head": 11,
+     "ftte": 9.8747
+    },
+    {
+     "year": 2019,
+     "head": 11,
+     "ftte": 10.0589
+    },
+    {
+     "year": 2020,
+     "head": 18,
+     "ftte": 11.9809
+    },
+    {
+     "year": 2021,
+     "head": 14,
+     "ftte": 11.6498
+    },
+    {
+     "year": 2022,
+     "head": 13,
+     "ftte": 11.2789
+    },
+    {
+     "year": 2023,
+     "head": 12,
+     "ftte": 9.6482
+    },
+    {
+     "year": 2024,
+     "head": 12,
+     "ftte": 10.0774
+    },
+    {
+     "year": 2025,
+     "head": 11,
+     "ftte": 8.7842
+    }
+   ],
    "bands": {
     "date": "2024-11",
     "url": "https://www.ero.govt.nz/institution/1229/birkdale-north-school/?reportId=24b27ae8-ad29-4d83-8852-3b4f8c126c2c&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
@@ -16775,6 +18780,88 @@
     "hectares": 1.54,
     "url": "https://www.openstreetmap.org/way/174998343"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 26
+    },
+    {
+     "year": 2010,
+     "head": 28
+    },
+    {
+     "year": 2011,
+     "head": 26
+    },
+    {
+     "year": 2012,
+     "head": 19
+    },
+    {
+     "year": 2013,
+     "head": 15
+    },
+    {
+     "year": 2014,
+     "head": 12,
+     "ftte": 11.0055
+    },
+    {
+     "year": 2015,
+     "head": 11,
+     "ftte": 10.7002
+    },
+    {
+     "year": 2016,
+     "head": 13,
+     "ftte": 10.9494
+    },
+    {
+     "year": 2017,
+     "head": 13,
+     "ftte": 11.4609
+    },
+    {
+     "year": 2018,
+     "head": 17,
+     "ftte": 14.9942
+    },
+    {
+     "year": 2019,
+     "head": 16,
+     "ftte": 14.6496
+    },
+    {
+     "year": 2020,
+     "head": 16,
+     "ftte": 15.1697
+    },
+    {
+     "year": 2021,
+     "head": 18,
+     "ftte": 15.0238
+    },
+    {
+     "year": 2022,
+     "head": 16,
+     "ftte": 13.2211
+    },
+    {
+     "year": 2023,
+     "head": 14,
+     "ftte": 13.5952
+    },
+    {
+     "year": 2024,
+     "head": 17,
+     "ftte": 14.7799
+    },
+    {
+     "year": 2025,
+     "head": 18,
+     "ftte": 13.8369
+    }
+   ],
    "bands": {
     "date": "2024-09",
     "url": "https://www.ero.govt.nz/institution/1230/birkdale-primary-school/?reportId=9ee96630-1e73-4342-9675-70516baa1767&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
@@ -17094,6 +19181,88 @@
     "hectares": 2,
     "url": "https://www.openstreetmap.org/way/203087152"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 24
+    },
+    {
+     "year": 2010,
+     "head": 24
+    },
+    {
+     "year": 2011,
+     "head": 24
+    },
+    {
+     "year": 2012,
+     "head": 25
+    },
+    {
+     "year": 2013,
+     "head": 26
+    },
+    {
+     "year": 2014,
+     "head": 27,
+     "ftte": 21.8502
+    },
+    {
+     "year": 2015,
+     "head": 27,
+     "ftte": 22.1486
+    },
+    {
+     "year": 2016,
+     "head": 28,
+     "ftte": 22.7705
+    },
+    {
+     "year": 2017,
+     "head": 30,
+     "ftte": 23.8806
+    },
+    {
+     "year": 2018,
+     "head": 37,
+     "ftte": 25.5963
+    },
+    {
+     "year": 2019,
+     "head": 34,
+     "ftte": 25.3348
+    },
+    {
+     "year": 2020,
+     "head": 34,
+     "ftte": 26.0657
+    },
+    {
+     "year": 2021,
+     "head": 29,
+     "ftte": 25.3165
+    },
+    {
+     "year": 2022,
+     "head": 32,
+     "ftte": 26.0461
+    },
+    {
+     "year": 2023,
+     "head": 26,
+     "ftte": 22.122
+    },
+    {
+     "year": 2024,
+     "head": 35,
+     "ftte": 27.0382
+    },
+    {
+     "year": 2025,
+     "head": 33,
+     "ftte": 28.2887
+    }
+   ],
    "bands": {
     "date": "2026-09",
     "url": "https://www.ero.govt.nz/media/mejjm2tv/school-report-birkenhead-school-1231.pdf",
@@ -17574,6 +19743,88 @@
     "hectares": 2.73,
     "url": "https://www.openstreetmap.org/way/61726321"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 37
+    },
+    {
+     "year": 2010,
+     "head": 37
+    },
+    {
+     "year": 2011,
+     "head": 35
+    },
+    {
+     "year": 2012,
+     "head": 36
+    },
+    {
+     "year": 2013,
+     "head": 36
+    },
+    {
+     "year": 2014,
+     "head": 37,
+     "ftte": 30.9264
+    },
+    {
+     "year": 2015,
+     "head": 36,
+     "ftte": 30.6787
+    },
+    {
+     "year": 2016,
+     "head": 38,
+     "ftte": 31.9156
+    },
+    {
+     "year": 2017,
+     "head": 40,
+     "ftte": 33.9641
+    },
+    {
+     "year": 2018,
+     "head": 41,
+     "ftte": 33.8114
+    },
+    {
+     "year": 2019,
+     "head": 42,
+     "ftte": 33.4825
+    },
+    {
+     "year": 2020,
+     "head": 44,
+     "ftte": 35.6432
+    },
+    {
+     "year": 2021,
+     "head": 46,
+     "ftte": 38.9497
+    },
+    {
+     "year": 2022,
+     "head": 45,
+     "ftte": 36.1369
+    },
+    {
+     "year": 2023,
+     "head": 39,
+     "ftte": 33.0029
+    },
+    {
+     "year": 2024,
+     "head": 40,
+     "ftte": 33.6836
+    },
+    {
+     "year": 2025,
+     "head": 41,
+     "ftte": 36.4857
+    }
+   ],
    "bands": {
     "date": "2025-02",
     "url": "https://www.ero.govt.nz/institution/1237/browns-bay-school/?reportId=020167ec-5437-4824-9eec-dd9257520e63&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
@@ -17964,6 +20215,88 @@
     "hectares": 2.91,
     "url": "https://www.openstreetmap.org/way/70841665"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 43
+    },
+    {
+     "year": 2010,
+     "head": 40
+    },
+    {
+     "year": 2011,
+     "head": 42
+    },
+    {
+     "year": 2012,
+     "head": 65
+    },
+    {
+     "year": 2013,
+     "head": 77
+    },
+    {
+     "year": 2014,
+     "head": 83,
+     "ftte": 70.6033
+    },
+    {
+     "year": 2015,
+     "head": 83,
+     "ftte": 69.6683
+    },
+    {
+     "year": 2016,
+     "head": 85,
+     "ftte": 72.8927
+    },
+    {
+     "year": 2017,
+     "head": 94,
+     "ftte": 78.9436
+    },
+    {
+     "year": 2018,
+     "head": 101,
+     "ftte": 85.1382
+    },
+    {
+     "year": 2019,
+     "head": 97,
+     "ftte": 86.6939
+    },
+    {
+     "year": 2020,
+     "head": 67,
+     "ftte": 52.6648
+    },
+    {
+     "year": 2021,
+     "head": 64,
+     "ftte": 52.4391
+    },
+    {
+     "year": 2022,
+     "head": 63,
+     "ftte": 47.6936
+    },
+    {
+     "year": 2023,
+     "head": 58,
+     "ftte": 45.8242
+    },
+    {
+     "year": 2024,
+     "head": 58,
+     "ftte": 46.1189
+    },
+    {
+     "year": 2025,
+     "head": 60,
+     "ftte": 46.7104
+    }
+   ],
    "bands": {
     "date": "2024-12",
     "url": "https://www.ero.govt.nz/institution/1242/campbells-bay-school/?reportId=5ca5b68f-e413-4af0-a01f-69d68ab9481f&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
@@ -18472,6 +20805,88 @@
     "hectares": 2.64,
     "url": "https://www.openstreetmap.org/way/49440178"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 26
+    },
+    {
+     "year": 2010,
+     "head": 22
+    },
+    {
+     "year": 2011,
+     "head": 21
+    },
+    {
+     "year": 2012,
+     "head": 26
+    },
+    {
+     "year": 2013,
+     "head": 25
+    },
+    {
+     "year": 2014,
+     "head": 25,
+     "ftte": 21.0623
+    },
+    {
+     "year": 2015,
+     "head": 26,
+     "ftte": 21.1495
+    },
+    {
+     "year": 2016,
+     "head": 26,
+     "ftte": 22.182
+    },
+    {
+     "year": 2017,
+     "head": 24,
+     "ftte": 19.603
+    },
+    {
+     "year": 2018,
+     "head": 24,
+     "ftte": 20.084
+    },
+    {
+     "year": 2019,
+     "head": 27,
+     "ftte": 21.2685
+    },
+    {
+     "year": 2020,
+     "head": 23,
+     "ftte": 21.4881
+    },
+    {
+     "year": 2021,
+     "head": 23,
+     "ftte": 21.3562
+    },
+    {
+     "year": 2022,
+     "head": 28,
+     "ftte": 23.7722
+    },
+    {
+     "year": 2023,
+     "head": 23,
+     "ftte": 20.9803
+    },
+    {
+     "year": 2024,
+     "head": 27,
+     "ftte": 21.6556
+    },
+    {
+     "year": 2025,
+     "head": 29,
+     "ftte": 24.834
+    }
+   ],
    "bands": {
     "date": "2026-02",
     "url": "https://www.ero.govt.nz/institution/1244/",
@@ -18763,6 +21178,88 @@
     "hectares": 2.05,
     "url": "https://www.openstreetmap.org/way/342485523"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 22
+    },
+    {
+     "year": 2010,
+     "head": 18
+    },
+    {
+     "year": 2011,
+     "head": 18
+    },
+    {
+     "year": 2012,
+     "head": 17
+    },
+    {
+     "year": 2013,
+     "head": 18
+    },
+    {
+     "year": 2014,
+     "head": 19,
+     "ftte": 15.026
+    },
+    {
+     "year": 2015,
+     "head": 18,
+     "ftte": 14.7577
+    },
+    {
+     "year": 2016,
+     "head": 21,
+     "ftte": 15.1873
+    },
+    {
+     "year": 2017,
+     "head": 22,
+     "ftte": 17.5249
+    },
+    {
+     "year": 2018,
+     "head": 20,
+     "ftte": 16.2949
+    },
+    {
+     "year": 2019,
+     "head": 24,
+     "ftte": 17.3275
+    },
+    {
+     "year": 2020,
+     "head": 26,
+     "ftte": 18.0701
+    },
+    {
+     "year": 2021,
+     "head": 25,
+     "ftte": 17.6632
+    },
+    {
+     "year": 2022,
+     "head": 23,
+     "ftte": 17.3826
+    },
+    {
+     "year": 2023,
+     "head": 22,
+     "ftte": 18.0242
+    },
+    {
+     "year": 2024,
+     "head": 23,
+     "ftte": 18.1867
+    },
+    {
+     "year": 2025,
+     "head": 20,
+     "ftte": 17.5171
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -19094,6 +21591,88 @@
     "hectares": 2.17,
     "url": "https://www.openstreetmap.org/way/268530907"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 14
+    },
+    {
+     "year": 2010,
+     "head": 13
+    },
+    {
+     "year": 2011,
+     "head": 15
+    },
+    {
+     "year": 2012,
+     "head": 17
+    },
+    {
+     "year": 2013,
+     "head": 16
+    },
+    {
+     "year": 2014,
+     "head": 17,
+     "ftte": 14.0406
+    },
+    {
+     "year": 2015,
+     "head": 16,
+     "ftte": 13.5201
+    },
+    {
+     "year": 2016,
+     "head": 19,
+     "ftte": 15.7877
+    },
+    {
+     "year": 2017,
+     "head": 17,
+     "ftte": 15.4669
+    },
+    {
+     "year": 2018,
+     "head": 20,
+     "ftte": 17.0484
+    },
+    {
+     "year": 2019,
+     "head": 19,
+     "ftte": 16.4405
+    },
+    {
+     "year": 2020,
+     "head": 21,
+     "ftte": 17.509
+    },
+    {
+     "year": 2021,
+     "head": 24,
+     "ftte": 19.4543
+    },
+    {
+     "year": 2022,
+     "head": 23,
+     "ftte": 20.5053
+    },
+    {
+     "year": 2023,
+     "head": 21,
+     "ftte": 18.8774
+    },
+    {
+     "year": 2024,
+     "head": 23,
+     "ftte": 19.523
+    },
+    {
+     "year": 2025,
+     "head": 26,
+     "ftte": 19.9072
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": null,
@@ -19522,6 +22101,88 @@
     "hectares": 1.32,
     "url": "https://www.openstreetmap.org/way/36499698"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 24
+    },
+    {
+     "year": 2010,
+     "head": 22
+    },
+    {
+     "year": 2011,
+     "head": 20
+    },
+    {
+     "year": 2012,
+     "head": 23
+    },
+    {
+     "year": 2013,
+     "head": 24
+    },
+    {
+     "year": 2014,
+     "head": 23,
+     "ftte": 19.0283
+    },
+    {
+     "year": 2015,
+     "head": 21,
+     "ftte": 17.3375
+    },
+    {
+     "year": 2016,
+     "head": 19,
+     "ftte": 15.6367
+    },
+    {
+     "year": 2017,
+     "head": 18,
+     "ftte": 16.2652
+    },
+    {
+     "year": 2018,
+     "head": 17,
+     "ftte": 15.0346
+    },
+    {
+     "year": 2019,
+     "head": 18,
+     "ftte": 14.6821
+    },
+    {
+     "year": 2020,
+     "head": 16,
+     "ftte": 14.9855
+    },
+    {
+     "year": 2021,
+     "head": 19,
+     "ftte": 16.3213
+    },
+    {
+     "year": 2022,
+     "head": 18,
+     "ftte": 15.3649
+    },
+    {
+     "year": 2023,
+     "head": 16,
+     "ftte": 15.0688
+    },
+    {
+     "year": 2024,
+     "head": 16,
+     "ftte": 14.2065
+    },
+    {
+     "year": 2025,
+     "head": 16,
+     "ftte": 14.1187
+    }
+   ],
    "bands": {
     "date": "2025-04",
     "url": "https://www.ero.govt.nz/institution/1260/",
@@ -19835,6 +22496,88 @@
     "hectares": 2.44,
     "url": "https://www.openstreetmap.org/way/55581207"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 24
+    },
+    {
+     "year": 2010,
+     "head": 26
+    },
+    {
+     "year": 2011,
+     "head": 28
+    },
+    {
+     "year": 2012,
+     "head": 30
+    },
+    {
+     "year": 2013,
+     "head": 32
+    },
+    {
+     "year": 2014,
+     "head": 32,
+     "ftte": 25.3473
+    },
+    {
+     "year": 2015,
+     "head": 31,
+     "ftte": 25.2599
+    },
+    {
+     "year": 2016,
+     "head": 32,
+     "ftte": 25.7957
+    },
+    {
+     "year": 2017,
+     "head": 32,
+     "ftte": 27.1721
+    },
+    {
+     "year": 2018,
+     "head": 37,
+     "ftte": 27.849
+    },
+    {
+     "year": 2019,
+     "head": 34,
+     "ftte": 28.53
+    },
+    {
+     "year": 2020,
+     "head": 31,
+     "ftte": 27.0925
+    },
+    {
+     "year": 2021,
+     "head": 33,
+     "ftte": 27.2067
+    },
+    {
+     "year": 2022,
+     "head": 31,
+     "ftte": 25.2518
+    },
+    {
+     "year": 2023,
+     "head": 34,
+     "ftte": 26.1072
+    },
+    {
+     "year": 2024,
+     "head": 37,
+     "ftte": 27.9816
+    },
+    {
+     "year": 2025,
+     "head": 36,
+     "ftte": 29.1737
+    }
+   ],
    "bands": {
     "date": "2025-03",
     "url": "https://www.ero.govt.nz/institution/1278/forrest-hill-school/?reportId=039555fd-fb97-4544-b1ed-3e33a6f40ff2&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
@@ -20248,6 +22991,88 @@
     "hectares": 3.01,
     "url": "https://www.openstreetmap.org/way/68861135"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 28
+    },
+    {
+     "year": 2010,
+     "head": 28
+    },
+    {
+     "year": 2011,
+     "head": 28
+    },
+    {
+     "year": 2012,
+     "head": 30
+    },
+    {
+     "year": 2013,
+     "head": 28
+    },
+    {
+     "year": 2014,
+     "head": 28,
+     "ftte": 25.8212
+    },
+    {
+     "year": 2015,
+     "head": 28,
+     "ftte": 26.6917
+    },
+    {
+     "year": 2016,
+     "head": 29,
+     "ftte": 26.1611
+    },
+    {
+     "year": 2017,
+     "head": 31,
+     "ftte": 28.4806
+    },
+    {
+     "year": 2018,
+     "head": 32,
+     "ftte": 28.8429
+    },
+    {
+     "year": 2019,
+     "head": 30,
+     "ftte": 28.0312
+    },
+    {
+     "year": 2020,
+     "head": 31,
+     "ftte": 29.9096
+    },
+    {
+     "year": 2021,
+     "head": 36,
+     "ftte": 32.1792
+    },
+    {
+     "year": 2022,
+     "head": 34,
+     "ftte": 31.4326
+    },
+    {
+     "year": 2023,
+     "head": 38,
+     "ftte": 31.4507
+    },
+    {
+     "year": 2024,
+     "head": 40,
+     "ftte": 31.9913
+    },
+    {
+     "year": 2025,
+     "head": 36,
+     "ftte": 29.8577
+    }
+   ],
    "bands": {
     "date": "2025-11",
     "url": "https://www.ero.govt.nz/institution/1283/",
@@ -20667,6 +23492,88 @@
     "hectares": 4.95,
     "url": "https://www.openstreetmap.org/way/203299081"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 33
+    },
+    {
+     "year": 2010,
+     "head": 31
+    },
+    {
+     "year": 2011,
+     "head": 28
+    },
+    {
+     "year": 2012,
+     "head": 30
+    },
+    {
+     "year": 2013,
+     "head": 25
+    },
+    {
+     "year": 2014,
+     "head": 23,
+     "ftte": 18.8466
+    },
+    {
+     "year": 2015,
+     "head": 20,
+     "ftte": 16.8607
+    },
+    {
+     "year": 2016,
+     "head": 17,
+     "ftte": 14.5616
+    },
+    {
+     "year": 2017,
+     "head": 19,
+     "ftte": 15.4342
+    },
+    {
+     "year": 2018,
+     "head": 19,
+     "ftte": 15.0546
+    },
+    {
+     "year": 2019,
+     "head": 17,
+     "ftte": 14.647
+    },
+    {
+     "year": 2020,
+     "head": 24,
+     "ftte": 19.8818
+    },
+    {
+     "year": 2021,
+     "head": 27,
+     "ftte": 20.3623
+    },
+    {
+     "year": 2022,
+     "head": 25,
+     "ftte": 21.0689
+    },
+    {
+     "year": 2023,
+     "head": 28,
+     "ftte": 23.692
+    },
+    {
+     "year": 2024,
+     "head": 26,
+     "ftte": 22.6783
+    },
+    {
+     "year": 2025,
+     "head": 29,
+     "ftte": 25.8345
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -21068,6 +23975,88 @@
     "hectares": 2.48,
     "url": "https://www.openstreetmap.org/way/71870764"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 29
+    },
+    {
+     "year": 2010,
+     "head": 26
+    },
+    {
+     "year": 2011,
+     "head": 27
+    },
+    {
+     "year": 2012,
+     "head": 22
+    },
+    {
+     "year": 2013,
+     "head": 18
+    },
+    {
+     "year": 2014,
+     "head": 20,
+     "ftte": 17.6014
+    },
+    {
+     "year": 2015,
+     "head": 18,
+     "ftte": 16.8423
+    },
+    {
+     "year": 2016,
+     "head": 18,
+     "ftte": 16.586
+    },
+    {
+     "year": 2017,
+     "head": 22,
+     "ftte": 19.0434
+    },
+    {
+     "year": 2018,
+     "head": 21,
+     "ftte": 19.3664
+    },
+    {
+     "year": 2019,
+     "head": 21,
+     "ftte": 18.8269
+    },
+    {
+     "year": 2020,
+     "head": 21,
+     "ftte": 19.1561
+    },
+    {
+     "year": 2021,
+     "head": 22,
+     "ftte": 18.0582
+    },
+    {
+     "year": 2022,
+     "head": 20,
+     "ftte": 18.0292
+    },
+    {
+     "year": 2023,
+     "head": 20,
+     "ftte": 17.2312
+    },
+    {
+     "year": 2024,
+     "head": 22,
+     "ftte": 18.6545
+    },
+    {
+     "year": 2025,
+     "head": 20,
+     "ftte": 18.2336
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": null,
@@ -21332,6 +24321,88 @@
     "hectares": 2.28,
     "url": "https://www.openstreetmap.org/way/84831392"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 33
+    },
+    {
+     "year": 2010,
+     "head": 39
+    },
+    {
+     "year": 2011,
+     "head": 37
+    },
+    {
+     "year": 2012,
+     "head": 33
+    },
+    {
+     "year": 2013,
+     "head": 33
+    },
+    {
+     "year": 2014,
+     "head": 33,
+     "ftte": 28.9959
+    },
+    {
+     "year": 2015,
+     "head": 32,
+     "ftte": 28.9658
+    },
+    {
+     "year": 2016,
+     "head": 36,
+     "ftte": 30.9239
+    },
+    {
+     "year": 2017,
+     "head": 33,
+     "ftte": 29.7352
+    },
+    {
+     "year": 2018,
+     "head": 34,
+     "ftte": 29.2358
+    },
+    {
+     "year": 2019,
+     "head": 33,
+     "ftte": 28.3363
+    },
+    {
+     "year": 2020,
+     "head": 35,
+     "ftte": 30.1225
+    },
+    {
+     "year": 2021,
+     "head": 33,
+     "ftte": 27.6476
+    },
+    {
+     "year": 2022,
+     "head": 32,
+     "ftte": 27.7739
+    },
+    {
+     "year": 2023,
+     "head": 31,
+     "ftte": 27.7051
+    },
+    {
+     "year": 2024,
+     "head": 32,
+     "ftte": 27.3707
+    },
+    {
+     "year": 2025,
+     "head": 30,
+     "ftte": 25.7296
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -21868,6 +24939,88 @@
     "hectares": 2,
     "url": "https://www.openstreetmap.org/way/24203038"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 27
+    },
+    {
+     "year": 2010,
+     "head": 28
+    },
+    {
+     "year": 2011,
+     "head": 31
+    },
+    {
+     "year": 2012,
+     "head": 34
+    },
+    {
+     "year": 2013,
+     "head": 33
+    },
+    {
+     "year": 2014,
+     "head": 34,
+     "ftte": 23.6512
+    },
+    {
+     "year": 2015,
+     "head": 35,
+     "ftte": 23.7786
+    },
+    {
+     "year": 2016,
+     "head": 34,
+     "ftte": 24.9629
+    },
+    {
+     "year": 2017,
+     "head": 38,
+     "ftte": 26.6211
+    },
+    {
+     "year": 2018,
+     "head": 36,
+     "ftte": 26.1117
+    },
+    {
+     "year": 2019,
+     "head": 36,
+     "ftte": 26.4377
+    },
+    {
+     "year": 2020,
+     "head": 36,
+     "ftte": 27.4056
+    },
+    {
+     "year": 2021,
+     "head": 36,
+     "ftte": 27.8845
+    },
+    {
+     "year": 2022,
+     "head": 37,
+     "ftte": 27.9921
+    },
+    {
+     "year": 2023,
+     "head": 38,
+     "ftte": 28.4729
+    },
+    {
+     "year": 2024,
+     "head": 39,
+     "ftte": 29.1004
+    },
+    {
+     "year": 2025,
+     "head": 35,
+     "ftte": 27.0828
+    }
+   ],
    "bands": {
     "date": "2025-05",
     "url": "https://www.ero.govt.nz/institution/1304/",
@@ -22485,6 +25638,88 @@
     "hectares": 3.12,
     "url": "https://www.openstreetmap.org/way/58771151"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 31
+    },
+    {
+     "year": 2010,
+     "head": 35
+    },
+    {
+     "year": 2011,
+     "head": 35
+    },
+    {
+     "year": 2012,
+     "head": 36
+    },
+    {
+     "year": 2013,
+     "head": 38
+    },
+    {
+     "year": 2014,
+     "head": 35,
+     "ftte": 30.2551
+    },
+    {
+     "year": 2015,
+     "head": 42,
+     "ftte": 33.5503
+    },
+    {
+     "year": 2016,
+     "head": 37,
+     "ftte": 32.5622
+    },
+    {
+     "year": 2017,
+     "head": 35,
+     "ftte": 30.3569
+    },
+    {
+     "year": 2018,
+     "head": 34,
+     "ftte": 28.7927
+    },
+    {
+     "year": 2019,
+     "head": 34,
+     "ftte": 28.6683
+    },
+    {
+     "year": 2020,
+     "head": 37,
+     "ftte": 31.1825
+    },
+    {
+     "year": 2021,
+     "head": 44,
+     "ftte": 33.8161
+    },
+    {
+     "year": 2022,
+     "head": 43,
+     "ftte": 33.516
+    },
+    {
+     "year": 2023,
+     "head": 41,
+     "ftte": 32.2816
+    },
+    {
+     "year": 2024,
+     "head": 37,
+     "ftte": 30.8999
+    },
+    {
+     "year": 2025,
+     "head": 35,
+     "ftte": 30.8709
+    }
+   ],
    "bands": {
     "date": "2025-05",
     "url": "https://www.ero.govt.nz/institution/1314/",
@@ -22889,6 +26124,88 @@
     "hectares": 3.62,
     "url": "https://www.openstreetmap.org/way/174998339"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 21
+    },
+    {
+     "year": 2010,
+     "head": 26
+    },
+    {
+     "year": 2011,
+     "head": 25
+    },
+    {
+     "year": 2012,
+     "head": 25
+    },
+    {
+     "year": 2013,
+     "head": 23
+    },
+    {
+     "year": 2014,
+     "head": 24,
+     "ftte": 20.2329
+    },
+    {
+     "year": 2015,
+     "head": 22,
+     "ftte": 18.7568
+    },
+    {
+     "year": 2016,
+     "head": 20,
+     "ftte": 17.4699
+    },
+    {
+     "year": 2017,
+     "head": 24,
+     "ftte": 21.0892
+    },
+    {
+     "year": 2018,
+     "head": 24,
+     "ftte": 20.4764
+    },
+    {
+     "year": 2019,
+     "head": 27,
+     "ftte": 20.4472
+    },
+    {
+     "year": 2020,
+     "head": 25,
+     "ftte": 21.4867
+    },
+    {
+     "year": 2021,
+     "head": 27,
+     "ftte": 23.2754
+    },
+    {
+     "year": 2022,
+     "head": 27,
+     "ftte": 23.3426
+    },
+    {
+     "year": 2023,
+     "head": 24,
+     "ftte": 20.5057
+    },
+    {
+     "year": 2024,
+     "head": 24,
+     "ftte": 20.766
+    },
+    {
+     "year": 2025,
+     "head": 25,
+     "ftte": 21.5263
+    }
+   ],
    "bands": {
     "date": "2025-02",
     "url": "https://www.ero.govt.nz/institution/1327/kauri-park-school/?reportId=3c608670-016e-49d5-a98c-e588745e7657&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
@@ -23362,6 +26679,88 @@
     "hectares": 3.98,
     "url": "https://www.openstreetmap.org/way/98405091"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 23
+    },
+    {
+     "year": 2010,
+     "head": 22
+    },
+    {
+     "year": 2011,
+     "head": 19
+    },
+    {
+     "year": 2012,
+     "head": 19
+    },
+    {
+     "year": 2013,
+     "head": 21
+    },
+    {
+     "year": 2014,
+     "head": 22,
+     "ftte": 17.6704
+    },
+    {
+     "year": 2015,
+     "head": 24,
+     "ftte": 19.5834
+    },
+    {
+     "year": 2016,
+     "head": 25,
+     "ftte": 20.3382
+    },
+    {
+     "year": 2017,
+     "head": 28,
+     "ftte": 22.6935
+    },
+    {
+     "year": 2018,
+     "head": 31,
+     "ftte": 26.523
+    },
+    {
+     "year": 2019,
+     "head": 32,
+     "ftte": 26.731
+    },
+    {
+     "year": 2020,
+     "head": 30,
+     "ftte": 25.2601
+    },
+    {
+     "year": 2021,
+     "head": 32,
+     "ftte": 26.7134
+    },
+    {
+     "year": 2022,
+     "head": 35,
+     "ftte": 30.3643
+    },
+    {
+     "year": 2023,
+     "head": 37,
+     "ftte": 30.175
+    },
+    {
+     "year": 2024,
+     "head": 34,
+     "ftte": 28.801
+    },
+    {
+     "year": 2025,
+     "head": 34,
+     "ftte": 30.3306
+    }
+   ],
    "bands": {
     "date": "2025-04",
     "url": "https://www.ero.govt.nz/institution/1342/",
@@ -23611,6 +27010,88 @@
     "hectares": 1.75,
     "url": "https://www.openstreetmap.org/way/120497227"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 25
+    },
+    {
+     "year": 2010,
+     "head": 26
+    },
+    {
+     "year": 2011,
+     "head": 25
+    },
+    {
+     "year": 2012,
+     "head": 31
+    },
+    {
+     "year": 2013,
+     "head": 28
+    },
+    {
+     "year": 2014,
+     "head": 32,
+     "ftte": 25.1267
+    },
+    {
+     "year": 2015,
+     "head": 31,
+     "ftte": 24.2122
+    },
+    {
+     "year": 2016,
+     "head": 28,
+     "ftte": 22.0197
+    },
+    {
+     "year": 2017,
+     "head": 29,
+     "ftte": 21.5693
+    },
+    {
+     "year": 2018,
+     "head": 33,
+     "ftte": 24.739
+    },
+    {
+     "year": 2019,
+     "head": 35,
+     "ftte": 25.7492
+    },
+    {
+     "year": 2020,
+     "head": 32,
+     "ftte": 23.955
+    },
+    {
+     "year": 2021,
+     "head": 31,
+     "ftte": 25.7985
+    },
+    {
+     "year": 2022,
+     "head": 29,
+     "ftte": 25.4794
+    },
+    {
+     "year": 2023,
+     "head": 30,
+     "ftte": 24.0077
+    },
+    {
+     "year": 2024,
+     "head": 29,
+     "ftte": 23.4563
+    },
+    {
+     "year": 2025,
+     "head": 33,
+     "ftte": 25.5677
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -24036,6 +27517,88 @@
     "hectares": 2.33,
     "url": "https://www.openstreetmap.org/way/55580572"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 21
+    },
+    {
+     "year": 2010,
+     "head": 21
+    },
+    {
+     "year": 2011,
+     "head": 17
+    },
+    {
+     "year": 2012,
+     "head": 18
+    },
+    {
+     "year": 2013,
+     "head": 19
+    },
+    {
+     "year": 2014,
+     "head": 19,
+     "ftte": 15.2764
+    },
+    {
+     "year": 2015,
+     "head": 19,
+     "ftte": 16.4464
+    },
+    {
+     "year": 2016,
+     "head": 20,
+     "ftte": 16.8248
+    },
+    {
+     "year": 2017,
+     "head": 17,
+     "ftte": 15.8636
+    },
+    {
+     "year": 2018,
+     "head": 18,
+     "ftte": 15.7175
+    },
+    {
+     "year": 2019,
+     "head": 20,
+     "ftte": 16.1911
+    },
+    {
+     "year": 2020,
+     "head": 19,
+     "ftte": 17.256
+    },
+    {
+     "year": 2021,
+     "head": 20,
+     "ftte": 17.7499
+    },
+    {
+     "year": 2022,
+     "head": 18,
+     "ftte": 16.2389
+    },
+    {
+     "year": 2023,
+     "head": 15,
+     "ftte": 14.3155
+    },
+    {
+     "year": 2024,
+     "head": 18,
+     "ftte": 15.9876
+    },
+    {
+     "year": 2025,
+     "head": 22,
+     "ftte": 17.508
+    }
+   ],
    "bands": {
     "date": "2025-01",
     "url": "https://www.ero.govt.nz/institution/1350/manuka-primary-school/?reportId=559d2e0b-44f1-4e12-8be9-a0c401b37b89&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
@@ -24370,6 +27933,88 @@
     "hectares": 2.06,
     "url": "https://www.openstreetmap.org/way/71867698"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 18
+    },
+    {
+     "year": 2010,
+     "head": 20
+    },
+    {
+     "year": 2011,
+     "head": 19
+    },
+    {
+     "year": 2012,
+     "head": 17
+    },
+    {
+     "year": 2013,
+     "head": 21
+    },
+    {
+     "year": 2014,
+     "head": 16,
+     "ftte": 14.1262
+    },
+    {
+     "year": 2015,
+     "head": 16,
+     "ftte": 13.7248
+    },
+    {
+     "year": 2016,
+     "head": 25,
+     "ftte": 17.7136
+    },
+    {
+     "year": 2017,
+     "head": 19,
+     "ftte": 15.3818
+    },
+    {
+     "year": 2018,
+     "head": 20,
+     "ftte": 17.643
+    },
+    {
+     "year": 2019,
+     "head": 23,
+     "ftte": 19.1322
+    },
+    {
+     "year": 2020,
+     "head": 26,
+     "ftte": 22.5408
+    },
+    {
+     "year": 2021,
+     "head": 24,
+     "ftte": 21.9915
+    },
+    {
+     "year": 2022,
+     "head": 28,
+     "ftte": 24.2035
+    },
+    {
+     "year": 2023,
+     "head": 28,
+     "ftte": 24.9933
+    },
+    {
+     "year": 2024,
+     "head": 31,
+     "ftte": 27.3688
+    },
+    {
+     "year": 2025,
+     "head": 31,
+     "ftte": 25.6394
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -24654,6 +28299,88 @@
     "hectares": 1.79,
     "url": "https://www.openstreetmap.org/way/67561436"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 30
+    },
+    {
+     "year": 2010,
+     "head": 32
+    },
+    {
+     "year": 2011,
+     "head": 32
+    },
+    {
+     "year": 2012,
+     "head": 35
+    },
+    {
+     "year": 2013,
+     "head": 32
+    },
+    {
+     "year": 2014,
+     "head": 36,
+     "ftte": 29.1346
+    },
+    {
+     "year": 2015,
+     "head": 34,
+     "ftte": 29.392
+    },
+    {
+     "year": 2016,
+     "head": 32,
+     "ftte": 27.5138
+    },
+    {
+     "year": 2017,
+     "head": 34,
+     "ftte": 28.6836
+    },
+    {
+     "year": 2018,
+     "head": 33,
+     "ftte": 28.7479
+    },
+    {
+     "year": 2019,
+     "head": 36,
+     "ftte": 32.3032
+    },
+    {
+     "year": 2020,
+     "head": 34,
+     "ftte": 30.7701
+    },
+    {
+     "year": 2021,
+     "head": 36,
+     "ftte": 30.3956
+    },
+    {
+     "year": 2022,
+     "head": 37,
+     "ftte": 30.8715
+    },
+    {
+     "year": 2023,
+     "head": 38,
+     "ftte": 31.7522
+    },
+    {
+     "year": 2024,
+     "head": 44,
+     "ftte": 34.7322
+    },
+    {
+     "year": 2025,
+     "head": 43,
+     "ftte": 36.0707
+    }
+   ],
    "bands": {
     "date": "2025-02",
     "url": "https://www.ero.govt.nz/institution/1375/",
@@ -24913,6 +28640,88 @@
     "hectares": 4.3,
     "url": "https://www.openstreetmap.org/way/70844785"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 53
+    },
+    {
+     "year": 2010,
+     "head": 62
+    },
+    {
+     "year": 2011,
+     "head": 60
+    },
+    {
+     "year": 2012,
+     "head": 64
+    },
+    {
+     "year": 2013,
+     "head": 64
+    },
+    {
+     "year": 2014,
+     "head": 61,
+     "ftte": 52.4468
+    },
+    {
+     "year": 2015,
+     "head": 64,
+     "ftte": 53.498
+    },
+    {
+     "year": 2016,
+     "head": 65,
+     "ftte": 56.9926
+    },
+    {
+     "year": 2017,
+     "head": 66,
+     "ftte": 58.5614
+    },
+    {
+     "year": 2018,
+     "head": 61,
+     "ftte": 54.0948
+    },
+    {
+     "year": 2019,
+     "head": 61,
+     "ftte": 56.133
+    },
+    {
+     "year": 2020,
+     "head": 62,
+     "ftte": 57.0129
+    },
+    {
+     "year": 2021,
+     "head": 62,
+     "ftte": 56.0497
+    },
+    {
+     "year": 2022,
+     "head": 60,
+     "ftte": 55.9182
+    },
+    {
+     "year": 2023,
+     "head": 68,
+     "ftte": 59.5624
+    },
+    {
+     "year": 2024,
+     "head": 69,
+     "ftte": 61.8951
+    },
+    {
+     "year": 2025,
+     "head": 68,
+     "ftte": 61.9774
+    }
+   ],
    "bands": {
     "date": "2026-03",
     "url": "https://www.ero.govt.nz/institution/1386/",
@@ -25360,6 +29169,88 @@
     "hectares": 4.41,
     "url": "https://www.openstreetmap.org/way/127317793"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 33
+    },
+    {
+     "year": 2010,
+     "head": 35
+    },
+    {
+     "year": 2011,
+     "head": 38
+    },
+    {
+     "year": 2012,
+     "head": 44
+    },
+    {
+     "year": 2013,
+     "head": 41
+    },
+    {
+     "year": 2014,
+     "head": 41,
+     "ftte": 34.143
+    },
+    {
+     "year": 2015,
+     "head": 43,
+     "ftte": 34.3586
+    },
+    {
+     "year": 2016,
+     "head": 43,
+     "ftte": 35.1419
+    },
+    {
+     "year": 2017,
+     "head": 46,
+     "ftte": 37.0522
+    },
+    {
+     "year": 2018,
+     "head": 50,
+     "ftte": 39.8506
+    },
+    {
+     "year": 2019,
+     "head": 44,
+     "ftte": 37.1252
+    },
+    {
+     "year": 2020,
+     "head": 50,
+     "ftte": 42.2223
+    },
+    {
+     "year": 2021,
+     "head": 49,
+     "ftte": 41.2069
+    },
+    {
+     "year": 2022,
+     "head": 46,
+     "ftte": 41.0849
+    },
+    {
+     "year": 2023,
+     "head": 46,
+     "ftte": 40.4664
+    },
+    {
+     "year": 2024,
+     "head": 53,
+     "ftte": 44.2066
+    },
+    {
+     "year": 2025,
+     "head": 53,
+     "ftte": 46.6064
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -25925,6 +29816,88 @@
     "hectares": 3.81,
     "url": "https://www.openstreetmap.org/way/71867234"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 24
+    },
+    {
+     "year": 2010,
+     "head": 27
+    },
+    {
+     "year": 2011,
+     "head": 26
+    },
+    {
+     "year": 2012,
+     "head": 15
+    },
+    {
+     "year": 2013,
+     "head": 19
+    },
+    {
+     "year": 2014,
+     "head": 18,
+     "ftte": 13.2062
+    },
+    {
+     "year": 2015,
+     "head": 18,
+     "ftte": 13.9194
+    },
+    {
+     "year": 2016,
+     "head": 21,
+     "ftte": 17.3131
+    },
+    {
+     "year": 2017,
+     "head": 21,
+     "ftte": 17.6161
+    },
+    {
+     "year": 2018,
+     "head": 30,
+     "ftte": 23.2609
+    },
+    {
+     "year": 2019,
+     "head": 33,
+     "ftte": 27.5633
+    },
+    {
+     "year": 2020,
+     "head": 36,
+     "ftte": 27.6141
+    },
+    {
+     "year": 2021,
+     "head": 35,
+     "ftte": 27.0395
+    },
+    {
+     "year": 2022,
+     "head": 35,
+     "ftte": 26.9548
+    },
+    {
+     "year": 2023,
+     "head": 31,
+     "ftte": 26.5313
+    },
+    {
+     "year": 2024,
+     "head": 39,
+     "ftte": 32.9337
+    },
+    {
+     "year": 2025,
+     "head": 39,
+     "ftte": 35.4908
+    }
+   ],
    "bands": {
     "date": "2026-04",
     "url": "https://www.ero.govt.nz/institution/1394/",
@@ -26242,6 +30215,88 @@
     "hectares": 2,
     "url": "https://www.openstreetmap.org/way/71868425"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 25
+    },
+    {
+     "year": 2010,
+     "head": 30
+    },
+    {
+     "year": 2011,
+     "head": 27
+    },
+    {
+     "year": 2012,
+     "head": 31
+    },
+    {
+     "year": 2013,
+     "head": 29
+    },
+    {
+     "year": 2014,
+     "head": 29,
+     "ftte": 25.7471
+    },
+    {
+     "year": 2015,
+     "head": 33,
+     "ftte": 28.2713
+    },
+    {
+     "year": 2016,
+     "head": 32,
+     "ftte": 28.4389
+    },
+    {
+     "year": 2017,
+     "head": 29,
+     "ftte": 24.8889
+    },
+    {
+     "year": 2018,
+     "head": 29,
+     "ftte": 22.7238
+    },
+    {
+     "year": 2019,
+     "head": 28,
+     "ftte": 24.029
+    },
+    {
+     "year": 2020,
+     "head": 27,
+     "ftte": 23.0417
+    },
+    {
+     "year": 2021,
+     "head": 27,
+     "ftte": 23.757
+    },
+    {
+     "year": 2022,
+     "head": 26,
+     "ftte": 24.4685
+    },
+    {
+     "year": 2023,
+     "head": 27,
+     "ftte": 24.1798
+    },
+    {
+     "year": 2024,
+     "head": 26,
+     "ftte": 24.5195
+    },
+    {
+     "year": 2025,
+     "head": 28,
+     "ftte": 25.2698
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -26696,6 +30751,88 @@
     "hectares": 3.73,
     "url": "https://www.openstreetmap.org/way/127725314"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 64
+    },
+    {
+     "year": 2010,
+     "head": 67
+    },
+    {
+     "year": 2011,
+     "head": 64
+    },
+    {
+     "year": 2012,
+     "head": 66
+    },
+    {
+     "year": 2013,
+     "head": 68
+    },
+    {
+     "year": 2014,
+     "head": 63,
+     "ftte": 53.0327
+    },
+    {
+     "year": 2015,
+     "head": 59,
+     "ftte": 51.7378
+    },
+    {
+     "year": 2016,
+     "head": 59,
+     "ftte": 53.2575
+    },
+    {
+     "year": 2017,
+     "head": 58,
+     "ftte": 52.8944
+    },
+    {
+     "year": 2018,
+     "head": 63,
+     "ftte": 54.4628
+    },
+    {
+     "year": 2019,
+     "head": 71,
+     "ftte": 63.2783
+    },
+    {
+     "year": 2020,
+     "head": 68,
+     "ftte": 62.2836
+    },
+    {
+     "year": 2021,
+     "head": 77,
+     "ftte": 67.612
+    },
+    {
+     "year": 2022,
+     "head": 75,
+     "ftte": 66.1025
+    },
+    {
+     "year": 2023,
+     "head": 77,
+     "ftte": 68.5602
+    },
+    {
+     "year": 2024,
+     "head": 82,
+     "ftte": 72.6558
+    },
+    {
+     "year": 2025,
+     "head": 96,
+     "ftte": 80.9517
+    }
+   ],
    "bands": {
     "date": "2025-09",
     "url": "https://www.ero.govt.nz/institution/1396/",
@@ -27012,6 +31149,88 @@
     "hectares": 1.78,
     "url": "https://www.openstreetmap.org/way/71867620"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 9
+    },
+    {
+     "year": 2010,
+     "head": 9
+    },
+    {
+     "year": 2011,
+     "head": 9
+    },
+    {
+     "year": 2012,
+     "head": 8
+    },
+    {
+     "year": 2013,
+     "head": 8
+    },
+    {
+     "year": 2014,
+     "head": 9,
+     "ftte": 7.7659
+    },
+    {
+     "year": 2015,
+     "head": 10,
+     "ftte": 8.3778
+    },
+    {
+     "year": 2016,
+     "head": 10,
+     "ftte": 7.8351
+    },
+    {
+     "year": 2017,
+     "head": 8,
+     "ftte": 5.7633
+    },
+    {
+     "year": 2018,
+     "head": 7,
+     "ftte": 5.5518
+    },
+    {
+     "year": 2019,
+     "head": 7,
+     "ftte": 5.3223
+    },
+    {
+     "year": 2020,
+     "head": 5,
+     "ftte": 4.5543
+    },
+    {
+     "year": 2021,
+     "head": 7,
+     "ftte": 5.6516
+    },
+    {
+     "year": 2022,
+     "head": 7,
+     "ftte": 5.5043
+    },
+    {
+     "year": 2023,
+     "head": 10,
+     "ftte": 8.1291
+    },
+    {
+     "year": 2024,
+     "head": 7,
+     "ftte": 6.6586
+    },
+    {
+     "year": 2025,
+     "head": 9,
+     "ftte": 7.722
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": null,
@@ -27302,6 +31521,88 @@
     "hectares": 2.29,
     "url": "https://www.openstreetmap.org/way/84529033"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 18
+    },
+    {
+     "year": 2010,
+     "head": 18
+    },
+    {
+     "year": 2011,
+     "head": 18
+    },
+    {
+     "year": 2012,
+     "head": 21
+    },
+    {
+     "year": 2013,
+     "head": 17
+    },
+    {
+     "year": 2014,
+     "head": 18,
+     "ftte": 15.2059
+    },
+    {
+     "year": 2015,
+     "head": 17,
+     "ftte": 15.1931
+    },
+    {
+     "year": 2016,
+     "head": 22,
+     "ftte": 17.9514
+    },
+    {
+     "year": 2017,
+     "head": 23,
+     "ftte": 18.6485
+    },
+    {
+     "year": 2018,
+     "head": 25,
+     "ftte": 19.5145
+    },
+    {
+     "year": 2019,
+     "head": 23,
+     "ftte": 20.3655
+    },
+    {
+     "year": 2020,
+     "head": 27,
+     "ftte": 21.291
+    },
+    {
+     "year": 2021,
+     "head": 30,
+     "ftte": 23.9811
+    },
+    {
+     "year": 2022,
+     "head": 29,
+     "ftte": 23.8516
+    },
+    {
+     "year": 2023,
+     "head": 31,
+     "ftte": 24.6218
+    },
+    {
+     "year": 2024,
+     "head": 32,
+     "ftte": 25.8507
+    },
+    {
+     "year": 2025,
+     "head": 34,
+     "ftte": 26.9903
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": null,
@@ -27615,6 +31916,88 @@
     "hectares": 3.39,
     "url": "https://www.openstreetmap.org/way/87314403"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 13
+    },
+    {
+     "year": 2010,
+     "head": 14
+    },
+    {
+     "year": 2011,
+     "head": 14
+    },
+    {
+     "year": 2012,
+     "head": 15
+    },
+    {
+     "year": 2013,
+     "head": 21
+    },
+    {
+     "year": 2014,
+     "head": 21,
+     "ftte": 17.6864
+    },
+    {
+     "year": 2015,
+     "head": 24,
+     "ftte": 19.7553
+    },
+    {
+     "year": 2016,
+     "head": 24,
+     "ftte": 20.8977
+    },
+    {
+     "year": 2017,
+     "head": 24,
+     "ftte": 21.2909
+    },
+    {
+     "year": 2018,
+     "head": 26,
+     "ftte": 22.5494
+    },
+    {
+     "year": 2019,
+     "head": 32,
+     "ftte": 25.9019
+    },
+    {
+     "year": 2020,
+     "head": 32,
+     "ftte": 25.7157
+    },
+    {
+     "year": 2021,
+     "head": 33,
+     "ftte": 25.4951
+    },
+    {
+     "year": 2022,
+     "head": 35,
+     "ftte": 27.1953
+    },
+    {
+     "year": 2023,
+     "head": 33,
+     "ftte": 27.1761
+    },
+    {
+     "year": 2024,
+     "head": 29,
+     "ftte": 26.0124
+    },
+    {
+     "year": 2025,
+     "head": 30,
+     "ftte": 25.5674
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": null,
@@ -27868,6 +32251,88 @@
     "hectares": 1.3,
     "url": "https://www.openstreetmap.org/way/270282317"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 6
+    },
+    {
+     "year": 2010,
+     "head": 6
+    },
+    {
+     "year": 2011,
+     "head": 6
+    },
+    {
+     "year": 2012,
+     "head": 6
+    },
+    {
+     "year": 2013,
+     "head": 6
+    },
+    {
+     "year": 2014,
+     "head": 4,
+     "ftte": 3.9311
+    },
+    {
+     "year": 2015,
+     "head": 7,
+     "ftte": 5.3037
+    },
+    {
+     "year": 2016,
+     "head": 4,
+     "ftte": 3.9539
+    },
+    {
+     "year": 2017,
+     "head": 5,
+     "ftte": 4.4455
+    },
+    {
+     "year": 2018,
+     "head": 5,
+     "ftte": 4.6929
+    },
+    {
+     "year": 2019,
+     "head": 5,
+     "ftte": 3.3221
+    },
+    {
+     "year": 2020,
+     "head": 5,
+     "ftte": 4.0037
+    },
+    {
+     "year": 2021,
+     "head": 6,
+     "ftte": 4.4856
+    },
+    {
+     "year": 2022,
+     "head": 4,
+     "ftte": 3.9258
+    },
+    {
+     "year": 2023,
+     "head": 5,
+     "ftte": 4.3418
+    },
+    {
+     "year": 2024,
+     "head": 6,
+     "ftte": 4.2618
+    },
+    {
+     "year": 2025,
+     "head": 6,
+     "ftte": 4.1804
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": null,
@@ -28223,6 +32688,88 @@
     "hectares": 1.96,
     "url": "https://www.openstreetmap.org/way/61853079"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 20
+    },
+    {
+     "year": 2010,
+     "head": 23
+    },
+    {
+     "year": 2011,
+     "head": 19
+    },
+    {
+     "year": 2012,
+     "head": 15
+    },
+    {
+     "year": 2013,
+     "head": 20
+    },
+    {
+     "year": 2014,
+     "head": 18,
+     "ftte": 15.5385
+    },
+    {
+     "year": 2015,
+     "head": 21,
+     "ftte": 17.4782
+    },
+    {
+     "year": 2016,
+     "head": 20,
+     "ftte": 16.9989
+    },
+    {
+     "year": 2017,
+     "head": 21,
+     "ftte": 16.7094
+    },
+    {
+     "year": 2018,
+     "head": 22,
+     "ftte": 19.1259
+    },
+    {
+     "year": 2019,
+     "head": 27,
+     "ftte": 21.3143
+    },
+    {
+     "year": 2020,
+     "head": 31,
+     "ftte": 25.8958
+    },
+    {
+     "year": 2021,
+     "head": 32,
+     "ftte": 25.338
+    },
+    {
+     "year": 2022,
+     "head": 33,
+     "ftte": 26.625
+    },
+    {
+     "year": 2023,
+     "head": 32,
+     "ftte": 26.5413
+    },
+    {
+     "year": 2024,
+     "head": 30,
+     "ftte": 24.3988
+    },
+    {
+     "year": 2025,
+     "head": 33,
+     "ftte": 26.9676
+    }
+   ],
    "bands": {
     "date": "2026-11",
     "url": "https://www.ero.govt.nz/media/tstox25u/school-report-riverhead-school-1464.pdf",
@@ -28520,6 +33067,88 @@
     "hectares": 3.66,
     "url": "https://www.openstreetmap.org/way/70844540"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 30
+    },
+    {
+     "year": 2010,
+     "head": 28
+    },
+    {
+     "year": 2011,
+     "head": 31
+    },
+    {
+     "year": 2012,
+     "head": 25
+    },
+    {
+     "year": 2013,
+     "head": 28
+    },
+    {
+     "year": 2014,
+     "head": 29,
+     "ftte": 24.0843
+    },
+    {
+     "year": 2015,
+     "head": 27,
+     "ftte": 24.3999
+    },
+    {
+     "year": 2016,
+     "head": 27,
+     "ftte": 24.5133
+    },
+    {
+     "year": 2017,
+     "head": 29,
+     "ftte": 25.9111
+    },
+    {
+     "year": 2018,
+     "head": 29,
+     "ftte": 26.6936
+    },
+    {
+     "year": 2019,
+     "head": 31,
+     "ftte": 26.7199
+    },
+    {
+     "year": 2020,
+     "head": 29,
+     "ftte": 26.2471
+    },
+    {
+     "year": 2021,
+     "head": 32,
+     "ftte": 27.7784
+    },
+    {
+     "year": 2022,
+     "head": 33,
+     "ftte": 28.5644
+    },
+    {
+     "year": 2023,
+     "head": 32,
+     "ftte": 28.9067
+    },
+    {
+     "year": 2024,
+     "head": 33,
+     "ftte": 28.0411
+    },
+    {
+     "year": 2025,
+     "head": 36,
+     "ftte": 30.5913
+    }
+   ],
    "bands": {
     "date": "2026-07",
     "url": "https://www.ero.govt.nz/sites/default/files/media-documents/2026-07/School%20Report%20-%20Sherwood%20School%20%28Auckland%29%20-%201481.pdf",
@@ -28976,6 +33605,88 @@
     "hectares": 3.12,
     "url": "https://www.openstreetmap.org/way/82967428"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 17
+    },
+    {
+     "year": 2010,
+     "head": 19
+    },
+    {
+     "year": 2011,
+     "head": 20
+    },
+    {
+     "year": 2012,
+     "head": 20
+    },
+    {
+     "year": 2013,
+     "head": 26
+    },
+    {
+     "year": 2014,
+     "head": 31,
+     "ftte": 25.237
+    },
+    {
+     "year": 2015,
+     "head": 35,
+     "ftte": 28.566
+    },
+    {
+     "year": 2016,
+     "head": 37,
+     "ftte": 31.2189
+    },
+    {
+     "year": 2017,
+     "head": 39,
+     "ftte": 33.0823
+    },
+    {
+     "year": 2018,
+     "head": 43,
+     "ftte": 35.921
+    },
+    {
+     "year": 2019,
+     "head": 43,
+     "ftte": 36.9037
+    },
+    {
+     "year": 2020,
+     "head": 50,
+     "ftte": 43.0226
+    },
+    {
+     "year": 2021,
+     "head": 59,
+     "ftte": 45.9241
+    },
+    {
+     "year": 2022,
+     "head": 56,
+     "ftte": 46.242
+    },
+    {
+     "year": 2023,
+     "head": 54,
+     "ftte": 45.8851
+    },
+    {
+     "year": 2024,
+     "head": 51,
+     "ftte": 43.4716
+    },
+    {
+     "year": 2025,
+     "head": 50,
+     "ftte": 43.9822
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": null,
@@ -29294,6 +34005,88 @@
     "hectares": 2.5,
     "url": "https://www.openstreetmap.org/way/61698746"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 21
+    },
+    {
+     "year": 2010,
+     "head": 19
+    },
+    {
+     "year": 2011,
+     "head": 23
+    },
+    {
+     "year": 2012,
+     "head": 23
+    },
+    {
+     "year": 2013,
+     "head": 19
+    },
+    {
+     "year": 2014,
+     "head": 22,
+     "ftte": 17.673
+    },
+    {
+     "year": 2015,
+     "head": 20,
+     "ftte": 16.8298
+    },
+    {
+     "year": 2016,
+     "head": 19,
+     "ftte": 16.5938
+    },
+    {
+     "year": 2017,
+     "head": 22,
+     "ftte": 17.6625
+    },
+    {
+     "year": 2018,
+     "head": 22,
+     "ftte": 16.8178
+    },
+    {
+     "year": 2019,
+     "head": 21,
+     "ftte": 17.182
+    },
+    {
+     "year": 2020,
+     "head": 20,
+     "ftte": 17.1589
+    },
+    {
+     "year": 2021,
+     "head": 21,
+     "ftte": 18.7755
+    },
+    {
+     "year": 2022,
+     "head": 20,
+     "ftte": 18.3378
+    },
+    {
+     "year": 2023,
+     "head": 19,
+     "ftte": 17.0456
+    },
+    {
+     "year": 2024,
+     "head": 19,
+     "ftte": 17.1077
+    },
+    {
+     "year": 2025,
+     "head": 18,
+     "ftte": 17.1059
+    }
+   ],
    "bands": {
     "date": "2024-12",
     "url": "https://www.ero.govt.nz/institution/1492/st-johns-school-mairangi-bay/?reportId=b7f91b0b-325d-4bfe-9d1e-dc3ad415bc16&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
@@ -29620,6 +34413,88 @@
    },
    "nzqa": null,
    "campus": null,
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 22
+    },
+    {
+     "year": 2010,
+     "head": 22
+    },
+    {
+     "year": 2011,
+     "head": 22
+    },
+    {
+     "year": 2012,
+     "head": 21
+    },
+    {
+     "year": 2013,
+     "head": 25
+    },
+    {
+     "year": 2014,
+     "head": 25,
+     "ftte": 19.4605
+    },
+    {
+     "year": 2015,
+     "head": 25,
+     "ftte": 18.2176
+    },
+    {
+     "year": 2016,
+     "head": 26,
+     "ftte": 19.7769
+    },
+    {
+     "year": 2017,
+     "head": 27,
+     "ftte": 20.8478
+    },
+    {
+     "year": 2018,
+     "head": 25,
+     "ftte": 20.0558
+    },
+    {
+     "year": 2019,
+     "head": 27,
+     "ftte": 21.751
+    },
+    {
+     "year": 2020,
+     "head": 27,
+     "ftte": 22.2153
+    },
+    {
+     "year": 2021,
+     "head": 28,
+     "ftte": 22.564
+    },
+    {
+     "year": 2022,
+     "head": 31,
+     "ftte": 24.0687
+    },
+    {
+     "year": 2023,
+     "head": 27,
+     "ftte": 22.4462
+    },
+    {
+     "year": 2024,
+     "head": 29,
+     "ftte": 23.183
+    },
+    {
+     "year": 2025,
+     "head": 31,
+     "ftte": 25.0755
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": null,
@@ -30028,6 +34903,88 @@
     "hectares": 0.59,
     "url": "https://www.openstreetmap.org/way/23616727"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 9
+    },
+    {
+     "year": 2010,
+     "head": 8
+    },
+    {
+     "year": 2011,
+     "head": 8
+    },
+    {
+     "year": 2012,
+     "head": 8
+    },
+    {
+     "year": 2013,
+     "head": 10
+    },
+    {
+     "year": 2014,
+     "head": 8,
+     "ftte": 6.6715
+    },
+    {
+     "year": 2015,
+     "head": 8,
+     "ftte": 6.9393
+    },
+    {
+     "year": 2016,
+     "head": 10,
+     "ftte": 7.7204
+    },
+    {
+     "year": 2017,
+     "head": 7,
+     "ftte": 5.4486
+    },
+    {
+     "year": 2018,
+     "head": 9,
+     "ftte": 6.7447
+    },
+    {
+     "year": 2019,
+     "head": 6,
+     "ftte": 5.7636
+    },
+    {
+     "year": 2020,
+     "head": 5,
+     "ftte": 5
+    },
+    {
+     "year": 2021,
+     "head": 5,
+     "ftte": 4.6508
+    },
+    {
+     "year": 2022,
+     "head": 6,
+     "ftte": 4.591
+    },
+    {
+     "year": 2023,
+     "head": 7,
+     "ftte": 4.4202
+    },
+    {
+     "year": 2024,
+     "head": 7,
+     "ftte": 3.7996
+    },
+    {
+     "year": 2025,
+     "head": 6,
+     "ftte": 4.2425
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": null,
@@ -30353,6 +35310,88 @@
    },
    "nzqa": null,
    "campus": null,
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 27
+    },
+    {
+     "year": 2010,
+     "head": 28
+    },
+    {
+     "year": 2011,
+     "head": 25
+    },
+    {
+     "year": 2012,
+     "head": 27
+    },
+    {
+     "year": 2013,
+     "head": 29
+    },
+    {
+     "year": 2014,
+     "head": 29,
+     "ftte": 25.4814
+    },
+    {
+     "year": 2015,
+     "head": 34,
+     "ftte": 27.8932
+    },
+    {
+     "year": 2016,
+     "head": 31,
+     "ftte": 23.9703
+    },
+    {
+     "year": 2017,
+     "head": 31,
+     "ftte": 24.3688
+    },
+    {
+     "year": 2018,
+     "head": 27,
+     "ftte": 22.3362
+    },
+    {
+     "year": 2019,
+     "head": 25,
+     "ftte": 21.039
+    },
+    {
+     "year": 2020,
+     "head": 26,
+     "ftte": 21.1587
+    },
+    {
+     "year": 2021,
+     "head": 24,
+     "ftte": 20.2824
+    },
+    {
+     "year": 2022,
+     "head": 20,
+     "ftte": 18.2696
+    },
+    {
+     "year": 2023,
+     "head": 20,
+     "ftte": 18.2255
+    },
+    {
+     "year": 2024,
+     "head": 23,
+     "ftte": 18.6557
+    },
+    {
+     "year": 2025,
+     "head": 23,
+     "ftte": 19.3065
+    }
+   ],
    "bands": {
     "date": "2025-03",
     "url": "https://www.ero.govt.nz/institution/1505/",
@@ -30683,6 +35722,88 @@
     "hectares": 0.92,
     "url": "https://www.openstreetmap.org/way/115434569"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 21
+    },
+    {
+     "year": 2010,
+     "head": 21
+    },
+    {
+     "year": 2011,
+     "head": 19
+    },
+    {
+     "year": 2012,
+     "head": 23
+    },
+    {
+     "year": 2013,
+     "head": 20
+    },
+    {
+     "year": 2014,
+     "head": 19,
+     "ftte": 16.098
+    },
+    {
+     "year": 2015,
+     "head": 25,
+     "ftte": 18.2369
+    },
+    {
+     "year": 2016,
+     "head": 24,
+     "ftte": 16.9154
+    },
+    {
+     "year": 2017,
+     "head": 19,
+     "ftte": 14.7055
+    },
+    {
+     "year": 2018,
+     "head": 20,
+     "ftte": 14.0856
+    },
+    {
+     "year": 2019,
+     "head": 17,
+     "ftte": 13.4392
+    },
+    {
+     "year": 2020,
+     "head": 17,
+     "ftte": 14.2693
+    },
+    {
+     "year": 2021,
+     "head": 20,
+     "ftte": 15.8131
+    },
+    {
+     "year": 2022,
+     "head": 21,
+     "ftte": 15.7288
+    },
+    {
+     "year": 2023,
+     "head": 16,
+     "ftte": 14.148
+    },
+    {
+     "year": 2024,
+     "head": 16,
+     "ftte": 14.3076
+    },
+    {
+     "year": 2025,
+     "head": 17,
+     "ftte": 13.3414
+    }
+   ],
    "bands": {
     "date": "2025-02",
     "url": "https://www.ero.govt.nz/institution/1512/",
@@ -31038,6 +36159,88 @@
     "hectares": 3.25,
     "url": "https://www.openstreetmap.org/way/61727076"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 23
+    },
+    {
+     "year": 2010,
+     "head": 23
+    },
+    {
+     "year": 2011,
+     "head": 23
+    },
+    {
+     "year": 2012,
+     "head": 26
+    },
+    {
+     "year": 2013,
+     "head": 28
+    },
+    {
+     "year": 2014,
+     "head": 37,
+     "ftte": 26.8579
+    },
+    {
+     "year": 2015,
+     "head": 39,
+     "ftte": 28.667
+    },
+    {
+     "year": 2016,
+     "head": 36,
+     "ftte": 30.2608
+    },
+    {
+     "year": 2017,
+     "head": 37,
+     "ftte": 31.0599
+    },
+    {
+     "year": 2018,
+     "head": 36,
+     "ftte": 31.7085
+    },
+    {
+     "year": 2019,
+     "head": 44,
+     "ftte": 35.2503
+    },
+    {
+     "year": 2020,
+     "head": 40,
+     "ftte": 36.4183
+    },
+    {
+     "year": 2021,
+     "head": 43,
+     "ftte": 37.0866
+    },
+    {
+     "year": 2022,
+     "head": 43,
+     "ftte": 36.6923
+    },
+    {
+     "year": 2023,
+     "head": 38,
+     "ftte": 35.4435
+    },
+    {
+     "year": 2024,
+     "head": 38,
+     "ftte": 34.485
+    },
+    {
+     "year": 2025,
+     "head": 37,
+     "ftte": 33.9926
+    }
+   ],
    "bands": {
     "date": "2025-10",
     "url": "https://www.ero.govt.nz/institution/1513/",
@@ -31394,6 +36597,88 @@
     "hectares": 2.74,
     "url": "https://www.openstreetmap.org/way/71867722"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 28
+    },
+    {
+     "year": 2010,
+     "head": 30
+    },
+    {
+     "year": 2011,
+     "head": 26
+    },
+    {
+     "year": 2012,
+     "head": 27
+    },
+    {
+     "year": 2013,
+     "head": 27
+    },
+    {
+     "year": 2014,
+     "head": 30,
+     "ftte": 24.2118
+    },
+    {
+     "year": 2015,
+     "head": 30,
+     "ftte": 24.3956
+    },
+    {
+     "year": 2016,
+     "head": 31,
+     "ftte": 24.2377
+    },
+    {
+     "year": 2017,
+     "head": 30,
+     "ftte": 25.0292
+    },
+    {
+     "year": 2018,
+     "head": 32,
+     "ftte": 25.4174
+    },
+    {
+     "year": 2019,
+     "head": 28,
+     "ftte": 23.7876
+    },
+    {
+     "year": 2020,
+     "head": 25,
+     "ftte": 22.655
+    },
+    {
+     "year": 2021,
+     "head": 27,
+     "ftte": 22.5749
+    },
+    {
+     "year": 2022,
+     "head": 28,
+     "ftte": 22.783
+    },
+    {
+     "year": 2023,
+     "head": 30,
+     "ftte": 23.5433
+    },
+    {
+     "year": 2024,
+     "head": 32,
+     "ftte": 24.3112
+    },
+    {
+     "year": 2025,
+     "head": 31,
+     "ftte": 23.0822
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": null,
@@ -31717,6 +37002,88 @@
     "hectares": 3.34,
     "url": "https://www.openstreetmap.org/way/72036425"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 24
+    },
+    {
+     "year": 2010,
+     "head": 27
+    },
+    {
+     "year": 2011,
+     "head": 26
+    },
+    {
+     "year": 2012,
+     "head": 25
+    },
+    {
+     "year": 2013,
+     "head": 27
+    },
+    {
+     "year": 2014,
+     "head": 27,
+     "ftte": 23.8277
+    },
+    {
+     "year": 2015,
+     "head": 28,
+     "ftte": 25.4808
+    },
+    {
+     "year": 2016,
+     "head": 27,
+     "ftte": 23.9806
+    },
+    {
+     "year": 2017,
+     "head": 29,
+     "ftte": 25.3663
+    },
+    {
+     "year": 2018,
+     "head": 29,
+     "ftte": 25.7042
+    },
+    {
+     "year": 2019,
+     "head": 30,
+     "ftte": 25.4663
+    },
+    {
+     "year": 2020,
+     "head": 30,
+     "ftte": 25.4476
+    },
+    {
+     "year": 2021,
+     "head": 28,
+     "ftte": 25.0465
+    },
+    {
+     "year": 2022,
+     "head": 28,
+     "ftte": 25.3125
+    },
+    {
+     "year": 2023,
+     "head": 32,
+     "ftte": 26.8018
+    },
+    {
+     "year": 2024,
+     "head": 29,
+     "ftte": 26.1361
+    },
+    {
+     "year": 2025,
+     "head": 30,
+     "ftte": 27.405
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -32097,6 +37464,88 @@
     "hectares": 3.93,
     "url": "https://www.openstreetmap.org/way/67588448"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 34
+    },
+    {
+     "year": 2010,
+     "head": 36
+    },
+    {
+     "year": 2011,
+     "head": 35
+    },
+    {
+     "year": 2012,
+     "head": 36
+    },
+    {
+     "year": 2013,
+     "head": 34
+    },
+    {
+     "year": 2014,
+     "head": 36,
+     "ftte": 30.6791
+    },
+    {
+     "year": 2015,
+     "head": 35,
+     "ftte": 31.4885
+    },
+    {
+     "year": 2016,
+     "head": 34,
+     "ftte": 31.1835
+    },
+    {
+     "year": 2017,
+     "head": 40,
+     "ftte": 31.7551
+    },
+    {
+     "year": 2018,
+     "head": 38,
+     "ftte": 32.1597
+    },
+    {
+     "year": 2019,
+     "head": 36,
+     "ftte": 29.9151
+    },
+    {
+     "year": 2020,
+     "head": 35,
+     "ftte": 31.2068
+    },
+    {
+     "year": 2021,
+     "head": 35,
+     "ftte": 31.7157
+    },
+    {
+     "year": 2022,
+     "head": 39,
+     "ftte": 33.237
+    },
+    {
+     "year": 2023,
+     "head": 35,
+     "ftte": 31.1021
+    },
+    {
+     "year": 2024,
+     "head": 41,
+     "ftte": 35.5595
+    },
+    {
+     "year": 2025,
+     "head": 47,
+     "ftte": 37.8617
+    }
+   ],
    "bands": {
     "date": "2025-03",
     "url": "https://www.ero.govt.nz/institution/1524/takapuna-normal-intermediate/?reportId=cd8380c0-bd12-4a8f-82c6-3fc3ec9089fd&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
@@ -32683,6 +38132,88 @@
     "hectares": 2.23,
     "url": "https://www.openstreetmap.org/way/25518504"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 22
+    },
+    {
+     "year": 2010,
+     "head": 23
+    },
+    {
+     "year": 2011,
+     "head": 23
+    },
+    {
+     "year": 2012,
+     "head": 27
+    },
+    {
+     "year": 2013,
+     "head": 29
+    },
+    {
+     "year": 2014,
+     "head": 30,
+     "ftte": 26.171
+    },
+    {
+     "year": 2015,
+     "head": 33,
+     "ftte": 27.4784
+    },
+    {
+     "year": 2016,
+     "head": 32,
+     "ftte": 27.8858
+    },
+    {
+     "year": 2017,
+     "head": 35,
+     "ftte": 29.6486
+    },
+    {
+     "year": 2018,
+     "head": 37,
+     "ftte": 30.7379
+    },
+    {
+     "year": 2019,
+     "head": 34,
+     "ftte": 30.9473
+    },
+    {
+     "year": 2020,
+     "head": 35,
+     "ftte": 29.2668
+    },
+    {
+     "year": 2021,
+     "head": 32,
+     "ftte": 27.6972
+    },
+    {
+     "year": 2022,
+     "head": 35,
+     "ftte": 28.7199
+    },
+    {
+     "year": 2023,
+     "head": 29,
+     "ftte": 25.2236
+    },
+    {
+     "year": 2024,
+     "head": 35,
+     "ftte": 27.3918
+    },
+    {
+     "year": 2025,
+     "head": 29,
+     "ftte": 26.613
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -33034,6 +38565,88 @@
     "hectares": 2.85,
     "url": "https://www.openstreetmap.org/way/55580356"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 24
+    },
+    {
+     "year": 2010,
+     "head": 24
+    },
+    {
+     "year": 2011,
+     "head": 23
+    },
+    {
+     "year": 2012,
+     "head": 26
+    },
+    {
+     "year": 2013,
+     "head": 25
+    },
+    {
+     "year": 2014,
+     "head": 24,
+     "ftte": 20.8675
+    },
+    {
+     "year": 2015,
+     "head": 23,
+     "ftte": 20.3248
+    },
+    {
+     "year": 2016,
+     "head": 25,
+     "ftte": 20.7717
+    },
+    {
+     "year": 2017,
+     "head": 23,
+     "ftte": 19.0556
+    },
+    {
+     "year": 2018,
+     "head": 32,
+     "ftte": 23.4647
+    },
+    {
+     "year": 2019,
+     "head": 28,
+     "ftte": 23.0101
+    },
+    {
+     "year": 2020,
+     "head": 30,
+     "ftte": 24.539
+    },
+    {
+     "year": 2021,
+     "head": 29,
+     "ftte": 24.8313
+    },
+    {
+     "year": 2022,
+     "head": 28,
+     "ftte": 23.7091
+    },
+    {
+     "year": 2023,
+     "head": 30,
+     "ftte": 23.3115
+    },
+    {
+     "year": 2024,
+     "head": 29,
+     "ftte": 23.8706
+    },
+    {
+     "year": 2025,
+     "head": 29,
+     "ftte": 25.8589
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -33539,6 +39152,88 @@
     "hectares": 2.54,
     "url": "https://www.openstreetmap.org/way/61726381"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 34
+    },
+    {
+     "year": 2010,
+     "head": 37
+    },
+    {
+     "year": 2011,
+     "head": 37
+    },
+    {
+     "year": 2012,
+     "head": 31
+    },
+    {
+     "year": 2013,
+     "head": 29
+    },
+    {
+     "year": 2014,
+     "head": 29,
+     "ftte": 24.1236
+    },
+    {
+     "year": 2015,
+     "head": 32,
+     "ftte": 26.6545
+    },
+    {
+     "year": 2016,
+     "head": 34,
+     "ftte": 27.8205
+    },
+    {
+     "year": 2017,
+     "head": 31,
+     "ftte": 27.9403
+    },
+    {
+     "year": 2018,
+     "head": 33,
+     "ftte": 28.7603
+    },
+    {
+     "year": 2019,
+     "head": 36,
+     "ftte": 31.5834
+    },
+    {
+     "year": 2020,
+     "head": 37,
+     "ftte": 33.4225
+    },
+    {
+     "year": 2021,
+     "head": 40,
+     "ftte": 34.3528
+    },
+    {
+     "year": 2022,
+     "head": 39,
+     "ftte": 34.7215
+    },
+    {
+     "year": 2023,
+     "head": 39,
+     "ftte": 34.8288
+    },
+    {
+     "year": 2024,
+     "head": 36,
+     "ftte": 33.0336
+    },
+    {
+     "year": 2025,
+     "head": 37,
+     "ftte": 35.471
+    }
+   ],
    "bands": {
     "date": "2025-05",
     "url": "https://www.ero.govt.nz/institution/1538/",
@@ -33928,6 +39623,88 @@
     "hectares": 1.4,
     "url": "https://www.openstreetmap.org/way/24203762"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 19
+    },
+    {
+     "year": 2010,
+     "head": 19
+    },
+    {
+     "year": 2011,
+     "head": 18
+    },
+    {
+     "year": 2012,
+     "head": 17
+    },
+    {
+     "year": 2013,
+     "head": 19
+    },
+    {
+     "year": 2014,
+     "head": 20,
+     "ftte": 16.3681
+    },
+    {
+     "year": 2015,
+     "head": 17,
+     "ftte": 14.9914
+    },
+    {
+     "year": 2016,
+     "head": 18,
+     "ftte": 14.7953
+    },
+    {
+     "year": 2017,
+     "head": 21,
+     "ftte": 17.3051
+    },
+    {
+     "year": 2018,
+     "head": 20,
+     "ftte": 17.4118
+    },
+    {
+     "year": 2019,
+     "head": 19,
+     "ftte": 16.0679
+    },
+    {
+     "year": 2020,
+     "head": 19,
+     "ftte": 15.2618
+    },
+    {
+     "year": 2021,
+     "head": 16,
+     "ftte": 13.7767
+    },
+    {
+     "year": 2022,
+     "head": 16,
+     "ftte": 12.7629
+    },
+    {
+     "year": 2023,
+     "head": 16,
+     "ftte": 12.7664
+    },
+    {
+     "year": 2024,
+     "head": 16,
+     "ftte": 11.8584
+    },
+    {
+     "year": 2025,
+     "head": 15,
+     "ftte": 11.1822
+    }
+   ],
    "bands": {
     "date": "2025-05",
     "url": "https://www.ero.govt.nz/institution/1541/",
@@ -34240,6 +40017,88 @@
     "hectares": 2.01,
     "url": "https://www.openstreetmap.org/way/791595555"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 16
+    },
+    {
+     "year": 2010,
+     "head": 18
+    },
+    {
+     "year": 2011,
+     "head": 17
+    },
+    {
+     "year": 2012,
+     "head": 19
+    },
+    {
+     "year": 2013,
+     "head": 21
+    },
+    {
+     "year": 2014,
+     "head": 24,
+     "ftte": 18.21
+    },
+    {
+     "year": 2015,
+     "head": 26,
+     "ftte": 18.2289
+    },
+    {
+     "year": 2016,
+     "head": 24,
+     "ftte": 18.3045
+    },
+    {
+     "year": 2017,
+     "head": 22,
+     "ftte": 18.1022
+    },
+    {
+     "year": 2018,
+     "head": 24,
+     "ftte": 18.3107
+    },
+    {
+     "year": 2019,
+     "head": 23,
+     "ftte": 17.6667
+    },
+    {
+     "year": 2020,
+     "head": 25,
+     "ftte": 17.8287
+    },
+    {
+     "year": 2021,
+     "head": 23,
+     "ftte": 18.2579
+    },
+    {
+     "year": 2022,
+     "head": 18,
+     "ftte": 15.0655
+    },
+    {
+     "year": 2023,
+     "head": 13,
+     "ftte": 10.8248
+    },
+    {
+     "year": 2024,
+     "head": 17,
+     "ftte": 14.191
+    },
+    {
+     "year": 2025,
+     "head": 19,
+     "ftte": 15.5328
+    }
+   ],
    "bands": {
     "date": "2024-09",
     "url": "https://www.ero.govt.nz/institution/1543/verran-primary-school/?reportId=895437ee-9882-4e7f-840b-1d71a1423341&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
@@ -34668,6 +40527,88 @@
     "hectares": 3.2,
     "url": "https://www.openstreetmap.org/way/355670864"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 13
+    },
+    {
+     "year": 2010,
+     "head": 13
+    },
+    {
+     "year": 2011,
+     "head": 12
+    },
+    {
+     "year": 2012,
+     "head": 11
+    },
+    {
+     "year": 2013,
+     "head": 12
+    },
+    {
+     "year": 2014,
+     "head": 12,
+     "ftte": 11.2696
+    },
+    {
+     "year": 2015,
+     "head": 13,
+     "ftte": 12.1094
+    },
+    {
+     "year": 2016,
+     "head": 17,
+     "ftte": 14.2329
+    },
+    {
+     "year": 2017,
+     "head": 16,
+     "ftte": 14.2518
+    },
+    {
+     "year": 2018,
+     "head": 21,
+     "ftte": 15.9474
+    },
+    {
+     "year": 2019,
+     "head": 19,
+     "ftte": 15.7024
+    },
+    {
+     "year": 2020,
+     "head": 19,
+     "ftte": 16.3518
+    },
+    {
+     "year": 2021,
+     "head": 18,
+     "ftte": 15.5561
+    },
+    {
+     "year": 2022,
+     "head": 21,
+     "ftte": 16.3301
+    },
+    {
+     "year": 2023,
+     "head": 19,
+     "ftte": 17.3092
+    },
+    {
+     "year": 2024,
+     "head": 20,
+     "ftte": 17.234
+    },
+    {
+     "year": 2025,
+     "head": 18,
+     "ftte": 16.4803
+    }
+   ],
    "bands": {
     "date": "2025-03",
     "url": "https://www.ero.govt.nz/institution/1552/wainui-school/?reportId=6927802e-634e-40fd-a6e4-d0e892708d76&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
@@ -35231,6 +41172,88 @@
     "hectares": 5.79,
     "url": "https://www.openstreetmap.org/way/55546089"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 21
+    },
+    {
+     "year": 2010,
+     "head": 19
+    },
+    {
+     "year": 2011,
+     "head": 20
+    },
+    {
+     "year": 2012,
+     "head": 20
+    },
+    {
+     "year": 2013,
+     "head": 19
+    },
+    {
+     "year": 2014,
+     "head": 20,
+     "ftte": 16.6984
+    },
+    {
+     "year": 2015,
+     "head": 19,
+     "ftte": 17.3375
+    },
+    {
+     "year": 2016,
+     "head": 24,
+     "ftte": 18.2177
+    },
+    {
+     "year": 2017,
+     "head": 20,
+     "ftte": 16.7961
+    },
+    {
+     "year": 2018,
+     "head": 19,
+     "ftte": 15.8351
+    },
+    {
+     "year": 2019,
+     "head": 20,
+     "ftte": 15.4983
+    },
+    {
+     "year": 2020,
+     "head": 20,
+     "ftte": 17.4011
+    },
+    {
+     "year": 2021,
+     "head": 22,
+     "ftte": 17.5795
+    },
+    {
+     "year": 2022,
+     "head": 18,
+     "ftte": 14.9403
+    },
+    {
+     "year": 2023,
+     "head": 19,
+     "ftte": 15.9129
+    },
+    {
+     "year": 2024,
+     "head": 20,
+     "ftte": 17.184
+    },
+    {
+     "year": 2025,
+     "head": 22,
+     "ftte": 19.8705
+    }
+   ],
    "bands": {
     "date": "2025-08",
     "url": "https://www.ero.govt.nz/institution/1555/",
@@ -35515,6 +41538,88 @@
     "hectares": 1.62,
     "url": "https://www.openstreetmap.org/way/55581082"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 23
+    },
+    {
+     "year": 2010,
+     "head": 25
+    },
+    {
+     "year": 2011,
+     "head": 26
+    },
+    {
+     "year": 2012,
+     "head": 26
+    },
+    {
+     "year": 2013,
+     "head": 30
+    },
+    {
+     "year": 2014,
+     "head": 30,
+     "ftte": 25.7169
+    },
+    {
+     "year": 2015,
+     "head": 32,
+     "ftte": 29.8517
+    },
+    {
+     "year": 2016,
+     "head": 32,
+     "ftte": 30.4237
+    },
+    {
+     "year": 2017,
+     "head": 41,
+     "ftte": 34.9311
+    },
+    {
+     "year": 2018,
+     "head": 44,
+     "ftte": 39.2563
+    },
+    {
+     "year": 2019,
+     "head": 54,
+     "ftte": 44.2367
+    },
+    {
+     "year": 2020,
+     "head": 54,
+     "ftte": 45.9781
+    },
+    {
+     "year": 2021,
+     "head": 56,
+     "ftte": 48.2517
+    },
+    {
+     "year": 2022,
+     "head": 65,
+     "ftte": 53.7732
+    },
+    {
+     "year": 2023,
+     "head": 68,
+     "ftte": 57.5814
+    },
+    {
+     "year": 2024,
+     "head": 70,
+     "ftte": 60.8595
+    },
+    {
+     "year": 2025,
+     "head": 74,
+     "ftte": 64.1947
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": null,
@@ -35716,6 +41821,88 @@
     "hectares": 3.26,
     "url": "https://www.openstreetmap.org/way/61727015"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 40
+    },
+    {
+     "year": 2010,
+     "head": 44
+    },
+    {
+     "year": 2011,
+     "head": 44
+    },
+    {
+     "year": 2012,
+     "head": 46
+    },
+    {
+     "year": 2013,
+     "head": 48
+    },
+    {
+     "year": 2014,
+     "head": 48,
+     "ftte": 39.83
+    },
+    {
+     "year": 2015,
+     "head": 55,
+     "ftte": 41.6288
+    },
+    {
+     "year": 2016,
+     "head": 53,
+     "ftte": 41.0454
+    },
+    {
+     "year": 2017,
+     "head": 44,
+     "ftte": 38.9586
+    },
+    {
+     "year": 2018,
+     "head": 44,
+     "ftte": 38.7694
+    },
+    {
+     "year": 2019,
+     "head": 47,
+     "ftte": 37.6407
+    },
+    {
+     "year": 2020,
+     "head": 47,
+     "ftte": 39.885
+    },
+    {
+     "year": 2021,
+     "head": 54,
+     "ftte": 42.0816
+    },
+    {
+     "year": 2022,
+     "head": 55,
+     "ftte": 43.5111
+    },
+    {
+     "year": 2023,
+     "head": 54,
+     "ftte": 45.3538
+    },
+    {
+     "year": 2024,
+     "head": 56,
+     "ftte": 47.586
+    },
+    {
+     "year": 2025,
+     "head": 60,
+     "ftte": 49.7144
+    }
+   ],
    "bands": {
     "date": "2026-05",
     "url": "https://www.ero.govt.nz/institution/1571/",
@@ -36215,6 +42402,88 @@
     "hectares": 3.03,
     "url": "https://www.openstreetmap.org/way/204768461"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 27
+    },
+    {
+     "year": 2010,
+     "head": 27
+    },
+    {
+     "year": 2011,
+     "head": 27
+    },
+    {
+     "year": 2012,
+     "head": 31
+    },
+    {
+     "year": 2013,
+     "head": 26
+    },
+    {
+     "year": 2014,
+     "head": 32,
+     "ftte": 26.1843
+    },
+    {
+     "year": 2015,
+     "head": 27,
+     "ftte": 23.059
+    },
+    {
+     "year": 2016,
+     "head": 29,
+     "ftte": 24.205
+    },
+    {
+     "year": 2017,
+     "head": 26,
+     "ftte": 22.9874
+    },
+    {
+     "year": 2018,
+     "head": 25,
+     "ftte": 21.9253
+    },
+    {
+     "year": 2019,
+     "head": 23,
+     "ftte": 20.7022
+    },
+    {
+     "year": 2020,
+     "head": 26,
+     "ftte": 24.3041
+    },
+    {
+     "year": 2021,
+     "head": 30,
+     "ftte": 27.0958
+    },
+    {
+     "year": 2022,
+     "head": 37,
+     "ftte": 30.3857
+    },
+    {
+     "year": 2023,
+     "head": 37,
+     "ftte": 33.9349
+    },
+    {
+     "year": 2024,
+     "head": 41,
+     "ftte": 34.6764
+    },
+    {
+     "year": 2025,
+     "head": 46,
+     "ftte": 41.4067
+    }
+   ],
    "bands": {
     "date": "2024-08",
     "url": "https://www.ero.govt.nz/institution/1572/whenuapai-school/?reportId=7b84ffc7-67db-4a17-9307-38bb33c55338&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
@@ -36666,6 +42935,88 @@
     "hectares": 2.45,
     "url": "https://www.openstreetmap.org/way/71867214"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 41
+    },
+    {
+     "year": 2010,
+     "head": 45
+    },
+    {
+     "year": 2011,
+     "head": 48
+    },
+    {
+     "year": 2012,
+     "head": 42
+    },
+    {
+     "year": 2013,
+     "head": 43
+    },
+    {
+     "year": 2014,
+     "head": 43,
+     "ftte": 33.2849
+    },
+    {
+     "year": 2015,
+     "head": 47,
+     "ftte": 34.7114
+    },
+    {
+     "year": 2016,
+     "head": 46,
+     "ftte": 35.5584
+    },
+    {
+     "year": 2017,
+     "head": 42,
+     "ftte": 34.3149
+    },
+    {
+     "year": 2018,
+     "head": 47,
+     "ftte": 36.2657
+    },
+    {
+     "year": 2019,
+     "head": 52,
+     "ftte": 40.7447
+    },
+    {
+     "year": 2020,
+     "head": 46,
+     "ftte": 39.3946
+    },
+    {
+     "year": 2021,
+     "head": 51,
+     "ftte": 41.6845
+    },
+    {
+     "year": 2022,
+     "head": 53,
+     "ftte": 42.6474
+    },
+    {
+     "year": 2023,
+     "head": 46,
+     "ftte": 37.277
+    },
+    {
+     "year": 2024,
+     "head": 50,
+     "ftte": 38.7584
+    },
+    {
+     "year": 2025,
+     "head": 42,
+     "ftte": 37.916
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -36897,6 +43248,88 @@
     "hectares": 0.49,
     "url": "https://www.openstreetmap.org/way/1035839938"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 25
+    },
+    {
+     "year": 2010,
+     "head": 24
+    },
+    {
+     "year": 2011,
+     "head": 27
+    },
+    {
+     "year": 2012,
+     "head": 27
+    },
+    {
+     "year": 2013,
+     "head": 30
+    },
+    {
+     "year": 2014,
+     "head": 39,
+     "ftte": 28.2879
+    },
+    {
+     "year": 2015,
+     "head": 34,
+     "ftte": 28.0959
+    },
+    {
+     "year": 2016,
+     "head": 30,
+     "ftte": 25.0191
+    },
+    {
+     "year": 2017,
+     "head": 30,
+     "ftte": 24.0461
+    },
+    {
+     "year": 2018,
+     "head": 27,
+     "ftte": 23.0129
+    },
+    {
+     "year": 2019,
+     "head": 33,
+     "ftte": 26.6195
+    },
+    {
+     "year": 2020,
+     "head": 35,
+     "ftte": 28.6413
+    },
+    {
+     "year": 2021,
+     "head": 33,
+     "ftte": 29.5191
+    },
+    {
+     "year": 2022,
+     "head": 34,
+     "ftte": 28.171
+    },
+    {
+     "year": 2023,
+     "head": 37,
+     "ftte": 31.3464
+    },
+    {
+     "year": 2024,
+     "head": 36,
+     "ftte": 32.2254
+    },
+    {
+     "year": 2025,
+     "head": 37,
+     "ftte": 33.3523
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": null,
@@ -37268,6 +43701,88 @@
     "hectares": 2.41,
     "url": "https://www.openstreetmap.org/way/71867162"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 14
+    },
+    {
+     "year": 2010,
+     "head": 14
+    },
+    {
+     "year": 2011,
+     "head": 14
+    },
+    {
+     "year": 2012,
+     "head": 12
+    },
+    {
+     "year": 2013,
+     "head": 14
+    },
+    {
+     "year": 2014,
+     "head": 18,
+     "ftte": 13.6645
+    },
+    {
+     "year": 2015,
+     "head": 16,
+     "ftte": 12.6343
+    },
+    {
+     "year": 2016,
+     "head": 17,
+     "ftte": 14.6413
+    },
+    {
+     "year": 2017,
+     "head": 22,
+     "ftte": 18.1918
+    },
+    {
+     "year": 2018,
+     "head": 23,
+     "ftte": 18.9737
+    },
+    {
+     "year": 2019,
+     "head": 23,
+     "ftte": 19.0128
+    },
+    {
+     "year": 2020,
+     "head": 23,
+     "ftte": 18.3523
+    },
+    {
+     "year": 2021,
+     "head": 17,
+     "ftte": 14.8556
+    },
+    {
+     "year": 2022,
+     "head": 17,
+     "ftte": 13.8947
+    },
+    {
+     "year": 2023,
+     "head": 17,
+     "ftte": 13.1182
+    },
+    {
+     "year": 2024,
+     "head": 16,
+     "ftte": 12.3444
+    },
+    {
+     "year": 2025,
+     "head": 19,
+     "ftte": 14.3821
+    }
+   ],
    "bands": {
     "date": "2025-05",
     "url": "https://www.ero.govt.nz/institution/1575/",
@@ -37551,6 +44066,88 @@
     "hectares": 1.61,
     "url": "https://www.openstreetmap.org/way/629776526"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 12
+    },
+    {
+     "year": 2010,
+     "head": 12
+    },
+    {
+     "year": 2011,
+     "head": 11
+    },
+    {
+     "year": 2012,
+     "head": 10
+    },
+    {
+     "year": 2013,
+     "head": 10
+    },
+    {
+     "year": 2014,
+     "head": 10,
+     "ftte": 10.0604
+    },
+    {
+     "year": 2015,
+     "head": 11,
+     "ftte": 10.2057
+    },
+    {
+     "year": 2016,
+     "head": 12,
+     "ftte": 10.7309
+    },
+    {
+     "year": 2017,
+     "head": 12,
+     "ftte": 11.5137
+    },
+    {
+     "year": 2018,
+     "head": 11,
+     "ftte": 10.7223
+    },
+    {
+     "year": 2019,
+     "head": 12,
+     "ftte": 10.1489
+    },
+    {
+     "year": 2020,
+     "head": 9,
+     "ftte": 8.2005
+    },
+    {
+     "year": 2021,
+     "head": 9,
+     "ftte": 8.1795
+    },
+    {
+     "year": 2022,
+     "head": 12,
+     "ftte": 8.0339
+    },
+    {
+     "year": 2023,
+     "head": 11,
+     "ftte": 10.0732
+    },
+    {
+     "year": 2024,
+     "head": 14,
+     "ftte": 12.1475
+    },
+    {
+     "year": 2025,
+     "head": 19,
+     "ftte": 15.4457
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": null,
@@ -37973,6 +44570,88 @@
     "hectares": 4.26,
     "url": "https://www.openstreetmap.org/way/58745765"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 37
+    },
+    {
+     "year": 2010,
+     "head": 38
+    },
+    {
+     "year": 2011,
+     "head": 38
+    },
+    {
+     "year": 2012,
+     "head": 46
+    },
+    {
+     "year": 2013,
+     "head": 46
+    },
+    {
+     "year": 2014,
+     "head": 45,
+     "ftte": 37.2085
+    },
+    {
+     "year": 2015,
+     "head": 46,
+     "ftte": 37.7296
+    },
+    {
+     "year": 2016,
+     "head": 44,
+     "ftte": 37.4386
+    },
+    {
+     "year": 2017,
+     "head": 43,
+     "ftte": 38.0347
+    },
+    {
+     "year": 2018,
+     "head": 45,
+     "ftte": 39.578
+    },
+    {
+     "year": 2019,
+     "head": 49,
+     "ftte": 40.4888
+    },
+    {
+     "year": 2020,
+     "head": 46,
+     "ftte": 41.5379
+    },
+    {
+     "year": 2021,
+     "head": 45,
+     "ftte": 40.3576
+    },
+    {
+     "year": 2022,
+     "head": 40,
+     "ftte": 36.0926
+    },
+    {
+     "year": 2023,
+     "head": 39,
+     "ftte": 33.9914
+    },
+    {
+     "year": 2024,
+     "head": 39,
+     "ftte": 36.0002
+    },
+    {
+     "year": 2025,
+     "head": 38,
+     "ftte": 35.3843
+    }
+   ],
    "bands": {
     "date": "2024-08",
     "url": "https://www.ero.govt.nz/institution/1592/marina-view-school/?reportId=1acce212-5810-4bbb-95ee-d50f8667e8a2&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
@@ -38401,6 +45080,88 @@
     "hectares": 3.54,
     "url": "https://www.openstreetmap.org/way/87314819"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 27
+    },
+    {
+     "year": 2010,
+     "head": 25
+    },
+    {
+     "year": 2011,
+     "head": 25
+    },
+    {
+     "year": 2012,
+     "head": 21
+    },
+    {
+     "year": 2013,
+     "head": 21
+    },
+    {
+     "year": 2014,
+     "head": 20,
+     "ftte": 17.8212
+    },
+    {
+     "year": 2015,
+     "head": 23,
+     "ftte": 18.7109
+    },
+    {
+     "year": 2016,
+     "head": 23,
+     "ftte": 17.9075
+    },
+    {
+     "year": 2017,
+     "head": 18,
+     "ftte": 16.7755
+    },
+    {
+     "year": 2018,
+     "head": 17,
+     "ftte": 15.7231
+    },
+    {
+     "year": 2019,
+     "head": 18,
+     "ftte": 15.2301
+    },
+    {
+     "year": 2020,
+     "head": 21,
+     "ftte": 16.7676
+    },
+    {
+     "year": 2021,
+     "head": 21,
+     "ftte": 15.8374
+    },
+    {
+     "year": 2022,
+     "head": 20,
+     "ftte": 16.8586
+    },
+    {
+     "year": 2023,
+     "head": 21,
+     "ftte": 17.5128
+    },
+    {
+     "year": 2024,
+     "head": 21,
+     "ftte": 17.1476
+    },
+    {
+     "year": 2025,
+     "head": 22,
+     "ftte": 18.0686
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": null,
@@ -38653,6 +45414,88 @@
     "hectares": 1.69,
     "url": "https://www.openstreetmap.org/way/204768460"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 2
+    },
+    {
+     "year": 2010,
+     "head": 3
+    },
+    {
+     "year": 2011,
+     "head": 3
+    },
+    {
+     "year": 2012,
+     "head": 2
+    },
+    {
+     "year": 2013,
+     "head": 3
+    },
+    {
+     "year": 2014,
+     "head": 4,
+     "ftte": 1.7754
+    },
+    {
+     "year": 2015,
+     "head": 2,
+     "ftte": 1.3937
+    },
+    {
+     "year": 2016,
+     "head": 2,
+     "ftte": 1.4758
+    },
+    {
+     "year": 2017,
+     "head": 2,
+     "ftte": 1.5183
+    },
+    {
+     "year": 2018,
+     "head": 2,
+     "ftte": 1.5794
+    },
+    {
+     "year": 2019,
+     "head": 2,
+     "ftte": 1.534
+    },
+    {
+     "year": 2020,
+     "head": 3,
+     "ftte": 2.6349
+    },
+    {
+     "year": 2021,
+     "head": 3,
+     "ftte": 2.5304
+    },
+    {
+     "year": 2022,
+     "head": 5,
+     "ftte": 2.8074
+    },
+    {
+     "year": 2023,
+     "head": 4,
+     "ftte": 2.6252
+    },
+    {
+     "year": 2024,
+     "head": 5,
+     "ftte": 3.0153
+    },
+    {
+     "year": 2025,
+     "head": 4,
+     "ftte": 2.5925
+    }
+   ],
    "bands": {
     "date": "2026-03",
     "url": "https://www.ero.govt.nz/institution/4146/",
@@ -38905,6 +45748,88 @@
     "hectares": 4.19,
     "url": "https://www.openstreetmap.org/way/345660358"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 6
+    },
+    {
+     "year": 2010,
+     "head": 8
+    },
+    {
+     "year": 2011,
+     "head": 7
+    },
+    {
+     "year": 2012,
+     "head": 11
+    },
+    {
+     "year": 2013,
+     "head": 12
+    },
+    {
+     "year": 2014,
+     "head": 11,
+     "ftte": 6.3886
+    },
+    {
+     "year": 2015,
+     "head": 7,
+     "ftte": 5.3812
+    },
+    {
+     "year": 2016,
+     "head": 8,
+     "ftte": 5.2128
+    },
+    {
+     "year": 2017,
+     "head": 7,
+     "ftte": 5.1081
+    },
+    {
+     "year": 2018,
+     "head": 7,
+     "ftte": 5.1327
+    },
+    {
+     "year": 2019,
+     "head": 9,
+     "ftte": 6.7409
+    },
+    {
+     "year": 2020,
+     "head": 13,
+     "ftte": 8.6254
+    },
+    {
+     "year": 2021,
+     "head": 16,
+     "ftte": 9.4359
+    },
+    {
+     "year": 2022,
+     "head": 11,
+     "ftte": 8.9425
+    },
+    {
+     "year": 2023,
+     "head": 10,
+     "ftte": 8.9712
+    },
+    {
+     "year": 2024,
+     "head": 14,
+     "ftte": 11.492
+    },
+    {
+     "year": 2025,
+     "head": 19,
+     "ftte": 14.5413
+    }
+   ],
    "bands": {
     "date": "2024-11",
     "url": "https://www.ero.govt.nz/institution/4204/hare-krishna-school/?reportId=376c06c6-22de-44b2-a84a-9f9733aa9de2&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
@@ -39595,6 +46520,88 @@
     "hectares": 5.92,
     "url": "https://www.openstreetmap.org/way/328707415"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 91
+    },
+    {
+     "year": 2010,
+     "head": 94
+    },
+    {
+     "year": 2011,
+     "head": 92
+    },
+    {
+     "year": 2012,
+     "head": 92
+    },
+    {
+     "year": 2013,
+     "head": 95
+    },
+    {
+     "year": 2014,
+     "head": 95,
+     "ftte": 85.8287
+    },
+    {
+     "year": 2015,
+     "head": 88,
+     "ftte": 80.5521
+    },
+    {
+     "year": 2016,
+     "head": 92,
+     "ftte": 84.6244
+    },
+    {
+     "year": 2017,
+     "head": 100,
+     "ftte": 88.3211
+    },
+    {
+     "year": 2018,
+     "head": 104,
+     "ftte": 92.986
+    },
+    {
+     "year": 2019,
+     "head": 99,
+     "ftte": 91.3024
+    },
+    {
+     "year": 2020,
+     "head": 112,
+     "ftte": 101.4129
+    },
+    {
+     "year": 2021,
+     "head": 112,
+     "ftte": 102.5397
+    },
+    {
+     "year": 2022,
+     "head": 118,
+     "ftte": 105.575
+    },
+    {
+     "year": 2023,
+     "head": 127,
+     "ftte": 109.8696
+    },
+    {
+     "year": 2024,
+     "head": 131,
+     "ftte": 117.6621
+    },
+    {
+     "year": 2025,
+     "head": 141,
+     "ftte": 123.9687
+    }
+   ],
    "bands": {
     "date": "2025-11",
     "url": "https://www.ero.govt.nz/institution/6763/whangaparaoa-college/?reportId=e22cef23-aa78-492a-8fe9-a9a7d7a427cb&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",
@@ -39853,6 +46860,76 @@
     "hectares": 3.24,
     "url": "https://www.openstreetmap.org/way/200273673"
    },
+   "teachers": [
+    {
+     "year": 2012,
+     "head": 1
+    },
+    {
+     "year": 2013,
+     "head": 10
+    },
+    {
+     "year": 2014,
+     "head": 11,
+     "ftte": 9.4676
+    },
+    {
+     "year": 2015,
+     "head": 13,
+     "ftte": 10.5872
+    },
+    {
+     "year": 2016,
+     "head": 17,
+     "ftte": 13.3899
+    },
+    {
+     "year": 2017,
+     "head": 23,
+     "ftte": 18.0102
+    },
+    {
+     "year": 2018,
+     "head": 29,
+     "ftte": 25.6525
+    },
+    {
+     "year": 2019,
+     "head": 39,
+     "ftte": 30.1775
+    },
+    {
+     "year": 2020,
+     "head": 49,
+     "ftte": 40.6331
+    },
+    {
+     "year": 2021,
+     "head": 57,
+     "ftte": 48.6496
+    },
+    {
+     "year": 2022,
+     "head": 59,
+     "ftte": 46.3995
+    },
+    {
+     "year": 2023,
+     "head": 60,
+     "ftte": 49.3259
+    },
+    {
+     "year": 2024,
+     "head": 54,
+     "ftte": 47.044
+    },
+    {
+     "year": 2025,
+     "head": 48,
+     "ftte": 43.1006
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -40262,6 +47339,88 @@
     "hectares": 3.77,
     "url": "https://www.openstreetmap.org/way/61726607"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 36
+    },
+    {
+     "year": 2010,
+     "head": 34
+    },
+    {
+     "year": 2011,
+     "head": 30
+    },
+    {
+     "year": 2012,
+     "head": 32
+    },
+    {
+     "year": 2013,
+     "head": 27
+    },
+    {
+     "year": 2014,
+     "head": 25,
+     "ftte": 20.8473
+    },
+    {
+     "year": 2015,
+     "head": 25,
+     "ftte": 20.6062
+    },
+    {
+     "year": 2016,
+     "head": 28,
+     "ftte": 21.912
+    },
+    {
+     "year": 2017,
+     "head": 31,
+     "ftte": 26.0044
+    },
+    {
+     "year": 2018,
+     "head": 31,
+     "ftte": 25.6601
+    },
+    {
+     "year": 2019,
+     "head": 35,
+     "ftte": 28.4892
+    },
+    {
+     "year": 2020,
+     "head": 32,
+     "ftte": 28.7499
+    },
+    {
+     "year": 2021,
+     "head": 38,
+     "ftte": 33.7221
+    },
+    {
+     "year": 2022,
+     "head": 38,
+     "ftte": 34.2173
+    },
+    {
+     "year": 2023,
+     "head": 38,
+     "ftte": 34.3579
+    },
+    {
+     "year": 2024,
+     "head": 41,
+     "ftte": 35.1666
+    },
+    {
+     "year": 2025,
+     "head": 43,
+     "ftte": 37.3872
+    }
+   ],
    "bands": {
     "date": "2026-01",
     "url": "https://www.ero.govt.nz/institution/6920/",
@@ -40704,6 +47863,88 @@
     "hectares": 2.63,
     "url": "https://www.openstreetmap.org/way/81220599"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 34
+    },
+    {
+     "year": 2010,
+     "head": 29
+    },
+    {
+     "year": 2011,
+     "head": 30
+    },
+    {
+     "year": 2012,
+     "head": 30
+    },
+    {
+     "year": 2013,
+     "head": 31
+    },
+    {
+     "year": 2014,
+     "head": 30,
+     "ftte": 28.0044
+    },
+    {
+     "year": 2015,
+     "head": 35,
+     "ftte": 29.0803
+    },
+    {
+     "year": 2016,
+     "head": 36,
+     "ftte": 28.0279
+    },
+    {
+     "year": 2017,
+     "head": 31,
+     "ftte": 25.7752
+    },
+    {
+     "year": 2018,
+     "head": 31,
+     "ftte": 26.8542
+    },
+    {
+     "year": 2019,
+     "head": 29,
+     "ftte": 25.859
+    },
+    {
+     "year": 2020,
+     "head": 29,
+     "ftte": 25.6639
+    },
+    {
+     "year": 2021,
+     "head": 31,
+     "ftte": 26.4741
+    },
+    {
+     "year": 2022,
+     "head": 28,
+     "ftte": 25.1258
+    },
+    {
+     "year": 2023,
+     "head": 28,
+     "ftte": 25.4486
+    },
+    {
+     "year": 2024,
+     "head": 30,
+     "ftte": 25.2117
+    },
+    {
+     "year": 2025,
+     "head": 29,
+     "ftte": 25.7458
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -41076,6 +48317,88 @@
     "hectares": 3,
     "url": "https://www.openstreetmap.org/way/74002151"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 24
+    },
+    {
+     "year": 2010,
+     "head": 23
+    },
+    {
+     "year": 2011,
+     "head": 23
+    },
+    {
+     "year": 2012,
+     "head": 22
+    },
+    {
+     "year": 2013,
+     "head": 25
+    },
+    {
+     "year": 2014,
+     "head": 24,
+     "ftte": 20.5452
+    },
+    {
+     "year": 2015,
+     "head": 26,
+     "ftte": 22.3021
+    },
+    {
+     "year": 2016,
+     "head": 27,
+     "ftte": 24.1803
+    },
+    {
+     "year": 2017,
+     "head": 35,
+     "ftte": 28.5457
+    },
+    {
+     "year": 2018,
+     "head": 38,
+     "ftte": 31.8802
+    },
+    {
+     "year": 2019,
+     "head": 43,
+     "ftte": 36.6708
+    },
+    {
+     "year": 2020,
+     "head": 46,
+     "ftte": 39.6529
+    },
+    {
+     "year": 2021,
+     "head": 46,
+     "ftte": 38.8892
+    },
+    {
+     "year": 2022,
+     "head": 43,
+     "ftte": 36.8092
+    },
+    {
+     "year": 2023,
+     "head": 39,
+     "ftte": 33.6623
+    },
+    {
+     "year": 2024,
+     "head": 40,
+     "ftte": 33.8856
+    },
+    {
+     "year": 2025,
+     "head": 35,
+     "ftte": 31.7551
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -41788,6 +49111,88 @@
     "hectares": 7.86,
     "url": "https://www.openstreetmap.org/way/84620560"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 78
+    },
+    {
+     "year": 2010,
+     "head": 85
+    },
+    {
+     "year": 2011,
+     "head": 77
+    },
+    {
+     "year": 2012,
+     "head": 83
+    },
+    {
+     "year": 2013,
+     "head": 81
+    },
+    {
+     "year": 2014,
+     "head": 71,
+     "ftte": 61.7241
+    },
+    {
+     "year": 2015,
+     "head": 77,
+     "ftte": 68.8729
+    },
+    {
+     "year": 2016,
+     "head": 81,
+     "ftte": 70.7506
+    },
+    {
+     "year": 2017,
+     "head": 83,
+     "ftte": 75.6094
+    },
+    {
+     "year": 2018,
+     "head": 93,
+     "ftte": 78.1232
+    },
+    {
+     "year": 2019,
+     "head": 90,
+     "ftte": 80.4686
+    },
+    {
+     "year": 2020,
+     "head": 88,
+     "ftte": 81.2422
+    },
+    {
+     "year": 2021,
+     "head": 89,
+     "ftte": 78.9787
+    },
+    {
+     "year": 2022,
+     "head": 84,
+     "ftte": 75.1726
+    },
+    {
+     "year": 2023,
+     "head": 85,
+     "ftte": 73.2489
+    },
+    {
+     "year": 2024,
+     "head": 84,
+     "ftte": 75.0078
+    },
+    {
+     "year": 2025,
+     "head": 89,
+     "ftte": 77.2587
+    }
+   ],
    "bands": null,
    "bandsPending": false,
    "feedback": {
@@ -42169,6 +49574,88 @@
     "hectares": 2.27,
     "url": "https://www.openstreetmap.org/way/71294463"
    },
+   "teachers": [
+    {
+     "year": 2009,
+     "head": 25
+    },
+    {
+     "year": 2010,
+     "head": 24
+    },
+    {
+     "year": 2011,
+     "head": 27
+    },
+    {
+     "year": 2012,
+     "head": 29
+    },
+    {
+     "year": 2013,
+     "head": 31
+    },
+    {
+     "year": 2014,
+     "head": 31,
+     "ftte": 24.8278
+    },
+    {
+     "year": 2015,
+     "head": 25,
+     "ftte": 22.0003
+    },
+    {
+     "year": 2016,
+     "head": 31,
+     "ftte": 24.551
+    },
+    {
+     "year": 2017,
+     "head": 35,
+     "ftte": 28.248
+    },
+    {
+     "year": 2018,
+     "head": 34,
+     "ftte": 29.0252
+    },
+    {
+     "year": 2019,
+     "head": 33,
+     "ftte": 27.6079
+    },
+    {
+     "year": 2020,
+     "head": 33,
+     "ftte": 28.7785
+    },
+    {
+     "year": 2021,
+     "head": 36,
+     "ftte": 28.9776
+    },
+    {
+     "year": 2022,
+     "head": 30,
+     "ftte": 26.6586
+    },
+    {
+     "year": 2023,
+     "head": 29,
+     "ftte": 25.2441
+    },
+    {
+     "year": 2024,
+     "head": 29,
+     "ftte": 23.6588
+    },
+    {
+     "year": 2025,
+     "head": 31,
+     "ftte": 25.5632
+    }
+   ],
    "bands": {
     "date": "2025-09",
     "url": "https://www.ero.govt.nz/institution/6955/",
@@ -42792,6 +50279,72 @@
     "hectares": 6.79,
     "url": "https://www.openstreetmap.org/way/240339236"
    },
+   "teachers": [
+    {
+     "year": 2013,
+     "head": 10
+    },
+    {
+     "year": 2014,
+     "head": 26,
+     "ftte": 21.4629
+    },
+    {
+     "year": 2015,
+     "head": 37,
+     "ftte": 27.4915
+    },
+    {
+     "year": 2016,
+     "head": 49,
+     "ftte": 38.2261
+    },
+    {
+     "year": 2017,
+     "head": 53,
+     "ftte": 44.0333
+    },
+    {
+     "year": 2018,
+     "head": 60,
+     "ftte": 48.4045
+    },
+    {
+     "year": 2019,
+     "head": 63,
+     "ftte": 53.0529
+    },
+    {
+     "year": 2020,
+     "head": 65,
+     "ftte": 55.7963
+    },
+    {
+     "year": 2021,
+     "head": 72,
+     "ftte": 63.5284
+    },
+    {
+     "year": 2022,
+     "head": 67,
+     "ftte": 60.2275
+    },
+    {
+     "year": 2023,
+     "head": 67,
+     "ftte": 59.3265
+    },
+    {
+     "year": 2024,
+     "head": 71,
+     "ftte": 63.0567
+    },
+    {
+     "year": 2025,
+     "head": 70,
+     "ftte": 66.3166
+    }
+   ],
    "bands": {
     "date": "2025-10",
     "url": "https://www.ero.govt.nz/institution/6977/hobsonville-point-secondary-school/?reportId=f3bf7223-7e43-4476-b0ae-7faf6d2381ee&versionId=b9c9072d-ab60-49ce-bbdf-2c6284ff8555",

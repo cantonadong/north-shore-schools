@@ -15,6 +15,7 @@
     "data:zones": "node scripts/build-zones.mjs",
     "data:rolls": "node scripts/build-rolls.mjs",
     "data:nzqa": "node scripts/build-nzqa.mjs",
+    "data:teachers": "node scripts/build-teachers.mjs",
     "data:campus": "node scripts/build-campus.mjs",
     "data:sites": "node scripts/fetch-sites.mjs",
     "data:update": "npm run data:directory && npm run data:ero && npm run data:build",
