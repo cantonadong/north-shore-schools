@@ -13,7 +13,7 @@ const SITES = {
   xhs: {
     // 综合话题：小学常在这类帖子里被一起提到
     topics: ['奥克兰北岸小学', '奥克兰北岸 公立小学 推荐', '北岸小学 怎么选', '奥克兰北岸 初中 推荐', '奥克兰北岸 学区 选校', '奥克兰 天主教小学 北岸', 'Albany 小学 奥克兰', 'Takapuna 小学 奥克兰', 'Glenfield Birkenhead 小学', 'Orewa Silverdale 小学 奥克兰', 'Hobsonville 小学 奥克兰', '奥克兰北岸 插班 小学 体验'],
-    host: 'www.xiaohongshu.com', headless: true, workers: 1, gap: [5000, 10000], ready: 'section.note-item',
+    host: 'www.xiaohongshu.com', headless: true, workers: 1, gap: [4000, 12000], searchGap: [5000, 15000], ready: 'section.note-item',
     topicSearch: (q) => `https://www.xiaohongshu.com/search_result?keyword=${encodeURIComponent(q)}`,
     search: (n) => `https://www.xiaohongshu.com/search_result?keyword=${encodeURIComponent(n + ' 奥克兰')}`,
     links: () => [...document.querySelectorAll('section.note-item')].map((n) => ({ t: n.innerText.replace(/\s+/g, ' '), u: n.querySelector('a[href*="xsec_token"]')?.href })).filter((x) => x.u),
@@ -53,7 +53,7 @@ const schools = JSON.parse(readFileSync(path('src/data/schools.json'), 'utf8')).
 schools.sort((a, b) => (b.years?.[1] ?? 0) - (a.years?.[1] ?? 0) || (b.roll ?? 0) - (a.roll ?? 0))
 const core = (n) => n.replace(/ (High School|School|College|Primary School|Primary)$/, '').toLowerCase()
 const wait = (ms) => new Promise((r) => setTimeout(r, ms))
-const pause = () => wait(S.gap[0] + Math.random() * (S.gap[1] - S.gap[0]))
+const pause = ([a, b] = S.gap) => wait(a + Math.random() * (b - a))
 
 const queue = [...S.topics.map((q) => ({ id: 't:' + q, name: q, topic: true })), ...schools].filter((s) => !db.done[s.id] || db.done[s.id].error)
 let halt = null
@@ -71,15 +71,20 @@ const linksFor = (s, name, raw) => {
   return { found: links.length, pick: links.slice(0, s.topic ? 10 : S.limit((s.years?.[1] ?? 0) > 6)) }
 }
 if (S.headless) {
-  const reader = await openReader({ domains: [S.host.replace(/^www\./, '')], concurrency: S.workers, gapMs: S.gap })
+  const reader = await openReader({ domains: [S.host.replace(/^www\./, '')], concurrency: S.workers, gapMs: [0, 0] })
+  // 看完搜索页或帖子后停一会儿，再打开下一页
+  let rest = [0, 0], fails = 0
   // 页内函数要自包含：内容出现就读，最多等 ms 毫秒
   const recipe = (ready, extract, ms) => ({
     ready: new Function(`globalThis.__t ??= Date.now(); return !!(${ready})() || Date.now() - globalThis.__t > ${ms}`),
     extract: new Function(`return { url: location.href, page: document.title, value: (${extract})() }`),
   })
   const read = async (url, rec) => {
+    // 在读取之外等：读取器的 30 秒时限会把它自己的间隔也算进去
+    await pause(rest)
     const x = await reader.read(url, rec)
     if (/\/(login|website-login|captcha|404)/.test(new URL(x.url).pathname) || /安全限制|安全验证|访问频繁|账号异常/.test(x.page)) throw Object.assign(new Error('需要用户处理，已停止：' + x.page + ' ' + new URL(x.url).pathname), { stop: true })
+    fails = 0; rest = rec === search ? S.searchGap : S.gap
     return x.value
   }
   const search = recipe(`() => document.querySelector(${JSON.stringify(S.ready)})`, S.links, 10000), post = recipe(S.postReady, S.post, 7000)
@@ -102,9 +107,12 @@ if (S.headless) {
           opened++; save()
         }
         db.done[s.id] = { found, opened }; save()
+        console.log(new Date().toLocaleTimeString('sv'), name, '搜到', found, '新读', opened, '还剩', queue.length)
       } catch (e) {
         if (e.stop || e.name === 'BlockedError') { halt ??= e; return }
         db.done[s.id] = { error: e.message.slice(0, 120) }; save()
+        console.log(name, e.message)
+        if (++fails >= 3) { halt ??= new Error('连续 3 次读取失败，已停止'); return }
       }
     }
   }))
