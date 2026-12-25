@@ -208,5 +208,68 @@
         "quote": "Whenuapai School Auckland 6 Classrooms English Medium Classrooms Q4 2025 Q4 2026"
       }
     }
+  },
+  "schoolStated": {
+    "39": [
+      {
+        "item": "uniform",
+        "years": null,
+        "amount": 600,
+        "per": "once",
+        "basis": "child",
+        "asOf": 2027,
+        "note": {
+          "zh": "整套校服约价",
+          "en": "Approximate cost of a full uniform"
+        },
+        "quote": "Uniform Approx. $600",
+        "url": "https://rosmini2022.ibcdn.nz/media/2026_09_17_fees-for-20272028.pdf"
+      },
+      {
+        "item": "stationery",
+        "years": null,
+        "amount": 200,
+        "per": "year",
+        "basis": "child",
+        "asOf": 2027,
+        "note": {
+          "zh": "文具和学科材料约价",
+          "en": "Approximate, including subject materials"
+        },
+        "quote": "Stationery & subject material costs Approx. $200",
+        "url": "https://rosmini2022.ibcdn.nz/media/2026_09_17_fees-for-20272028.pdf"
+      }
+    ],
+    "6763": [
+      {
+        "item": "uniform",
+        "years": null,
+        "amount": 400,
+        "max": 600,
+        "per": "once",
+        "basis": "child",
+        "asOf": 2027,
+        "note": {
+          "zh": "整套校服约价",
+          "en": "Approximate cost of a full uniform"
+        },
+        "quote": "Uniform Fees $400-$600 approx.",
+        "url": "https://wgpcollege.ibcdn.nz/media/2026_06_23_wgp-2027-fees-updated.pdf"
+      },
+      {
+        "item": "stationery",
+        "years": null,
+        "amount": 50,
+        "per": "year",
+        "basis": "child",
+        "asOf": 2027,
+        "note": {
+          "zh": "文具约价",
+          "en": "Approximate"
+        },
+        "quote": "Stationery $50 approx.",
+        "url": "https://wgpcollege.ibcdn.nz/media/2026_06_23_wgp-2027-fees-updated.pdf"
+      }
+    ]
   }
 }

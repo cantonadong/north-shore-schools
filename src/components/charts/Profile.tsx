@@ -1,6 +1,6 @@
 import type {ReactNode} from 'react'
 import {l,useI18n} from '../../lib/i18n'
-import {CARE_LABEL,CLUB_LABEL,FACILITY_LABEL,LUNCH_LABEL,PER_LABEL,UNIFORM_LABEL} from '../../lib/metrics'
+import {CARE_LABEL,CLUB_LABEL,FACILITY_LABEL,LUNCH_LABEL,PER_LABEL,UNIFORM_KIND_LABEL,UNIFORM_KINDS,UNIFORM_LABEL} from '../../lib/metrics'
 import type {CostItem,School} from '../../lib/types'
 
 /** 一条官网信息：点来源看原网页，悬停看原文 */
@@ -22,6 +22,18 @@ export function Costs({s,item}:{s:School,item:CostItem}){
     {c.basis && <> · {t(c.basis==='child'?l('每个孩子','per child'):l('每个家庭','per family'))}</>}
     {c.note?.zh && <span className="text-muted"> · {t(c.note)}</span>} <Cite from={c} year={c.asOf}/>
   </li>)}</List>
+}
+/** 校服网店标价：按种类合并，同类价格不同就给区间 */
+export function UniformShop({s}:{s:School}){
+  const {t}=useI18n()
+  const x=s.uniformShop
+  if(!x) return <>–</>
+  return <><List>{UNIFORM_KINDS.map(k=>{
+    const items=x.items.filter(i=>i.kind===k),p=items.map(i=>i.price)
+    if(!p.length) return null
+    const lo=Math.min(...p),hi=Math.max(...p)
+    return <li key={k} title={items.map(i=>`${i.name} ${money(i.price)}`).join('\n')}>{t(UNIFORM_KIND_LABEL[k])} <strong className="tabular-nums">{lo===hi?money(lo):`${money(lo)}–${money(hi)}`}</strong></li>
+  })}</List><a className="mt-1.5 inline-block text-xs text-sea underline underline-offset-2" href={x.url} target="_blank" rel="noreferrer">{x.shop} · {x.retrieved}</a></>
 }
 export function Life({s,k}:{s:School,k:'uniform'|'lunch'|'care'|'facilities'|'clubs'|'camps'|'destinations'}){
   const {t}=useI18n()

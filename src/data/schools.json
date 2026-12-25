@@ -493,6 +493,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": {
     "ueY13": [
      {
@@ -1622,6 +1623,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": {
     "ueY13": [
      {
@@ -2941,6 +2943,103 @@
      }
     ]
    },
+   "uniformShop": {
+    "shop": "Argyle Schoolwear",
+    "url": "https://www.argyleonline.co.nz/shop/north-shore/rangitoto-college",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Junior Short Sleeve Blouse",
+      "price": 46
+     },
+     {
+      "kind": "longTop",
+      "name": "Junior Long Sleeve Blouse",
+      "price": 49
+     },
+     {
+      "kind": "shortTop",
+      "name": "Junior Short Sleeve Shirt",
+      "price": 46
+     },
+     {
+      "kind": "longTop",
+      "name": "Junior Long Sleeve Shirt",
+      "price": 49
+     },
+     {
+      "kind": "skirt",
+      "name": "Junior Skirt",
+      "price": 70
+     },
+     {
+      "kind": "shortTop",
+      "name": "Senior Short Sleeve Blouse",
+      "price": 46
+     },
+     {
+      "kind": "longTop",
+      "name": "Senior Long Sleeve Blouse",
+      "price": 49
+     },
+     {
+      "kind": "shortTop",
+      "name": "Senior Short Sleeve Shirt",
+      "price": 46
+     },
+     {
+      "kind": "longTop",
+      "name": "Senior Long Sleeve Shirt",
+      "price": 49
+     },
+     {
+      "kind": "skirt",
+      "name": "Senior Skirt",
+      "price": 75
+     },
+     {
+      "kind": "trousers",
+      "name": "Trousers (female fit)",
+      "price": 77
+     },
+     {
+      "kind": "trousers",
+      "name": "Trousers (male fit)",
+      "price": 77
+     },
+     {
+      "kind": "trousers",
+      "name": "Trousers (larger sizes - male fit)",
+      "price": 77
+     },
+     {
+      "kind": "shorts",
+      "name": "Shorts",
+      "price": 64
+     },
+     {
+      "kind": "shorts",
+      "name": "Shorts (larger sizes)",
+      "price": 64
+     },
+     {
+      "kind": "jacket",
+      "name": "Jacket",
+      "price": 109
+     },
+     {
+      "kind": "other",
+      "name": "Stripe Tie",
+      "price": 30
+     },
+     {
+      "kind": "hat",
+      "name": "Cap",
+      "price": 15
+     }
+    ]
+   },
    "nzqa": {
     "ueY13": [
      {
@@ -4034,6 +4133,108 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "NZ Uniforms",
+    "url": "https://glenfieldcollege.nzuniforms.com/",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "warm",
+      "name": "Glenfield College Cardigan Black/Red",
+      "price": 110
+     },
+     {
+      "kind": "warm",
+      "name": "Glenfield College Crew Black/Red",
+      "price": 110
+     },
+     {
+      "kind": "skort",
+      "name": "Glenfield College Culottes Black",
+      "price": 90
+     },
+     {
+      "kind": "skirt",
+      "name": "Glenfield College Long Skirt Black",
+      "price": 80
+     },
+     {
+      "kind": "skirt",
+      "name": "Glenfield College Mid-Length Skirt Black",
+      "price": 75
+     },
+     {
+      "kind": "longTop",
+      "name": "Glenfield College Senior LS Blouse White",
+      "price": 60
+     },
+     {
+      "kind": "longTop",
+      "name": "Glenfield College Senior LS Shirt White",
+      "price": 60
+     },
+     {
+      "kind": "shorts",
+      "name": "Glenfield College Shorts Black",
+      "price": 60
+     },
+     {
+      "kind": "jacket",
+      "name": "Glenfield College Softshell Jacket (Optional)",
+      "price": 110
+     },
+     {
+      "kind": "shortTop",
+      "name": "Glenfield College SS Blouse Black Check",
+      "price": 50
+     },
+     {
+      "kind": "shortTop",
+      "name": "Glenfield College SS Shirt Black Check",
+      "price": 50
+     },
+     {
+      "kind": "trousers",
+      "name": "Glenfield College Trousers Black",
+      "price": 70
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Knee High Turn Over Top Socks Black",
+      "price": 24
+     },
+     {
+      "kind": "trousers",
+      "name": "Glenfield College Girls Trouser Black",
+      "price": 90
+     },
+     {
+      "kind": "socks",
+      "name": "Ankle Sock White (3 Pack)",
+      "price": 25
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Tights Cotton Black",
+      "price": 18
+     },
+     {
+      "kind": "shortTop",
+      "name": "Glenfield College Senior SS Blouse",
+      "price": 50
+     },
+     {
+      "kind": "blazer",
+      "name": "Glenfield College Blazer Girls",
+      "price": 200
+     },
+     {
+      "kind": "other",
+      "name": "Glenfield College Tie Black/Red/White 1SZ",
+      "price": 30
+     }
+    ]
+   },
    "nzqa": {
     "ueY13": [
      {
@@ -4844,6 +5045,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": {
     "ueY13": [
      {
@@ -5779,6 +5981,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": {
     "ueY13": [
      {
@@ -7003,6 +7206,118 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "NZ Uniforms",
+    "url": "https://carmel-college.nzuniforms.com/",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Carmel College Junior SS Blouse",
+      "price": 50
+     },
+     {
+      "kind": "shortTop",
+      "name": "Carmel College Senior SS Blouse",
+      "price": 50
+     },
+     {
+      "kind": "longTop",
+      "name": "Carmel College Junior LS Blouse",
+      "price": 55
+     },
+     {
+      "kind": "longTop",
+      "name": "Carmel College Senior LS Blouse White",
+      "price": 55
+     },
+     {
+      "kind": "sport",
+      "name": "Carmel College Sports Hoodie Light Navy",
+      "price": 95
+     },
+     {
+      "kind": "shorts",
+      "name": "Carmel College Shorts",
+      "price": 65
+     },
+     {
+      "kind": "skirt",
+      "name": "Carmel College Skirt",
+      "price": 90
+     },
+     {
+      "kind": "warm",
+      "name": "Carmel College Junior Cardigan",
+      "price": 110
+     },
+     {
+      "kind": "warm",
+      "name": "Carmel College Senior Cardigan",
+      "price": 110
+     },
+     {
+      "kind": "blazer",
+      "name": "Carmel College Blazer",
+      "price": 200
+     },
+     {
+      "kind": "jacket",
+      "name": "Carmel College Jacket",
+      "price": 85
+     },
+     {
+      "kind": "other",
+      "name": "Carmel College School Scarf Navy/Light Blue",
+      "price": 50
+     },
+     {
+      "kind": "hat",
+      "name": "Carmel College bucket hat",
+      "price": 25
+     },
+     {
+      "kind": "skirt",
+      "name": "Carmel College Long Skirt Atlantis Blue/Light Blue",
+      "price": 110
+     },
+     {
+      "kind": "sport",
+      "name": "Carmel College PE Short Sleeve Tee",
+      "price": 55
+     },
+     {
+      "kind": "sport",
+      "name": "Carmel College PE Long Sleeve Tee",
+      "price": 60
+     },
+     {
+      "kind": "sport",
+      "name": "Carmel College PE Shorts Black Kids",
+      "price": 45
+     },
+     {
+      "kind": "sport",
+      "name": "Carmel College PE Shorts Black",
+      "price": 45
+     },
+     {
+      "kind": "sport",
+      "name": "Carmel College Sport Trackpant Black",
+      "price": 60
+     },
+     {
+      "kind": "sport",
+      "name": "Carmel College Sports Spanks Black",
+      "price": 55
+     },
+     {
+      "kind": "socks",
+      "name": "Carmel College PE Tights",
+      "price": 40
+     }
+    ]
+   },
    "nzqa": {
     "ueY13": [
      {
@@ -8183,6 +8498,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": {
     "ueY13": [
      {
@@ -9722,6 +10038,7 @@
      }
     ]
    },
+   "uniformShop": null,
    "nzqa": {
     "ueY13": [
      {
@@ -10923,6 +11240,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": {
     "ueY13": [
      {
@@ -11774,6 +12092,34 @@
       },
       "quote": "The Building Fund, School Contribution and Special Character are considered as donations by\nthe IRD and can therefore generate a tax rebate.",
       "url": "https://rosmini2022.ibcdn.nz/media/2025_12_11_school-information-2026.pdf"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 600,
+      "per": "once",
+      "basis": "child",
+      "asOf": 2027,
+      "note": {
+       "zh": "整套校服约价",
+       "en": "Approximate cost of a full uniform"
+      },
+      "quote": "Uniform Approx. $600",
+      "url": "https://rosmini2022.ibcdn.nz/media/2026_09_17_fees-for-20272028.pdf"
+     },
+     {
+      "item": "stationery",
+      "years": null,
+      "amount": 200,
+      "per": "year",
+      "basis": "child",
+      "asOf": 2027,
+      "note": {
+       "zh": "文具和学科材料约价",
+       "en": "Approximate, including subject materials"
+      },
+      "quote": "Stationery & subject material costs Approx. $200",
+      "url": "https://rosmini2022.ibcdn.nz/media/2026_09_17_fees-for-20272028.pdf"
      }
     ],
     "uniform": {
@@ -12176,6 +12522,7 @@
     },
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": {
     "ueY13": [
      {
@@ -12949,6 +13296,118 @@
     ],
     "teachers": null,
     "destinations": []
+   },
+   "uniformShop": {
+    "shop": "NZ Uniforms",
+    "url": "https://westminster.nzuniforms.com/",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Westminster Christian Sch. Senior SS Shirt White",
+      "price": 55
+     },
+     {
+      "kind": "shortTop",
+      "name": "Westminster Christian Sch. Senior SS Blouse White",
+      "price": 55
+     },
+     {
+      "kind": "shortTop",
+      "name": "Westminster Christian Sch. SS Polo Navy",
+      "price": 40
+     },
+     {
+      "kind": "dress",
+      "name": "Westminster Christian Sch. Summer Tunic Navy/Red",
+      "price": 90
+     },
+     {
+      "kind": "shorts",
+      "name": "Westminster Christian Sch. Short Navy",
+      "price": 50
+     },
+     {
+      "kind": "skirt",
+      "name": "Westminster Christian Sch. Senior Skirt Tartan",
+      "price": 75
+     },
+     {
+      "kind": "skort",
+      "name": "Westminster Christian Sch. Junior Skort Tartan",
+      "price": 65
+     },
+     {
+      "kind": "trousers",
+      "name": "Westminster Christian Sch. Trouser Navy",
+      "price": 55
+     },
+     {
+      "kind": "warm",
+      "name": "Westminster Christian Sch. Fleece Red",
+      "price": 60
+     },
+     {
+      "kind": "jacket",
+      "name": "Westminster Christian School Jacket Navy",
+      "price": 65
+     },
+     {
+      "kind": "hat",
+      "name": "Westminster Christian Sch. Bucket Hat Navy",
+      "price": 20
+     },
+     {
+      "kind": "socks",
+      "name": "Westminster Christian Sch. Boys Sock Navy/Red",
+      "price": 18
+     },
+     {
+      "kind": "longTop",
+      "name": "Westminster Christian Sch. LS Polo Navy/Red",
+      "price": 45
+     },
+     {
+      "kind": "hat",
+      "name": "Westminster Christian School Cap",
+      "price": 20
+     },
+     {
+      "kind": "sport",
+      "name": "Westminster Christian School PE Polo",
+      "price": 40
+     },
+     {
+      "kind": "sport",
+      "name": "Westminster Christian Sch. PE Shorts",
+      "price": 35
+     },
+     {
+      "kind": "trousers",
+      "name": "Westminster Christian School Track Pants Navy",
+      "price": 55
+     },
+     {
+      "kind": "socks",
+      "name": "Columbine Cotton Tights Navy",
+      "price": 16.99
+     },
+     {
+      "kind": "socks",
+      "name": "Westminster Christian Quarter Sock Navy/Raspb (2 Pack)",
+      "price": 18
+     },
+     {
+      "kind": "hat",
+      "name": "Westminster Christian School Beanie Navy 1SZ",
+      "price": 20
+     },
+     {
+      "kind": "socks",
+      "name": "Knee Length Girls Winter Socks (3 Pack)",
+      "price": 25
+     }
+    ]
    },
    "nzqa": null,
    "campus": {
@@ -14225,6 +14684,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": {
     "ueY13": [
      {
@@ -15051,6 +15511,7 @@
      }
     ]
    },
+   "uniformShop": null,
    "nzqa": {
     "ueY13": [
      {
@@ -15879,6 +16340,68 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "Argyle Schoolwear",
+    "url": "https://www.argyleonline.co.nz/shop/auckland/scott-point-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Short Sleeve Polo Shirt",
+      "price": 42
+     },
+     {
+      "kind": "longTop",
+      "name": "Long Sleeve Polo",
+      "price": 47
+     },
+     {
+      "kind": "warm",
+      "name": "Fleece Jacket",
+      "price": 70
+     },
+     {
+      "kind": "hat",
+      "name": "Bucket Hat",
+      "price": 18.5
+     },
+     {
+      "kind": "skort",
+      "name": "NEW FIT Skort (Sizes 2-12)",
+      "price": 54
+     },
+     {
+      "kind": "skort",
+      "name": "Skort (all other sizes)",
+      "price": 54
+     },
+     {
+      "kind": "shorts",
+      "name": "NEW FIT Cargo Short",
+      "price": 44.5
+     },
+     {
+      "kind": "trousers",
+      "name": "NEW FIT Trouser",
+      "price": 58.5
+     },
+     {
+      "kind": "trousers",
+      "name": "NEW FIT Trouser with Reinforced Knee",
+      "price": 62
+     },
+     {
+      "kind": "hat",
+      "name": "Slouch Hat",
+      "price": 17
+     },
+     {
+      "kind": "sport",
+      "name": "Sports Top (for School Sports Teams)",
+      "price": 54.5
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 3.71,
@@ -16402,6 +16925,93 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "The School Uniform Co.",
+    "url": "https://www.schooluniform.co.nz/collections/ahutoetoe-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Ahutoetoe School - Short Sleeve Polo Shirt",
+      "price": 36
+     },
+     {
+      "kind": "longTop",
+      "name": "Ahutoetoe School - Long Sleeve Polo Shirt",
+      "price": 38
+     },
+     {
+      "kind": "warm",
+      "name": "Ahutoetoe School - Polar Fleece Jumper",
+      "price": 56
+     },
+     {
+      "kind": "other",
+      "name": "Ahutoetoe School - Polar Fleece Vest",
+      "price": 43
+     },
+     {
+      "kind": "sport",
+      "name": "Ahutoetoe School - Sports Tee",
+      "price": 43
+     },
+     {
+      "kind": "shorts",
+      "name": "Ahutoetoe School - Cargo Shorts Navy",
+      "price": 34
+     },
+     {
+      "kind": "trousers",
+      "name": "Ahutoetoe School - Cargo Pants Navy",
+      "price": 38
+     },
+     {
+      "kind": "skort",
+      "name": "Ahutoetoe School - Girls Skort Navy",
+      "price": 34
+     },
+     {
+      "kind": "skort",
+      "name": "Ahutoetoe School - Girls Culottes Navy",
+      "price": 38
+     },
+     {
+      "kind": "trousers",
+      "name": "Ahutoetoe School - Girls Long Pants Navy",
+      "price": 34
+     },
+     {
+      "kind": "hat",
+      "name": "Ahutoetoe School - Sunhat",
+      "price": 16.5
+     },
+     {
+      "kind": "hat",
+      "name": "Ahutoetoe School - Beanie",
+      "price": 16
+     },
+     {
+      "kind": "jacket",
+      "name": "Ahutoetoe School - Light Weight Waterproof Raincoat",
+      "price": 35
+     },
+     {
+      "kind": "socks",
+      "name": "Knee High Socks Navy (1 Pair) Merino",
+      "price": 15
+     },
+     {
+      "kind": "socks",
+      "name": "Ahutoetoe Ankle Socks Navy (3 Pairs)",
+      "price": 18
+     },
+     {
+      "kind": "socks",
+      "name": "Ahutoetoe - Girls Tights Navy - Columbine",
+      "price": 20
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 3.62,
@@ -16619,6 +17229,43 @@
     ],
     "teachers": null,
     "destinations": []
+   },
+   "uniformShop": {
+    "shop": "Argyle Schoolwear",
+    "url": "https://www.argyleonline.co.nz/shop/rodney/nukumea-primary-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Compulsory Sports Top & Optional Unisex Top",
+      "price": 40.5
+     },
+     {
+      "kind": "warm",
+      "name": "Fleece Jacket",
+      "price": 62.5
+     },
+     {
+      "kind": "jacket",
+      "name": "Rain Jacket",
+      "price": 68
+     },
+     {
+      "kind": "hat",
+      "name": "Bucket Hat with Toggle",
+      "price": 15.5
+     },
+     {
+      "kind": "shorts",
+      "name": "NEW FIT Short",
+      "price": 37.5
+     },
+     {
+      "kind": "skort",
+      "name": "NEW FIT Skort",
+      "price": 45
+     }
+    ]
    },
    "nzqa": null,
    "campus": {
@@ -17095,6 +17742,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": {
     "ueY13": [
      {
@@ -17571,6 +18219,68 @@
     ],
     "teachers": null,
     "destinations": []
+   },
+   "uniformShop": {
+    "shop": "Argyle Schoolwear",
+    "url": "https://www.argyleonline.co.nz/shop/rodney/red-beach-primary-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Short Sleeve Polo Shirt",
+      "price": 40.5
+     },
+     {
+      "kind": "longTop",
+      "name": "Long Sleeve Polo",
+      "price": 46.5
+     },
+     {
+      "kind": "warm",
+      "name": "Fleece Pullover",
+      "price": 59
+     },
+     {
+      "kind": "jacket",
+      "name": "Rain Jacket",
+      "price": 56
+     },
+     {
+      "kind": "skort",
+      "name": "NEW FIT Skort (Sizes 2-8 & 12)",
+      "price": 49.5
+     },
+     {
+      "kind": "skort",
+      "name": "Skort (Sizes 10,14 & 16)",
+      "price": 49.5
+     },
+     {
+      "kind": "trousers",
+      "name": "NEW FIT Trouser",
+      "price": 49
+     },
+     {
+      "kind": "shorts",
+      "name": "NEW FIT Short",
+      "price": 35
+     },
+     {
+      "kind": "hat",
+      "name": "Bucket Hat",
+      "price": 19
+     },
+     {
+      "kind": "socks",
+      "name": "NEW Ankle Socks (5 pack)",
+      "price": 19.5
+     },
+     {
+      "kind": "hat",
+      "name": "Beanie",
+      "price": 19
+     }
+    ]
    },
    "nzqa": null,
    "campus": {
@@ -18171,6 +18881,53 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "Argyle Schoolwear",
+    "url": "https://www.argyleonline.co.nz/shop/north-shore/albany-primary-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Polo",
+      "price": 44
+     },
+     {
+      "kind": "warm",
+      "name": "Fleece Sweatshirt",
+      "price": 62
+     },
+     {
+      "kind": "warm",
+      "name": "Sweatshirt",
+      "price": 62
+     },
+     {
+      "kind": "jacket",
+      "name": "Jacket",
+      "price": 56
+     },
+     {
+      "kind": "shorts",
+      "name": "Shorts (Sizes 2-6 & 14-Adults S)",
+      "price": 32.5
+     },
+     {
+      "kind": "shorts",
+      "name": "NEW FIT Short (Sizes 8-12)",
+      "price": 32.5
+     },
+     {
+      "kind": "skort",
+      "name": "Skort",
+      "price": 48.5
+     },
+     {
+      "kind": "hat",
+      "name": "Legionnaire Hat",
+      "price": 13
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 2.97,
@@ -18611,6 +19368,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 2.61,
@@ -19055,6 +19813,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 2.42,
@@ -19503,6 +20262,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 2.57,
@@ -20251,6 +21011,78 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "NZ Uniforms",
+    "url": "https://belmontint.nzuniforms.com/",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "trousers",
+      "name": "Belmont Intermediate Trouser Midnight Navy",
+      "price": 70
+     },
+     {
+      "kind": "shortTop",
+      "name": "Belmont Intermediate Polo SS Navy/Red",
+      "price": 35
+     },
+     {
+      "kind": "skirt",
+      "name": "Belmont Intermediate Skirt Navy",
+      "price": 50
+     },
+     {
+      "kind": "skort",
+      "name": "Belmont Intermediate Skort Navy",
+      "price": 40
+     },
+     {
+      "kind": "shorts",
+      "name": "Belmont Intermediate Short Navy",
+      "price": 50
+     },
+     {
+      "kind": "shorts",
+      "name": "Belmont Intermediate Flat Front Short Navy",
+      "price": 40
+     },
+     {
+      "kind": "warm",
+      "name": "Belmont Intermediate Hoodie Navy/Red",
+      "price": 70
+     },
+     {
+      "kind": "jacket",
+      "name": "Belmont Intermediate Track Jacket Navy/Red",
+      "price": 110
+     },
+     {
+      "kind": "sport",
+      "name": "Belmont Intermediate Reversible PE Tee",
+      "price": 65
+     },
+     {
+      "kind": "sport",
+      "name": "Belmont Intermediate PE Shorts Navy",
+      "price": 35
+     },
+     {
+      "kind": "hat",
+      "name": "Belmont Intermediate Cap Navy 1SZ",
+      "price": 22
+     },
+     {
+      "kind": "hat",
+      "name": "Belmont Intermediate Bucket Hat Navy",
+      "price": 22
+     },
+     {
+      "kind": "socks",
+      "name": "Belmont Intermediate Crew Socks [2 Pack] Navy/Red",
+      "price": 16
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 5,
@@ -20788,6 +21620,78 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "My School Uniform",
+    "url": "https://myschooluniform.nz/collections/belmont-primary-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Short Sleeve Polo Shirt",
+      "price": 40
+     },
+     {
+      "kind": "longTop",
+      "name": "Long Sleeve Polo Shirt",
+      "price": 45
+     },
+     {
+      "kind": "skort",
+      "name": "Culotte",
+      "price": 45
+     },
+     {
+      "kind": "shorts",
+      "name": "School Short",
+      "price": 35
+     },
+     {
+      "kind": "trousers",
+      "name": "School Trouser",
+      "price": 43
+     },
+     {
+      "kind": "warm",
+      "name": "Sweatshirt",
+      "price": 43
+     },
+     {
+      "kind": "jacket",
+      "name": "Softshell Jacket",
+      "price": 75
+     },
+     {
+      "kind": "sport",
+      "name": "P.E Tee Shirt",
+      "price": 45
+     },
+     {
+      "kind": "sport",
+      "name": "P.E Short",
+      "price": 25
+     },
+     {
+      "kind": "hat",
+      "name": "School Cap",
+      "price": 15
+     },
+     {
+      "kind": "hat",
+      "name": "Bucket Hat",
+      "price": 15
+     },
+     {
+      "kind": "socks",
+      "name": "School Socks - Single Pair",
+      "price": 6.5
+     },
+     {
+      "kind": "socks",
+      "name": "School Socks - 3 Pack",
+      "price": 18
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 2.05,
@@ -21180,6 +22084,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 4.61,
@@ -21607,6 +22512,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 2.39,
@@ -22023,6 +22929,53 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "NZ Uniforms",
+    "url": "https://birkdaleprimary.nzuniforms.com/",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Birkdale Primary School Polo Royal",
+      "price": 35
+     },
+     {
+      "kind": "warm",
+      "name": "Birkdale Primary School Sweatshirt Royal",
+      "price": 40
+     },
+     {
+      "kind": "skort",
+      "name": "School Skort - Navy",
+      "price": 35
+     },
+     {
+      "kind": "shorts",
+      "name": "School Shorts - Navy",
+      "price": 35
+     },
+     {
+      "kind": "trousers",
+      "name": "Term1 School Pants Navy",
+      "price": 45
+     },
+     {
+      "kind": "jacket",
+      "name": "Birkdale Primary School Jacket",
+      "price": 55
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Ankle Sock Navy",
+      "price": 22
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Under The Knee Sock Navy",
+      "price": 24
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 1.54,
@@ -22433,6 +23386,58 @@
     ],
     "teachers": null,
     "destinations": []
+   },
+   "uniformShop": {
+    "shop": "NZ Uniforms",
+    "url": "https://birkenheadprimary.nzuniforms.com/",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "sport",
+      "name": "Birkenhead Primary  - Basketball Singlet",
+      "price": 47
+     },
+     {
+      "kind": "shortTop",
+      "name": "Birkenhead Primary Tee",
+      "price": 39
+     },
+     {
+      "kind": "sport",
+      "name": "Birkenhead Primary Youth Sport Short Navy",
+      "price": 25
+     },
+     {
+      "kind": "shortTop",
+      "name": "Birkenhead Primary Tee - TUATARA",
+      "price": 39
+     },
+     {
+      "kind": "shortTop",
+      "name": "Birkenhead Primary Tee - TOHORA",
+      "price": 39
+     },
+     {
+      "kind": "shortTop",
+      "name": "Birkenhead Primary Tee - KAURI",
+      "price": 39
+     },
+     {
+      "kind": "shortTop",
+      "name": "Birkenhead Primary Tee - KOTUKU",
+      "price": 39
+     },
+     {
+      "kind": "warm",
+      "name": "Birkenhead Primary Hoodie",
+      "price": 64
+     },
+     {
+      "kind": "hat",
+      "name": "Birkenhead Primary Bucket Hat",
+      "price": 20
+     }
+    ]
    },
    "nzqa": null,
    "campus": {
@@ -23132,6 +24137,88 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "Argyle Schoolwear",
+    "url": "https://www.argyleonline.co.nz/shop/north-shore/browns-bay-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Short Sleeve Polo Shirt",
+      "price": 42
+     },
+     {
+      "kind": "longTop",
+      "name": "Long Sleeve Polo Shirt",
+      "price": 45.5
+     },
+     {
+      "kind": "warm",
+      "name": "Polar Fleece Jacket",
+      "price": 68
+     },
+     {
+      "kind": "skort",
+      "name": "NEW FIT Skort (Sizes 2 & 6-12)",
+      "price": 46
+     },
+     {
+      "kind": "skort",
+      "name": "Skort (Sizes 4 & 12-16)",
+      "price": 48
+     },
+     {
+      "kind": "shorts",
+      "name": "NEW Shorts (Sizes 2-8 & 12)",
+      "price": 44.5
+     },
+     {
+      "kind": "shorts",
+      "name": "Shorts (Sizes 10, 14 & Adults S)",
+      "price": 44.5
+     },
+     {
+      "kind": "trousers",
+      "name": "Pants",
+      "price": 51
+     },
+     {
+      "kind": "sport",
+      "name": "NEW Sports Top (Size 4-16)",
+      "price": 46
+     },
+     {
+      "kind": "sport",
+      "name": "Sports Top (Sizes Adults S-XL)",
+      "price": 46
+     },
+     {
+      "kind": "sport",
+      "name": "Sports Shorts (Sizes 6-Adults S)",
+      "price": 33.5
+     },
+     {
+      "kind": "sport",
+      "name": "NEW Sport Short (Size 4, 14 & Adults S)",
+      "price": 33.5
+     },
+     {
+      "kind": "jacket",
+      "name": "Raincoat",
+      "price": 55
+     },
+     {
+      "kind": "hat",
+      "name": "Bucket Hat",
+      "price": 13
+     },
+     {
+      "kind": "hat",
+      "name": "Slouch Hat",
+      "price": 15
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 2.73,
@@ -23613,6 +24700,113 @@
     ],
     "teachers": null,
     "destinations": []
+   },
+   "uniformShop": {
+    "shop": "NZ Uniforms",
+    "url": "https://campbellsbayschool.nzuniforms.com/",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Campbells Bay SS Polo Cornflower Blue",
+      "price": 40
+     },
+     {
+      "kind": "longTop",
+      "name": "Campbells Bay LS Polo Cornflower Blue",
+      "price": 45
+     },
+     {
+      "kind": "skort",
+      "name": "Campbells Bay School School Culotte Navy",
+      "price": 55
+     },
+     {
+      "kind": "skirt",
+      "name": "Campbells Bay School Skirt Navy",
+      "price": 40
+     },
+     {
+      "kind": "shorts",
+      "name": "Campbells Bay School Cargo Short Navy",
+      "price": 55
+     },
+     {
+      "kind": "trousers",
+      "name": "Campbells Bay School Trackpant Navy Kids",
+      "price": 59
+     },
+     {
+      "kind": "trousers",
+      "name": "Campbells Bay School Trackpant Navy Adults",
+      "price": 59
+     },
+     {
+      "kind": "warm",
+      "name": "Campbells Bay School Fleece Midnight Navy",
+      "price": 55
+     },
+     {
+      "kind": "warm",
+      "name": "Campbells Bay School Hoodie Cornflower Blue/Navy",
+      "price": 79
+     },
+     {
+      "kind": "jacket",
+      "name": "Campbells Bay School Jacket Navy",
+      "price": 65
+     },
+     {
+      "kind": "sport",
+      "name": "Campbells Bay Sublimated Sports T-Shirt",
+      "price": 50
+     },
+     {
+      "kind": "sport",
+      "name": "Campbells Bay Sublimated Sports Singlet",
+      "price": 45
+     },
+     {
+      "kind": "sport",
+      "name": "Campbells Bay School PE Shorts Navy",
+      "price": 35
+     },
+     {
+      "kind": "sport",
+      "name": "Campbells Bay Sport Skort Navy",
+      "price": 40
+     },
+     {
+      "kind": "hat",
+      "name": "Campbells Bay School Beanie Navy 1SZ",
+      "price": 20
+     },
+     {
+      "kind": "hat",
+      "name": "Campbells Bay School Bucket Hat",
+      "price": 20
+     },
+     {
+      "kind": "hat",
+      "name": "Campbells Bay School Hat Navy",
+      "price": 20
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Ankle Sock Navy",
+      "price": 22
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Under The Knee Sock Navy",
+      "price": 24
+     },
+     {
+      "kind": "socks",
+      "name": "CBS Tights(Term 2 and 3 only)",
+      "price": 16.99
+     }
+    ]
    },
    "nzqa": null,
    "campus": {
@@ -24204,6 +25398,78 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "My School Uniform",
+    "url": "https://myschooluniform.nz/collections/chelsea-primary-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Short Sleeve Polo Shirt",
+      "price": 40
+     },
+     {
+      "kind": "longTop",
+      "name": "Long Sleeve Polo Shirt",
+      "price": 45
+     },
+     {
+      "kind": "skort",
+      "name": "Skort",
+      "price": 45
+     },
+     {
+      "kind": "shorts",
+      "name": "School Short",
+      "price": 35
+     },
+     {
+      "kind": "trousers",
+      "name": "Trousers",
+      "price": 45
+     },
+     {
+      "kind": "warm",
+      "name": "Hoodie",
+      "price": 60
+     },
+     {
+      "kind": "jacket",
+      "name": "Softshell Jacket",
+      "price": 75
+     },
+     {
+      "kind": "hat",
+      "name": "Bucket Hat",
+      "price": 20
+     },
+     {
+      "kind": "sport",
+      "name": "School House T-Shirt",
+      "price": 50
+     },
+     {
+      "kind": "trousers",
+      "name": "Trackpant",
+      "price": 40
+     },
+     {
+      "kind": "hat",
+      "name": "Beanie",
+      "price": 20
+     },
+     {
+      "kind": "socks",
+      "name": "School Socks - Single Pair",
+      "price": 6.5
+     },
+     {
+      "kind": "socks",
+      "name": "School Socks - 3 Pack",
+      "price": 18
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 2.64,
@@ -24685,6 +25951,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 2.05,
@@ -25221,6 +26488,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 2.17,
@@ -25886,6 +27154,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 1.32,
@@ -26315,6 +27584,58 @@
     ],
     "teachers": null,
     "destinations": []
+   },
+   "uniformShop": {
+    "shop": "NZ Uniforms",
+    "url": "https://forresthill.nzuniforms.com/",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Forrest Hill School SS Polo Forest/White",
+      "price": 45
+     },
+     {
+      "kind": "skort",
+      "name": "Forrest Hill School Skort Navy",
+      "price": 40
+     },
+     {
+      "kind": "shorts",
+      "name": "Forrest Hill School Short Navy",
+      "price": 40
+     },
+     {
+      "kind": "other",
+      "name": "Forrest Hill School Fleece Vest Forest/Navy",
+      "price": 55
+     },
+     {
+      "kind": "warm",
+      "name": "Forrest Hill School Fleece Forest/Navy Kids",
+      "price": 70
+     },
+     {
+      "kind": "hat",
+      "name": "Forrest Hill School Cap Navy 1SZ",
+      "price": 18
+     },
+     {
+      "kind": "hat",
+      "name": "Forrest Hill School Bucket Hat Navy 1SZ",
+      "price": 18
+     },
+     {
+      "kind": "sport",
+      "name": "Forrest Hill School PE Top Forest",
+      "price": 40
+     },
+     {
+      "kind": "sport",
+      "name": "Forrest Hill School Netball Skirt Navy",
+      "price": 35
+     }
+    ]
    },
    "nzqa": null,
    "campus": {
@@ -26821,6 +28142,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 3.01,
@@ -27322,6 +28644,83 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "NZ Uniforms",
+    "url": "https://glenfieldintermediate.nzuniforms.com/",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "hat",
+      "name": "Glenfield Intermediate Cap Navy",
+      "price": 20
+     },
+     {
+      "kind": "skort",
+      "name": "Glenfield Intermediate Culotte",
+      "price": 60
+     },
+     {
+      "kind": "jacket",
+      "name": "Glenfield Intermediate Jacket",
+      "price": 65
+     },
+     {
+      "kind": "sport",
+      "name": "Glenfield Intermediate PE Shorts",
+      "price": 35
+     },
+     {
+      "kind": "shortTop",
+      "name": "Glenfield Intermediate SS Polo Navy/Teal",
+      "price": 40
+     },
+     {
+      "kind": "warm",
+      "name": "Glenfield Intermediate Hybrid Youth Hoodie",
+      "price": 80
+     },
+     {
+      "kind": "shorts",
+      "name": "Glenfield Intermediate Boys Shorts Navy",
+      "price": 60
+     },
+     {
+      "kind": "skirt",
+      "name": "Glenfield Intermediate Navy Skirt",
+      "price": 65
+     },
+     {
+      "kind": "sport",
+      "name": "Glenfield Intermediate PE Tee Navy/Teal",
+      "price": 45
+     },
+     {
+      "kind": "socks",
+      "name": "Glenfield Int. Ankle Sock 2 Pack Navy/Teal",
+      "price": 18
+     },
+     {
+      "kind": "socks",
+      "name": "Cotton Tights - Navy",
+      "price": 16.99
+     },
+     {
+      "kind": "sport",
+      "name": "Glenfield Intermediate Basketball Singlet Navy/Teal",
+      "price": 55
+     },
+     {
+      "kind": "trousers",
+      "name": "Glenfield Intermediate School Trousers Navy",
+      "price": 80
+     },
+     {
+      "kind": "hat",
+      "name": "Glenfield Intermediate Bucket Hat",
+      "price": 22
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 4.95,
@@ -27805,6 +29204,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 2.48,
@@ -28215,6 +29615,88 @@
     ],
     "teachers": null,
     "destinations": []
+   },
+   "uniformShop": {
+    "shop": "NZ Uniforms",
+    "url": "https://greenhitheschool.nzuniforms.com/",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "longTop",
+      "name": "Greenhithe School LS Polo Green/Navy",
+      "price": 44
+     },
+     {
+      "kind": "shortTop",
+      "name": "Greenhithe School SS Polo Green/Navy",
+      "price": 39
+     },
+     {
+      "kind": "shorts",
+      "name": "Greenhithe School Short Navy",
+      "price": 40
+     },
+     {
+      "kind": "skort",
+      "name": "Greenhithe School Skort Navy",
+      "price": 40
+     },
+     {
+      "kind": "trousers",
+      "name": "Greenhithe School Trackpant Navy Kids",
+      "price": 55
+     },
+     {
+      "kind": "sport",
+      "name": "Greenhithe School Sport Zip Short Navy",
+      "price": 35
+     },
+     {
+      "kind": "warm",
+      "name": "Greenhithe School Fleece Navy/Green",
+      "price": 68
+     },
+     {
+      "kind": "jacket",
+      "name": "Greenhithe School Rain Jacket Navy Youth",
+      "price": 55
+     },
+     {
+      "kind": "hat",
+      "name": "Greenhithe School Bucket Hat Dark Navy",
+      "price": 20
+     },
+     {
+      "kind": "hat",
+      "name": "Greenhithe School Wide Brim Hat",
+      "price": 20
+     },
+     {
+      "kind": "hat",
+      "name": "Greenhithe School Beanie Navy",
+      "price": 15
+     },
+     {
+      "kind": "sport",
+      "name": "Greenhithe School Sport Tee Navy/Green",
+      "price": 45
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Ankle Sock White",
+      "price": 22
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Ankle Sock Navy",
+      "price": 22
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Tights Cotton Navy Kids",
+      "price": 18
+     }
+    ]
    },
    "nzqa": null,
    "campus": {
@@ -28834,6 +30316,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 2,
@@ -29612,6 +31095,93 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "Argyle Schoolwear",
+    "url": "https://www.argyleonline.co.nz/shop/auckland/hobsonville-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Short Sleeve Polo Shirt",
+      "price": 41.5
+     },
+     {
+      "kind": "longTop",
+      "name": "Long Sleeve Polo Shirt",
+      "price": 45.5
+     },
+     {
+      "kind": "warm",
+      "name": "NEW FIT Fleece Jacket (Sizes 14 & Adults S)",
+      "price": 64
+     },
+     {
+      "kind": "warm",
+      "name": "NEW FIT Fleece Jacket (Sizes 4-12)",
+      "price": 64
+     },
+     {
+      "kind": "hat",
+      "name": "Slouch Hat",
+      "price": 23
+     },
+     {
+      "kind": "shortTop",
+      "name": "Senior Shirt",
+      "price": 47.5
+     },
+     {
+      "kind": "jacket",
+      "name": "Senior Softshell Jacket",
+      "price": 98
+     },
+     {
+      "kind": "hat",
+      "name": "Senior Bucket Hat",
+      "price": 24.5
+     },
+     {
+      "kind": "shorts",
+      "name": "NEW FIT Short (Sizes 2-16 & Adults L-XL)",
+      "price": 41
+     },
+     {
+      "kind": "shorts",
+      "name": "Shorts (all other sizes)",
+      "price": 41
+     },
+     {
+      "kind": "skort",
+      "name": "Skort",
+      "price": 49.5
+     },
+     {
+      "kind": "trousers",
+      "name": "NEW FIT Cargo Pants",
+      "price": 54.5
+     },
+     {
+      "kind": "jacket",
+      "name": "Rain Jacket",
+      "price": 60
+     },
+     {
+      "kind": "hat",
+      "name": "Beanie (Child Size)",
+      "price": 19
+     },
+     {
+      "kind": "hat",
+      "name": "Beanie (Adult Size)",
+      "price": 19
+     },
+     {
+      "kind": "sport",
+      "name": "Sports Top",
+      "price": 54
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 3.12,
@@ -30107,6 +31677,48 @@
     ],
     "teachers": null,
     "destinations": []
+   },
+   "uniformShop": {
+    "shop": "My School Uniform",
+    "url": "https://myschooluniform.nz/collections/kauri-park-school-coming-soon",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "School Tee",
+      "price": 37
+     },
+     {
+      "kind": "sport",
+      "name": "PE Sport Short",
+      "price": 32
+     },
+     {
+      "kind": "sport",
+      "name": "School Performance Hoodie",
+      "price": 55
+     },
+     {
+      "kind": "warm",
+      "name": "School Fleecy Hoodie",
+      "price": 65
+     },
+     {
+      "kind": "hat",
+      "name": "School Beanie",
+      "price": 15
+     },
+     {
+      "kind": "hat",
+      "name": "School Cap",
+      "price": 16
+     },
+     {
+      "kind": "jacket",
+      "name": "School Seamsealed Softshell Jacket",
+      "price": 85
+     }
+    ]
    },
    "nzqa": null,
    "campus": {
@@ -30662,6 +32274,98 @@
     ],
     "teachers": null,
     "destinations": []
+   },
+   "uniformShop": {
+    "shop": "NZ Uniforms",
+    "url": "https://longbayprimaryschool.nzuniforms.com/",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "sport",
+      "name": "Long Bay Primary Sports Short Navy",
+      "price": 35
+     },
+     {
+      "kind": "sport",
+      "name": "Long Bay Primary Sport Skort",
+      "price": 20
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Quarter Socks 2 Pack White",
+      "price": 16
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Under The Knee Sock",
+      "price": 24
+     },
+     {
+      "kind": "shortTop",
+      "name": "Long Bay Primary Polo SS Navy/Cyan",
+      "price": 39
+     },
+     {
+      "kind": "longTop",
+      "name": "Long Bay Primary Polo LS Navy/Cyan",
+      "price": 45
+     },
+     {
+      "kind": "shorts",
+      "name": "Long Bay Primary Short Navy",
+      "price": 40
+     },
+     {
+      "kind": "skort",
+      "name": "Long Bay Primary Skort Navy",
+      "price": 40
+     },
+     {
+      "kind": "trousers",
+      "name": "Long Bay Primary Trackpant Navy",
+      "price": 55
+     },
+     {
+      "kind": "warm",
+      "name": "Long Bay Primary 1/4 Zip Sweatshirt Navy/Cyan",
+      "price": 68
+     },
+     {
+      "kind": "warm",
+      "name": "Long Bay Primary Hoodie Navy/Cyan",
+      "price": 70
+     },
+     {
+      "kind": "jacket",
+      "name": "Long Bay Primary Rain Jacket Navy",
+      "price": 60
+     },
+     {
+      "kind": "sport",
+      "name": "Long Bay Primary Sports Tee Cyan/Navy",
+      "price": 45
+     },
+     {
+      "kind": "sport",
+      "name": "Long Bay Primary School Sport Skort Navy",
+      "price": 35
+     },
+     {
+      "kind": "hat",
+      "name": "Long Bay Primary Bucket Hat Dark Navy",
+      "price": 22
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Ankle Sock",
+      "price": 22
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Tights Cotton Navy Kids",
+      "price": 18
+     }
+    ]
    },
    "nzqa": null,
    "campus": {
@@ -31368,6 +33072,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 1.75,
@@ -31908,6 +33613,78 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "NZ Uniforms",
+    "url": "https://manukaprimaryschool.nzuniforms.com/",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Manuka Primary S/S Polo Navy",
+      "price": 45
+     },
+     {
+      "kind": "shortTop",
+      "name": "Manuka Primary S/S Polo Red",
+      "price": 45
+     },
+     {
+      "kind": "skort",
+      "name": "Manuka Primary Skort",
+      "price": 40
+     },
+     {
+      "kind": "shorts",
+      "name": "Manuka Primary Shorts",
+      "price": 40
+     },
+     {
+      "kind": "trousers",
+      "name": "Manuka Primary Cargo Pants",
+      "price": 45
+     },
+     {
+      "kind": "warm",
+      "name": "Manuka Primary Sweatshirt",
+      "price": 40
+     },
+     {
+      "kind": "warm",
+      "name": "Manuka Primary Polar Fleece Navy",
+      "price": 55
+     },
+     {
+      "kind": "warm",
+      "name": "Manuka Primary Polar Fleece Red",
+      "price": 55
+     },
+     {
+      "kind": "jacket",
+      "name": "Manuka Primary Rain Jacket",
+      "price": 60
+     },
+     {
+      "kind": "hat",
+      "name": "Manuka Primary Bucket Hat",
+      "price": 20
+     },
+     {
+      "kind": "hat",
+      "name": "Manuka Primary Cap",
+      "price": 18
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Ankle Sock White",
+      "price": 22
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Quarter Socks White",
+      "price": 16
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 2.33,
@@ -32363,6 +34140,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 2.06,
@@ -32788,6 +34566,88 @@
     "care": [],
     "teachers": null,
     "destinations": []
+   },
+   "uniformShop": {
+    "shop": "NZ Uniforms",
+    "url": "https://milford.nzuniforms.com/",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "hat",
+      "name": "Milford School Bucket Hat",
+      "price": 20
+     },
+     {
+      "kind": "warm",
+      "name": "Milford School Fleece Navy/Gold",
+      "price": 60
+     },
+     {
+      "kind": "jacket",
+      "name": "Milford School Jacket Navy",
+      "price": 65
+     },
+     {
+      "kind": "sport",
+      "name": "Milford School PE Shorts",
+      "price": 35
+     },
+     {
+      "kind": "sport",
+      "name": "Milford School PE Tee",
+      "price": 55
+     },
+     {
+      "kind": "longTop",
+      "name": "Milford School Polo LS",
+      "price": 45
+     },
+     {
+      "kind": "shortTop",
+      "name": "Milford School Polo SS",
+      "price": 40
+     },
+     {
+      "kind": "shorts",
+      "name": "Milford School Short",
+      "price": 45
+     },
+     {
+      "kind": "skort",
+      "name": "Milford School Skort",
+      "price": 45
+     },
+     {
+      "kind": "trousers",
+      "name": "Milford School Trouser",
+      "price": 50
+     },
+     {
+      "kind": "sport",
+      "name": "Milford School PE Singlet",
+      "price": 50
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Ankle Socks Black",
+      "price": 16
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Ankle Socks Navy",
+      "price": 16
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Tights Cotton Black Kids",
+      "price": 18
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Tights Cotton Navy Kids",
+      "price": 18
+     }
+    ]
    },
    "nzqa": null,
    "campus": {
@@ -33245,6 +35105,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 4.3,
@@ -33963,6 +35824,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 4.41,
@@ -34610,6 +36472,93 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "NZ Uniforms",
+    "url": "https://northcoteint.nzuniforms.com/",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "hat",
+      "name": "Northcote Intermediate Cap Navy 1SZ",
+      "price": 25
+     },
+     {
+      "kind": "shorts",
+      "name": "Northcote Intermediate Short Navy",
+      "price": 40
+     },
+     {
+      "kind": "skort",
+      "name": "Northcote Intermediate Skort Navy",
+      "price": 50
+     },
+     {
+      "kind": "shortTop",
+      "name": "Northcote Intermediate SS Polo Navy/Teal/Red",
+      "price": 45
+     },
+     {
+      "kind": "longTop",
+      "name": "Northcote Intermediate LS Polo Navy/Teal/Red",
+      "price": 50
+     },
+     {
+      "kind": "trousers",
+      "name": "Northcote Intermediate Trouser Navy Kids",
+      "price": 60
+     },
+     {
+      "kind": "warm",
+      "name": "Northcote Intermediate Hoodie Navy/Sky Blue",
+      "price": 75
+     },
+     {
+      "kind": "warm",
+      "name": "Northcote Intermediate Fleece Track Jacket Navy/Teal",
+      "price": 70
+     },
+     {
+      "kind": "jacket",
+      "name": "Northcote Intermediate Jacket Navy",
+      "price": 65
+     },
+     {
+      "kind": "other",
+      "name": "Northcote Intermediate Scarf Navy/Red/White One Siz",
+      "price": 35
+     },
+     {
+      "kind": "hat",
+      "name": "Northcote Intermediate Bucket Hat Dark Navy",
+      "price": 22
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Ankle Socks Black",
+      "price": 16
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Tights Cotton Black Kids",
+      "price": 18
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Tights Cotton Navy Kids",
+      "price": 18
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Tights Cotton Navy",
+      "price": 18
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Tights Cotton Black",
+      "price": 18
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 3.81,
@@ -35019,6 +36968,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 2,
@@ -35630,6 +37580,58 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "Argyle Schoolwear",
+    "url": "https://www.argyleonline.co.nz/shop/north-shore/northcross-intermediate-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Polo (Daywear & PE)",
+      "price": 42.5
+     },
+     {
+      "kind": "shortTop",
+      "name": "Sports Top (Daywear & PE)",
+      "price": 42.5
+     },
+     {
+      "kind": "warm",
+      "name": "Long Jumper",
+      "price": 57
+     },
+     {
+      "kind": "shorts",
+      "name": "Unisex Long Length Shorts",
+      "price": 34
+     },
+     {
+      "kind": "jacket",
+      "name": "Rain Jacket",
+      "price": 58.5
+     },
+     {
+      "kind": "trousers",
+      "name": "Trackpants (Sizes 10-XL)",
+      "price": 53
+     },
+     {
+      "kind": "socks",
+      "name": "NEW Sock-3pk",
+      "price": 27
+     },
+     {
+      "kind": "hat",
+      "name": "Cap",
+      "price": 14.5
+     },
+     {
+      "kind": "hat",
+      "name": "Bucket Hat",
+      "price": 14.5
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 3.73,
@@ -36038,6 +38040,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 1.78,
@@ -36467,6 +38470,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 2.29,
@@ -36960,6 +38964,73 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "NZ Uniforms",
+    "url": "https://orewaprimary.nzuniforms.com/",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "hat",
+      "name": "Orewa Primary School Bucket Hat Navy",
+      "price": 15
+     },
+     {
+      "kind": "jacket",
+      "name": "Orewa Primary School Jacket Navy Kids",
+      "price": 60
+     },
+     {
+      "kind": "shortTop",
+      "name": "Orewa Primary School SS Polo Beige",
+      "price": 35
+     },
+     {
+      "kind": "warm",
+      "name": "Orewa Primary School Fleece Maroon",
+      "price": 55
+     },
+     {
+      "kind": "shorts",
+      "name": "Orewa Primary School Cargo Short Navy",
+      "price": 45
+     },
+     {
+      "kind": "shorts",
+      "name": "Orewa Primary School Cargo Short Navy Kids",
+      "price": 45
+     },
+     {
+      "kind": "trousers",
+      "name": "Orewa Primary School Cargo Trouser Navy",
+      "price": 55
+     },
+     {
+      "kind": "trousers",
+      "name": "Orewa Primary School Trousers Navy Kids",
+      "price": 60
+     },
+     {
+      "kind": "skort",
+      "name": "Orewa Primary School Skort Navy",
+      "price": 50
+     },
+     {
+      "kind": "sport",
+      "name": "Orewa Primary School PE Tee Sand Kids",
+      "price": 25
+     },
+     {
+      "kind": "sport",
+      "name": "Orewa Primary School PE Tee (Cotton) Sand Kids",
+      "price": 25
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Ankle Sock Navy",
+      "price": 22
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 3.39,
@@ -37310,6 +39381,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 1.3,
@@ -37757,6 +39829,98 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "The School Uniform Co.",
+    "url": "https://www.schooluniform.co.nz/collections/riverhead-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Riverhead School - Junior Polo Shirt (Years 0-6)",
+      "price": 38
+     },
+     {
+      "kind": "warm",
+      "name": "Riverhead School - Polar Fleece Jumper (Years 0-6)",
+      "price": 57
+     },
+     {
+      "kind": "jacket",
+      "name": "Riverhead School - Junior Jacket (Years 0-6)",
+      "price": 70
+     },
+     {
+      "kind": "shortTop",
+      "name": "Riverhead School - Senior Polo Shirt (Years 7-8)",
+      "price": 38
+     },
+     {
+      "kind": "jacket",
+      "name": "Riverhead School - Senior School Jacket (Years 7-8)",
+      "price": 60
+     },
+     {
+      "kind": "shorts",
+      "name": "Riverhead School - Cargo Shorts Black",
+      "price": 34
+     },
+     {
+      "kind": "trousers",
+      "name": "Riverhead School - Cargo Pants Black",
+      "price": 38
+     },
+     {
+      "kind": "trousers",
+      "name": "Riverhead School - Long Stretch Pants Black",
+      "price": 34
+     },
+     {
+      "kind": "skort",
+      "name": "Riverhead School - A-Line Skort Black",
+      "price": 34
+     },
+     {
+      "kind": "sport",
+      "name": "Riverhead School - Sport Shorts Black",
+      "price": 25
+     },
+     {
+      "kind": "hat",
+      "name": "Riverhead School - Peaked Cap (Year 7 & 8 Only)",
+      "price": 16.5
+     },
+     {
+      "kind": "hat",
+      "name": "Riverhead School - Sunhat (Years 0-8)",
+      "price": 16.5
+     },
+     {
+      "kind": "hat",
+      "name": "Riverhead School - Beanie",
+      "price": 16
+     },
+     {
+      "kind": "socks",
+      "name": "Riverhead School - Tights Black - Columbine",
+      "price": 20
+     },
+     {
+      "kind": "socks",
+      "name": "Riverhead School - Ankle Socks Black (3 Pairs)",
+      "price": 18
+     },
+     {
+      "kind": "socks",
+      "name": "Riverhead School - Knee High Socks Black (1 Pair) Merino",
+      "price": 15
+     },
+     {
+      "kind": "socks",
+      "name": "Ankle Socks White (3 Pairs)",
+      "price": 18
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 1.96,
@@ -38135,6 +40299,63 @@
     "care": [],
     "teachers": null,
     "destinations": []
+   },
+   "uniformShop": {
+    "shop": "Argyle Schoolwear",
+    "url": "https://www.argyleonline.co.nz/shop/north-shore/sherwood-primary-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Polo Shirt",
+      "price": 38.5
+     },
+     {
+      "kind": "warm",
+      "name": "Sweatshirt",
+      "price": 49.5
+     },
+     {
+      "kind": "warm",
+      "name": "Polar Fleece Jacket",
+      "price": 65.5
+     },
+     {
+      "kind": "skort",
+      "name": "NEW Skort",
+      "price": 44.5
+     },
+     {
+      "kind": "shorts",
+      "name": "NEW FIT Short",
+      "price": 33
+     },
+     {
+      "kind": "trousers",
+      "name": "NEW FIT Trouser",
+      "price": 39.5
+     },
+     {
+      "kind": "sport",
+      "name": "NEW FIT Sport Top",
+      "price": 41.5
+     },
+     {
+      "kind": "sport",
+      "name": "Sports Shorts",
+      "price": 24
+     },
+     {
+      "kind": "hat",
+      "name": "Bucket Hat (Size XS only)",
+      "price": 19
+     },
+     {
+      "kind": "hat",
+      "name": "NEW Bucket Hat with Toggle",
+      "price": 14.5
+     }
+    ]
    },
    "nzqa": null,
    "campus": {
@@ -38674,6 +40895,73 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "The School Uniform Co.",
+    "url": "https://www.schooluniform.co.nz/collections/silverdale-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Silverdale School - Short Sleeve Polo Shirt",
+      "price": 36
+     },
+     {
+      "kind": "longTop",
+      "name": "Silverdale School - Long Sleeve Polo Shirt",
+      "price": 39
+     },
+     {
+      "kind": "warm",
+      "name": "Silverdale School - Polar Fleece Jumper",
+      "price": 55
+     },
+     {
+      "kind": "hat",
+      "name": "Silverdale School - Beanie",
+      "price": 16
+     },
+     {
+      "kind": "hat",
+      "name": "Silverdale School - Sunhat",
+      "price": 16.5
+     },
+     {
+      "kind": "skort",
+      "name": "Silverdale School - Girls Culottes Black",
+      "price": 38
+     },
+     {
+      "kind": "trousers",
+      "name": "Silverdale School - Girls Long Pants Black",
+      "price": 34
+     },
+     {
+      "kind": "shorts",
+      "name": "Silverdale School - Cargo Shorts Black",
+      "price": 34
+     },
+     {
+      "kind": "trousers",
+      "name": "Silverdale School - Cargo Pants Black",
+      "price": 38
+     },
+     {
+      "kind": "socks",
+      "name": "Silverdale School - Girls Tights Black - Columbine",
+      "price": 20
+     },
+     {
+      "kind": "socks",
+      "name": "Silverdale School - Knee High Socks Black (1 Pair) Merino",
+      "price": 15
+     },
+     {
+      "kind": "socks",
+      "name": "Silverdale School - Ankle Socks Black (3 Pairs)",
+      "price": 18
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 3.12,
@@ -39083,6 +41371,68 @@
     ],
     "teachers": null,
     "destinations": []
+   },
+   "uniformShop": {
+    "shop": "NZ Uniforms",
+    "url": "https://stjohns-mairangibay.nzuniforms.com/",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "socks",
+      "name": "Bunnell Under The Knee Sock Black",
+      "price": 24
+     },
+     {
+      "kind": "longTop",
+      "name": "St John's School Mairangi Bay Long Sleeve Polo",
+      "price": 45
+     },
+     {
+      "kind": "shortTop",
+      "name": "St John's School Mairangi Bay Short Sleeve Polo",
+      "price": 40
+     },
+     {
+      "kind": "sport",
+      "name": "St John's School Mairangi PE Polo Sky/Navy Kids",
+      "price": 50
+     },
+     {
+      "kind": "dress",
+      "name": "St John's School Mairangi Bay Summer Dress",
+      "price": 80
+     },
+     {
+      "kind": "dress",
+      "name": "St John's School Mairangi Bay Winter Dress",
+      "price": 80
+     },
+     {
+      "kind": "sport",
+      "name": "St John's School Mairangi Bay PE Shorts Navy",
+      "price": 35
+     },
+     {
+      "kind": "shorts",
+      "name": "St John's School Mairangi Bay School Short Midnight Navy",
+      "price": 55
+     },
+     {
+      "kind": "skort",
+      "name": "St John's School Mairangi Bay Culotte Navy",
+      "price": 55
+     },
+     {
+      "kind": "warm",
+      "name": "St John's School Mairangi Bay Fleece Navy",
+      "price": 55
+     },
+     {
+      "kind": "hat",
+      "name": "St John's School Mairangi Bay Bucket Hat",
+      "price": 20
+     }
+    ]
    },
    "nzqa": null,
    "campus": {
@@ -39495,6 +41845,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": null,
    "teachers": [
@@ -39982,6 +42333,78 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "The School Uniform Co.",
+    "url": "https://www.schooluniform.co.nz/collections/st-leos-catholic-primary-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "longTop",
+      "name": "St Leo's School - Girls - Long Sleeve Polo Shirt",
+      "price": 40
+     },
+     {
+      "kind": "shortTop",
+      "name": "St Leo's School - Girls - Short Sleeve Polo Shirt",
+      "price": 37
+     },
+     {
+      "kind": "skort",
+      "name": "St Leo's School - Culottes",
+      "price": 43
+     },
+     {
+      "kind": "longTop",
+      "name": "St Leo's School - Boys - Long Sleeve Polo Shirt",
+      "price": 40
+     },
+     {
+      "kind": "shortTop",
+      "name": "St Leo's School - Boys - Short Sleeve Polo Shirt",
+      "price": 37
+     },
+     {
+      "kind": "warm",
+      "name": "St Leo's School - Polar Fleece Jumper",
+      "price": 57
+     },
+     {
+      "kind": "hat",
+      "name": "St Leo's School - Sunhat",
+      "price": 16.5
+     },
+     {
+      "kind": "shorts",
+      "name": "School Cargo Shorts - Navy",
+      "price": 34
+     },
+     {
+      "kind": "trousers",
+      "name": "St Leo's - Cargo Pants - Terms 2 & 3 ONLY",
+      "price": 38
+     },
+     {
+      "kind": "socks",
+      "name": "Girls Tights Black",
+      "price": 20
+     },
+     {
+      "kind": "socks",
+      "name": "Girls Tights Navy",
+      "price": 20
+     },
+     {
+      "kind": "socks",
+      "name": "Knee High Socks Black (1 Pair) Merino",
+      "price": 15
+     },
+     {
+      "kind": "socks",
+      "name": "Knee High Socks Navy (1 Pair) Merino",
+      "price": 15
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 0.59,
@@ -40392,6 +42815,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": null,
    "teachers": [
@@ -40811,6 +43235,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 0.92,
@@ -41292,6 +43717,63 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "Argyle Schoolwear",
+    "url": "https://www.argyleonline.co.nz/shop/rodney/stanmore-bay-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Polo (Size 16)",
+      "price": 40
+     },
+     {
+      "kind": "shortTop",
+      "name": "NEW Polo",
+      "price": 40
+     },
+     {
+      "kind": "warm",
+      "name": "Polar Fleece",
+      "price": 64.5
+     },
+     {
+      "kind": "jacket",
+      "name": "Rain Jacket",
+      "price": 54.5
+     },
+     {
+      "kind": "shorts",
+      "name": "NEW FIT Short (Sizes 2-4 & 8-10)",
+      "price": 44.5
+     },
+     {
+      "kind": "shorts",
+      "name": "Shorts (Sizes 6 & 12-Adults S)",
+      "price": 44.5
+     },
+     {
+      "kind": "skort",
+      "name": "NEW FIT Skort (Sizes 2-10)",
+      "price": 49.5
+     },
+     {
+      "kind": "skort",
+      "name": "Skort (Sizes 12-16)",
+      "price": 49.5
+     },
+     {
+      "kind": "sport",
+      "name": "Sport Shorts (Optional Summer Uniform)",
+      "price": 32.5
+     },
+     {
+      "kind": "hat",
+      "name": "Bucket Hat",
+      "price": 18.5
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 3.25,
@@ -41740,6 +44222,68 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "NZ Uniforms",
+    "url": "https://sunnybrae.nzuniforms.com/",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Sunnybrae Normal School SS Polo",
+      "price": 40
+     },
+     {
+      "kind": "longTop",
+      "name": "Sunnybrae Normal School LS Polo",
+      "price": 45
+     },
+     {
+      "kind": "skort",
+      "name": "Sunnybrae Normal School Skort",
+      "price": 45
+     },
+     {
+      "kind": "shorts",
+      "name": "Sunnybrae Normal School Short",
+      "price": 45
+     },
+     {
+      "kind": "trousers",
+      "name": "Sunnybrae Normal School Trouser",
+      "price": 50
+     },
+     {
+      "kind": "warm",
+      "name": "Sunnybrae Normal School Fleece",
+      "price": 60
+     },
+     {
+      "kind": "jacket",
+      "name": "Sunnybrae Normal School Jacket",
+      "price": 65
+     },
+     {
+      "kind": "sport",
+      "name": "Sunnybrae Normal School PE Tee",
+      "price": 40
+     },
+     {
+      "kind": "hat",
+      "name": "Sunnybrae Normal School Bucket Hat",
+      "price": 20
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Quarter Socks White",
+      "price": 16
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Quarter Socks Black",
+      "price": 16
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 2.74,
@@ -42144,6 +44688,53 @@
     "care": [],
     "teachers": null,
     "destinations": []
+   },
+   "uniformShop": {
+    "shop": "Argyle Schoolwear",
+    "url": "https://www.argyleonline.co.nz/shop/north-shore/sunnynook-primary-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Polo Shirt",
+      "price": 40.5
+     },
+     {
+      "kind": "warm",
+      "name": "Polar Fleece",
+      "price": 65
+     },
+     {
+      "kind": "skort",
+      "name": "NEW FIT Skort - please check size chart (Sizes 2 &10- 2)",
+      "price": 43
+     },
+     {
+      "kind": "skort",
+      "name": "Skort (all other sizes)",
+      "price": 44.5
+     },
+     {
+      "kind": "shorts",
+      "name": "NEW FIT Short - please check size chart (Sizes 4 & Adults S)",
+      "price": 28.5
+     },
+     {
+      "kind": "shorts",
+      "name": "Shorts (all other sizes)",
+      "price": 29.5
+     },
+     {
+      "kind": "trousers",
+      "name": "NEW FIT Trouser (Optional)",
+      "price": 48
+     },
+     {
+      "kind": "hat",
+      "name": "Slouch Hat",
+      "price": 15.5
+     }
+    ]
    },
    "nzqa": null,
    "campus": {
@@ -42632,6 +45223,63 @@
     "care": [],
     "teachers": null,
     "destinations": []
+   },
+   "uniformShop": {
+    "shop": "My School Uniform",
+    "url": "https://myschooluniform.nz/collections/takapuna-normal-intermediate-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Short Sleeve Polo Shirt (Pre-Order 2027)",
+      "price": 45
+     },
+     {
+      "kind": "longTop",
+      "name": "Long Sleeve Polo Shirt (Pre-Order 2027)",
+      "price": 48
+     },
+     {
+      "kind": "warm",
+      "name": "Quarter Zip Jumper (Pre-Order 2027)",
+      "price": 70
+     },
+     {
+      "kind": "jacket",
+      "name": "Softshell Jacket",
+      "price": 85
+     },
+     {
+      "kind": "shorts",
+      "name": "School Short",
+      "price": 40
+     },
+     {
+      "kind": "skort",
+      "name": "School Skort",
+      "price": 45
+     },
+     {
+      "kind": "trousers",
+      "name": "School Trousers",
+      "price": 45
+     },
+     {
+      "kind": "sport",
+      "name": "PE Tee",
+      "price": 44
+     },
+     {
+      "kind": "sport",
+      "name": "PE Short",
+      "price": 35
+     },
+     {
+      "kind": "socks",
+      "name": "School Socks - 3 Pack",
+      "price": 18
+     }
+    ]
    },
    "nzqa": null,
    "campus": {
@@ -43301,6 +45949,93 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "My School Uniform",
+    "url": "https://myschooluniform.nz/collections/takapuna-primary-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Short Sleeve Polo Shirt (Uniform)",
+      "price": 37
+     },
+     {
+      "kind": "longTop",
+      "name": "Long Sleeve Polo Shirt (Uniform)",
+      "price": 40
+     },
+     {
+      "kind": "skort",
+      "name": "Skort (Uniform)",
+      "price": 40
+     },
+     {
+      "kind": "shorts",
+      "name": "School Short (Uniform)",
+      "price": 40
+     },
+     {
+      "kind": "trousers",
+      "name": "Trousers (Uniform)",
+      "price": 45
+     },
+     {
+      "kind": "warm",
+      "name": "Fleece 1/2 Zip Jumper (Uniform)",
+      "price": 61
+     },
+     {
+      "kind": "other",
+      "name": "Puffer Vest (Optional)",
+      "price": 65
+     },
+     {
+      "kind": "jacket",
+      "name": "Rain Jacket (Optional)",
+      "price": 61
+     },
+     {
+      "kind": "jacket",
+      "name": "Softshell Jacket (Optional)",
+      "price": 75
+     },
+     {
+      "kind": "sport",
+      "name": "Sports Tee (TPS sports teams ONLY)",
+      "price": 45
+     },
+     {
+      "kind": "sport",
+      "name": "Sports Short (TPS sports teams ONLY)",
+      "price": 27
+     },
+     {
+      "kind": "sport",
+      "name": "Sports Skort (TPS sports teams ONLY)",
+      "price": 30
+     },
+     {
+      "kind": "hat",
+      "name": "Bucket Hat",
+      "price": 15
+     },
+     {
+      "kind": "hat",
+      "name": "Beanie (Optional)",
+      "price": 15
+     },
+     {
+      "kind": "socks",
+      "name": "School Socks -Single Pair",
+      "price": 6.5
+     },
+     {
+      "kind": "socks",
+      "name": "School Socks - 3Pack",
+      "price": 18
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 2.23,
@@ -43743,6 +46478,63 @@
     ],
     "teachers": null,
     "destinations": []
+   },
+   "uniformShop": {
+    "shop": "My School Uniform",
+    "url": "https://myschooluniform.nz/collections/target-road-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Short Sleeve Polo Shirt",
+      "price": 32
+     },
+     {
+      "kind": "longTop",
+      "name": "Long Sleeve Polo Shirt",
+      "price": 36
+     },
+     {
+      "kind": "shorts",
+      "name": "School Short",
+      "price": 30
+     },
+     {
+      "kind": "skort",
+      "name": "School Skort",
+      "price": 45
+     },
+     {
+      "kind": "trousers",
+      "name": "School Trouser",
+      "price": 40
+     },
+     {
+      "kind": "trousers",
+      "name": "Trackpant",
+      "price": 45
+     },
+     {
+      "kind": "warm",
+      "name": "Hoodie",
+      "price": 65
+     },
+     {
+      "kind": "jacket",
+      "name": "Softshell Jacket",
+      "price": 75
+     },
+     {
+      "kind": "hat",
+      "name": "Beanie",
+      "price": 15
+     },
+     {
+      "kind": "hat",
+      "name": "Bucket Hat",
+      "price": 15
+     }
+    ]
    },
    "nzqa": null,
    "campus": {
@@ -44341,6 +47133,83 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "NZ Uniforms",
+    "url": "https://torbay.nzuniforms.com/",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Torbay School SS Polo Light Blue/Black/Yellow",
+      "price": 40
+     },
+     {
+      "kind": "longTop",
+      "name": "Torbay School LS Polo LightBlue/Black/Yellow",
+      "price": 45
+     },
+     {
+      "kind": "skort",
+      "name": "Term1 School Skort",
+      "price": 35
+     },
+     {
+      "kind": "trousers",
+      "name": "Torbay School Pants Black Kids",
+      "price": 40
+     },
+     {
+      "kind": "warm",
+      "name": "Torbay School Fleece",
+      "price": 55
+     },
+     {
+      "kind": "sport",
+      "name": "Torbay School PE Tee Black/Yellow/Blue",
+      "price": 45
+     },
+     {
+      "kind": "sport",
+      "name": "Torbay School PE Singlet Black/Yellow/Blue",
+      "price": 40
+     },
+     {
+      "kind": "sport",
+      "name": "Torbay School Sport Hoodie Black",
+      "price": 60
+     },
+     {
+      "kind": "hat",
+      "name": "Torbay School Bucket Hat Black",
+      "price": 15.5
+     },
+     {
+      "kind": "shorts",
+      "name": "Term1 School Short Black",
+      "price": 35
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Quarter Socks Navy",
+      "price": 16
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Quarter Socks White",
+      "price": 16
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Ankle Sock Navy",
+      "price": 22
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Ankle Sock White",
+      "price": 22
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 2.54,
@@ -44812,6 +47681,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 1.4,
@@ -45206,6 +48076,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 2.01,
@@ -45716,6 +48587,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 3.2,
@@ -46437,6 +49309,98 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "NZ Uniforms",
+    "url": "https://wairauinterm.nzuniforms.com/",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Wairau Intermediate Polo Navy",
+      "price": 55
+     },
+     {
+      "kind": "warm",
+      "name": "Wairau Intermediate Hoodie Navy",
+      "price": 85
+     },
+     {
+      "kind": "jacket",
+      "name": "Wairau Intermediate Softshell Jacket",
+      "price": 95
+     },
+     {
+      "kind": "skirt",
+      "name": "Wairau Intermediate Girls Skirt",
+      "price": 65
+     },
+     {
+      "kind": "shorts",
+      "name": "Wairau Intermediate School Short",
+      "price": 55
+     },
+     {
+      "kind": "trousers",
+      "name": "Wairau Intermediate School Trackpant Navy",
+      "price": 60
+     },
+     {
+      "kind": "sport",
+      "name": "Wairau Intermediate PE Tee Navy",
+      "price": 45
+     },
+     {
+      "kind": "sport",
+      "name": "Wairau Intermediate School PE Short",
+      "price": 40
+     },
+     {
+      "kind": "sport",
+      "name": "Wairau Intermediate House Tee - AROHA",
+      "price": 50
+     },
+     {
+      "kind": "sport",
+      "name": "Wairau Intermediate House Tee - WAIRUA",
+      "price": 50
+     },
+     {
+      "kind": "sport",
+      "name": "Wairau Intermediate House Tee - WHAKAARO",
+      "price": 50
+     },
+     {
+      "kind": "sport",
+      "name": "Wairau Intermediate House Tee - MANAWA",
+      "price": 50
+     },
+     {
+      "kind": "trousers",
+      "name": "Wairau Intermediate Midnight Navy Cargo Pant",
+      "price": 60
+     },
+     {
+      "kind": "hat",
+      "name": "Wairau Intermediate Bucket Hat",
+      "price": 20
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Under The Knee Socks [2 Pack] Navy",
+      "price": 18
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Ankle Sock Navy",
+      "price": 22
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Tights Cotton Navy",
+      "price": 18
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 5.79,
@@ -46814,6 +49778,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 1.62,
@@ -47154,6 +50119,63 @@
     ],
     "teachers": null,
     "destinations": []
+   },
+   "uniformShop": {
+    "shop": "Argyle Schoolwear",
+    "url": "https://www.argyleonline.co.nz/shop/rodney/whangaparaoa-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Polo Shirt",
+      "price": 47.5
+     },
+     {
+      "kind": "shortTop",
+      "name": "Summer Polo Shirt",
+      "price": 48.5
+     },
+     {
+      "kind": "jacket",
+      "name": "NEW Rain Jacket",
+      "price": 59.5
+     },
+     {
+      "kind": "warm",
+      "name": "Fleece Jacket",
+      "price": 71.5
+     },
+     {
+      "kind": "dress",
+      "name": "Dress",
+      "price": 80
+     },
+     {
+      "kind": "skort",
+      "name": "NEW Skort",
+      "price": 56.5
+     },
+     {
+      "kind": "shorts",
+      "name": "NEW FIT Short (Sizes 2 & 6-12 & 16)",
+      "price": 49.5
+     },
+     {
+      "kind": "shorts",
+      "name": "Shorts (all other sizes)",
+      "price": 49.5
+     },
+     {
+      "kind": "trousers",
+      "name": "NEW FIT Cargo Pants (Sizes 2, 6-12)",
+      "price": 59.5
+     },
+     {
+      "kind": "trousers",
+      "name": "Cargo Pants (Sizes 4,14 & Adult Small)",
+      "price": 59.5
+     }
+    ]
    },
    "nzqa": null,
    "campus": {
@@ -47805,6 +50827,68 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "Argyle Schoolwear",
+    "url": "https://www.argyleonline.co.nz/shop/auckland/whenuapai-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Years 0-6 Polo Shirt",
+      "price": 41.5
+     },
+     {
+      "kind": "shortTop",
+      "name": "NEW Yr 7-8 Polo",
+      "price": 48
+     },
+     {
+      "kind": "sport",
+      "name": "Years 5-8 PE Top (Compulsory Yr 7-8)",
+      "price": 42.5
+     },
+     {
+      "kind": "warm",
+      "name": "Fleece Jacket",
+      "price": 65
+     },
+     {
+      "kind": "jacket",
+      "name": "Rain Jacket",
+      "price": 58
+     },
+     {
+      "kind": "skort",
+      "name": "NEW FIT Skort (Sizes 2-14)",
+      "price": 47.5
+     },
+     {
+      "kind": "skort",
+      "name": "Skort (Sizes 16 & 18)",
+      "price": 47.5
+     },
+     {
+      "kind": "shorts",
+      "name": "NEW FIT Short (Sizes 2 - Adults L)",
+      "price": 39.5
+     },
+     {
+      "kind": "shorts",
+      "name": "Shorts (Sizes Adults XL)",
+      "price": 39.5
+     },
+     {
+      "kind": "hat",
+      "name": "Bucket Hat",
+      "price": 19.5
+     },
+     {
+      "kind": "hat",
+      "name": "Cap",
+      "price": 16.5
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 3.03,
@@ -48338,6 +51422,83 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "NZ Uniforms",
+    "url": "https://willowpark.nzuniforms.com/",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "hat",
+      "name": "Willow Park School Bucket Hat Navy",
+      "price": 22
+     },
+     {
+      "kind": "sport",
+      "name": "Willow Park School Sport Polo Navy/Lime",
+      "price": 45
+     },
+     {
+      "kind": "sport",
+      "name": "Willow Park School Sport Singlet Navy/Lime",
+      "price": 45
+     },
+     {
+      "kind": "hat",
+      "name": "Willow Park School Beanie Navy",
+      "price": 18
+     },
+     {
+      "kind": "hat",
+      "name": "Willow Park School Wide Brim Hat Navy",
+      "price": 22
+     },
+     {
+      "kind": "shortTop",
+      "name": "Willow Park School Polo SS Navy/Lime",
+      "price": 40
+     },
+     {
+      "kind": "longTop",
+      "name": "Willow Park School Polo LS Navy/Lime",
+      "price": 45
+     },
+     {
+      "kind": "warm",
+      "name": "Willow Park School Zip Hoodie Navy",
+      "price": 70
+     },
+     {
+      "kind": "trousers",
+      "name": "Willow Park School Trackpant Navy",
+      "price": 60
+     },
+     {
+      "kind": "shorts",
+      "name": "Willow Park School Short Navy",
+      "price": 45
+     },
+     {
+      "kind": "skort",
+      "name": "Willow Park School Skort Navy",
+      "price": 40
+     },
+     {
+      "kind": "sport",
+      "name": "Willow Park School Sport Short Navy",
+      "price": 35
+     },
+     {
+      "kind": "sport",
+      "name": "Willow Park School Sport Skort Navy",
+      "price": 40
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Ankle Sock Navy",
+      "price": 22
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 2.45,
@@ -48651,6 +51812,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 0.49,
@@ -49104,6 +52266,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 2.41,
@@ -49490,6 +52653,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 1.61,
@@ -50014,6 +53178,78 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": {
+    "shop": "Argyle Schoolwear",
+    "url": "https://www.argyleonline.co.nz/shop/auckland/marina-view-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Short Sleeve Polo",
+      "price": 44.5
+     },
+     {
+      "kind": "shortTop",
+      "name": "Unisex Yr7-8 Shirt (all other sizes)",
+      "price": 53
+     },
+     {
+      "kind": "longTop",
+      "name": "Long Sleeve Polo",
+      "price": 48
+     },
+     {
+      "kind": "warm",
+      "name": "Sweatshirt (Sizes 4-Adults S)",
+      "price": 64
+     },
+     {
+      "kind": "warm",
+      "name": "Sweatshirt (Sizes 12 & M)",
+      "price": 64
+     },
+     {
+      "kind": "jacket",
+      "name": "Rain Jacket",
+      "price": 69
+     },
+     {
+      "kind": "skort",
+      "name": "NEW FIT Skort",
+      "price": 50
+     },
+     {
+      "kind": "shorts",
+      "name": "NEW FIT Shorts",
+      "price": 38.5
+     },
+     {
+      "kind": "trousers",
+      "name": "NEW FIT Trouser",
+      "price": 45.5
+     },
+     {
+      "kind": "hat",
+      "name": "Cap",
+      "price": 22
+     },
+     {
+      "kind": "hat",
+      "name": "Slouch Hat",
+      "price": 17.5
+     },
+     {
+      "kind": "sport",
+      "name": "NEW FIT Sports Top (Years 7 & 8)",
+      "price": 55
+     },
+     {
+      "kind": "sport",
+      "name": "Sports Shorts (Years 7-8)",
+      "price": 33
+     }
+    ]
+   },
    "nzqa": null,
    "campus": {
     "hectares": 4.26,
@@ -50524,6 +53760,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 3.54,
@@ -50858,6 +54095,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 1.69,
@@ -51179,6 +54417,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": {
     "litnum": [
      {
@@ -51728,6 +54967,35 @@
       },
       "quote": "Bus Fare (to and from school) per year $500-600 approx.",
       "url": "https://wgpcollege.ibcdn.nz/media/2026_06_23_wgp-2027-fees-updated.pdf"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 400,
+      "max": 600,
+      "per": "once",
+      "basis": "child",
+      "asOf": 2027,
+      "note": {
+       "zh": "整套校服约价",
+       "en": "Approximate cost of a full uniform"
+      },
+      "quote": "Uniform Fees $400-$600 approx.",
+      "url": "https://wgpcollege.ibcdn.nz/media/2026_06_23_wgp-2027-fees-updated.pdf"
+     },
+     {
+      "item": "stationery",
+      "years": null,
+      "amount": 50,
+      "per": "year",
+      "basis": "child",
+      "asOf": 2027,
+      "note": {
+       "zh": "文具约价",
+       "en": "Approximate"
+      },
+      "quote": "Stationery $50 approx.",
+      "url": "https://wgpcollege.ibcdn.nz/media/2026_06_23_wgp-2027-fees-updated.pdf"
      }
     ],
     "uniform": {
@@ -51901,6 +55169,123 @@
     "care": [],
     "teachers": null,
     "destinations": []
+   },
+   "uniformShop": {
+    "shop": "NZ Uniforms",
+    "url": "https://whangaparaoacollege.nzuniforms.com/",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Whangaparaoa College SS Blouse White",
+      "price": 55
+     },
+     {
+      "kind": "shortTop",
+      "name": "Whangaparaoa College SS Shirt White",
+      "price": 55
+     },
+     {
+      "kind": "skirt",
+      "name": "Whangaparaoa College Skirt Midnight Navy",
+      "price": 75
+     },
+     {
+      "kind": "skirt",
+      "name": "Whangaparaoa College Long Skirt Midnight Navy",
+      "price": 85
+     },
+     {
+      "kind": "shorts",
+      "name": "Whangaparaoa College Short Fitted Midnight Navy",
+      "price": 60
+     },
+     {
+      "kind": "shorts",
+      "name": "Whangaparaoa College Short Midnight Navy",
+      "price": 55
+     },
+     {
+      "kind": "trousers",
+      "name": "Whangaparaoa College Trouser Midnight Navy",
+      "price": 75
+     },
+     {
+      "kind": "trousers",
+      "name": "Whangaparaoa College Trouser Fitted Midnight Navy",
+      "price": 75
+     },
+     {
+      "kind": "blazer",
+      "name": "Whangaparaoa College Fitted Blazer Navy/Light Blue/White",
+      "price": 180
+     },
+     {
+      "kind": "blazer",
+      "name": "Whangaparaoa College Blazer Navy/Light Blue/White",
+      "price": 180
+     },
+     {
+      "kind": "warm",
+      "name": "Whangaparaoa College Jersey Navy/Mid Blue/Green",
+      "price": 110
+     },
+     {
+      "kind": "jacket",
+      "name": "Whangaparaoa College Jacket Navy",
+      "price": 110
+     },
+     {
+      "kind": "sport",
+      "name": "Whangaparaoa College PE Tee",
+      "price": 45
+     },
+     {
+      "kind": "sport",
+      "name": "Whangaparaoa College PE Shorts",
+      "price": 40
+     },
+     {
+      "kind": "sport",
+      "name": "Whangaparaoa College Multi Sport T-Shirt Sky/Green",
+      "price": 45
+     },
+     {
+      "kind": "sport",
+      "name": "Whangaparaoa College B-Ball Rev Singlet Sky/Navy",
+      "price": 75
+     },
+     {
+      "kind": "sport",
+      "name": "Whangaparaoa College Hockey/Lacrosse Skort Navy/Green",
+      "price": 49
+     },
+     {
+      "kind": "sport",
+      "name": "Whangaparaoa College Multi-Sport Spanks Navy/Green",
+      "price": 55
+     },
+     {
+      "kind": "sport",
+      "name": "Whangaparaoa College Multi-Sport Short Navy/Green",
+      "price": 50
+     },
+     {
+      "kind": "sport",
+      "name": "Whangaparaoa College Rugby Blitz Short Navy/Green",
+      "price": 48
+     },
+     {
+      "kind": "sport",
+      "name": "Whangaparaoa College Netball Dress Navy/Sky/Green",
+      "price": 75
+     },
+     {
+      "kind": "socks",
+      "name": "Whangaparaoa College Foldover Sock Apple/Navy",
+      "price": 18
+     }
+    ]
    },
    "nzqa": {
     "ueY13": [
@@ -52338,6 +55723,28 @@
     "care": [],
     "teachers": null,
     "destinations": []
+   },
+   "uniformShop": {
+    "shop": "NZ Uniforms",
+    "url": "https://hpps.nzuniforms.com/",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "warm",
+      "name": "Hobsonville Point Primary Hoodie Navy",
+      "price": 50
+     },
+     {
+      "kind": "sport",
+      "name": "Hobsonville Point Primary PE Polo Blue",
+      "price": 45
+     },
+     {
+      "kind": "socks",
+      "name": "Bunnell Quarter Socks White",
+      "price": 16
+     }
+    ]
    },
    "nzqa": null,
    "campus": {
@@ -52817,6 +56224,73 @@
     ],
     "teachers": null,
     "destinations": []
+   },
+   "uniformShop": {
+    "shop": "Argyle Schoolwear",
+    "url": "https://www.argyleonline.co.nz/shop/rodney/gulf-harbour-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Polo Shirt",
+      "price": 41.5
+     },
+     {
+      "kind": "warm",
+      "name": "NEW Pullover",
+      "price": 65
+     },
+     {
+      "kind": "warm",
+      "name": "Pullover (Sizes 8.10.12 & Adults S)",
+      "price": 59.5
+     },
+     {
+      "kind": "jacket",
+      "name": "Rain Jacket",
+      "price": 58.5
+     },
+     {
+      "kind": "hat",
+      "name": "Slouch Hat",
+      "price": 21
+     },
+     {
+      "kind": "skort",
+      "name": "NEW FIT Skort",
+      "price": 50
+     },
+     {
+      "kind": "shorts",
+      "name": "Shorts",
+      "price": 44.5
+     },
+     {
+      "kind": "trousers",
+      "name": "Cargo Pants (Size 2)",
+      "price": 49.5
+     },
+     {
+      "kind": "trousers",
+      "name": "NEW FIT Cargo Pants (all other sizes)",
+      "price": 49.5
+     },
+     {
+      "kind": "hat",
+      "name": "Beanie",
+      "price": 24
+     },
+     {
+      "kind": "sport",
+      "name": "Year 4-6 Sports Top",
+      "price": 38.5
+     },
+     {
+      "kind": "sport",
+      "name": "Years 4-6 Sports Shorts",
+      "price": 30.5
+     }
+    ]
    },
    "nzqa": null,
    "campus": {
@@ -53342,6 +56816,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 2.63,
@@ -53795,6 +57270,63 @@
     ],
     "teachers": null,
     "destinations": []
+   },
+   "uniformShop": {
+    "shop": "Argyle Schoolwear",
+    "url": "https://www.argyleonline.co.nz/shop/north-shore/oteha-valley-school",
+    "retrieved": "2026-12-25",
+    "items": [
+     {
+      "kind": "shortTop",
+      "name": "Short Sleeve Polo",
+      "price": 44
+     },
+     {
+      "kind": "longTop",
+      "name": "Long Sleeve Polo Shirt",
+      "price": 47.5
+     },
+     {
+      "kind": "warm",
+      "name": "Polar Fleece Jacket",
+      "price": 78
+     },
+     {
+      "kind": "jacket",
+      "name": "Rain Jacket",
+      "price": 60
+     },
+     {
+      "kind": "skort",
+      "name": "NEW FIT Skort (Sizes 2-12 & 16)",
+      "price": 46
+     },
+     {
+      "kind": "skort",
+      "name": "Skort (Sizes 14 & 18)",
+      "price": 46
+     },
+     {
+      "kind": "shorts",
+      "name": "NEW FIT Shorts",
+      "price": 50.5
+     },
+     {
+      "kind": "trousers",
+      "name": "NEW FIT Trouser",
+      "price": 52.5
+     },
+     {
+      "kind": "hat",
+      "name": "Beanie",
+      "price": 19.5
+     },
+     {
+      "kind": "hat",
+      "name": "Bucket Hat (Adjustable)",
+      "price": 19.5
+     }
+    ]
    },
    "nzqa": null,
    "campus": {
@@ -54597,6 +58129,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": {
     "litnum": [
      {
@@ -55083,6 +58616,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": null,
    "campus": {
     "hectares": 2.27,
@@ -55691,6 +59225,7 @@
     "teachers": null,
     "destinations": []
    },
+   "uniformShop": null,
    "nzqa": {
     "ueY13": [
      {

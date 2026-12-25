@@ -81,8 +81,8 @@ export default function MapView({ rows, state, set }: ViewProps & { rows: Row[] 
       button.onkeydown=e=>{if(e.key==='Escape') popup.remove()}
       return new Marker({element:button}).setLngLat(pos).addTo(m)
     })
-    // 正在看某校学区时，筛选变化不移动视野
-    if(ids && ids!==fitted.current && !(zoneOf && zoneById.has(zoneOf))) m.fitBounds(bounds,{padding:70,maxZoom:14,duration:0})
+    // 正在看某所学校时，筛选变化不移动视野
+    if(ids && ids!==fitted.current && !zoneOf) m.fitBounds(bounds,{padding:70,maxZoom:14,duration:0})
     fitted.current=ids
     // 移除元素不会触发 mouseleave，需手动清除
     return ()=>{setHover(null); popup.remove(); markers.forEach(marker=>marker.remove()); buttons.current.clear()}
@@ -124,13 +124,19 @@ export default function MapView({ rows, state, set }: ViewProps & { rows: Row[] 
     return ()=>{marker.remove()}
   },[pin])
   useEffect(()=>{
-    const z = zoneOf ? zoneById.get(zoneOf) : null
-    if (!z) return
-    const box = new LngLatBounds()
-    z.geometry.coordinates.forEach(p=>p[0].forEach(c=>box.extend(c)))
+    const s = zoneOf ? schoolById.get(zoneOf) : null
+    if (!s) return
+    const z = zoneById.get(s.id)
+    const box = new LngLatBounds().extend([s.lng,s.lat])
+    z?.geometry.coordinates.forEach(p=>p[0].forEach(c=>box.extend(c)))
     // 给左上角的说明面板留位置：宽屏让左边，窄屏让上边
     const wide = host.current!.clientWidth>800
-    map.current!.fitBounds(box,{padding:{top:wide?70:230,left:wide?350:30,right:30,bottom:wide?50:80},duration:0})
+    map.current!.fitBounds(box,{padding:{top:wide?70:230,left:wide?350:30,right:30,bottom:wide?50:80},maxZoom:z?22:14,duration:0})
+    // 圈出这所学校；被筛选隐藏时也能看到位置
+    const ring = document.createElement('span')
+    ring.className = 'pointer-events-none size-10 rounded-full border-4 border-accent'
+    const marker = new Marker({element:ring}).setLngLat([s.lng,s.lat]).addTo(map.current!)
+    return ()=>{marker.remove()}
   },[zoneOf])
   const one = zoneOf ? schoolById.get(zoneOf) : null
   const later = (z?:Zone) => z?.properties.effective && z.properties.effective>today ? t(l(`新边界 ${z.properties.effective} 生效`,`New boundary from ${z.properties.effective}`)) : ''
@@ -148,7 +154,7 @@ export default function MapView({ rows, state, set }: ViewProps & { rows: Row[] 
     </div>
     <section aria-live="polite" className="max-h-80 max-w-sm space-y-1 overflow-auto rounded-xl bg-surface p-3">
       {one && <div className="flex items-start justify-between gap-3">
-        <p className="py-2"><strong>{one.name}</strong> {zoneById.has(one.id)?t(l('的学区','enrolment zone')):t(l('有学区，但官方文件没有给出边界，请看学校网站。','has a zone, but the official file has no boundary. Check the school website.'))} <span className="text-muted">{later(zoneById.get(one.id))}</span></p>
+        <p className="py-2"><strong>{one.name}</strong> {zoneById.has(one.id)?t(l('的学区','enrolment zone')):!one.zoned?t(l('没有学区，不按住址限制招生。','has no enrolment zone, so home address does not limit enrolment.')):t(l('有学区，但官方文件没有给出边界，请看学校网站。','has a zone, but the official file has no boundary. Check the school website.'))} <span className="text-muted">{later(zoneById.get(one.id))}</span></p>
         <button className={clear} onClick={()=>set({zoneOf:null})}>{t(l('清除','Clear'))}</button>
       </div>}
       {!pin ? <>

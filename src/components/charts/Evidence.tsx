@@ -6,7 +6,7 @@ import type {School,SummaryKey,BandKey,AttainmentKey,EroLevel,NzqaKey} from '../
 import {FeedbackTags,SERIES} from '../shared'
 import {Reviews} from '../Reviews'
 import {Bars} from './Bars'
-import {Costs,Life} from './Profile'
+import {Costs,Life,UniformShop} from './Profile'
 import {Trend,exams} from './Trend'
 
 export function Link({url,label,children}:{url?:string|null,label?:string,children:ReactNode}){
@@ -127,7 +127,8 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
         {list.some(s=>s.profile) && <>
           {section(t(l('费用','Costs')))}
           <tr><td colSpan={n} className="p-2 text-muted">{t(l('取自学校官网，每条都能点开来源，悬停可看原文。“–”表示官网上没找到，不等于不收。价格会变，报名前请向学校确认。这里只列本地学生（公民和居民）的花费；公立学校不收学费。','From school websites. Each item links to its source; hover for the original text. “–” means we found nothing on the website, not that it is free. Prices change, so check with the school. Costs are for domestic students (citizens and residents), who pay no tuition at state schools.'))}</td></tr>
-          {metric('donation')}
+          {metric('donation')}{metric('uniformSet')}
+          {list.some(s=>s.uniformShop) && row(t(l('校服网店标价','Uniform shop prices')),s=><UniformShop s={s}/>,t(l('每件的标价，悬停可看具体商品。来自学校校服供应商的公开网店，已去掉鞋、书包、二手和清仓商品。','Listed price per item; hover for the products. From the public online shop of the school’s uniform supplier, leaving out shoes, bags, second-hand and clearance items.')))}
           {COST_KEYS.filter(k=>list.some(s=>s.profile?.costs.some(c=>c.item===k))).map(k=>row(t(COST_LABEL[k]),s=><Costs s={s} item={k}/>))}
           {section(t(l('学校生活','School life')))}
           {row(t(l('校服','Uniform')),s=><Life s={s} k="uniform"/>)}

@@ -109,6 +109,11 @@ npm run data:build
 
 没有公开的每校数据（2026-12-25 查过）：正常出勤率（教育部拒绝披露）、毕业生去各大学的人数、班级人数、教师流动率。
 
+## 17. 校服网店标价（每年 1 月开学前）
+
+`npm run data:uniforms && npm run data:build`，约 2 分钟。学校与网店的对应表在 `scripts/fetch-uniforms.mjs`，换供应商时改这里；NZ Uniforms 的学校名录在它的 Find Your School 页，注意外地有同名学校。School Uniform Co. 限制访问频率，脚本会排队慢读。Kindo（要登录）和 The Warehouse（人机验证）不读；OfficeMax MySchool 的文具清单要先填学生资料，也不读。
+“基本三件”的口径在 `metrics.ts` 的 `uniformSet`，商品归类在 `build-data.mjs` 的 `UNIFORM_KINDS`；更新后抽查归类。学校自己写的整套约价放在 `official-lists.json` 的 `schoolStated`。
+
 ## 11. ERO 新版与旧版评级
 - 新版（2026 年第 2 学期起）直接给 14 项级别，`npm run data:ero` 会自动解析，不用手工处理。学校换了新版报告后，会自动从旧版榜移到新版榜。
 - 旧版（2025 年至 2026 年 5 月的 School Report）用固定句式，由 `src/lib/metrics.ts` 的 `OLD_WORDING` 换算成 1–4 级。更早的 Evaluation Report 没有统一句式，不换算。

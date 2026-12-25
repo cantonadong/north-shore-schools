@@ -98,8 +98,8 @@ test('URL 往返一致；非法参数回落默认值', () => {
   for (const level of LEVELS) expect(fromQuery(toQuery(at(level)))).toEqual(at(level))
   expect(fromQuery('')).toEqual(defaults)
   expect(fromQuery('sort=constructor:up&min=__proto__:1&areas=x&w=1-2')).toEqual({ ...defaults, areas: [] })
-  // 无学区（30）或不属于该学段（1482）的学校不能作为学区焦点
-  for (const id of [30, 1482]) expect(fromQuery(`level=secondary&zoneof=${id}`).zoneOf).toBeNull()
+  // 无学区的学校（30）也能在地图上定位；不属于该学段的（1482）不能
+  expect([30, 1482].map((id) => fromQuery(`level=secondary&zoneof=${id}`).zoneOf)).toEqual([30, null])
   expect(WEIGHT_KEYS).toHaveLength(17)
   // 旧链接只有 12 或 13 项权重
   for (const old of ['0-0-0-0-15-35-10-0-40-0-0-0', '0-0-0-0-15-35-10-0-40-0-0-0-0'])

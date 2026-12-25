@@ -54,6 +54,9 @@ export interface Profile {
   teachers: (Cited & { count: number; asOf?: number | null }) | null
   destinations: (Cited & Bi)[]
 }
+export type UniformKind = 'shortTop' | 'longTop' | 'shorts' | 'skort' | 'skirt' | 'dress' | 'trousers' | 'warm' | 'jacket' | 'blazer' | 'hat' | 'socks' | 'sport' | 'other'
+/** 校服网店的公开标价（每件，新西兰元） */
+export interface UniformShop { shop: string; url: string; retrieved: string; items: { kind: UniformKind; name: string; price: number }[] }
 export interface Point { year: number; value: number; source: string; url: string; cohort?: number }
 export interface School {
   id: number; name: string; stage: Stage; type: string; years: [number, number] | null
@@ -68,6 +71,7 @@ export interface School {
   attainment: Partial<Record<AttainmentKey, Point[]>> | null
   nzqa: Partial<Record<NzqaKey, NzqaPoint[]>> | null
   profile: Profile | null
+  uniformShop: UniformShop | null
   /** 校园面积（公顷），按 OpenStreetMap 边界计算 */
   campus: { hectares: number; url: string } | null
   /** 历年教师人数 head 和折合全职人数 ftte（2014 年起），不含临时代课 */

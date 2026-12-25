@@ -1,7 +1,7 @@
 // 所有指标、标签与评分口径。UI 只从这里取，不自行计算。
 import { schools } from './data'
 import { type L, type Lang, l } from './i18n'
-import type { Area, AttainmentKey, Band, BandKey, ClubKind, Cost, CostItem, CostPer, District, EroKey, EroLevel, FacilityKey, Feedback, Level, NzqaKey, School, Stage, SummaryKey, ThemeKey } from './types'
+import type { Area, AttainmentKey, Band, BandKey, ClubKind, Cost, CostItem, CostPer, District, EroKey, EroLevel, FacilityKey, Feedback, Level, NzqaKey, School, Stage, SummaryKey, ThemeKey, UniformKind } from './types'
 
 export const LEVEL_LABEL: Record<Level, L> = { primary: l('小学', 'Primary'), intermediate: l('初中', 'Intermediate'), secondary: l('高中', 'Secondary'), specialist: l('特教', 'Specialist') }
 export const levelOf = (s: School): Level => (s.stage === 'composite' ? 'secondary' : s.stage)
@@ -184,6 +184,17 @@ const yearly = (s: School, item: CostItem, pick: (list: Cost[]) => Cost[] = (x) 
 export const schoolPays = (s: School) =>
   // 参加政府捐款替代计划的学校不能向家长要捐款（学校营地除外），是真正的 0
   s.donations.startsWith('Donations should not') ? 0 : yearly(s, s.authority === 'integrated' ? 'total' : 'donation', (x) => x.filter((c) => c.basis === 'child'))
+export const UNIFORM_KIND_LABEL: Record<UniformKind, L> = {
+  shortTop: l('短袖上衣', 'Short-sleeve top'), longTop: l('长袖上衣', 'Long-sleeve top'), shorts: l('短裤', 'Shorts'), skort: l('裙裤', 'Skort or culottes'), skirt: l('裙子', 'Skirt'), dress: l('连衣裙', 'Dress'), trousers: l('长裤', 'Trousers'),
+  warm: l('保暖上衣', 'Warm top'), jacket: l('外套', 'Jacket'), blazer: l('西装外套', 'Blazer'), hat: l('帽子', 'Hat'), socks: l('袜子', 'Socks or tights'), sport: l('运动服', 'Sports kit'), other: l('其他', 'Other'),
+}
+export const UNIFORM_KINDS = Object.keys(UNIFORM_KIND_LABEL) as UniformKind[]
+/** 基本三件：短袖上衣、下装（短裤、裙裤或裙子）、保暖上衣各一件，取网店最低标价；缺一件就不算 */
+export const uniformSet = (s: School) => {
+  const cheapest = (...kinds: UniformKind[]) => s.uniformShop?.items.filter((i) => kinds.includes(i.kind)).sort((a, b) => a.price - b.price)[0]
+  const set = [cheapest('shortTop'), cheapest('shorts', 'skort', 'skirt'), cheapest('warm')]
+  return set.every((x) => x !== undefined) ? set : null
+}
 /** 可以按“官网写明有”筛选的项目 */
 export type HasKey = 'pool' | 'gym' | 'lunch' | 'afterCare'
 export const HAS_LABEL: Record<HasKey, L> = { pool: l('泳池', 'Pool'), gym: l('体育馆', 'Gym'), lunch: l('可以订或买午餐', 'Lunch to order or buy'), afterCare: l('课后托管', 'After-school care') }
@@ -283,7 +294,7 @@ export const eqiFit = fitLine(eligible.map((s) => [s.eqi!, latest(s, 'l3')!.valu
 export const vsExpected = (s: School) =>
   s.eqi !== null && latest(s, 'l3') && !smallCohort(s) ? latest(s, 'l3')!.value - (eqiFit.intercept + eqiFit.slope * s.eqi) : null
 
-export type MetricKey = 'donation' | 'perTeacher' | 'teachers' | AttainmentKey | NzqaKey | BandKey | 'landPer' | 'basics' | 'eroMean' | 'eroOld' | 'eroBoth' | 'l3Trend' | 'vsExpected' | 'eqi' | 'roll' | 'intlPct' | 'rollGrowth' | 'yearSize' | 'voice'
+export type MetricKey = 'donation' | 'uniformSet' | 'perTeacher' | 'teachers' | AttainmentKey | NzqaKey | BandKey | 'landPer' | 'basics' | 'eroMean' | 'eroOld' | 'eroBoth' | 'l3Trend' | 'vsExpected' | 'eqi' | 'roll' | 'intlPct' | 'rollGrowth' | 'yearSize' | 'voice'
 export interface Metric {
   key: MetricKey
   label: L
@@ -345,6 +356,7 @@ export const METRICS: Metric[] = [
   { key: 'perTeacher', label: l('每位老师对应学生数', 'Students per teacher'), short: l('生师比', 'Per teacher'), group: 'context', levels: ['primary', 'intermediate', 'secondary'], better: 0, scale: null, get: perTeacher, format: (v) => v.toFixed(1), hint: l('在校人数除以折合全职的教师人数，两者取同一年。越小，老师相对越充足。这不是班级人数：不是每位老师都带班。高中分科教学，数字通常比小学低，宜在同类学校之间比较。区域巡回辅导老师的牵头学校不计算。', 'Roll divided by full-time-equivalent teachers in the same year. Lower means more teachers per student. This is not class size, because not every teacher takes a class. Secondary schools teach by subject and usually have lower figures, so compare similar schools. Not calculated for lead schools of the regional learning and behaviour service.') },
   { key: 'landPer', label: l('人均校园面积', 'Campus area per student'), short: l('人均面积', 'Area each'), group: 'context', levels: [], better: 0, scale: null, get: (s) => (s.campus && s.roll ? (s.campus.hectares * 1e4) / s.roll : null), format: (v) => `${Math.round(v)} m²`, hint: l('校园占地（含操场和建筑）除以在校人数。边界来自 OpenStreetMap，由志愿者绘制，只作大致比较。', 'Site area, including fields and buildings, divided by roll. Boundaries are drawn by OpenStreetMap volunteers, so treat this as approximate.') },
   { key: 'donation', label: l('一个孩子一年交给学校的钱', 'Paid to the school per child per year'), short: l('一年交费', 'Yearly cost'), group: 'context', levels: ['primary', 'intermediate', 'secondary'], better: 0, scale: null, get: schoolPays, format: dollars, hint: l('来自学校官网；各年级不同时取最高的，不含校服、文具和营地。普通公立学校只有捐款，自愿交。特色公立学校还有必交的校产费，所以只用学校写明的全年总额。参加政府捐款替代计划的学校不能要捐款，记 0。只按家庭收取或没有公布的显示“–”。', 'From the school website; the highest if year levels differ. Excludes uniform, stationery and camps. Ordinary state schools only ask for a voluntary donation. State integrated schools also charge compulsory attendance dues, so only their stated yearly total is used. Schools in the government donations scheme may not ask, so they show 0. Schools that charge per family or publish no figure show “–”.') },
+  { key: 'uniformSet', label: l('校服基本三件', 'Basic uniform, three items'), short: l('校服三件', 'Uniform'), group: 'context', levels: ['primary', 'intermediate', 'secondary'], better: 0, scale: null, get: (s) => uniformSet(s)?.reduce((a, x) => a + x.price, 0) ?? null, format: dollars, hint: l('短袖上衣、下装（短裤、裙裤或裙子）和保暖上衣各一件，按学校校服网店的最低标价相加，方便各校对比。实际通常要多买几件换洗，还有帽子、鞋袜和运动服，花费会更高。网店没有公开标价，或三件不全的，显示“–”。', 'One short-sleeve top, one bottom (shorts, skort or skirt) and one warm top, at the lowest listed price in the school’s uniform shop, so schools can be compared. You will usually need spares, plus a hat, shoes, socks and sports kit, so expect to spend more. Shown as “–” if the shop lists no prices or lacks one of the three.') },
   { key: 'intlPct', label: l('国际生占比', 'International students'), short: l('国际生', 'Intl'), group: 'context', levels: [], better: 0, scale: null, get: (s) => (s.roll && s.international !== null ? (100 * s.international) / s.roll : null), format: pct, hint: l('国际付费学生占在校人数的比例。', 'International fee-paying students as a share of the roll.') },
 ]
 export const metricsFor = (level: Level) => METRICS.filter((m) => !m.levels.length || m.levels.includes(level))

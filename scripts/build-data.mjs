@@ -1,4 +1,4 @@
-﻿// 合并 data/sources + data/manual → src/data/schools.json，并做一致性校验。校验失败即退出非零，不产出坏数据。
+// 合并 data/sources + data/manual → src/data/schools.json，并做一致性校验。校验失败即退出非零，不产出坏数据。
 import { readFile } from 'node:fs/promises'
 import { areaOf, authorityOf, boardOf, districtOf, ERO_AREAS, FEEDBACK_FROM, path, readJson, writeJson } from './config.mjs'
 
@@ -13,6 +13,7 @@ const campus = await readJson(path('data/sources/campus.json'))
 const teachers = await readJson(path('data/sources/teachers.json'))
 const profiles = await readJson(path('data/manual/profiles.json'), { retrieved: '', schools: {} })
 const official = await readJson(path('data/manual/official-lists.json'))
+const uniforms = await readJson(path('data/sources/uniforms.json'), { retrieved: '', schools: {} })
 const feedbackFile = await readJson(path('data/manual/feedback.json'), { retrieved: '', records: [] })
 const errors = []
 const ids = new Set(directory.records.map((r) => r.School_Id))
@@ -128,7 +129,24 @@ function withOfficial(id) {
   if (pool && !p.facilities.some((f) => f.key === 'pool')) p.facilities.push({ key: 'pool', note: { zh: `${pool.type === 'indoor' ? '室内' : '室外'}泳池（Sport NZ 名单）`, en: `${pool.type === 'indoor' ? 'Indoor' : 'Outdoor'} pool (Sport NZ list)` }, year: null, quote: pool.quote, url: pools.url })
   if (freeLunch.schools[id] && !p.lunch.some((x) => x.kind === 'free')) p.lunch.unshift({ kind: 'free', note: { zh: '政府免费午餐计划', en: 'Government lunch programme' }, quote: freeLunch.schools[id], url: freeLunch.url })
   if (room) { const [y, q] = room.end.split('Q'); p.facilities.push({ key: 'building', note: { zh: `获批新建 ${room.rooms} 间教室，预计 ${y} 年第 ${q} 季度完工`, en: `${room.rooms} new classrooms funded, due Q${q} ${y}` }, year: null, quote: room.quote, url: growth.url }) }
+  for (const c of official.schoolStated[id] ?? []) p.costs.push(c)
   return p
+}
+/** 校服网店的商品按名称归类；鞋、书包、文具、二手、清仓和教职工商品不算校服 */
+const SKIP_ITEM = /shoe|sandal|skechers|mckinlays|clarks|backpack|jan ?sport|string bag|laundry|elastic|scrunch|headband|self shine|second ?hand|clearance|old stock|discontinued|special|staff|undershirt|undergarment|thermal|faitaga/i
+const UNIFORM_KINDS = [
+  ['socks', /sock|tights/i], ['hat', /\b(?:hat|cap|beanie|sunhat)\b/i], ['blazer', /blazer/i], ['other', /\b(?:tie|scarf|vest)\b/i],
+  ['shortTop', /daywear|^compulsory sports top/i],
+  ['sport', /\bp\.?e\b|sport|netball|basketball|b-ball|rugby|hockey|singlet|house t|performance/i],
+  ['warm', /fleece|sweatshirt|hoodie|jumper|pullover|cardigan|jersey|\bcrew\b/i], ['jacket', /jacket|raincoat/i],
+  ['longTop', /long sleeve|\bls\b/i], ['shortTop', /short sleeve|\bss\b|s\/s|polo|shirt|blouse|\btee\b/i],
+  ['skort', /skort|culotte/i], ['dress', /dress|tunic/i], ['skirt', /skirt/i], ['shorts', /\bshorts?\b/i], ['trousers', /trouser|pants?\b|bootleg/i],
+]
+function shopOf(id) {
+  const x = uniforms.schools[id]
+  if (!x) return null
+  const items = x.items.filter((i) => !SKIP_ITEM.test(i.name)).map((i) => ({ kind: UNIFORM_KINDS.find(([, re]) => re.test(i.name))?.[0] ?? 'other', name: i.name, price: i.price }))
+  return { shop: x.shop, url: x.url, retrieved: uniforms.retrieved, items }
 }
 /** 目录里登记的网址打不开（证书只对不带 www 的地址有效），换成能打开的 */
 const SITE_FIX = { 'www.forresthill.school.nz': 'https://forresthill.school.nz' }
@@ -161,7 +179,7 @@ const schools = directory.records.map((r) => {
     principal: r.Contact1_Name, phone: r.Telephone, email: r.Email, website: website(r.URL),
     opened: r.DateSchoolOpened?.slice(0, 4) ?? null,
     attainment: byId[r.School_Id] ?? null,
-    profile: withOfficial(r.School_Id),
+    profile: withOfficial(r.School_Id), uniformShop: shopOf(r.School_Id),
     nzqa: nzqa.schools[r.School_Id] ?? null, campus: campus.schools[r.School_Id] ?? null, teachers: teachers.schools[r.School_Id] ?? [],
     bands: bands[r.School_Id] ?? null,
     // 有新报告但档位还没人工提取：界面要说"待整理"，不能说"报告没写"

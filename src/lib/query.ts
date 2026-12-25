@@ -33,7 +33,7 @@ export interface State {
   weights: Weights
   /** 散点图选中的指标 */
   focus: MetricKey | null
-  /** 地图上要显示学区的学校 */
+  /** 地图上要定位的学校；有学区的同时显示学区 */
   zoneOf: number | null
   compare: number[]
   open: number | null
@@ -153,7 +153,7 @@ export function fromQuery(query: string): State {
   const w = (p.get('w') ?? '').split('-').map(Number)
   // 旧链接的权重少几项（12 或 13 项），补 0
   if (w.length === 12 || w.length === 13) w.push(...Array(WEIGHT_KEYS.length - w.length).fill(0))
-  const zoned = schoolById.get(Number(p.get('zoneof')))
+  const located = schoolById.get(Number(p.get('zoneof')))
   const ids = (p.get('compare') ?? '').split(',').map(Number).filter((n) => schoolById.has(n))
   return {
     view: oneOf(p.get('view'), ['rank', 'map', 'scatter', 'compare'], 'rank'),
@@ -170,7 +170,7 @@ export function fromQuery(query: string): State {
     dir: oneOf(dir, ['asc', 'desc'], base.dir),
     weights: w.length === WEIGHT_KEYS.length && w.every((n) => n >= 0 && n <= 100) ? (Object.fromEntries(WEIGHT_KEYS.map((k, i) => [k, weightKeysFor(level).includes(k) ? w[i] : 0])) as Weights) : base.weights,
     focus: usable(p.get('focus') ?? '') ? (p.get('focus') as MetricKey) : null,
-    zoneOf: zoned?.zoned && inLevel(zoned, level) ? zoned.id : null,
+    zoneOf: located && inLevel(located, level) ? located.id : null,
     compare: [...new Set(ids)].slice(0, MAX_COMPARE),
     open: Number(p.get('school')) || null,
   }

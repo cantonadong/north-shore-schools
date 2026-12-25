@@ -32,9 +32,9 @@ export function SchoolDrawer({state,set,toggleCompare,school:s,onClose}:ViewProp
         <button disabled={full} aria-pressed={selected} className="mt-3 min-h-10 rounded-lg bg-accent px-4 text-sm text-on-accent disabled:bg-sunken disabled:text-muted" onClick={()=>toggleCompare(s.id)}>
           {t(selected?l('移出对比','Remove from comparison'):full?l('已选满四所学校','Four schools selected'):l('加入对比','Add to comparison'))}
         </button>
-        {s.zoned && <button className="mt-3 ml-2 min-h-10 rounded-lg bg-sunken px-4 text-sm" onClick={()=>set({...(inLevel(s,state.level)?{}:switchLevel(levelOf(s))),view:'map',zoneOf:s.id,open:null})}>
-          {t(l('在地图上看学区','Show zone on map'))}
-        </button>}
+        <button className="mt-3 ml-2 min-h-10 rounded-lg bg-sunken px-4 text-sm" onClick={()=>set({...(inLevel(s,state.level)?{}:switchLevel(levelOf(s))),view:'map',zoneOf:s.id,open:null})}>
+          {t(s.zoned?l('在地图上看学区','Show zone on map'):l('在地图上查看','Show on map'))}
+        </button>
         {s.feedback && <button className="mt-3 ml-2 min-h-10 rounded-lg bg-sunken px-4 text-sm" onClick={()=>{const d=ref.current,row=d?.querySelector('#reviews');if(d&&row) d.scrollTop+=row.getBoundingClientRect().top-(d.querySelector('header')?.offsetHeight??0)}}>
           {t(l(`看 ${s.feedback.n} 条评价`,`Read ${s.feedback.n} comments`))}
         </button>}
