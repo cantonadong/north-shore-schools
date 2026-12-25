@@ -1,4 +1,6 @@
 import { concerns, ERO_KEYS, ERO_LABEL, ERO_LEVEL_LABEL, isSerious, mixedOf, tagLabel, tagsOf, THEME_LABEL } from '../lib/metrics'
+import { Star } from 'lucide-react'
+import { toggleFavorite, useFavorites } from '../lib/favorites'
 import { l, useI18n } from '../lib/i18n'
 import type { State } from '../lib/query'
 import type { School } from '../lib/types'
@@ -12,6 +14,19 @@ export interface ViewProps {
 
 /** 对比学校的固定颜色：按加入顺序，移除别的学校不会变色由 App 维护的 compare 顺序保证 */
 export const SERIES = ['var(--s1)', 'var(--s2)', 'var(--s3)', 'var(--s4)']
+
+/** 收藏星标；label = 同时显示文字 */
+export function FavoriteButton({ school: s, label = false }: { school: School; label?: boolean }) {
+  const { t } = useI18n()
+  const on = useFavorites().includes(s.id)
+  const action = t(on ? l(`取消收藏 ${s.name}`, `Remove ${s.name} from favourites`) : l(`收藏 ${s.name}`, `Add ${s.name} to favourites`))
+  return (
+    <button aria-label={action} title={action} aria-pressed={on} onClick={(e) => { e.stopPropagation(); toggleFavorite(s.id) }}
+      className={'inline-flex min-h-10 min-w-10 items-center justify-center gap-1.5 rounded-lg bg-sunken text-sm ' + (label ? 'px-4' : 'text-sea')}>
+      <Star size={18} aria-hidden className="text-sea" fill={on ? 'currentColor' : 'none'} />{label && t(on ? l('已收藏', 'Saved') : l('收藏', 'Save'))}
+    </button>
+  )
+}
 
 /** 潮位条：14 项 ERO 评级，柱高 = 档位（1–4），颜色深浅同步编码 */
 export function TideStrip({ school, height = 26, className = '' }: { school: School; height?: number; className?: string }) {

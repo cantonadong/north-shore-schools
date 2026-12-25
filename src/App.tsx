@@ -1,7 +1,8 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
-import { Moon, Sun, Link2, Info, SlidersHorizontal, Waves, X } from 'lucide-react'
+import { Moon, Sun, Link2, Info, SlidersHorizontal, Star, Waves, X } from 'lucide-react'
 import { dataset, schools, schoolById } from './lib/data'
 import { loadDetails } from './lib/details'
+import { useFavorites } from './lib/favorites'
 import { l, useI18n } from './lib/i18n'
 import { LEVELS, LEVEL_LABEL, LEVEL_YEARS, concerns, inLevel, metricsFor } from './lib/metrics'
 import { filterSchools, fromQuery, matchesText, MAX_COMPARE, rankSchools, switchLevel, toQuery, type State, type View } from './lib/query'
@@ -41,6 +42,8 @@ export default function App() {
   const [state,update] = useState(readState)
   const {view,level,compare,open} = state
   const [full,warn] = useState(false)
+  const favorites = useFavorites()
+  const [onlySaved,showSaved] = useState(false)
   const [dark,setDark] = useState(document.documentElement.dataset.theme==='dark')
   const [copied,feedback] = useState(false)
   const sheet = useRef<HTMLDialogElement>(null)
@@ -111,11 +114,13 @@ export default function App() {
   }
   const props = {state,set,toggleCompare}
   // 打开详情、加入对比不影响名单，不用重算
-  const deps = [state.q,level,state.upTo,state.areas,state.authority,state.gender,state.zone,state.report,state.noDonations,state.showLow,state.tags,state.has,state.min,state.max,state.sort,state.dir,state.weights]
-  const rows = useMemo(()=>rankSchools(filterSchools(schools,state),state),deps)
+  const deps = [state.q,level,state.upTo,state.areas,state.authority,state.gender,state.zone,state.report,state.noDonations,state.showLow,state.tags,state.has,state.min,state.max,state.sort,state.dir,state.weights,onlySaved,onlySaved && favorites]
+  // 看收藏时，自己收藏的“不推荐”学校也要显示
+  const rows = useMemo(()=>rankSchools(onlySaved?filterSchools(schools,{...state,showLow:true}).filter(s=>favorites.includes(s.id)):filterSchools(schools,state),state),deps)
   const active = activeFilters(state,t)
   /** 搜得到、但不在当前名单里的学校：在别的学段，或被筛掉了 */
-  const elsewhere = state.q.trim() ? schools.filter(s=>matchesText(s,state.q) && !rows.some(r=>r.school===s)).slice(0,8) : []
+  const savedElsewhere = onlySaved ? favorites.map(id=>schoolById.get(id)!).filter(s=>!rows.some(r=>r.school===s)) : []
+  const elsewhere = !onlySaved && state.q.trim() ? schools.filter(s=>matchesText(s,state.q) && !rows.some(r=>r.school===s)).slice(0,8) : []
   const low = filterSchools(schools,{...state,showLow:true}).filter(s=>concerns(s).length).length
   const tabs = {rank:l('排名','Ranking'),map:l('地图','Map'),scatter:l('背景与成绩','Context & results'),compare:l(`对比 (${compare.length})`,`Compare (${compare.length})`)}
   const copy = t(copied?l('已复制','Copied'):l('复制链接','Copy link'))
@@ -155,12 +160,14 @@ export default function App() {
         {(Object.keys(tabs) as View[]).map(k=><button key={k} aria-pressed={view===k} onClick={()=>set({view:k})} onPointerEnter={()=>preload(k)} onFocus={()=>preload(k)}
           className="flex-1 border-b-2 border-transparent px-1 text-muted aria-pressed:border-sea aria-pressed:font-semibold aria-pressed:text-sea md:flex-auto md:px-6">{t(tabs[k])}</button>)}
       </nav>
-      {view!=='compare' && <button className={controls+' bg-surface lg:hidden'} onClick={()=>{openSheet(true);sheet.current?.showModal()}}><SlidersHorizontal size={16}/>{filters} ({active.length})</button>}
+      {view!=='compare' && <div className="flex gap-2">
+      <button aria-pressed={onlySaved} onClick={()=>showSaved(!onlySaved)} className={controls+' bg-surface px-3 aria-pressed:bg-sea-soft aria-pressed:font-semibold aria-pressed:text-sea'}><Star size={16} fill={onlySaved?'currentColor':'none'} aria-hidden/>{t(l('只看收藏','Favourites'))} ({favorites.length})</button>
+      <button className={controls+' bg-surface lg:hidden'} onClick={()=>{openSheet(true);sheet.current?.showModal()}}><SlidersHorizontal size={16}/>{filters} ({active.length})</button></div>}
     </div>
     <div className={view==='compare'?'':'lg:grid lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-5'}>
       {view!=='compare' && <aside className="sticky top-3 hidden max-h-[calc(100dvh-1.5rem)] overflow-auto lg:block"><FilterPanel {...props}/></aside>}
       <main className="min-w-0">
-        {view!=='compare' && low>0 && <div className="mb-3 flex flex-wrap items-center justify-between gap-x-4 rounded-xl bg-surface px-4 py-2">
+        {view!=='compare' && !onlySaved && low>0 && <div className="mb-3 flex flex-wrap items-center justify-between gap-x-4 rounded-xl bg-surface px-4 py-2">
           <p>{t(state.showLow?l(`正在显示 ${low} 所不推荐的学校`,`Showing ${low} not recommended`):l(`已隐藏 ${low} 所不推荐的学校`,`${low} not recommended, hidden`))} <span className="text-xs text-muted">{t(l('依据官方数据：读写数、NCEA 或 ERO 评级偏低','Based on official data: low reading, writing and maths, NCEA or ERO results'))}</span></p>
           <button className="min-h-10 font-semibold text-sea underline underline-offset-4" onClick={()=>set({showLow:!state.showLow})}>{t(state.showLow?l('隐藏','Hide'):l('显示','Show'))}</button>
         </div>}
@@ -172,8 +179,12 @@ export default function App() {
           <p className="text-muted">{t(l('也符合搜索，但在其他学段或被筛掉了：','Also match your search, but are in another level or filtered out:'))}</p>
           <div className="flex flex-wrap gap-x-4">{elsewhere.map(s=><button key={s.id} className="min-h-10 text-left font-medium text-sea underline underline-offset-2" onClick={()=>set({open:s.id})}>{s.name}</button>)}</div>
         </div>}
+        {view!=='compare' && onlySaved && (!rows.length || savedElsewhere.length>0) && <div className="mb-3 rounded-xl bg-surface px-4 py-3">
+          <p className="text-muted">{t(!favorites.length?l('还没有收藏。点学校旁边的星标就能加进来，收藏只存在这台设备的浏览器里。','No favourites yet. Select the star beside a school to add it. Favourites are stored only in this browser.'):savedElsewhere.length?l('也收藏了，但在其他学段或被筛掉了：','Also saved, but in another level or filtered out:'):l('没有符合条件的收藏。','No matching favourites.'))}</p>
+          <div className="flex flex-wrap gap-x-4">{savedElsewhere.map(s=><button key={s.id} className="min-h-10 text-left font-medium text-sea underline underline-offset-2" onClick={()=>set({open:s.id})}>{s.name}</button>)}</div>
+        </div>}
         <Suspense fallback={<p>{t(l('加载中…','Loading…'))}</p>}>
-          {view==='rank'?<RankView {...props} rows={rows}/>:view==='map'?<MapView {...props} rows={rows}/>:view==='scatter'?<ScatterView {...props} rows={rows}/>:<CompareView {...props}/>}
+          {view==='rank'?(onlySaved && !rows.length?null:<RankView {...props} rows={rows}/>):view==='map'?<MapView {...props} rows={rows}/>:view==='scatter'?<ScatterView {...props} rows={rows}/>:<CompareView {...props}/>}
         </Suspense>
       </main>
     </div>

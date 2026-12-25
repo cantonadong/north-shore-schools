@@ -1,5 +1,6 @@
 import {useState} from 'react'
 import {schoolById,schools} from '../lib/data'
+import {useFavorites} from '../lib/favorites'
 import {l,useI18n} from '../lib/i18n'
 import {LEVELS,LEVEL_LABEL,concerns,inLevel,levelOf,metricsFor,metricByKey,smallCohort} from '../lib/metrics'
 import {matchesText,MAX_COMPARE} from '../lib/query'
@@ -14,6 +15,7 @@ export default function CompareView({state,set,toggleCompare}:ViewProps){
   const {t,lang}=useI18n()
   const [q,search]=useState('')
   const list=resolve(state.compare)
+  const saved=resolve(useFavorites()).filter(s=>inLevel(s,state.level)).slice(0,MAX_COMPARE)
   const level=state.level
   // 一贯制学校属于两个学段：优先用当前栏目的学段作共同口径
   const shared=[level,...LEVELS].find(k=>list.every(s=>inLevel(s,k)))
@@ -54,7 +56,7 @@ export default function CompareView({state,set,toggleCompare}:ViewProps){
   return <section className="min-w-0 space-y-4 text-sm">
     {mixed && <p>{t(l('不同学段的成绩不能直接比较。','Results across different school levels are not directly comparable.'))}</p>}
     {insights.length>0 && <div className="space-y-2"><h2 className="text-xl font-semibold">{t(l('一眼看差别','At a glance'))}</h2>{insights.map(line=><p key={line}>{line}</p>)}</div>}
-    {list.length<2 && <div className="flex flex-wrap gap-2">{sets.map(group=><button key={group[0].id+'-'+group.length} className="min-h-10 rounded-lg bg-sea-soft px-3 text-left" onClick={()=>set({compare:group.map(s=>s.id)})}>{group.map(s=>s.name).join(' · ')}</button>)}</div>}
+    {list.length<2 && <div className="flex flex-wrap gap-2">{saved.length>1 && <button className="min-h-10 rounded-lg bg-sea-soft px-3 text-left font-semibold" onClick={()=>set({compare:saved.map(s=>s.id)})}>★ {t(l('对比收藏：','Compare favourites: '))}{saved.map(s=>s.name).join(' · ')}</button>}{sets.map(group=><button key={group[0].id+'-'+group.length} className="min-h-10 rounded-lg bg-sea-soft px-3 text-left" onClick={()=>set({compare:group.map(s=>s.id)})}>{group.map(s=>s.name).join(' · ')}</button>)}</div>}
     {list.length<MAX_COMPARE && <details open={list.length<2}>
       <summary className="py-3 font-medium text-sea">{t(l('添加学校（最多四所）','Add schools (up to four)'))}</summary>
       <input type="search" value={q} onChange={e=>search(e.target.value)} aria-label={t(l('搜索学校','Search schools'))} placeholder={t(l('校名或街区','School or suburb'))} className="min-h-10 w-full rounded-lg bg-surface px-3"/>

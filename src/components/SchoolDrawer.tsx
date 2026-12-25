@@ -3,7 +3,7 @@ import {l,useI18n} from '../lib/i18n'
 import {concerns,inLevel,levelOf} from '../lib/metrics'
 import {MAX_COMPARE,switchLevel} from '../lib/query'
 import type {School} from '../lib/types'
-import type {ViewProps} from './shared'
+import {FavoriteButton,type ViewProps} from './shared'
 import {Evidence,Tags} from './charts/Evidence'
 
 /** 详情里的各节；id 对应 Evidence 的 sec-* */
@@ -45,6 +45,7 @@ export function SchoolDrawer({state,set,toggleCompare,school:s,onClose}:ViewProp
         <button disabled={full} aria-pressed={selected} className="min-h-10 rounded-lg bg-accent px-4 text-sm text-on-accent disabled:bg-sunken disabled:text-muted" onClick={()=>toggleCompare(s.id)}>
           {t(selected?l('移出对比','Remove from comparison'):full?l('已选满四所学校','Four schools selected'):l('加入对比','Add to comparison'))}
         </button>
+        <FavoriteButton school={s} label/>
         <button className={button} onClick={()=>set({...(inLevel(s,state.level)?{}:switchLevel(levelOf(s))),view:'map',zoneOf:s.id,open:null})}>
           {t(s.zoned?l('在地图上看学区','Show zone on map'):l('在地图上查看','Show on map'))}
         </button>

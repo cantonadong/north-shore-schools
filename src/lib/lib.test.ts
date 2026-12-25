@@ -5,6 +5,7 @@ import { schoolById, schools } from './data'
 import { basicsMean, concerns, eqiFit, eroBoth, eroMean, eroOld, latest, LEVELS, metricByKey, pointsOf, inLevel, isSerious, levelOf, mixedOf, PRESETS, recency, reportKind, rollGrowth, scoreOf, SERIOUS, SHARED_KEYS, sharedLevel, tagsOf, voice, VOICE_MEAN, vsExpected, WEIGHT_KEYS } from './metrics'
 import { defaults, filterSchools, fromQuery, matchesText, rankSchools, type State, switchLevel, toQuery } from './query'
 import { compactAreas, DISTRICT_KEYS, DISTRICTS_OF } from './metrics'
+import { parseFavorites } from './favorites'
 import { inZone, zoneById, zones } from './zones'
 
 const by = (id: number) => schoolById.get(id)!
@@ -71,6 +72,10 @@ test('小样本学校（TKKM）与缺数据学校没有名次，且排最后', (
   const firstNull = rows.findIndex((r) => r.rank === null)
   expect(rows.slice(firstNull).every((r) => r.rank === null)).toBe(true)
   expect(rankSchools(schools, { ...at('secondary'), sort: 'l3', dir: 'asc' })[0].rank).toBe(1)
+})
+test('收藏：去重，忽略坏数据和不存在的学校', () => {
+  expect(parseFavorites('[28,28,1492,1,"28",null]')).toEqual([28, 1492])
+  for (const bad of [null, '', '{', '{"a":1}', '5']) expect(parseFavorites(bad)).toEqual([])
 })
 test('搜索：忽略撇号、长音和词序', () => {
   expect(matchesText(by(1492), 'st johns')).toBe(true)
