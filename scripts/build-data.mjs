@@ -81,6 +81,15 @@ for (const [i, f] of feedbackFile.records.entries()) {
   src.n++
   if (!src.urls.includes(f.url)) src.urls.push(f.url)
 }
+// 逐条评价：正文（去掉人名的原文和译文）只在本机 data/private/，不进仓库；没有这个文件时页面只显示链接
+const texts = await readJson(path('data/private/review-text.json'), {})
+const reviews = {}
+for (const f of feedbackFile.records) {
+  const x = texts[f.id] ?? { lang: 'other', zh: '', en: '' }
+  ;(reviews[f.schoolId] ??= []).push({ id: f.id, site: f.site, url: f.url, date: f.date, role: f.role, sentiment: f.sentiment, themes: f.themes, lang: x.lang, zh: x.zh, en: x.en })
+}
+for (const v of Object.values(reviews)) v.sort((a, b) => b.date.localeCompare(a.date))
+const untold = feedbackFile.records.filter((f) => !texts[f.id])
 // “网友怎么说”：评论数变了就算过期，不显示，等重新概括
 const gists = await readJson(path('data/manual/feedback-gist.json'), {})
 const oldGists = []
@@ -147,5 +156,7 @@ const noRolls = schools.filter((s) => !s.rolls.length)
 if (noRolls.length) console.warn(`待办：没有历年人数的学校 ${noRolls.map((s) => s.id).join(', ')}（见 UPDATE.md 第 9 步）`)
 const c = (f) => schools.filter(f).length
 console.log(`输出 ${schools.length} 所：ERO 评级 ${c((s) => s.ero?.ratings)}，ERO 问答 ${c((s) => s.ero?.summary)}，ERO 达标档位 ${c((s) => s.bands?.reading?.band)}，NCEA ${c((s) => s.attainment)}，网友反馈 ${c((s) => s.feedback)}（${feedbackFile.records.length} 条）`)
+await writeJson(path('src/data/reviews.json'), reviews)
+if (untold.length) console.warn(`待办：${untold.length} 条评价还没有双语正文（见 UPDATE.md 第 10 步）`)
 if (oldGists.length) console.warn(`待办：网友反馈概括已过期 ${oldGists.join(', ')}（见 UPDATE.md 第 10 步）`)
 if (stale.length || unextracted.length) console.warn(`待办：报告已更新或未提取档位的学校 ${[...new Set([...stale, ...unextracted])].join(', ')}（让 Claude/Codex 按 UPDATE.md 第 3 步处理）`)

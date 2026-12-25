@@ -26,6 +26,11 @@ export interface Feedback {
   /** 由 AI 根据这些评论概括，不是原话；评论太少的学校没有 */
   gist: { zh: string; en: string } | null
 }
+/** 一条网友评价；正文已去掉人名，lang 是原文语言 */
+export interface Review {
+  id: string; site: string; url: string; date: string; role: string; sentiment: 1 | 0 | -1
+  themes: Partial<Record<ThemeKey, 1 | -1>>; lang: 'zh' | 'en' | 'other'; zh: string; en: string
+}
 export interface Point { year: number; value: number; source: string; url: string; cohort?: number }
 export interface School {
   id: number; name: string; stage: Stage; type: string; years: [number, number] | null

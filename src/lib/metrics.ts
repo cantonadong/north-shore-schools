@@ -197,6 +197,15 @@ export function tagsOf(s: School) {
   tagged.set(s, out)
   return out
 }
+/** 中立一行：够多人提到、但好坏两边都有且没有哪边能成标签的主题（严重反映除外，它们总是单独标出） */
+export function mixedOf(s: School) {
+  const taken = new Set(tagsOf(s).map((x) => x.key.replace('-', '')))
+  const least = Math.max(MIN_MENTIONS, MIN_SHARE * (s.feedback?.n ?? 0))
+  return THEME_KEYS.flatMap((k) => {
+    const [pos, neg] = s.feedback?.themes[k] ?? [0, 0]
+    return pos && neg && pos + neg >= least && !taken.has(k) && !SERIOUS.includes(k) ? [{ key: k, pos, neg }] : []
+  }).sort((a, b) => b.pos + b.neg - a.pos - a.neg)
+}
 const mass = (s: School) => weighted(s, (y) => y.all[0] + y.all[1] + y.all[2])
 const good = (s: School) => weighted(s, (y) => y.all[0] + y.all[1] / 2)
 const heard = schools.reduce((a, s) => ({ n: a.n + mass(s), good: a.good + good(s) }), { n: 0, good: 0 })

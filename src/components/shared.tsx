@@ -1,4 +1,4 @@
-import { concerns, ERO_KEYS, ERO_LABEL, ERO_LEVEL_LABEL, isSerious, tagLabel, tagsOf } from '../lib/metrics'
+import { concerns, ERO_KEYS, ERO_LABEL, ERO_LEVEL_LABEL, isSerious, mixedOf, tagLabel, tagsOf, THEME_LABEL } from '../lib/metrics'
 import { l, useI18n } from '../lib/i18n'
 import type { State } from '../lib/query'
 import type { School } from '../lib/types'
@@ -40,22 +40,35 @@ export function LowBadge({ school }: { school: School }) {
   return why.length ? <span title={why.map(t).join('; ')} className="rounded bg-sunken px-1.5 py-0.5 text-xs font-medium text-ink ring-1 ring-muted">{t(l('不推荐', 'Not recommended'))}</span> : null
 }
 
-/** 网友反馈标签：＋/！ 与文字同时表达正负面，不只靠颜色 */
+/** 网友反馈标签，分三行：好评、中立（条数和褒贬不一的主题）、差评。符号与文字同时表达正负面，不只靠颜色 */
 export function FeedbackTags({ school: s, each = Infinity }: { school: School; each?: number }) {
   const { t } = useI18n()
-  // 严重反映全部显示、排最前；其余好评、差评各取前几个，避免列表里只剩一边
   const all = tagsOf(s)
-  const tags = [...all.filter((x) => isSerious(x.key)), ...all.filter((x) => x.key[0] !== '-').slice(0, each), ...all.filter((x) => x.key[0] === '-' && !isSerious(x.key)).slice(0, each)]
-  if (!s.feedback || !tags.length) return null
+  const mixed = mixedOf(s).slice(0, each)
+  if (!s.feedback || !(all.length || mixed.length)) return null
+  const n = s.feedback.n
+  const chip = ({ key, count }: (typeof all)[number]) => (
+    <span key={key} title={t(l(`${n} 条匿名评论中有 ${count} 条这样说，未经核实`, `Said in ${count} of ${n} anonymous comments, unverified`))}
+      className={'rounded px-1.5 py-0.5 ' + (isSerious(key) ? 'bg-alert-soft font-semibold text-alert' : key[0] === '-' ? 'text-ink ring-1 ring-line ring-inset' : 'bg-sea-soft text-sea')}>
+      <span aria-hidden>{isSerious(key) ? '⚠\uFE0E ' : key[0] === '-' ? '! ' : '+ '}</span>{t(tagLabel(key))} {count}
+    </span>
+  )
+  const good = all.filter((x) => x.key[0] !== '-').slice(0, each)
+  // 严重反映全部显示、排最前
+  const bad = [...all.filter((x) => isSerious(x.key)), ...all.filter((x) => x.key[0] === '-' && !isSerious(x.key)).slice(0, each)]
+  const row = 'flex flex-wrap items-center gap-1'
   return (
-    <span className="flex flex-wrap items-center gap-1 text-xs text-muted">
-      <span>{t(l(`网友评论 ${s.feedback.n} 条`, `${s.feedback.n} online comments`))}</span>
-      {tags.map(({ key, count }) => (
-        <span key={key} title={t(l(`${s.feedback!.n} 条匿名评论中有 ${count} 条这样说，未经核实`, `Said in ${count} of ${s.feedback!.n} anonymous comments, unverified`))}
-          className={'rounded px-1.5 py-0.5 ' + (isSerious(key) ? 'bg-alert-soft font-semibold text-alert' : key[0] === '-' ? 'text-ink ring-1 ring-line ring-inset' : 'bg-sea-soft text-sea')}>
-          <span aria-hidden>{isSerious(key) ? '⚠\uFE0E ' : key[0] === '-' ? '! ' : '+ '}</span>{t(tagLabel(key))} {count}
-        </span>
-      ))}
+    <span className="flex flex-col gap-1 text-xs text-muted">
+      {good.length > 0 && <span className={row}>{good.map(chip)}</span>}
+      <span className={row}>
+        <span>{t(l(`网友评论 ${n} 条`, `${n} online comments`))}</span>
+        {mixed.map(({ key, pos, neg }) => (
+          <span key={key} title={t(l(`${pos} 条好评，${neg} 条差评，未经核实`, `${pos} positive, ${neg} negative, unverified`))} className="rounded bg-sunken px-1.5 py-0.5 text-ink">
+            <span aria-hidden>± </span>{t(l(`${THEME_LABEL[key].name.zh}褒贬不一`, `${THEME_LABEL[key].name.en}: mixed`))} {pos + neg}
+          </span>
+        ))}
+      </span>
+      {bad.length > 0 && <span className={row}>{bad.map(chip)}</span>}
     </span>
   )
 }

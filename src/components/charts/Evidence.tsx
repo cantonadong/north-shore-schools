@@ -4,6 +4,7 @@ import {l,Quote,useI18n} from '../../lib/i18n'
 import {AUTHORITY_LABEL,BAND_KEYS,BAND_LABEL,BAND_RANGE,ERO_KEYS,ERO_LABEL,ERO_LEVEL_LABEL,GENDER_LABEL,inLevel,latest,levelOf,metricByKey,RECENCY_TEXT,REPORT_LABEL,reportKind,sharedKeyOf,sharedLevel,smallCohort,tagsOf,THEME_KEYS,THEME_LABEL,STAGE_LABEL,SUMMARY_LABEL,type MetricKey} from '../../lib/metrics'
 import type {School,SummaryKey,BandKey,AttainmentKey,EroLevel} from '../../lib/types'
 import {FeedbackTags,SERIES} from '../shared'
+import {Reviews} from '../Reviews'
 import {Bars} from './Bars'
 import {Trend,exams} from './Trend'
 
@@ -114,6 +115,7 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
           {row(t(l('关键词','Keywords')),s=>tagsOf(s).length>0 ? <FeedbackTags school={s}/> : null,t(l('至少两条评论、且占该校评论一成以上说到，并且加权后一边多于另一边时，才列为关键词。霸凌、歧视和安全问题（打架、侵害、威胁、毒品等）例外：有一条就醒目标出。这类反映通常无法核实。数字是评论条数。','A keyword needs at least two comments and a tenth of the school’s total, with more weight on that side than the other. Bullying, discrimination and safety (fights, assault, threats, drugs) are the exception: a single report is enough and is highlighted. Such reports can rarely be verified. Numbers are comments.')))}
           {row(t(l('各主题正负条数','Themes, for and against')),s=>s.feedback && Object.keys(s.feedback.themes).length>0 ? <ul>{THEME_KEYS.filter(k=>s.feedback!.themes[k]).map(k=><li key={k} className="flex justify-between gap-2"><span>{t(THEME_LABEL[k].name)}</span><span className="tabular-nums whitespace-nowrap">+{s.feedback!.themes[k]![0]} / −{s.feedback!.themes[k]![1]}</span></li>)}</ul> : null)}
           {row(source,s=>s.feedback && <ul>{s.feedback.sources.map(x=><li key={x.site}>{x.site} · {x.n} {x.urls.slice(0,5).map((u,i)=><span key={u}><Link url={u} label={`${s.name}, ${x.site} ${i+1}`}>[{i+1}]</Link> </span>)}</li>)}</ul>)}
+          {drawer && <tr id="reviews" className="border-t border-line"><td colSpan={n} className="px-2 pt-3"><h4 className="font-semibold">{t(l('逐条评价','Every comment'))}</h4><p className="mt-1 text-xs text-muted">{t(l('从新到旧。人名已隐去，中英文互译由 AI 完成，内容未经核实。','Newest first. Names removed, translated by AI, unverified.'))}</p><Reviews school={list[0]}/></td></tr>}
         </>}
         {section(t(l('背景','Background')))}
         {row(source,s=><Link url={profile(s)}>{t(l('教育部目录','Education Counts'))}</Link>)}

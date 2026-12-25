@@ -35,6 +35,9 @@ export function SchoolDrawer({state,set,toggleCompare,school:s,onClose}:ViewProp
         {s.zoned && <button className="mt-3 ml-2 min-h-10 rounded-lg bg-sunken px-4 text-sm" onClick={()=>set({...(inLevel(s,state.level)?{}:switchLevel(levelOf(s))),view:'map',zoneOf:s.id,open:null})}>
           {t(l('在地图上看学区','Show zone on map'))}
         </button>}
+        {s.feedback && <button className="mt-3 ml-2 min-h-10 rounded-lg bg-sunken px-4 text-sm" onClick={()=>{const d=ref.current,row=d?.querySelector('#reviews');if(d&&row) d.scrollTop+=row.getBoundingClientRect().top-(d.querySelector('header')?.offsetHeight??0)}}>
+          {t(l(`看 ${s.feedback.n} 条评价`,`Read ${s.feedback.n} comments`))}
+        </button>}
       </header>
       <Evidence list={[s]}/>
     </div>

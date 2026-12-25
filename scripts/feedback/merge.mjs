@@ -5,7 +5,7 @@ import {createHash} from 'node:crypto'
 import {existsSync,readdirSync,readFileSync as r,writeFileSync as w} from 'node:fs'
 const S=process.argv[2],J=f=>JSON.parse(r(f,'utf8').replace(/^\uFEFF/,''))
 const more=existsSync(`${S}/extra-themes.json`)?J(`${S}/extra-themes.json`):{}
-const out=[],add=(x,o={})=>out.push({schoolId:x.schoolId,site:x.site,url:x.url,date:x.date,role:x.role??'unknown',sentiment:x.sentiment,themes:x.themes,text:x.text??x.summary??'',...o})
+const out=[],add=(x,o={})=>out.push({id:'',schoolId:x.schoolId,site:x.site,url:x.url,date:x.date,role:x.role??'unknown',sentiment:x.sentiment,themes:x.themes,text:x.text??x.summary??'',...o})
 // SchoolParrot：正负面用评论者打的星；主题取两份独立归类一致的（parrot-agree.mjs）
 const tag=new Map(Object.entries(J(`${S}/parrot-final.json`)))
 for(const x of J(S+'/parrot/items.json')){const t=tag.get(x.key);if(!t)throw new Error('missing '+x.key);if(!t.skip)add(x,{role:x.role.toLowerCase(),sentiment:x.stars>=4?1:x.stars<=2?-1:0,themes:t.themes})}
@@ -20,11 +20,11 @@ const seen=new Set(Object.keys(J('data/cache/feedback/reddit.json').items).map(t
 for(const f of ['rep-en','rep-zh'])if(existsSync(`${S}/${f}/result.json`))for(const x of J(`${S}/${f}/result.json`).records)if(!seen.has(thread(x.url))){add({...x,themes:{...x.themes,...more[`${x.url}|${x.schoolId}|${x.date}`]}});console.log('extra',x.site,x.schoolId,x.date,x.summary)}
 // 人工复核裁定：剔除或改判
 const review=J('data/manual/feedback-review.json').records,used=new Set()
-const final=out.flatMap(x=>{const id=createHash('sha1').update([x.schoolId,x.site,x.date,x.text].join('|')).digest('hex').slice(0,8),v=review[id];if(!v)return [x];used.add(id);return v.drop?[]:[{...x,sentiment:v.sentiment??x.sentiment,themes:{...x.themes,...v.themes}}]})
+const final=out.flatMap(y=>{const x={...y},id=x.id=createHash('sha1').update([x.schoolId,x.site,x.date,x.text].join('|')).digest('hex').slice(0,8),v=review[id];if(!v)return [x];used.add(id);return v.drop?[]:[{...x,sentiment:v.sentiment??x.sentiment,themes:{...x.themes,...v.themes}}]})
 console.log('复核裁定',Object.keys(review).length,'已套用',used.size)
 const keep=final.filter(x=>+x.date.slice(0,4)>=FEEDBACK_FROM).sort((a,b)=>a.schoolId-b.schoolId||a.site.localeCompare(b.site)||a.date.localeCompare(b.date))
 // 写“网友怎么说”时用的原文，只留在工作目录
-w(`${S}/gist-in.json`,JSON.stringify(keep.map(({schoolId,site,date,role,sentiment,themes,text})=>({schoolId,site,date,role,sentiment,themes,text}))))
+w(`${S}/gist-in.json`,JSON.stringify(keep.map(({id,schoolId,site,date,role,sentiment,themes,text})=>({id,schoolId,site,date,role,sentiment,themes,text}))))
 const n={};keep.forEach(x=>n[x.site]=(n[x.site]??0)+1)
 w('data/manual/feedback.json',`{\n "retrieved": "${new Date().toLocaleDateString('sv')}",\n "note": "公开网站评论的主题归纳；不含原文。sentiment 1 好评 0 中评 -1 差评；themes 1 正面 -1 负面",\n "records": [\n`+keep.map(({text,...x})=>'  '+JSON.stringify(x)).join(',\n')+'\n ]\n}\n')
 console.log('records',keep.length,'dropped old',final.length-keep.length,n)
