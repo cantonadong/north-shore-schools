@@ -148,18 +148,18 @@ export const THEME_LABEL: Record<ThemeKey, { name: L; pos: L; neg: L }> = {
   support: { name: l('学习支持', 'Learning support'), pos: l('支持到位', 'Good support'), neg: l('支持不足', 'Lacks support') },
   activities: { name: l('课外活动', 'Activities'), pos: l('活动丰富', 'Many activities'), neg: l('活动受差评', 'Activities criticised') },
   pastoral: { name: l('关怀与归属', 'Care and belonging'), pos: l('氛围友善', 'Friendly'), neg: l('缺少关怀', 'Lacks care') },
-  bullying: { name: l('霸凌', 'Bullying'), pos: l('霸凌少或处理得好', 'Little bullying or handled well'), neg: l('有人反映霸凌', 'Bullying reported') },
+  bullying: { name: l('霸凌', 'Bullying'), pos: l('霸凌少或处理得好', 'Little bullying or handled well'), neg: l('霸凌', 'Bullying') },
   behaviour: { name: l('纪律', 'Behaviour'), pos: l('纪律好', 'Good behaviour'), neg: l('纪律受差评', 'Behaviour concerns') },
   communication: { name: l('家校沟通', 'Communication'), pos: l('沟通顺畅', 'Good communication'), neg: l('沟通受差评', 'Poor communication') },
   leadership: { name: l('管理层', 'Leadership'), pos: l('管理受好评', 'Leadership praised'), neg: l('管理受差评', 'Leadership criticised') },
   facilities: { name: l('设施', 'Facilities'), pos: l('设施好', 'Good facilities'), neg: l('设施受差评', 'Facilities criticised') },
   fees: { name: l('费用', 'Costs'), pos: l('费用合理', 'Fair costs'), neg: l('费用偏高', 'High costs') },
   pressure: { name: l('学习压力', 'Pressure'), pos: l('压力适中', 'Manageable workload'), neg: l('压力大', 'High pressure') },
-  diversity: { name: l('多元与包容', 'Inclusion'), pos: l('多元包容', 'Inclusive'), neg: l('有人反映歧视', 'Discrimination reported') },
+  diversity: { name: l('多元与包容', 'Inclusion'), pos: l('多元包容', 'Inclusive'), neg: l('歧视', 'Discrimination') },
   settling: { name: l('新生适应与英语支持', 'Settling in and English support'), pos: l('插班适应好', 'Newcomers settle well'), neg: l('插班适应难', 'Hard for newcomers') },
   classroom: { name: l('班级与教室', 'Class set-up'), pos: l('班级安排受好评', 'Class set-up praised'), neg: l('班级安排受差评', 'Class set-up criticised') },
   community: { name: l('家长社区', 'Parent community'), pos: l('家长社区好', 'Strong community'), neg: l('家长社区受差评', 'Community criticised') },
-  safety: { name: l('校园安全', 'Safety'), pos: l('校园安全', 'Feels safe'), neg: l('有人反映安全问题', 'Safety concerns reported') },
+  safety: { name: l('校园安全', 'Safety'), pos: l('校园安全', 'Feels safe'), neg: l('安全问题', 'Safety concerns') },
 }
 export const THEME_KEYS = Object.keys(THEME_LABEL) as ThemeKey[]
 const newest = Math.max(0, ...schools.flatMap((s) => Object.keys(s.feedback?.years ?? {}).map(Number)))
