@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest'
 import { schoolById, schools } from './data'
-import { basicsMean, concerns, eqiFit, eroMean, latest, LEVELS, inLevel, levelOf, PRESETS, rollGrowth, scoreOf, vsExpected, WEIGHT_KEYS } from './metrics'
+import { basicsMean, concerns, eqiFit, eroMean, latest, LEVELS, inLevel, levelOf, PRESETS, rollGrowth, scoreOf, tagsOf, voice, VOICE_MEAN, vsExpected, WEIGHT_KEYS } from './metrics'
 import { defaults, filterSchools, fromQuery, rankSchools, type State, switchLevel, toQuery } from './query'
 import { inZone, zoneById, zones } from './zones'
 
@@ -86,7 +86,32 @@ test('URL 往返一致；非法参数回落默认值', () => {
   expect(fromQuery('sort=constructor:up&min=__proto__:1&areas=x&w=1-2')).toEqual({ ...defaults, areas: [] })
   // 无学区（30）或不属于该学段（1482）的学校不能作为学区焦点
   for (const id of [30, 1482]) expect(fromQuery(`level=secondary&zoneof=${id}`).zoneOf).toBeNull()
-  expect(WEIGHT_KEYS).toHaveLength(12)
+  expect(WEIGHT_KEYS).toHaveLength(13)
+  // 旧链接只有 12 项权重
+  expect(fromQuery('level=secondary&w=0-0-0-0-15-35-10-0-40-0-0-0').weights).toEqual(PRESETS.secondary[1].weights)
+  expect(fromQuery('tags=activities,-bullying,x').tags).toEqual(['activities', '-bullying'])
+})
+test('网友反馈：计数一致；标签至少两人；评论不足不给口碑分，综合分按平均口碑计', () => {
+  for (const s of schools) {
+    const f = s.feedback
+    if (!f) { expect(tagsOf(s)).toEqual([]); expect(voice(s)).toBeNull(); continue }
+    expect(f.pos + f.mixed + f.neg, s.name).toBe(f.n)
+    expect(f.sources.reduce((a, x) => a + x.n, 0), s.name).toBe(f.n)
+    expect(tagsOf(s).every((x) => x.count >= 2 && x.count <= f.n), s.name).toBe(true)
+    expect(voice(s) === null, s.name).toBe(f.n < 5)
+  }
+  const w = PRESETS.primary[0].weights
+  const quiet = schools.find((s) => voice(s) === null && scoreOf(s, w).value !== null)!
+  const without = scoreOf(quiet, { ...w, voice: 0 }).value!
+  const got = scoreOf(quiet, w).value!
+  expect((got - without) * (VOICE_MEAN - without)).toBeGreaterThanOrEqual(0)
+  // 只看口碑时，没有足够评论的学校不给分
+  expect(scoreOf(quiet, { ...PRESETS.specialist[0].weights, eroMean: 0, voice: 100 }).value).toBeNull()
+  // 官方数据缺项时，口碑占比仍是设定的比例
+  const share = w.voice / Object.values(w).reduce((a, b) => a + b, 0)
+  expect(got).toBeCloseTo(without * (1 - share) + VOICE_MEAN * share, 6)
+  const kept = filterSchools(schools, at('secondary', { tags: ['-bullying'] }))
+  expect(kept.some((s) => tagsOf(s).some((x) => x.key === '-bullying'))).toBe(false)
 })
 test('学区：目录标为有学区的学校都有边界或列入 missing；学校都在自己的学区内', () => {
   expect(schools.filter((s) => s.zoned && !zoneById.has(s.id)).map((s) => s.id).sort()).toEqual([...zones.missing].sort())

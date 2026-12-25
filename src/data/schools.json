@@ -3,7 +3,8 @@
   "rolls": 2026,
   "directory": "2026-12-25",
   "ero": "2026-12-25",
-  "attainment": "2026-12-25"
+  "attainment": "2026-12-25",
+  "feedback": "2026-12-25"
  },
  "schools": [
   {
@@ -272,6 +273,85 @@
    },
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 33,
+    "pos": 2,
+    "mixed": 0,
+    "neg": 31,
+    "from": "2023-08",
+    "to": "2026-11",
+    "themes": {
+     "bullying": [
+      0,
+      14
+     ],
+     "pastoral": [
+      2,
+      13
+     ],
+     "teaching": [
+      1,
+      12
+     ],
+     "academics": [
+      0,
+      3
+     ],
+     "behaviour": [
+      0,
+      13
+     ],
+     "facilities": [
+      0,
+      2
+     ],
+     "diversity": [
+      0,
+      3
+     ],
+     "activities": [
+      2,
+      1
+     ],
+     "pressure": [
+      0,
+      2
+     ],
+     "support": [
+      0,
+      3
+     ],
+     "communication": [
+      0,
+      2
+     ],
+     "leadership": [
+      0,
+      2
+     ],
+     "fees": [
+      0,
+      1
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 4,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/16li7rc/incident_unfolding_at_albany_bus_station_witness/",
+       "https://www.reddit.com/r/auckland/comments/1kd9q7c/moving_from_karaka_to_orewa/"
+      ]
+     },
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 29,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/orewa-college-59162"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/25/",
     "reportUrl": null,
@@ -569,6 +649,91 @@
    },
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 32,
+    "pos": 7,
+    "mixed": 2,
+    "neg": 23,
+    "from": "2021-05",
+    "to": "2026-09",
+    "themes": {
+     "behaviour": [
+      0,
+      13
+     ],
+     "academics": [
+      2,
+      5
+     ],
+     "diversity": [
+      1,
+      4
+     ],
+     "pastoral": [
+      6,
+      10
+     ],
+     "teaching": [
+      2,
+      8
+     ],
+     "support": [
+      0,
+      2
+     ],
+     "leadership": [
+      0,
+      7
+     ],
+     "facilities": [
+      0,
+      5
+     ],
+     "bullying": [
+      1,
+      6
+     ],
+     "communication": [
+      0,
+      1
+     ],
+     "activities": [
+      1,
+      0
+     ],
+     "pressure": [
+      0,
+      1
+     ],
+     "fees": [
+      0,
+      1
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 2,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/qlq58x/does_anyone_here_work_at_long_bay_college_im/"
+      ]
+     },
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 28,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/long-bay-college-58146"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 2,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/6979547f000000000a031d9b"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/27/",
     "reportUrl": null,
@@ -862,6 +1027,108 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 57,
+    "pos": 30,
+    "mixed": 8,
+    "neg": 19,
+    "from": "2021-02",
+    "to": "2026-12",
+    "themes": {
+     "teaching": [
+      5,
+      11
+     ],
+     "academics": [
+      13,
+      3
+     ],
+     "facilities": [
+      2,
+      0
+     ],
+     "pastoral": [
+      1,
+      11
+     ],
+     "behaviour": [
+      1,
+      5
+     ],
+     "bullying": [
+      1,
+      4
+     ],
+     "leadership": [
+      1,
+      5
+     ],
+     "diversity": [
+      0,
+      8
+     ],
+     "activities": [
+      2,
+      1
+     ],
+     "support": [
+      1,
+      0
+     ],
+     "communication": [
+      0,
+      2
+     ],
+     "fees": [
+      0,
+      2
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 20,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/uux7xl/rangitoto_school_or_mags_school/",
+       "https://www.reddit.com/r/auckland/comments/168pbni/birkenhead_college/",
+       "https://www.reddit.com/r/auckland/comments/1i11e8e/good_high_schools_in_auckland/",
+       "https://www.reddit.com/r/auckland/comments/1inobqc/good_public_schools_in_auckland_any_insights_on/",
+       "https://www.reddit.com/r/auckland/comments/1rfyjqs/westlake_boys_high_school_or_rangitoto_college/",
+       "https://www.reddit.com/r/newzealand/comments/1rebrxb/rangitoto_college/",
+       "https://www.reddit.com/r/auckland/comments/1rebqgj/rangitoto_college/"
+      ]
+     },
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 25,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/rangitoto-college-58293"
+      ]
+     },
+     {
+      "site": "skykiwi.com",
+      "n": 5,
+      "urls": [
+       "https://bbs.skykiwi.com/forum.php?action=printable&mod=viewthread&tid=4069894",
+       "https://bbs.skykiwi.com/forum.php?extra=&mod=viewthread&page=2&tid=4069894",
+       "https://bbs.skykiwi.com/forum.php?mod=viewthread&tid=4090213"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 7,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/66320676000000001e018966",
+       "https://www.xiaohongshu.com/explore/688cbaef0000000023034fd8",
+       "https://www.xiaohongshu.com/explore/69017ccd000000000302d128",
+       "https://www.xiaohongshu.com/explore/68e5ab60000000000503107b",
+       "https://www.xiaohongshu.com/explore/6a030ef70000000007022d90",
+       "https://www.xiaohongshu.com/explore/6b0e41030000000014012b7a",
+       "https://www.xiaohongshu.com/explore/6b0e7b860000000009022080"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/28/",
     "reportUrl": "https://www.ero.govt.nz/sites/default/files/media-documents/2026-07/School%20Report%20-%20Rangitoto%20College%20-%2028.pdf",
@@ -1196,6 +1463,56 @@
    },
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 8,
+    "pos": 2,
+    "mixed": 0,
+    "neg": 6,
+    "from": "2023-02",
+    "to": "2026-09",
+    "themes": {
+     "academics": [
+      1,
+      2
+     ],
+     "pastoral": [
+      0,
+      2
+     ],
+     "leadership": [
+      1,
+      0
+     ],
+     "bullying": [
+      0,
+      1
+     ],
+     "teaching": [
+      1,
+      1
+     ],
+     "behaviour": [
+      0,
+      2
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 1,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/168pbni/birkenhead_college/"
+      ]
+     },
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 7,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/glenfield-college-58153"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/30/",
     "reportUrl": null,
@@ -1493,6 +1810,79 @@
    },
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 20,
+    "pos": 8,
+    "mixed": 0,
+    "neg": 12,
+    "from": "2023-02",
+    "to": "2026-12",
+    "themes": {
+     "teaching": [
+      4,
+      3
+     ],
+     "pastoral": [
+      4,
+      0
+     ],
+     "bullying": [
+      1,
+      4
+     ],
+     "facilities": [
+      1,
+      5
+     ],
+     "activities": [
+      0,
+      1
+     ],
+     "behaviour": [
+      0,
+      6
+     ],
+     "diversity": [
+      0,
+      3
+     ],
+     "communication": [
+      0,
+      1
+     ],
+     "academics": [
+      1,
+      0
+     ],
+     "leadership": [
+      1,
+      0
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 5,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/168pbni/birkenhead_college/"
+      ]
+     },
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 14,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/birkenhead-college-58152"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 1,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/6b19d022000000001402265b"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/31/",
     "reportUrl": null,
@@ -1798,6 +2188,82 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 20,
+    "pos": 11,
+    "mixed": 2,
+    "neg": 7,
+    "from": "2021-02",
+    "to": "2026-07",
+    "themes": {
+     "support": [
+      3,
+      0
+     ],
+     "pastoral": [
+      7,
+      1
+     ],
+     "bullying": [
+      2,
+      0
+     ],
+     "teaching": [
+      7,
+      1
+     ],
+     "activities": [
+      1,
+      1
+     ],
+     "facilities": [
+      0,
+      2
+     ],
+     "pressure": [
+      1,
+      1
+     ],
+     "behaviour": [
+      0,
+      3
+     ],
+     "diversity": [
+      1,
+      1
+     ],
+     "fees": [
+      0,
+      1
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 3,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/m2jqjv",
+       "https://www.reddit.com/r/auckland/comments/168pbni/birkenhead_college/",
+       "https://www.reddit.com/r/auckland/comments/1ffkngk/colleges_north_shore/"
+      ]
+     },
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 8,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/northcote-college-58151"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 9,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/69257433000000000d03e93e",
+       "https://www.xiaohongshu.com/explore/6a030ef70000000007022d90"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/32/",
     "reportUrl": "https://www.ero.govt.nz/media/n0oe5bpf/school-report-northcote-college-32.pdf",
@@ -2160,6 +2626,84 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 22,
+    "pos": 4,
+    "mixed": 1,
+    "neg": 17,
+    "from": "2022-05",
+    "to": "2026-11",
+    "themes": {
+     "pastoral": [
+      3,
+      13
+     ],
+     "behaviour": [
+      0,
+      7
+     ],
+     "teaching": [
+      4,
+      11
+     ],
+     "support": [
+      0,
+      3
+     ],
+     "diversity": [
+      1,
+      7
+     ],
+     "bullying": [
+      0,
+      6
+     ],
+     "academics": [
+      5,
+      4
+     ],
+     "communication": [
+      1,
+      0
+     ],
+     "activities": [
+      1,
+      2
+     ],
+     "leadership": [
+      0,
+      4
+     ],
+     "pressure": [
+      1,
+      0
+     ],
+     "facilities": [
+      0,
+      3
+     ],
+     "fees": [
+      0,
+      3
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 1,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/1mydw8u/rosmini_college_whats_up_with_this_place_is_it/"
+      ]
+     },
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 21,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/carmel-college-58667"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/35/",
     "reportUrl": null,
@@ -2445,6 +2989,103 @@
    },
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 37,
+    "pos": 13,
+    "mixed": 2,
+    "neg": 22,
+    "from": "2021-03",
+    "to": "2026-11",
+    "themes": {
+     "diversity": [
+      3,
+      7
+     ],
+     "activities": [
+      3,
+      0
+     ],
+     "facilities": [
+      2,
+      8
+     ],
+     "teaching": [
+      5,
+      11
+     ],
+     "academics": [
+      4,
+      5
+     ],
+     "pastoral": [
+      0,
+      12
+     ],
+     "pressure": [
+      0,
+      3
+     ],
+     "behaviour": [
+      0,
+      13
+     ],
+     "leadership": [
+      0,
+      6
+     ],
+     "support": [
+      0,
+      4
+     ],
+     "communication": [
+      0,
+      2
+     ],
+     "bullying": [
+      0,
+      8
+     ],
+     "fees": [
+      0,
+      2
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 6,
+      "urls": [
+       "https://www.reddit.com/r/newzealand/comments/1hiz3dr/high_school_exchange_student_in_auckland/",
+       "https://www.reddit.com/r/auckland/comments/1i11e8e/good_high_schools_in_auckland/",
+       "https://www.reddit.com/r/auckland/comments/1lax0x3/rangitoto_college_rules_out_accepting_outofzone/",
+       "https://www.reddit.com/r/auckland/comments/1qyegib/whats_it_like_living_in_takapuna_devonport_ad_an/"
+      ]
+     },
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 25,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/takapuna-grammar-school-58119"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 5,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/66320676000000001e018966",
+       "https://www.xiaohongshu.com/explore/69257433000000000d03e93e",
+       "https://www.xiaohongshu.com/explore/6ab10fe200000000140101b3"
+      ]
+     },
+     {
+      "site": "zhihu.com",
+      "n": 1,
+      "urls": [
+       "https://www.zhihu.com/en/answer/2426016278"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/36/",
     "reportUrl": null,
@@ -2744,6 +3385,106 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 36,
+    "pos": 16,
+    "mixed": 2,
+    "neg": 18,
+    "from": "2021-04",
+    "to": "2026-12",
+    "themes": {
+     "activities": [
+      9,
+      1
+     ],
+     "diversity": [
+      0,
+      3
+     ],
+     "behaviour": [
+      1,
+      10
+     ],
+     "teaching": [
+      5,
+      7
+     ],
+     "academics": [
+      6,
+      3
+     ],
+     "support": [
+      1,
+      1
+     ],
+     "pastoral": [
+      3,
+      8
+     ],
+     "bullying": [
+      1,
+      6
+     ],
+     "facilities": [
+      1,
+      2
+     ],
+     "communication": [
+      1,
+      1
+     ],
+     "pressure": [
+      0,
+      1
+     ],
+     "leadership": [
+      0,
+      3
+     ],
+     "fees": [
+      0,
+      1
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 11,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/11acwz2",
+       "https://www.reddit.com/r/auckland/comments/168pbni/birkenhead_college/",
+       "https://www.reddit.com/r/auckland/comments/1i11e8e/good_high_schools_in_auckland/",
+       "https://www.reddit.com/r/auckland/comments/1rfyjqs/westlake_boys_high_school_or_rangitoto_college/",
+       "https://www.reddit.com/r/auckland/comments/10ev53p/which_primary_school_is_better_west_harbour/"
+      ]
+     },
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 17,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/westlake-boys-high-school-58639"
+      ]
+     },
+     {
+      "site": "skykiwi.com",
+      "n": 3,
+      "urls": [
+       "https://bbs.skykiwi.com/forum.php?extra=&mod=viewthread&page=2&tid=4069894",
+       "https://bbs.skykiwi.com/forum.php?action=printable&mod=viewthread&tid=4210909"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 5,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/69017ccd000000000302d128",
+       "https://www.xiaohongshu.com/explore/69257433000000000d03e93e",
+       "https://www.xiaohongshu.com/explore/6979547f000000000a031d9b",
+       "https://www.xiaohongshu.com/explore/6b0e7b860000000009022080"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/37/",
     "reportUrl": null,
@@ -3049,6 +3790,94 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 27,
+    "pos": 7,
+    "mixed": 5,
+    "neg": 15,
+    "from": "2021-02",
+    "to": "2026-12",
+    "themes": {
+     "behaviour": [
+      1,
+      9
+     ],
+     "activities": [
+      5,
+      1
+     ],
+     "pastoral": [
+      1,
+      11
+     ],
+     "teaching": [
+      2,
+      10
+     ],
+     "academics": [
+      2,
+      1
+     ],
+     "diversity": [
+      0,
+      7
+     ],
+     "fees": [
+      0,
+      3
+     ],
+     "pressure": [
+      0,
+      1
+     ],
+     "support": [
+      0,
+      3
+     ],
+     "leadership": [
+      0,
+      3
+     ],
+     "bullying": [
+      1,
+      5
+     ],
+     "facilities": [
+      0,
+      1
+     ],
+     "communication": [
+      0,
+      1
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 3,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/16li7rc/incident_unfolding_at_albany_bus_station_witness/",
+       "https://www.reddit.com/r/auckland/comments/1inobqc/good_public_schools_in_auckland_any_insights_on/",
+       "https://www.reddit.com/r/auckland/comments/1rfyjqs/westlake_boys_high_school_or_rangitoto_college/"
+      ]
+     },
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 22,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/westlake-girls-high-school-59299"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 2,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/69257433000000000d03e93e",
+       "https://www.xiaohongshu.com/explore/6b0e7b860000000009022080"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/38/",
     "reportUrl": "https://www.ero.govt.nz/media/mduh3q4f/school-report-westlake-girls-high-school-38.pdf",
@@ -3391,6 +4220,79 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 18,
+    "pos": 10,
+    "mixed": 0,
+    "neg": 8,
+    "from": "2022-09",
+    "to": "2026-01",
+    "themes": {
+     "behaviour": [
+      1,
+      4
+     ],
+     "bullying": [
+      1,
+      4
+     ],
+     "leadership": [
+      0,
+      1
+     ],
+     "pastoral": [
+      3,
+      1
+     ],
+     "fees": [
+      1,
+      1
+     ],
+     "diversity": [
+      0,
+      1
+     ],
+     "teaching": [
+      4,
+      0
+     ],
+     "communication": [
+      0,
+      1
+     ],
+     "academics": [
+      1,
+      0
+     ],
+     "activities": [
+      1,
+      0
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 11,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/1mydw8u/rosmini_college_whats_up_with_this_place_is_it/"
+      ]
+     },
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 6,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/rosmini-college-59281"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 1,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/68f345070000000003013947"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/39/",
     "reportUrl": null,
@@ -3549,6 +4451,53 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 5,
+    "pos": 4,
+    "mixed": 0,
+    "neg": 1,
+    "from": "2021-12",
+    "to": "2026-06",
+    "themes": {
+     "teaching": [
+      2,
+      1
+     ],
+     "academics": [
+      1,
+      1
+     ],
+     "support": [
+      1,
+      0
+     ],
+     "pastoral": [
+      4,
+      1
+     ],
+     "activities": [
+      0,
+      1
+     ],
+     "facilities": [
+      0,
+      1
+     ],
+     "diversity": [
+      0,
+      1
+     ]
+    },
+    "sources": [
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 5,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/westminster-christian-school-58467"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/344/",
     "reportUrl": "https://www.ero.govt.nz/media/cx2migvc/school-report-westminster-christian-school-344.pdf",
@@ -3911,6 +4860,76 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 28,
+    "pos": 7,
+    "mixed": 3,
+    "neg": 18,
+    "from": "2021-12",
+    "to": "2026-12",
+    "themes": {
+     "bullying": [
+      1,
+      3
+     ],
+     "pastoral": [
+      3,
+      6
+     ],
+     "behaviour": [
+      0,
+      6
+     ],
+     "teaching": [
+      0,
+      14
+     ],
+     "leadership": [
+      0,
+      6
+     ],
+     "communication": [
+      0,
+      1
+     ],
+     "academics": [
+      2,
+      5
+     ],
+     "facilities": [
+      2,
+      2
+     ],
+     "fees": [
+      2,
+      1
+     ],
+     "diversity": [
+      0,
+      5
+     ],
+     "activities": [
+      3,
+      2
+     ]
+    },
+    "sources": [
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 25,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/kingsway-school-58275"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 3,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/6722472e000000001b012bfe"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/432/",
     "reportUrl": "https://www.ero.govt.nz/media/tzypcgzs/school-report-kingsway-school-432.pdf",
@@ -4245,6 +5264,92 @@
    },
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 39,
+    "pos": 18,
+    "mixed": 2,
+    "neg": 19,
+    "from": "2021-03",
+    "to": "2026-10",
+    "themes": {
+     "pastoral": [
+      8,
+      3
+     ],
+     "teaching": [
+      11,
+      1
+     ],
+     "bullying": [
+      3,
+      5
+     ],
+     "academics": [
+      9,
+      3
+     ],
+     "communication": [
+      1,
+      2
+     ],
+     "support": [
+      3,
+      0
+     ],
+     "pressure": [
+      1,
+      0
+     ],
+     "facilities": [
+      1,
+      3
+     ],
+     "behaviour": [
+      1,
+      5
+     ],
+     "leadership": [
+      1,
+      3
+     ],
+     "activities": [
+      2,
+      0
+     ],
+     "diversity": [
+      2,
+      1
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 6,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/m2jqjv",
+       "https://www.reddit.com/r/auckland/comments/uux7xl/rangitoto_school_or_mags_school/",
+       "https://www.reddit.com/r/auckland/comments/1p532io",
+       "https://www.reddit.com/r/newzealand/comments/1qqw76p"
+      ]
+     },
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 17,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/albany-senior-high-school-58479"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 16,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/66320676000000001e018966",
+       "https://www.xiaohongshu.com/explore/6a69c9d0000000001002bd17",
+       "https://www.xiaohongshu.com/explore/6a9dd4bb000000000b036252"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/563/",
     "reportUrl": null,
@@ -4339,6 +5444,64 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 4,
+    "pos": 2,
+    "mixed": 0,
+    "neg": 2,
+    "from": "2023-11",
+    "to": "2026-09",
+    "themes": {
+     "teaching": [
+      0,
+      2
+     ],
+     "academics": [
+      1,
+      1
+     ],
+     "behaviour": [
+      1,
+      1
+     ],
+     "facilities": [
+      0,
+      1
+     ],
+     "activities": [
+      1,
+      0
+     ],
+     "bullying": [
+      1,
+      0
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 1,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/10ev53p/which_primary_school_is_better_west_harbour/"
+      ]
+     },
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 1,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/scott-point-primary-school-proposed-opening-date-2021-01-01-59262"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 2,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/67516c99000000000703834a",
+       "https://www.xiaohongshu.com/explore/68f54fab00000000040018ea"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/725/",
     "reportUrl": null,
@@ -4445,6 +5608,7 @@
     }
    },
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/764/",
     "reportUrl": null,
@@ -4558,6 +5722,7 @@
     }
    },
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/767/",
     "reportUrl": null,
@@ -4806,6 +5971,37 @@
    },
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 2,
+    "pos": 2,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2021-03",
+    "to": "2026-09",
+    "themes": {
+     "teaching": [
+      1,
+      0
+     ],
+     "pastoral": [
+      1,
+      0
+     ],
+     "behaviour": [
+      1,
+      0
+     ]
+    },
+    "sources": [
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 2,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/vanguard-military-school-58495"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/854/",
     "reportUrl": null,
@@ -4944,6 +6140,24 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 1,
+    "pos": 1,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2025-05",
+    "to": "2025-05",
+    "themes": {},
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 1,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/1kd9q7c/moving_from_karaka_to_orewa/"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1194/",
     "reportUrl": null,
@@ -5102,6 +6316,24 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 1,
+    "pos": 0,
+    "mixed": 0,
+    "neg": 1,
+    "from": "2025-10",
+    "to": "2025-10",
+    "themes": {},
+    "sources": [
+     {
+      "site": "xiaohongshu.com",
+      "n": 1,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/68f6b78f000000000402b416"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1202/",
     "reportUrl": null,
@@ -5240,6 +6472,7 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1221/",
     "reportUrl": null,
@@ -5378,6 +6611,45 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 3,
+    "pos": 0,
+    "mixed": 0,
+    "neg": 3,
+    "from": "2025-02",
+    "to": "2026-09",
+    "themes": {
+     "teaching": [
+      0,
+      2
+     ],
+     "facilities": [
+      0,
+      1
+     ],
+     "leadership": [
+      0,
+      1
+     ],
+     "academics": [
+      0,
+      1
+     ],
+     "bullying": [
+      0,
+      1
+     ]
+    },
+    "sources": [
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 3,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/bayview-school-57896"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1222/",
     "reportUrl": null,
@@ -5516,6 +6788,33 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 1,
+    "pos": 0,
+    "mixed": 1,
+    "neg": 0,
+    "from": "2026-09",
+    "to": "2026-09",
+    "themes": {
+     "teaching": [
+      0,
+      1
+     ],
+     "pastoral": [
+      1,
+      0
+     ]
+    },
+    "sources": [
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 1,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/beach-haven-school-58043"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1223/",
     "reportUrl": null,
@@ -5678,6 +6977,52 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 4,
+    "pos": 2,
+    "mixed": 0,
+    "neg": 2,
+    "from": "2021-03",
+    "to": "2026-03",
+    "themes": {
+     "facilities": [
+      2,
+      0
+     ],
+     "teaching": [
+      1,
+      1
+     ],
+     "academics": [
+      0,
+      1
+     ],
+     "activities": [
+      0,
+      1
+     ],
+     "pastoral": [
+      1,
+      1
+     ]
+    },
+    "sources": [
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 3,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/belmont-intermediate-59056"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 1,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/69c75faf000000001a02747d"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1225/",
     "reportUrl": "https://www.ero.govt.nz/media/redjtm5n/school-report-belmont-intermediate-1225.pdf",
@@ -5893,6 +7238,7 @@
     }
    },
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1226/",
     "reportUrl": null,
@@ -6058,6 +7404,7 @@
     }
    },
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1228/",
     "reportUrl": null,
@@ -6223,6 +7570,24 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 1,
+    "pos": 0,
+    "mixed": 0,
+    "neg": 1,
+    "from": "2023-03",
+    "to": "2023-03",
+    "themes": {},
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 1,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/120eqws/anyone_with_experience_of_primary_schools_in/"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1229/",
     "reportUrl": null,
@@ -6381,6 +7746,24 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 1,
+    "pos": 0,
+    "mixed": 0,
+    "neg": 1,
+    "from": "2023-03",
+    "to": "2023-03",
+    "themes": {},
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 1,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/120eqws/anyone_with_experience_of_primary_schools_in/"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1230/",
     "reportUrl": null,
@@ -6539,6 +7922,30 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 4,
+    "pos": 4,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2023-03",
+    "to": "2025-01",
+    "themes": {
+     "facilities": [
+      1,
+      0
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 4,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/120eqws/anyone_with_experience_of_primary_schools_in/",
+       "https://www.reddit.com/r/auckland/comments/1ib25b5/primary_school_suggestion_please/"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1231/",
     "reportUrl": "https://www.ero.govt.nz/media/mejjm2tv/school-report-birkenhead-school-1231.pdf",
@@ -6754,6 +8161,45 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 3,
+    "pos": 1,
+    "mixed": 2,
+    "neg": 0,
+    "from": "2024-03",
+    "to": "2025-06",
+    "themes": {
+     "activities": [
+      2,
+      0
+     ],
+     "support": [
+      0,
+      1
+     ],
+     "facilities": [
+      1,
+      0
+     ]
+    },
+    "sources": [
+     {
+      "site": "skykiwi.com",
+      "n": 1,
+      "urls": [
+       "https://bbs.skykiwi.com/forum.php?extra=page%3D1%26filter%3Dtypeid%26typeid%3D574%26typeid%3D574&mod=viewthread&tid=4292519"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 2,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/67a96a36000000002a0033e6",
+       "https://www.xiaohongshu.com/explore/684ba728000000002100c5b7"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1237/",
     "reportUrl": null,
@@ -6912,6 +8358,41 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 5,
+    "pos": 3,
+    "mixed": 0,
+    "neg": 2,
+    "from": "2025-02",
+    "to": "2026-11",
+    "themes": {
+     "facilities": [
+      1,
+      1
+     ],
+     "communication": [
+      0,
+      1
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 2,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/1inobqc/good_public_schools_in_auckland_any_insights_on/"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 3,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/67aaf68d0000000018007742",
+       "https://www.xiaohongshu.com/explore/6b0b79aa000000002b031412"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1242/",
     "reportUrl": null,
@@ -7070,6 +8551,24 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 2,
+    "pos": 2,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2023-03",
+    "to": "2023-03",
+    "themes": {},
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 2,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/120eqws/anyone_with_experience_of_primary_schools_in/"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1244/",
     "reportUrl": null,
@@ -7215,6 +8714,7 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1252/",
     "reportUrl": null,
@@ -7353,6 +8853,7 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1258/",
     "reportUrl": null,
@@ -7511,6 +9012,45 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 1,
+    "pos": 1,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2022-05",
+    "to": "2022-05",
+    "themes": {
+     "teaching": [
+      1,
+      0
+     ],
+     "academics": [
+      1,
+      0
+     ],
+     "pastoral": [
+      1,
+      0
+     ],
+     "facilities": [
+      0,
+      1
+     ],
+     "activities": [
+      1,
+      0
+     ]
+    },
+    "sources": [
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 1,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/devonport-primary-school-59054"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1260/",
     "reportUrl": null,
@@ -7676,6 +9216,7 @@
     }
    },
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1278/",
     "reportUrl": null,
@@ -7834,6 +9375,33 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 1,
+    "pos": 1,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2023-07",
+    "to": "2023-07",
+    "themes": {
+     "support": [
+      1,
+      0
+     ],
+     "pastoral": [
+      1,
+      0
+     ]
+    },
+    "sources": [
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 1,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/glamorgan-school-57842"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1283/",
     "reportUrl": null,
@@ -7979,6 +9547,53 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 7,
+    "pos": 5,
+    "mixed": 2,
+    "neg": 0,
+    "from": "2023-02",
+    "to": "2026-09",
+    "themes": {
+     "teaching": [
+      2,
+      1
+     ],
+     "activities": [
+      1,
+      0
+     ],
+     "facilities": [
+      1,
+      1
+     ],
+     "pastoral": [
+      1,
+      0
+     ],
+     "communication": [
+      1,
+      0
+     ]
+    },
+    "sources": [
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 5,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/glenfield-intermediate-59049"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 2,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/65db02ba000000000b021aba",
+       "https://www.xiaohongshu.com/explore/6a5df7b2000000000c0166fc"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1295/",
     "reportUrl": null,
@@ -8117,6 +9732,7 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1296/",
     "reportUrl": null,
@@ -8255,6 +9871,7 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1299/",
     "reportUrl": null,
@@ -8413,6 +10030,24 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 1,
+    "pos": 1,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2026-10",
+    "to": "2026-10",
+    "themes": {},
+    "sources": [
+     {
+      "site": "xiaohongshu.com",
+      "n": 1,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/6ad3c491000000001301879e"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1304/",
     "reportUrl": null,
@@ -8578,6 +10213,65 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 13,
+    "pos": 3,
+    "mixed": 1,
+    "neg": 9,
+    "from": "2022-08",
+    "to": "2026-11",
+    "themes": {
+     "teaching": [
+      2,
+      5
+     ],
+     "bullying": [
+      1,
+      7
+     ],
+     "pastoral": [
+      2,
+      5
+     ],
+     "diversity": [
+      1,
+      2
+     ],
+     "behaviour": [
+      0,
+      2
+     ],
+     "leadership": [
+      0,
+      4
+     ],
+     "support": [
+      0,
+      2
+     ],
+     "communication": [
+      0,
+      2
+     ]
+    },
+    "sources": [
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 9,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/hobsonville-school-57996"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 4,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/67516c99000000000703834a",
+       "https://www.xiaohongshu.com/explore/68f54fab00000000040018ea"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1314/",
     "reportUrl": null,
@@ -8743,6 +10437,25 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 3,
+    "pos": 3,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2023-03",
+    "to": "2023-09",
+    "themes": {},
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 3,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/120eqws/anyone_with_experience_of_primary_schools_in/",
+       "https://www.reddit.com/r/auckland/comments/168pbni/birkenhead_college/"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1327/",
     "reportUrl": null,
@@ -8901,6 +10614,24 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 1,
+    "pos": 1,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2025-01",
+    "to": "2025-01",
+    "themes": {},
+    "sources": [
+     {
+      "site": "xiaohongshu.com",
+      "n": 1,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/678808530000000016019dd7"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1342/",
     "reportUrl": null,
@@ -9046,6 +10777,40 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 2,
+    "pos": 2,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2025-02",
+    "to": "2026-04",
+    "themes": {
+     "teaching": [
+      1,
+      0
+     ],
+     "pastoral": [
+      1,
+      0
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 1,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/1inobqc/good_public_schools_in_auckland_any_insights_on/"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 1,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/6985b283000000000903bdb4"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1343/",
     "reportUrl": null,
@@ -9204,6 +10969,7 @@
     }
    },
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1350/",
     "reportUrl": null,
@@ -9342,6 +11108,7 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1361/",
     "reportUrl": null,
@@ -9500,6 +11267,7 @@
     }
    },
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1375/",
     "reportUrl": null,
@@ -9665,6 +11433,57 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 9,
+    "pos": 3,
+    "mixed": 1,
+    "neg": 5,
+    "from": "2021-05",
+    "to": "2025-12",
+    "themes": {
+     "bullying": [
+      0,
+      1
+     ],
+     "academics": [
+      2,
+      3
+     ],
+     "activities": [
+      2,
+      0
+     ],
+     "teaching": [
+      0,
+      2
+     ],
+     "communication": [
+      0,
+      1
+     ],
+     "pastoral": [
+      1,
+      1
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 4,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/1exx96w/father_at_murrays_bay_intermediate_allegedly/",
+       "https://www.reddit.com/r/auckland/comments/1inobqc/good_public_schools_in_auckland_any_insights_on/"
+      ]
+     },
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 5,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/murrays-bay-intermediate-57403"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1386/",
     "reportUrl": null,
@@ -9810,6 +11629,31 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 3,
+    "pos": 3,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2025-02",
+    "to": "2026-04",
+    "themes": {},
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 2,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/1inobqc/good_public_schools_in_auckland_any_insights_on/"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 1,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/6985b283000000000903bdb4"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1387/",
     "reportUrl": null,
@@ -9968,6 +11812,37 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 1,
+    "pos": 1,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2022-06",
+    "to": "2022-06",
+    "themes": {
+     "teaching": [
+      1,
+      0
+     ],
+     "pastoral": [
+      1,
+      0
+     ],
+     "activities": [
+      1,
+      0
+     ]
+    },
+    "sources": [
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 1,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/northcote-intermediate-58901"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1394/",
     "reportUrl": null,
@@ -10113,6 +11988,24 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 2,
+    "pos": 1,
+    "mixed": 0,
+    "neg": 1,
+    "from": "2025-01",
+    "to": "2025-01",
+    "themes": {},
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 2,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/1ib25b5/primary_school_suggestion_please/"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1395/",
     "reportUrl": null,
@@ -10271,6 +12164,80 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 20,
+    "pos": 9,
+    "mixed": 0,
+    "neg": 11,
+    "from": "2021-12",
+    "to": "2026-09",
+    "themes": {
+     "facilities": [
+      0,
+      3
+     ],
+     "behaviour": [
+      0,
+      4
+     ],
+     "activities": [
+      4,
+      2
+     ],
+     "pressure": [
+      0,
+      1
+     ],
+     "pastoral": [
+      0,
+      1
+     ],
+     "fees": [
+      1,
+      3
+     ],
+     "teaching": [
+      5,
+      4
+     ],
+     "academics": [
+      1,
+      1
+     ],
+     "bullying": [
+      1,
+      3
+     ],
+     "support": [
+      1,
+      1
+     ]
+    },
+    "sources": [
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 15,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/northcross-intermediate-57541"
+      ]
+     },
+     {
+      "site": "skykiwi.com",
+      "n": 2,
+      "urls": [
+       "https://bbs.skykiwi.com/forum.php?mod=viewthread&tid=4075210"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 3,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/6635603a000000001e01d701",
+       "https://www.xiaohongshu.com/explore/6a2226e70000000035021488"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1396/",
     "reportUrl": null,
@@ -10416,6 +12383,7 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1400/",
     "reportUrl": null,
@@ -10554,6 +12522,7 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1406/",
     "reportUrl": null,
@@ -10692,6 +12661,7 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1407/",
     "reportUrl": null,
@@ -10830,6 +12800,7 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1433/",
     "reportUrl": null,
@@ -10988,6 +12959,7 @@
     }
    },
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1464/",
     "reportUrl": "https://www.ero.govt.nz/media/tstox25u/school-report-riverhead-school-1464.pdf",
@@ -11207,6 +13179,33 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 1,
+    "pos": 1,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2025-03",
+    "to": "2025-03",
+    "themes": {
+     "teaching": [
+      1,
+      0
+     ],
+     "pastoral": [
+      1,
+      0
+     ]
+    },
+    "sources": [
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 1,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/sherwood-school-auckland-57758"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1481/",
     "reportUrl": "https://www.ero.govt.nz/sites/default/files/media-documents/2026-07/School%20Report%20-%20Sherwood%20School%20%28Auckland%29%20-%201481.pdf",
@@ -11402,6 +13401,48 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 2,
+    "pos": 2,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2023-05",
+    "to": "2024-01",
+    "themes": {
+     "teaching": [
+      1,
+      0
+     ],
+     "leadership": [
+      1,
+      0
+     ],
+     "pastoral": [
+      1,
+      0
+     ],
+     "facilities": [
+      1,
+      0
+     ]
+    },
+    "sources": [
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 1,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/silverdale-school-57887"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 1,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/659f8bda000000001d0316a0"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1482/",
     "reportUrl": null,
@@ -11560,6 +13601,7 @@
     }
    },
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1492/",
     "reportUrl": null,
@@ -11698,6 +13740,7 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1498/",
     "reportUrl": null,
@@ -11836,6 +13879,7 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1500/",
     "reportUrl": null,
@@ -11994,6 +14038,24 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 2,
+    "pos": 1,
+    "mixed": 0,
+    "neg": 1,
+    "from": "2024-03",
+    "to": "2024-03",
+    "themes": {},
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 2,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/1bcr2be/school_review_and_advice_please/"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1505/",
     "reportUrl": null,
@@ -12159,6 +14221,48 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 2,
+    "pos": 1,
+    "mixed": 0,
+    "neg": 1,
+    "from": "2021-03",
+    "to": "2025-12",
+    "themes": {
+     "communication": [
+      0,
+      1
+     ],
+     "support": [
+      1,
+      0
+     ],
+     "teaching": [
+      1,
+      0
+     ],
+     "facilities": [
+      0,
+      1
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 1,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/1pmst7y/stanley_bay_school_principal_emma_tolmie_on_leave/"
+      ]
+     },
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 1,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/stanley-bay-school-58881"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1512/",
     "reportUrl": null,
@@ -12324,6 +14428,33 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 1,
+    "pos": 1,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2025-10",
+    "to": "2025-10",
+    "themes": {
+     "support": [
+      1,
+      0
+     ],
+     "academics": [
+      1,
+      0
+     ]
+    },
+    "sources": [
+     {
+      "site": "xiaohongshu.com",
+      "n": 1,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/68eb67dd0000000007003a5f"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1513/",
     "reportUrl": null,
@@ -12469,6 +14600,7 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1516/",
     "reportUrl": null,
@@ -12607,6 +14739,7 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1518/",
     "reportUrl": null,
@@ -12765,6 +14898,89 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 25,
+    "pos": 14,
+    "mixed": 0,
+    "neg": 11,
+    "from": "2022-01",
+    "to": "2026-12",
+    "themes": {
+     "pastoral": [
+      2,
+      5
+     ],
+     "teaching": [
+      2,
+      11
+     ],
+     "bullying": [
+      0,
+      7
+     ],
+     "academics": [
+      1,
+      4
+     ],
+     "behaviour": [
+      0,
+      6
+     ],
+     "communication": [
+      0,
+      1
+     ],
+     "leadership": [
+      1,
+      1
+     ],
+     "pressure": [
+      0,
+      1
+     ],
+     "activities": [
+      2,
+      1
+     ],
+     "facilities": [
+      1,
+      4
+     ],
+     "diversity": [
+      0,
+      2
+     ],
+     "fees": [
+      0,
+      3
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 1,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/1inobqc/good_public_schools_in_auckland_any_insights_on/"
+      ]
+     },
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 19,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/takapuna-normal-intermediate-57702"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 5,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/66950e530000000003026b07",
+       "https://www.xiaohongshu.com/explore/69257433000000000d03e93e",
+       "https://www.xiaohongshu.com/explore/6635603a000000001e01d701"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1524/",
     "reportUrl": null,
@@ -12903,6 +15119,49 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 2,
+    "pos": 1,
+    "mixed": 1,
+    "neg": 0,
+    "from": "2023-12",
+    "to": "2025-11",
+    "themes": {
+     "academics": [
+      2,
+      0
+     ],
+     "teaching": [
+      1,
+      1
+     ],
+     "pressure": [
+      1,
+      0
+     ],
+     "bullying": [
+      0,
+      1
+     ],
+     "facilities": [
+      0,
+      1
+     ],
+     "behaviour": [
+      0,
+      1
+     ]
+    },
+    "sources": [
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 2,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/takapuna-school-57825"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1525/",
     "reportUrl": null,
@@ -13041,6 +15300,65 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 6,
+    "pos": 1,
+    "mixed": 0,
+    "neg": 5,
+    "from": "2023-12",
+    "to": "2026-02",
+    "themes": {
+     "behaviour": [
+      0,
+      4
+     ],
+     "bullying": [
+      0,
+      2
+     ],
+     "communication": [
+      0,
+      1
+     ],
+     "academics": [
+      0,
+      2
+     ],
+     "teaching": [
+      1,
+      1
+     ],
+     "leadership": [
+      1,
+      2
+     ],
+     "facilities": [
+      1,
+      0
+     ],
+     "diversity": [
+      0,
+      1
+     ],
+     "support": [
+      0,
+      1
+     ],
+     "pastoral": [
+      0,
+      1
+     ]
+    },
+    "sources": [
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 6,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/target-road-school-58990"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1528/",
     "reportUrl": null,
@@ -13199,6 +15517,38 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 3,
+    "pos": 1,
+    "mixed": 1,
+    "neg": 1,
+    "from": "2024-02",
+    "to": "2026-02",
+    "themes": {
+     "facilities": [
+      0,
+      1
+     ],
+     "activities": [
+      1,
+      0
+     ],
+     "communication": [
+      1,
+      0
+     ]
+    },
+    "sources": [
+     {
+      "site": "xiaohongshu.com",
+      "n": 3,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/65d165200000000007004979",
+       "https://www.xiaohongshu.com/explore/69883a6b000000000a02c839"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1538/",
     "reportUrl": null,
@@ -13364,6 +15714,7 @@
     }
    },
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1541/",
     "reportUrl": null,
@@ -13529,6 +15880,24 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 1,
+    "pos": 0,
+    "mixed": 0,
+    "neg": 1,
+    "from": "2023-03",
+    "to": "2023-03",
+    "themes": {},
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 1,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/120eqws/anyone_with_experience_of_primary_schools_in/"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1543/",
     "reportUrl": null,
@@ -13687,6 +16056,49 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 3,
+    "pos": 2,
+    "mixed": 0,
+    "neg": 1,
+    "from": "2022-02",
+    "to": "2026-05",
+    "themes": {
+     "teaching": [
+      2,
+      1
+     ],
+     "academics": [
+      0,
+      1
+     ],
+     "pressure": [
+      0,
+      1
+     ],
+     "bullying": [
+      0,
+      1
+     ],
+     "behaviour": [
+      0,
+      1
+     ],
+     "pastoral": [
+      1,
+      1
+     ]
+    },
+    "sources": [
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 3,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/wainui-school-57683"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1552/",
     "reportUrl": null,
@@ -13845,6 +16257,45 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 3,
+    "pos": 3,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2024-08",
+    "to": "2026-12",
+    "themes": {
+     "teaching": [
+      2,
+      0
+     ],
+     "pastoral": [
+      2,
+      0
+     ],
+     "academics": [
+      2,
+      0
+     ],
+     "activities": [
+      1,
+      0
+     ],
+     "facilities": [
+      0,
+      1
+     ]
+    },
+    "sources": [
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 3,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/wairau-intermediate-57860"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1555/",
     "reportUrl": null,
@@ -13987,6 +16438,33 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 1,
+    "pos": 0,
+    "mixed": 0,
+    "neg": 1,
+    "from": "2026-07",
+    "to": "2026-07",
+    "themes": {
+     "teaching": [
+      0,
+      1
+     ],
+     "behaviour": [
+      0,
+      1
+     ]
+    },
+    "sources": [
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 1,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/wairau-valley-special-school-57722"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1556/",
     "reportUrl": null,
@@ -14145,6 +16623,37 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 3,
+    "pos": 3,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2024-11",
+    "to": "2026-10",
+    "themes": {
+     "facilities": [
+      2,
+      0
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 1,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/1lxvamo"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 2,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/674971cb0000000006017c22",
+       "https://www.xiaohongshu.com/explore/6ad485c1000000000f03b6d1"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1571/",
     "reportUrl": null,
@@ -14310,6 +16819,41 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 1,
+    "pos": 0,
+    "mixed": 1,
+    "neg": 0,
+    "from": "2026-05",
+    "to": "2026-05",
+    "themes": {
+     "facilities": [
+      0,
+      1
+     ],
+     "diversity": [
+      1,
+      0
+     ],
+     "teaching": [
+      1,
+      0
+     ],
+     "activities": [
+      0,
+      1
+     ]
+    },
+    "sources": [
+     {
+      "site": "xiaohongshu.com",
+      "n": 1,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/67516c99000000000703834a"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1572/",
     "reportUrl": null,
@@ -14448,6 +16992,29 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 5,
+    "pos": 5,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2025-03",
+    "to": "2025-03",
+    "themes": {
+     "activities": [
+      2,
+      0
+     ]
+    },
+    "sources": [
+     {
+      "site": "xiaohongshu.com",
+      "n": 5,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/67e2f309000000000903a719"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1573/",
     "reportUrl": null,
@@ -14583,6 +17150,7 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1574/",
     "reportUrl": null,
@@ -14741,6 +17309,36 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 2,
+    "pos": 2,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2025-03",
+    "to": "2025-04",
+    "themes": {
+     "facilities": [
+      1,
+      0
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 1,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/1gws4zj"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 1,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/67e272cd000000001203ec2d"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1575/",
     "reportUrl": null,
@@ -14951,6 +17549,7 @@
    },
    "bands": null,
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1584/",
     "reportUrl": null,
@@ -15109,6 +17708,63 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 12,
+    "pos": 6,
+    "mixed": 0,
+    "neg": 6,
+    "from": "2021-05",
+    "to": "2026-05",
+    "themes": {
+     "teaching": [
+      5,
+      0
+     ],
+     "academics": [
+      3,
+      1
+     ],
+     "pastoral": [
+      2,
+      0
+     ],
+     "activities": [
+      2,
+      0
+     ],
+     "behaviour": [
+      1,
+      2
+     ],
+     "bullying": [
+      0,
+      3
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 1,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/10ev53p/which_primary_school_is_better_west_harbour/"
+      ]
+     },
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 9,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/marina-view-school-58892"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 2,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/67516c99000000000703834a"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1592/",
     "reportUrl": null,
@@ -15247,6 +17903,7 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1663/",
     "reportUrl": null,
@@ -15405,6 +18062,7 @@
     }
    },
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/4146/",
     "reportUrl": null,
@@ -15570,6 +18228,24 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 2,
+    "pos": 1,
+    "mixed": 0,
+    "neg": 1,
+    "from": "2024-06",
+    "to": "2024-06",
+    "themes": {},
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 2,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/1d9a16i/school_reviews_hare_rama_hare_krishna_school/"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/4204/",
     "reportUrl": null,
@@ -15855,6 +18531,78 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 29,
+    "pos": 2,
+    "mixed": 2,
+    "neg": 25,
+    "from": "2021-02",
+    "to": "2026-03",
+    "themes": {
+     "bullying": [
+      0,
+      7
+     ],
+     "fees": [
+      0,
+      7
+     ],
+     "communication": [
+      0,
+      2
+     ],
+     "teaching": [
+      2,
+      9
+     ],
+     "academics": [
+      1,
+      6
+     ],
+     "behaviour": [
+      0,
+      8
+     ],
+     "pastoral": [
+      1,
+      3
+     ],
+     "facilities": [
+      0,
+      7
+     ],
+     "activities": [
+      0,
+      1
+     ],
+     "diversity": [
+      0,
+      1
+     ],
+     "leadership": [
+      0,
+      1
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 10,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/16li7rc/incident_unfolding_at_albany_bus_station_witness/",
+       "https://www.reddit.com/r/auckland/comments/1qgn6l5/new_blazer_required_for_sons_school_just_a_casual/",
+       "https://www.reddit.com/r/newzealand/comments/1qqw76p"
+      ]
+     },
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 19,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/whangaparaoa-college-58260"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6763/",
     "reportUrl": null,
@@ -15981,6 +18729,64 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 12,
+    "pos": 4,
+    "mixed": 1,
+    "neg": 7,
+    "from": "2021-08",
+    "to": "2026-12",
+    "themes": {
+     "teaching": [
+      3,
+      3
+     ],
+     "pastoral": [
+      3,
+      3
+     ],
+     "activities": [
+      1,
+      1
+     ],
+     "academics": [
+      3,
+      5
+     ],
+     "leadership": [
+      2,
+      1
+     ],
+     "facilities": [
+      0,
+      2
+     ],
+     "communication": [
+      1,
+      1
+     ],
+     "diversity": [
+      1,
+      0
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 3,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/10ev53p/which_primary_school_is_better_west_harbour/"
+      ]
+     },
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 9,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/hobsonville-point-primary-school-58270"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6788/",
     "reportUrl": null,
@@ -16139,6 +18945,7 @@
     }
    },
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6920/",
     "reportUrl": null,
@@ -16284,6 +19091,33 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 1,
+    "pos": 0,
+    "mixed": 1,
+    "neg": 0,
+    "from": "2025-10",
+    "to": "2025-10",
+    "themes": {
+     "activities": [
+      1,
+      0
+     ],
+     "leadership": [
+      0,
+      1
+     ]
+    },
+    "sources": [
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 1,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/pinehill-school-browns-bay-58288"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6932/",
     "reportUrl": null,
@@ -16422,6 +19256,40 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 2,
+    "pos": 2,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2024-06",
+    "to": "2025-10",
+    "themes": {
+     "pastoral": [
+      1,
+      0
+     ],
+     "activities": [
+      1,
+      0
+     ]
+    },
+    "sources": [
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 1,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/oteha-valley-school-58516"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 1,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/68f6b78f000000000402b416"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6946/",
     "reportUrl": null,
@@ -16560,6 +19428,95 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
+   "feedback": {
+    "n": 34,
+    "pos": 15,
+    "mixed": 1,
+    "neg": 18,
+    "from": "2021-04",
+    "to": "2026-12",
+    "themes": {
+     "activities": [
+      4,
+      1
+     ],
+     "academics": [
+      5,
+      4
+     ],
+     "pastoral": [
+      8,
+      12
+     ],
+     "diversity": [
+      1,
+      5
+     ],
+     "leadership": [
+      0,
+      2
+     ],
+     "fees": [
+      0,
+      1
+     ],
+     "teaching": [
+      6,
+      9
+     ],
+     "facilities": [
+      0,
+      1
+     ],
+     "support": [
+      0,
+      8
+     ],
+     "bullying": [
+      0,
+      11
+     ],
+     "behaviour": [
+      0,
+      9
+     ],
+     "communication": [
+      0,
+      1
+     ],
+     "pressure": [
+      0,
+      3
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 3,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/uux7xl/rangitoto_school_or_mags_school/",
+       "https://www.reddit.com/r/auckland/comments/1p532io"
+      ]
+     },
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 27,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/albany-junior-high-school-58525"
+      ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 4,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/69ede5ea000000003803452b",
+       "https://www.xiaohongshu.com/explore/6a69c9d0000000001002bd17",
+       "https://www.xiaohongshu.com/explore/6a705e530000000028002449",
+       "https://www.xiaohongshu.com/explore/6a9dd4bb000000000b036252"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6948/",
     "reportUrl": null,
@@ -16718,6 +19675,7 @@
     }
    },
    "bandsPending": false,
+   "feedback": null,
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6955/",
     "reportUrl": null,
@@ -16994,6 +19952,65 @@
     }
    },
    "bandsPending": false,
+   "feedback": {
+    "n": 16,
+    "pos": 8,
+    "mixed": 1,
+    "neg": 7,
+    "from": "2021-02",
+    "to": "2026-09",
+    "themes": {
+     "teaching": [
+      1,
+      4
+     ],
+     "behaviour": [
+      1,
+      4
+     ],
+     "pastoral": [
+      3,
+      3
+     ],
+     "activities": [
+      1,
+      1
+     ],
+     "academics": [
+      3,
+      3
+     ],
+     "diversity": [
+      5,
+      1
+     ],
+     "pressure": [
+      0,
+      1
+     ],
+     "support": [
+      1,
+      0
+     ]
+    },
+    "sources": [
+     {
+      "site": "reddit.com",
+      "n": 9,
+      "urls": [
+       "https://www.reddit.com/r/auckland/comments/10ev53p/which_primary_school_is_better_west_harbour/",
+       "https://www.reddit.com/r/auckland/comments/1vziozd/hobsonville_point_secondary_school/"
+      ]
+     },
+     {
+      "site": "schoolparrot.co.nz",
+      "n": 7,
+      "urls": [
+       "https://www.schoolparrot.co.nz/schools/hobsonville-point-secondary-school-59231"
+      ]
+     }
+    ]
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6977/",
     "reportUrl": null,

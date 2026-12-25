@@ -11,6 +11,14 @@ export type EroKey =
   | 'leadership' | 'teaching' | 'curriculum' | 'assessment' | 'additionalNeeds' | 'improvement' | 'governance'
 export type EroLevel = 1 | 2 | 3 | 4
 export type SummaryKey = 'learners' | 'teaching' | 'curriculum' | 'improvement' | 'inclusion' | 'community'
+/** 网友反馈的主题；同一帖内每人每校只算一次，跨帖无法识别同一人 */
+export type ThemeKey = 'teaching' | 'academics' | 'support' | 'activities' | 'pastoral' | 'bullying' | 'behaviour' | 'communication' | 'leadership' | 'facilities' | 'fees' | 'pressure' | 'diversity'
+export interface Feedback {
+  n: number; pos: number; mixed: number; neg: number; from: string; to: string
+  /** 每个主题 [正面条数, 负面条数] */
+  themes: Partial<Record<ThemeKey, [number, number]>>
+  sources: { site: string; n: number; urls: string[] }[]
+}
 export interface Point { year: number; value: number; source: string; url: string; cohort?: number }
 export interface School {
   id: number; name: string; stage: Stage; type: string; years: [number, number] | null
@@ -26,10 +34,12 @@ export interface School {
   /** 最近一份 ERO 评估报告中的全校达标/出勤档位，附逐字原文 */
   bands: ({ date: string; url: string; defined: boolean } & Partial<Record<BandKey, { band: Band | null; quote: string; note?: { zh: string; en: string } }>>) | null
   bandsPending: boolean
+  /** 公开网站上的匿名评论汇总，未经核实；null = 没有找到 */
+  feedback: Feedback | null
   ero: {
     pageUrl: string; reportUrl: string | null; latest: { type: string; date: string } | null
     ratings: Record<EroKey, { level: EroLevel; note: string }> | null
     summary: Partial<Record<SummaryKey, string>> | null
   } | null
 }
-export interface Dataset { updated: { rolls: number; directory: string; ero: string; attainment: string }; schools: School[] }
+export interface Dataset { updated: { rolls: number; directory: string; ero: string; attainment: string; feedback: string }; schools: School[] }

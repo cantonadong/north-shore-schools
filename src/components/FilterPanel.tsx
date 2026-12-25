@@ -1,12 +1,12 @@
 import { schools } from '../lib/data'
 import { l, useI18n, type L } from '../lib/i18n'
-import { AREA_LABEL, AUTHORITY_LABEL, BAND_KEYS, BAND_LABEL, GENDER_LABEL, metricByKey, type MetricKey } from '../lib/metrics'
+import { AREA_LABEL, AUTHORITY_LABEL, BAND_KEYS, BAND_LABEL, GENDER_LABEL, inLevel, metricByKey, type MetricKey, TAG_KEYS, tagLabel, tagsOf } from '../lib/metrics'
 import { defaults, filterSchools, UPTO, type State } from '../lib/query'
 import type { ViewProps } from './shared'
 
 export const clearFilters = {
   q:'', upTo:defaults.upTo, areas:[], authority:[], gender:[], zone:defaults.zone,
-  hasEro:false, noDonations:false, min:{}, max:{},
+  hasEro:false, noDonations:false, tags:[], min:{}, max:{},
 }
 const any = l('不限','Any')
 const zone = {any, yes:l('有','Yes'), no:l('无','No')}
@@ -21,6 +21,7 @@ export function activeFilters(s:State,t:(v:L)=>string) {
     ...s.authority.map(a=>t(AUTHORITY_LABEL[a])), ...s.gender.map(g=>t(GENDER_LABEL[g])),
     s.zone !== 'any' && t(l(`招生分区：${zone[s.zone].zh}`,`Enrolment zone: ${zone[s.zone].en}`)),
     s.hasEro && t(ero), s.noDonations && t(donations),
+    ...s.tags.map(k=>k[0]==='-'?t(l(`排除：${tagLabel(k).zh}`,`Excluding: ${tagLabel(k).en}`)):t(tagLabel(k))),
     ...(['min','max'] as const).flatMap(b => Object.entries(s[b]).map(([k,v]) =>
       t(metricByKey[k as MetricKey].short) + (b==='min'?' ≥ ':' ≤ ') + v))
   ].filter(Boolean)
@@ -80,6 +81,17 @@ export function FilterPanel({state:s,set}:ViewProps) {
     <div>{(['hasEro','noDonations'] as const).map(k=><label key={k} className="flex min-h-10 items-center gap-2">
       <input type="checkbox" checked={s[k]} onChange={()=>set({[k]:!s[k]})}/>{t(k==='hasEro'?ero:donations)}
     </label>)}</div>
+    {(['+','-'] as const).map(sign=>{
+      const options = TAG_KEYS.filter(k=>(k[0]==='-')===(sign==='-')).map(k=>({k,n:schools.filter(x=>inLevel(x,s.level)&&tagsOf(x).some(g=>g.key===k)).length})).filter(o=>o.n||s.tags.includes(o.k))
+      return options.length>0 && <details key={sign} open={options.some(o=>s.tags.includes(o.k))}>
+        <summary className="py-2 font-semibold">{t(sign==='+'?l('网友好评关键词','Praised online for'):l('排除网友差评关键词','Exclude if criticised online for'))}</summary>
+        <p className="mb-2 text-xs text-muted">{t(sign==='+'?l('只留下有这些标签的学校。大多数小学没有评论，会被筛掉。','Keeps only schools with these tags. Most primaries have no comments and will drop out.'):l('去掉有这些标签的学校。没有评论的学校会留下，不代表没有问题。','Removes schools with these tags. Schools without comments stay, which does not mean they have no issues.'))}</p>
+        {options.map(({k,n})=><label key={k} className="flex min-h-10 cursor-pointer items-center gap-2 rounded-lg px-2 hover:bg-sunken has-checked:bg-sea-soft">
+          <input type="checkbox" checked={s.tags.includes(k)} onChange={()=>set({tags:TAG_KEYS.filter(x=>x===k?!s.tags.includes(k):s.tags.includes(x))})}/>
+          {t(tagLabel(k))}<span className="ml-auto text-muted">{n}</span>
+        </label>)}
+      </details>
+    })}
     <section className="space-y-2 border-t border-line pt-4">
       <h3 className="font-semibold">{t(l('数据门槛','Thresholds'))}</h3>
       <p className="text-xs text-muted">{t(l('设了门槛后，没有该项数据的学校会被隐藏。','Setting a threshold hides schools missing that measure.'))}</p>

@@ -4,7 +4,7 @@ import { l, Quote, useI18n } from '../lib/i18n'
 import { AUTHORITY_LABEL, BAND_KEYS, BAND_LABEL, BAND_RANGE, metricByKey, metricsFor, smallCohort, type MetricKey } from '../lib/metrics'
 import type { Row, SortKey } from '../lib/query'
 import type { BandKey, School } from '../lib/types'
-import { LowBadge, TideStrip, type ViewProps } from './shared'
+import { FeedbackTags, LowBadge, TideStrip, type ViewProps } from './shared'
 import { activeFilters, clearFilters } from './FilterPanel'
 import { WeightPanel } from './WeightPanel'
 import { Distribution } from './Distribution'
@@ -71,6 +71,7 @@ export function RankView(props:ViewProps & {rows:Row[]}) {
       <div className="min-w-0">
         <button className="min-h-10 text-left text-base font-semibold leading-snug hover:text-sea @min-[940px]:min-h-0">{s.name}</button> <LowBadge school={s}/>
         <p className="text-xs leading-5 text-muted">{[s.suburb,s.years && t(l(`${s.years.join('–')} 年级`,`Years ${s.years.join('–')}`)),t(s.authority==='integrated'?l('特色公立','State integrated'):AUTHORITY_LABEL.state),t(l(`${s.roll ?? '–'} 人`,`Roll ${s.roll ?? '–'}`)),small && t(l('样本小','Small cohort'))].filter(Boolean).join(' · ')}</p>
+        <FeedbackTags school={s} each={2}/>
       </div>
       <button aria-label={t(action)} title={t(action)} aria-pressed={selected} onClick={e=>{e.stopPropagation();toggleCompare(s.id)}}
         className="col-start-3 row-start-1 grid size-10 place-items-center rounded-lg bg-sunken text-sea aria-pressed:bg-accent aria-pressed:text-on-accent @min-[940px]:col-start-5 @min-[940px]:row-span-2">

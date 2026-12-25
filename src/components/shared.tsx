@@ -1,4 +1,4 @@
-import { concerns, ERO_KEYS, ERO_LABEL, ERO_LEVEL_LABEL } from '../lib/metrics'
+import { concerns, ERO_KEYS, ERO_LABEL, ERO_LEVEL_LABEL, tagLabel, tagsOf } from '../lib/metrics'
 import { l, useI18n } from '../lib/i18n'
 import type { State } from '../lib/query'
 import type { School } from '../lib/types'
@@ -38,6 +38,26 @@ export function LowBadge({ school }: { school: School }) {
   const { t } = useI18n()
   const why = concerns(school)
   return why.length ? <span title={why.map(t).join('; ')} className="rounded bg-sunken px-1.5 py-0.5 text-xs font-medium text-ink ring-1 ring-muted">{t(l('不推荐', 'Not recommended'))}</span> : null
+}
+
+/** 网友反馈标签：＋/！ 与文字同时表达正负面，不只靠颜色 */
+export function FeedbackTags({ school: s, each = Infinity }: { school: School; each?: number }) {
+  const { t } = useI18n()
+  // 好评、差评各取前几个，避免列表里只剩一边
+  const all = tagsOf(s)
+  const tags = [...all.filter((x) => x.key[0] !== '-').slice(0, each), ...all.filter((x) => x.key[0] === '-').slice(0, each)]
+  if (!s.feedback || !tags.length) return null
+  return (
+    <span className="flex flex-wrap items-center gap-1 text-xs text-muted">
+      <span>{t(l(`网友评论 ${s.feedback.n} 条`, `${s.feedback.n} online comments`))}</span>
+      {tags.map(({ key, count }) => (
+        <span key={key} title={t(l(`${s.feedback!.n} 条匿名评论中有 ${count} 条这样说，未经核实`, `Said in ${count} of ${s.feedback!.n} anonymous comments, unverified`))}
+          className={'rounded px-1.5 py-0.5 ' + (key[0] === '-' ? 'text-ink ring-1 ring-line ring-inset' : 'bg-sea-soft text-sea')}>
+          <span aria-hidden>{key[0] === '-' ? '! ' : '+ '}</span>{t(tagLabel(key))} {count}
+        </span>
+      ))}
+    </span>
+  )
 }
 
 export const EmptyNote = ({ children }: { children: React.ReactNode }) => (

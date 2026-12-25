@@ -7,14 +7,15 @@
     "dev": "vite",
     "build": "npm run data:build && tsc --noEmit && vite build",
     "preview": "vite preview",
-    "test": "vitest run",
+    "test": "vitest run --exclude tools/**",
     "data:directory": "node scripts/fetch-directory.mjs",
     "data:ero": "node scripts/fetch-ero.mjs",
     "data:audit": "node scripts/audit.mjs",
     "data:build": "node scripts/build-data.mjs",
     "data:zones": "node scripts/build-zones.mjs",
     "data:rolls": "node scripts/build-rolls.mjs",
-    "data:update": "npm run data:directory && npm run data:ero && npm run data:build"
+    "data:update": "npm run data:directory && npm run data:ero && npm run data:build",
+    "test:reader": "node --test tools/reader/reader.test.mjs"
   },
   "dependencies": {
     "@fontsource-variable/schibsted-grotesk": "^5.3.1",
@@ -31,6 +32,7 @@
     "@vitejs/plugin-react": "^6.4.0",
     "fflate": "^0.8.4",
     "gdal3.js": "^2.8.1",
+    "puppeteer-core": "^26.3.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.1.2",
     "unpdf": "^3.1.0",

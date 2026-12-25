@@ -1,6 +1,6 @@
 // 筛选 + 排序 + URL 状态（可分享链接）
 import { schoolById } from './data'
-import { concerns, inLevel, LEVELS, type MetricKey, metricByKey, metricsFor, PRESETS, type Score, scoreOf, smallCohort, WEIGHT_KEYS, weightKeysFor, type Weights } from './metrics'
+import { concerns, inLevel, LEVELS, type MetricKey, metricByKey, metricsFor, PRESETS, type Score, scoreOf, smallCohort, TAG_KEYS, type TagKey, tagsOf, WEIGHT_KEYS, weightKeysFor, type Weights } from './metrics'
 import type { Area, Level, School } from './types'
 
 export type View = 'rank' | 'map' | 'scatter' | 'compare'
@@ -19,6 +19,8 @@ export interface State {
   noDonations: boolean
   /** 显示“不推荐”的学校（默认隐藏） */
   showLow: boolean
+  /** 网友反馈标签：'activities' = 必须有这个好评标签，'-bullying' = 排除有这个差评标签的学校 */
+  tags: TagKey[]
   /** 设了门槛时，缺该项数据的学校会被排除 */
   min: Partial<Record<MetricKey, number>>
   max: Partial<Record<MetricKey, number>>
@@ -34,7 +36,7 @@ export interface State {
 }
 export const MAX_COMPARE = 4
 export const defaults: State = {
-  view: 'rank', q: '', level: 'primary', upTo: 'any', areas: [], authority: [], gender: [], zone: 'any', hasEro: false, noDonations: false, showLow: false,
+  view: 'rank', q: '', level: 'primary', upTo: 'any', areas: [], authority: [], gender: [], zone: 'any', hasEro: false, noDonations: false, showLow: false, tags: [],
   min: {}, max: {}, sort: 'basics', dir: 'desc', weights: PRESETS.primary[0].weights, focus: null, zoneOf: null, compare: [], open: null,
 }
 
@@ -58,12 +60,13 @@ export function filterSchools(list: School[], f: State) {
       const v = metricByKey[k as MetricKey].get(s)
       return v !== null && ok(v, b!)
     })
+  const tagOk = (s: School) => f.tags.every((k) => tagsOf(s).some((x) => x.key === k) === (k[0] !== '-'))
   return list.filter(
     (s) =>
       (!q || [s.name, s.suburb, s.board, s.address].some((t) => t.toLowerCase().includes(q))) &&
       inLevel(s, f.level) && matchesYears(s, f.upTo) && pick(f.areas, s.area) && pick(f.authority, s.authority) && pick(f.gender, s.gender) &&
       (f.zone === 'any' || s.zoned === (f.zone === 'yes')) &&
-      (f.showLow || !concerns(s).length) &&
+      (f.showLow || !concerns(s).length) && tagOk(s) &&
       (!f.hasEro || !!s.ero?.ratings) &&
       (!f.noDonations || s.donations.startsWith('Donations should not')) &&
       within(s, f.min, (v, b) => v >= b) &&
@@ -113,13 +116,15 @@ export function toQuery(s: State) {
   if (s.hasEro) p.set('ero', '1')
   if (s.noDonations) p.set('nodonation', '1')
   if (s.showLow) p.set('low', '1')
+  if (s.tags.length) p.set('tags', s.tags.join())
   for (const k of ['min', 'max'] as const) {
     const e = Object.entries(s[k])
     if (e.length) p.set(k, e.map(([a, b]) => `${a}:${b}`).join())
   }
   const base = switchLevel(s.level)
   if (s.sort !== base.sort || s.dir !== base.dir) p.set('sort', `${s.sort}:${s.dir}`)
-  if (weightString(s.weights) !== weightString(PRESETS[s.level][0].weights)) p.set('w', weightString(s.weights))
+  // 按综合分排名时总是写明权重：以后默认方案变了，分享的链接结果不变
+  if (s.sort === 'score' || weightString(s.weights) !== weightString(PRESETS[s.level][0].weights)) p.set('w', weightString(s.weights))
   if (s.focus) p.set('focus', s.focus)
   if (s.zoneOf) p.set('zoneof', String(s.zoneOf))
   if (s.compare.length) p.set('compare', s.compare.join())
@@ -141,6 +146,8 @@ export function fromQuery(query: string): State {
   const base = { ...defaults, ...switchLevel(level) }
   const [sort, dir] = (p.get('sort') ?? '').split(':')
   const w = (p.get('w') ?? '').split('-').map(Number)
+  // 加入口碑之前分享的链接少一项，补 0
+  if (w.length === WEIGHT_KEYS.length - 1) w.push(0)
   const zoned = schoolById.get(Number(p.get('zoneof')))
   const ids = (p.get('compare') ?? '').split(',').map(Number).filter((n) => schoolById.has(n))
   return {
@@ -150,6 +157,7 @@ export function fromQuery(query: string): State {
     areas: list('areas'), authority: list('authority'), gender: list('gender'),
     zone: oneOf(p.get('zone'), ['any', 'yes', 'no'], 'any'),
     hasEro: p.get('ero') === '1', noDonations: p.get('nodonation') === '1', showLow: p.get('low') === '1',
+    tags: TAG_KEYS.filter((k) => (p.get('tags') ?? '').split(',').includes(k)),
     min: bounds('min'), max: bounds('max'),
     sort: (sort === 'score' || sort === 'name' || Object.hasOwn(metricByKey, sort) ? sort : base.sort) as SortKey,
     dir: oneOf(dir, ['asc', 'desc'], base.dir),

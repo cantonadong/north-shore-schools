@@ -8,6 +8,7 @@ const ero = await readJson(path('data/sources/ero.json'))
 const bandFile = await readJson(path('data/manual/ero-bands.json'), { records: [] })
 const attainment = await readJson(path('data/manual/attainment.json'))
 const rolls = await readJson(path('data/sources/rolls.json'))
+const feedbackFile = await readJson(path('data/manual/feedback.json'), { retrieved: '', records: [] })
 const errors = []
 const ids = new Set(directory.records.map((r) => r.School_Id))
 
@@ -57,6 +58,28 @@ for (const b of bandFile.records) {
 }
 const unextracted = directory.records.filter((r) => ero.schools[r.School_Id]?.report && !bands[r.School_Id]).map((r) => r.School_Id)
 
+// 网友反馈：只存主题和正负面，不存原文；汇总成每校计数
+const THEMES = ['teaching', 'academics', 'support', 'activities', 'pastoral', 'bullying', 'behaviour', 'communication', 'leadership', 'facilities', 'fees', 'pressure', 'diversity']
+const feedback = {}
+for (const [i, f] of feedbackFile.records.entries()) {
+  const tag = `反馈 #${i} ${f.schoolId}`
+  if (!ids.has(f.schoolId)) errors.push(`${tag}: 目录里没有这个学校 ID`)
+  if (![1, 0, -1].includes(f.sentiment)) errors.push(`${tag}: 正负面只能是 1、0、-1`)
+  if (!/^https:\/\//.test(f.url ?? '')) errors.push(`${tag}: 缺少来源链接`)
+  if (!/^20\d\d(-\d\d)?$/.test(f.date ?? '') || +f.date.slice(0, 4) < 2021) errors.push(`${tag}: 日期无效或早于 2021 年：${f.date}`)
+  for (const [k, v] of Object.entries(f.themes)) if (!THEMES.includes(k) || ![1, -1].includes(v)) errors.push(`${tag}: 主题无效 ${k}=${v}`)
+  const x = (feedback[f.schoolId] ??= { n: 0, pos: 0, mixed: 0, neg: 0, from: f.date, to: f.date, themes: {}, sources: [] })
+  x.n++
+  x[f.sentiment > 0 ? 'pos' : f.sentiment < 0 ? 'neg' : 'mixed']++
+  if (f.date < x.from) x.from = f.date
+  if (f.date > x.to) x.to = f.date
+  for (const [k, v] of Object.entries(f.themes)) (x.themes[k] ??= [0, 0])[v > 0 ? 0 : 1]++
+  let src = x.sources.find((s) => s.site === f.site)
+  if (!src) x.sources.push((src = { site: f.site, n: 0, urls: [] }))
+  src.n++
+  if (!src.urls.includes(f.url)) src.urls.push(f.url)
+}
+
 const stageOf = (type) =>
   /Specialist/.test(type) ? 'specialist' : /Composite/.test(type) ? 'composite' : /Secondary/.test(type) ? 'secondary' : /Intermediate/.test(type) ? 'intermediate' : 'primary'
 const YEARS = { Contributing: [1, 6], 'Full Primary': [1, 8], Intermediate: [7, 8], Composite: [1, 13] }
@@ -98,6 +121,7 @@ const schools = directory.records.map((r) => {
     bands: bands[r.School_Id] ?? null,
     // 有新报告但档位还没人工提取：界面要说"待整理"，不能说"报告没写"
     bandsPending: !!e?.report && !bands[r.School_Id],
+    feedback: feedback[r.School_Id] ?? null,
     ero: e ? { pageUrl: e.pageUrl, reportUrl: e.reportUrl, latest: e.reports[0] ?? null, ratings: e.ratings, summary: e.summary ?? null } : null,
   }
 })
@@ -107,11 +131,11 @@ if (errors.length) {
   process.exit(1)
 }
 await writeJson(path('src/data/schools.json'), {
-  updated: { rolls: rolls.latest, directory: directory.retrieved, ero: ero.retrieved, attainment: attainment.retrieved },
+  updated: { rolls: rolls.latest, directory: directory.retrieved, ero: ero.retrieved, attainment: attainment.retrieved, feedback: feedbackFile.retrieved },
   schools,
 })
 const noRolls = schools.filter((s) => !s.rolls.length)
 if (noRolls.length) console.warn(`待办：没有历年人数的学校 ${noRolls.map((s) => s.id).join(', ')}（见 UPDATE.md 第 9 步）`)
 const c = (f) => schools.filter(f).length
-console.log(`输出 ${schools.length} 所：ERO 评级 ${c((s) => s.ero?.ratings)}，ERO 问答 ${c((s) => s.ero?.summary)}，ERO 达标档位 ${c((s) => s.bands?.reading?.band)}，NCEA ${c((s) => s.attainment)}`)
+console.log(`输出 ${schools.length} 所：ERO 评级 ${c((s) => s.ero?.ratings)}，ERO 问答 ${c((s) => s.ero?.summary)}，ERO 达标档位 ${c((s) => s.bands?.reading?.band)}，NCEA ${c((s) => s.attainment)}，网友反馈 ${c((s) => s.feedback)}（${feedbackFile.records.length} 条）`)
 if (stale.length || unextracted.length) console.warn(`待办：报告已更新或未提取档位的学校 ${[...new Set([...stale, ...unextracted])].join(', ')}（让 Claude/Codex 按 UPDATE.md 第 3 步处理）`)

@@ -65,6 +65,14 @@ npm run data:build
 ```
 脚本会与目录人数比较。目录日期更晚，小学略少、中学略多属正常；差距超过两成要核实（Vanguard Military School 年中离校多，2026 年差 23%，属已知情况）。
 
+## 10. 网友反馈（每年一次即可）
+仅供用户个人非商业使用。原文只留在 `data/cache/feedback/`（不进仓库），`data/manual/feedback.json` 只存主题、正负面和链接。
+1. 请用户把 CentBrowser 以 `--remote-debugging-port=9222 --restore-last-session` 重开，并登录小红书和 Reddit。
+2. `node scripts/collect-feedback.mjs reddit` 和 `... xhs`：并行读取，可断点续跑；要重新收集先移走旧的缓存文件。出现验证就停下，请用户处理，不要绕过。
+3. SchoolParrot：依次运行 `scripts/feedback/parrot.mjs`、`parrot-items.mjs`（参数都是 `data/cache/feedback`）。正负面用评论者打的星，AI 只标主题。
+4. `split.mjs` 分任务 → Codex 按 `docs/codex/11-feedback-tag.md` 归类 → `check.mjs` 抽查 → `review-prep.mjs` 盲审 → `review-merge.mjs` → `merge.mjs` 写入。
+5. 其他需要并行读网页的场合用 `tools/reader`（无头，可复用登录）。Reddit 拒绝无头访问，不要伪装。
+
 ## 原则
 - 没有数据就留空。不估算、不插值、不凭记忆填。
 - 每个数字都要能追溯到来源链接。

@@ -1,7 +1,7 @@
 // 所有指标、标签与评分口径。UI 只从这里取，不自行计算。
 import { schools } from './data'
 import { type L, type Lang, l } from './i18n'
-import type { Area, AttainmentKey, Band, BandKey, EroKey, EroLevel, Level, School, Stage, SummaryKey } from './types'
+import type { Area, AttainmentKey, Band, BandKey, EroKey, EroLevel, Level, School, Stage, SummaryKey, ThemeKey } from './types'
 
 export const LEVEL_LABEL: Record<Level, L> = { primary: l('小学', 'Primary'), intermediate: l('初中', 'Intermediate'), secondary: l('高中', 'Secondary'), specialist: l('特教', 'Specialist') }
 export const levelOf = (s: School): Level => (s.stage === 'composite' ? 'secondary' : s.stage)
@@ -67,7 +67,7 @@ export const NATIONAL = { year: 2025, l2: 78, l3: 59 }
 /** 学校数据不变，每所只判断一次 */
 const judged = new WeakMap<School, L[]>()
 const CORE_ERO: EroKey[] = ['achievement', 'progress', 'literacy', 'numeracy', 'teaching', 'leadership']
-/** 不推荐的理由；空数组 = 没有理由。只看官方数据，缺数据绝不算理由，也不采用网络评论 */
+/** 不推荐的理由；空数组 = 没有理由。只看官方数据，缺数据绝不算理由，也不采用网友反馈 */
 export function concerns(s: School): L[] {
   const known = judged.get(s)
   if (known) return known
@@ -93,6 +93,54 @@ export const rollGrowth = (s: School) => {
 /** 平均每个年级多少人 */
 export const yearSize = (s: School) => (s.years && s.rolls.length && s.stage !== 'specialist' ? s.rolls.at(-1)!.value / (s.years[1] - s.years[0] + 1) : null)
 
+// ---- 网友反馈（匿名、未经核实）：只做标签和可选的小权重，不进入 concerns() ----
+export const THEME_LABEL: Record<ThemeKey, { name: L; pos: L; neg: L }> = {
+  teaching: { name: l('教师', 'Teachers'), pos: l('老师受好评', 'Teachers praised'), neg: l('老师受差评', 'Teachers criticised') },
+  academics: { name: l('学业', 'Academics'), pos: l('学业受好评', 'Academics praised'), neg: l('学业受差评', 'Academics criticised') },
+  support: { name: l('学习支持', 'Learning support'), pos: l('支持到位', 'Good support'), neg: l('支持不足', 'Lacks support') },
+  activities: { name: l('课外活动', 'Activities'), pos: l('活动丰富', 'Many activities'), neg: l('活动受差评', 'Activities criticised') },
+  pastoral: { name: l('关怀与归属', 'Care and belonging'), pos: l('氛围友善', 'Friendly'), neg: l('缺少关怀', 'Lacks care') },
+  bullying: { name: l('霸凌', 'Bullying'), pos: l('霸凌少或处理得好', 'Little bullying or handled well'), neg: l('有人反映霸凌', 'Bullying reported') },
+  behaviour: { name: l('纪律', 'Behaviour'), pos: l('纪律好', 'Good behaviour'), neg: l('纪律受差评', 'Behaviour concerns') },
+  communication: { name: l('家校沟通', 'Communication'), pos: l('沟通顺畅', 'Good communication'), neg: l('沟通受差评', 'Poor communication') },
+  leadership: { name: l('管理层', 'Leadership'), pos: l('管理受好评', 'Leadership praised'), neg: l('管理受差评', 'Leadership criticised') },
+  facilities: { name: l('设施', 'Facilities'), pos: l('设施好', 'Good facilities'), neg: l('设施受差评', 'Facilities criticised') },
+  fees: { name: l('费用', 'Costs'), pos: l('费用合理', 'Fair costs'), neg: l('费用偏高', 'High costs') },
+  pressure: { name: l('学习压力', 'Pressure'), pos: l('压力适中', 'Manageable workload'), neg: l('压力大', 'High pressure') },
+  diversity: { name: l('多元与包容', 'Inclusion'), pos: l('多元包容', 'Inclusive'), neg: l('有人反映歧视', 'Discrimination reported') },
+}
+export const THEME_KEYS = Object.keys(THEME_LABEL) as ThemeKey[]
+/** 至少两条评论、且占该校评论一成以上说到同一点，才显示成标签 */
+export const MIN_MENTIONS = 2
+const MIN_SHARE = 0.1
+/** 至少这么多条评论才给口碑分 */
+export const MIN_REVIEWS = 5
+/** 'activities' = 正面标签，'-bullying' = 负面标签 */
+export type TagKey = ThemeKey | `-${ThemeKey}`
+export const TAG_KEYS: TagKey[] = [...THEME_KEYS, ...THEME_KEYS.map((k) => `-${k}` as const)]
+export const tagLabel = (k: TagKey): L => (k[0] === '-' ? THEME_LABEL[k.slice(1) as ThemeKey].neg : THEME_LABEL[k as ThemeKey].pos)
+const tagged = new WeakMap<School, { key: TagKey; count: number }[]>()
+/** 一个主题正负两边都有人说时，只在一边明显更多（多于另一边）时打标签；按条数从多到少 */
+export function tagsOf(s: School) {
+  const known = tagged.get(s)
+  if (known) return known
+  const out = THEME_KEYS.flatMap((k): { key: TagKey; count: number }[] => {
+    const [pos, neg] = s.feedback?.themes[k] ?? [0, 0]
+    const least = Math.max(MIN_MENTIONS, MIN_SHARE * (s.feedback?.n ?? 0))
+    if (pos >= least && pos > neg) return [{ key: k, count: pos }]
+    return neg >= least && neg > pos ? [{ key: `-${k}`, count: neg }] : []
+  }).sort((a, b) => b.count - a.count)
+  tagged.set(s, out)
+  return out
+}
+const heard = schools.reduce((a, s) => ({ n: a.n + (s.feedback?.n ?? 0), good: a.good + (s.feedback ? s.feedback.pos + s.feedback.mixed / 2 : 0) }), { n: 0, good: 0 })
+/** 全部学校评论的平均好评度（0–100）；中评算一半 */
+export const VOICE_MEAN = heard.n ? (100 * heard.good) / heard.n : 50
+/** 相当于先给每所学校加上这么多条"平均评论"，评论越少越靠近平均 */
+const VOICE_PRIOR = 10
+export const voice = (s: School) =>
+  s.feedback && s.feedback.n >= MIN_REVIEWS ? (100 * (s.feedback.pos + s.feedback.mixed / 2) + VOICE_PRIOR * VOICE_MEAN) / (s.feedback.n + VOICE_PRIOR) : null
+
 export function fitLine(pts: [number, number][]) {
   const n = pts.length
   const mx = pts.reduce((a, p) => a + p[0], 0) / n
@@ -110,12 +158,12 @@ export const eqiFit = fitLine(eligible.map((s) => [s.eqi!, latest(s, 'l3')!.valu
 export const vsExpected = (s: School) =>
   s.eqi !== null && latest(s, 'l3') && !smallCohort(s) ? latest(s, 'l3')!.value - (eqiFit.intercept + eqiFit.slope * s.eqi) : null
 
-export type MetricKey = AttainmentKey | BandKey | 'basics' | 'eroMean' | 'l3Trend' | 'vsExpected' | 'eqi' | 'roll' | 'intlPct' | 'rollGrowth' | 'yearSize'
+export type MetricKey = AttainmentKey | BandKey | 'basics' | 'eroMean' | 'l3Trend' | 'vsExpected' | 'eqi' | 'roll' | 'intlPct' | 'rollGrowth' | 'yearSize' | 'voice'
 export interface Metric {
   key: MetricKey
   label: L
   short: L
-  group: 'basics' | 'attainment' | 'ero' | 'derived' | 'context'
+  group: 'basics' | 'attainment' | 'ero' | 'derived' | 'context' | 'voice'
   /** 适用学段；空 = 全部 */
   levels: Level[]
   /** 1 = 越高越好，0 = 中性背景信息，不代表好坏 */
@@ -153,6 +201,7 @@ export const METRICS: Metric[] = [
   { key: 'eroMean', label: l('ERO 平均评级', 'ERO average rating'), short: l('ERO', 'ERO'), group: 'ero', levels: [], better: 1, scale: [0, 4], get: eroMean, format: (v) => v.toFixed(2), hint: l('教育评估署 2026 年新版报告 14 个领域的平均档位（满分 4）。平均值由本站计算，ERO 本身不给总评。', 'Average of the 14 judgements in ERO reports since mid-2026 (out of 4). Calculated by this site; ERO gives no overall grade.') },
   { key: 'vsExpected', label: l('超出预期', 'Versus expected'), short: l('超预期', 'vs exp.'), group: 'derived', levels: ['secondary'], better: 1, scale: null, get: vsExpected, format: pp, hint: l(`NCEA 3 级达成率减去同等 EQI 学校的预期值（百分点）。本站用 ${eqiFit.n} 所学校线性回归估算，仅供参考。`, `NCEA Level 3 rate minus the rate expected for the school's EQI (percentage points). A linear estimate by this site from ${eqiFit.n} schools; indicative only.`) },
   { key: 'l3Trend', label: l('三年变化', 'Three-year change'), short: l('变化', 'Change'), group: 'derived', levels: ['secondary'], better: 1, scale: null, get: l3Trend, format: pp, hint: l('NCEA 3 级达成率从最早到最新一年的变化（百分点），通常为 2023 至 2025 年。', 'Change in the NCEA Level 3 rate from the first to the latest year (percentage points), usually 2023 to 2025.') },
+  { key: 'voice', label: l('网友口碑（未经核实）', 'Online feedback (unverified)'), short: l('口碑', 'Feedback'), group: 'voice', levels: ['primary', 'intermediate', 'secondary'], better: 1, scale: [0, 100], get: voice, format: (v) => String(Math.round(v)), hint: l(`公开网站上匿名评论的好评度（0–100），由本站计算：好评算 1、中评算一半，评论越少越向全体平均（${Math.round(VOICE_MEAN)}）靠拢，不足 ${MIN_REVIEWS} 条不计算。发评论的人往往有强烈不满或强烈好感，中学评论远多于小学，不能代表全体家长。`, `Share of positive anonymous comments on public sites (0–100), calculated by this site. Mixed comments count half, small samples are pulled towards the overall average (${Math.round(VOICE_MEAN)}), and fewer than ${MIN_REVIEWS} comments give no score. People who post tend to feel strongly, and secondary schools get far more comments than primaries, so this does not represent all families.`) },
   { key: 'eqi', label: l('公平指数 EQI', 'Equity Index (EQI)'), short: l('EQI', 'EQI'), group: 'context', levels: [], better: 0, scale: [344, 569], get: (s) => s.eqi, format: (v) => String(v), hint: l('344–569，越高表示学生面临的社会经济障碍越多。它不衡量学校质量。', '344–569. Higher means students face more socio-economic barriers. It does not measure school quality.') },
   { key: 'roll', label: l('在校人数', 'Roll'), short: l('人数', 'Roll'), group: 'context', levels: [], better: 0, scale: null, get: (s) => s.roll, format: (v) => v.toLocaleString('en-NZ'), hint: l('教育部目录中的最新在册人数。', 'Latest roll in the Ministry directory.') },
   { key: 'yearSize', label: l('平均每年级人数', 'Students per year level'), short: l('每年级', 'Per year'), group: 'context', levels: ['primary', 'intermediate', 'secondary'], better: 0, scale: null, get: yearSize, format: (v) => Math.round(v).toLocaleString('en-NZ'), hint: l('7 月在校人数除以开设的年级数，反映同龄人规模。不是班级人数，教育部不公布每校班级人数。', 'July roll divided by the number of year levels taught: the size of the peer group. This is not class size, which the Ministry does not publish by school.') },
@@ -165,17 +214,17 @@ export const metricByKey = Object.fromEntries(METRICS.map((m) => [m.key, m])) as
 // ---- 综合分：用户自定权重 ----
 export type WeightKey = Exclude<MetricKey, 'basics' | 'l1' | 'tertiary' | 'eqi' | 'roll' | 'intlPct' | 'rollGrowth' | 'yearSize'>
 export type Weights = Record<WeightKey, number>
-export const WEIGHT_KEYS: WeightKey[] = ['reading', 'writing', 'maths', 'attendance', 'ue', 'l3', 'l2', 'retention17', 'degree', 'eroMean', 'vsExpected', 'l3Trend']
+export const WEIGHT_KEYS: WeightKey[] = ['reading', 'writing', 'maths', 'attendance', 'ue', 'l3', 'l2', 'retention17', 'degree', 'eroMean', 'vsExpected', 'l3Trend', 'voice']
 const weights = (w: Partial<Weights>) => Object.fromEntries(WEIGHT_KEYS.map((k) => [k, w[k] ?? 0])) as Weights
 export interface Preset { id: string; label: L; note: L; weights: Weights }
 const eroOnly: Preset = { id: 'ero', label: l('官方评级', 'ERO ratings'), note: l('只看 ERO 14 项评级', 'Only the 14 ERO judgements'), weights: weights({ eroMean: 100 }) }
 const junior: Preset[] = [
-  { id: 'balanced', label: l('均衡', 'Balanced'), note: l('读写数为主，兼顾出勤与评级', 'Mostly reading, writing and maths, plus attendance and ratings'), weights: weights({ reading: 25, writing: 25, maths: 25, attendance: 10, eroMean: 15 }) },
+  { id: 'balanced', label: l('均衡', 'Balanced'), note: l('读写数为主，兼顾出勤、评级和一成网友口碑', 'Mostly reading, writing and maths, plus attendance, ratings and 10% online feedback'), weights: weights({ reading: 23, writing: 22, maths: 22, attendance: 9, eroMean: 14, voice: 10 }) },
   { id: 'academic', label: l('只看学业', 'Academic'), note: l('阅读、写作、数学各三分之一', 'Reading, writing and maths equally'), weights: weights({ reading: 33, writing: 33, maths: 33 }) },
   eroOnly,
 ]
 const senior: Preset[] = [
-  { id: 'balanced', label: l('均衡', 'Balanced'), note: l('兼顾成绩、评级与进步', 'Results, ratings and progress'), weights: weights({ ue: 15, l3: 25, l2: 10, retention17: 10, eroMean: 15, vsExpected: 15, l3Trend: 10 }) },
+  { id: 'balanced', label: l('均衡', 'Balanced'), note: l('兼顾成绩、评级、进步和一成网友口碑', 'Results, ratings, progress and 10% online feedback'), weights: weights({ ue: 14, l3: 23, l2: 9, retention17: 9, eroMean: 13, vsExpected: 13, l3Trend: 9, voice: 10 }) },
   { id: 'academic', label: l('升学优先', 'University focus'), note: l('看重升读学位、大学入学与高阶成绩', 'Degree study, University Entrance and senior results'), weights: weights({ degree: 40, l3: 35, ue: 15, l2: 10 }) },
   { id: 'growth', label: l('超出预期', 'Value added'), note: l('看重超出生源预期与进步', 'Results above expectation, and progress'), weights: weights({ l3: 15, retention17: 10, eroMean: 15, vsExpected: 40, l3Trend: 20 }) },
   eroOnly,
@@ -188,6 +237,7 @@ export const MIN_COVERAGE = 0.6
 const range = Object.fromEntries(
   WEIGHT_KEYS.map((k) => {
     if (k === 'eroMean') return [k, [1, 4]]
+    if (k === 'voice') return [k, [0, 100]]
     if ((BAND_KEYS as string[]).includes(k)) return [k, [1, 6]]
     const v = schools.filter((s) => !smallCohort(s)).map((s) => metricByKey[k].get(s)).filter((x): x is number => x !== null)
     return [k, [Math.min(...v), Math.max(...v)]]
@@ -198,9 +248,11 @@ export interface Score { value: number | null; coverage: number; missing: Weight
 /** 评级和档位按满量程、百分比按全数据集最低到最高，换算到 0–100 后加权。区间不随筛选变化，所以筛选不会改变分数。 */
 export const LEVELS: Level[] = ['primary', 'intermediate', 'secondary', 'specialist']
 export function scoreOf(s: School, w: Weights): Score {
-  const active = WEIGHT_KEYS.filter((k) => w[k] > 0)
-  const total = active.reduce((a, k) => a + w[k], 0)
   const missing: WeightKey[] = []
+  const all = WEIGHT_KEYS.filter((k) => w[k] > 0)
+  // 口碑单独加：覆盖率只看官方数据，网友评论不能帮学校凑够得分条件
+  const active = all.length > 1 ? all.filter((k) => k !== 'voice') : all
+  const total = active.reduce((a, k) => a + w[k], 0)
   if (!total) return { value: null, coverage: 0, missing }
   let sum = 0
   let have = 0
@@ -215,5 +267,9 @@ export function scoreOf(s: School, w: Weights): Score {
     have += w[k]
   }
   const coverage = have / total
-  return { value: coverage >= MIN_COVERAGE ? sum / have : null, coverage, missing }
+  if (coverage < MIN_COVERAGE) return { value: null, coverage, missing }
+  // 评论不够的学校按全体平均口碑计，不会因为没人评论而占便宜
+  // 先算官方部分，再按设定比例加口碑，官方缺项时口碑占比也不会变大
+  const share = active.length < all.length ? w.voice / (total + w.voice) : 0
+  return { value: (sum / have) * (1 - share) + (voice(s) ?? VOICE_MEAN) * share, coverage, missing }
 }
