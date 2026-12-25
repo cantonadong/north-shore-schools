@@ -10,6 +10,7 @@ const attainment = await readJson(path('data/manual/attainment.json'))
 const rolls = await readJson(path('data/sources/rolls.json'))
 const nzqa = await readJson(path('data/sources/nzqa.json'))
 const campus = await readJson(path('data/sources/campus.json'))
+const profiles = await readJson(path('data/manual/profiles.json'), { retrieved: '', schools: {} })
 const feedbackFile = await readJson(path('data/manual/feedback.json'), { retrieved: '', records: [] })
 const errors = []
 const ids = new Set(directory.records.map((r) => r.School_Id))
@@ -146,6 +147,7 @@ const schools = directory.records.map((r) => {
     principal: r.Contact1_Name, phone: r.Telephone, email: r.Email, website: website(r.URL),
     opened: r.DateSchoolOpened?.slice(0, 4) ?? null,
     attainment: byId[r.School_Id] ?? null,
+    profile: profiles.schools[r.School_Id] ?? null,
     nzqa: nzqa.schools[r.School_Id] ?? null, campus: campus.schools[r.School_Id] ?? null,
     bands: bands[r.School_Id] ?? null,
     // 有新报告但档位还没人工提取：界面要说"待整理"，不能说"报告没写"
@@ -160,7 +162,7 @@ if (errors.length) {
   process.exit(1)
 }
 await writeJson(path('src/data/schools.json'), {
-  updated: { rolls: rolls.latest, directory: directory.retrieved, ero: ero.retrieved, attainment: attainment.retrieved, feedback: feedbackFile.retrieved, nzqa: nzqa.retrieved, nzqaUrls: nzqa.urls },
+  updated: { rolls: rolls.latest, directory: directory.retrieved, ero: ero.retrieved, attainment: attainment.retrieved, feedback: feedbackFile.retrieved, profiles: profiles.retrieved, nzqa: nzqa.retrieved, nzqaUrls: nzqa.urls },
   schools,
 })
 const noRolls = schools.filter((s) => !s.rolls.length)

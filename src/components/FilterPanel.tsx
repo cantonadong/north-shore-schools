@@ -1,13 +1,13 @@
 import { schools } from '../lib/data'
 import { l, useI18n, type L } from '../lib/i18n'
-import { AREA_LABEL, AUTHORITY_LABEL, BAND_KEYS, BAND_LABEL, compactAreas, DISTRICT_KEYS, DISTRICT_LABEL, DISTRICTS_OF, GENDER_LABEL, inLevel, metricByKey, type MetricKey, TAG_KEYS, tagLabel, tagsOf } from '../lib/metrics'
+import { AREA_LABEL, AUTHORITY_LABEL, BAND_KEYS, BAND_LABEL, compactAreas, DISTRICT_KEYS, DISTRICT_LABEL, DISTRICTS_OF, GENDER_LABEL, HAS_KEYS, HAS_LABEL, hasIt, inLevel, metricByKey, type MetricKey, TAG_KEYS, tagLabel, tagsOf } from '../lib/metrics'
 import { defaults, filterSchools, UPTO, type State } from '../lib/query'
 import type { Area, District } from '../lib/types'
 import type { ViewProps } from './shared'
 
 export const clearFilters = {
   q:'', upTo:defaults.upTo, areas:[], authority:[], gender:[], zone:defaults.zone,
-  report:defaults.report, noDonations:false, tags:[], min:{}, max:{},
+  report:defaults.report, noDonations:false, tags:[], has:[], min:{}, max:{},
 }
 const any = l('不限','Any')
 const zone = {any, yes:l('有','Yes'), no:l('无','No')}
@@ -22,6 +22,7 @@ export function activeFilters(s:State,t:(v:L)=>string) {
     ...s.authority.map(a=>t(AUTHORITY_LABEL[a])), ...s.gender.map(g=>t(GENDER_LABEL[g])),
     s.zone !== 'any' && t(l(`招生分区：${zone[s.zone].zh}`,`Enrolment zone: ${zone[s.zone].en}`)),
     s.report !== 'any' && t(l(`ERO 报告：${report[s.report].zh}`,`ERO report: ${report[s.report].en}`)), s.noDonations && t(donations),
+    ...s.has.map(k=>t(l(`有${HAS_LABEL[k].zh}`,`Has: ${HAS_LABEL[k].en}`))),
     ...s.tags.map(k=>k[0]==='-'?t(l(`排除：${tagLabel(k).zh}`,`Excluding: ${tagLabel(k).en}`)):t(tagLabel(k))),
     ...(['min','max'] as const).flatMap(b => Object.entries(s[b]).map(([k,v]) =>
       t(metricByKey[k as MetricKey].short) + (b==='min'?' ≥ ':' ≤ ') + v))
@@ -109,6 +110,14 @@ export function FilterPanel({state:s,set}:ViewProps) {
     <label className="flex min-h-10 items-center gap-2">
       <input type="checkbox" checked={s.noDonations} onChange={()=>set({noDonations:!s.noDonations})}/>{t(donations)}
     </label>
+    {s.level!=='specialist' && <details open={s.has.length>0}>
+      <summary className="py-2 font-semibold">{t(l('学校设施和服务','Facilities and services'))}</summary>
+      <p className="mb-2 text-xs text-muted">{t(l('只留下官网写明有的学校。官网没提的会被筛掉，不等于没有。','Keeps schools whose website mentions it. Others drop out, which does not mean they lack it.'))}</p>
+      {HAS_KEYS.map(k=><label key={k} className="flex min-h-10 cursor-pointer items-center gap-2 rounded-lg px-2 hover:bg-sunken has-checked:bg-sea-soft">
+        <input type="checkbox" checked={s.has.includes(k)} onChange={()=>set({has:HAS_KEYS.filter(x=>x===k?!s.has.includes(k):s.has.includes(x))})}/>
+        {t(HAS_LABEL[k])}<span className="ml-auto text-muted">{schools.filter(x=>inLevel(x,s.level)&&hasIt(x,k)).length}</span>
+      </label>)}
+    </details>}
     {(['+','-'] as const).map(sign=>{
       const options = TAG_KEYS.filter(k=>(k[0]==='-')===(sign==='-')).map(k=>({k,n:schools.filter(x=>inLevel(x,s.level)&&tagsOf(x).some(g=>g.key===k)).length})).filter(o=>o.n||s.tags.includes(o.k))
       return options.length>0 && <details key={sign} open={options.some(o=>s.tags.includes(o.k))}>

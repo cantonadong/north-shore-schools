@@ -1,7 +1,7 @@
 // 所有指标、标签与评分口径。UI 只从这里取，不自行计算。
 import { schools } from './data'
 import { type L, type Lang, l } from './i18n'
-import type { Area, AttainmentKey, Band, BandKey, District, EroKey, EroLevel, Feedback, Level, NzqaKey, School, Stage, SummaryKey, ThemeKey } from './types'
+import type { Area, AttainmentKey, Band, BandKey, ClubKind, Cost, CostItem, CostPer, District, EroKey, EroLevel, FacilityKey, Feedback, Level, NzqaKey, School, Stage, SummaryKey, ThemeKey } from './types'
 
 export const LEVEL_LABEL: Record<Level, L> = { primary: l('小学', 'Primary'), intermediate: l('初中', 'Intermediate'), secondary: l('高中', 'Secondary'), specialist: l('特教', 'Specialist') }
 export const levelOf = (s: School): Level => (s.stage === 'composite' ? 'secondary' : s.stage)
@@ -148,6 +148,41 @@ export const rollGrowth = (s: School) => {
 /** 平均每个年级多少人 */
 export const yearSize = (s: School) => (s.years && s.rolls.length && s.stage !== 'specialist' ? s.rolls.at(-1)!.value / (s.years[1] - s.years[0] + 1) : null)
 
+// ---- 学校官网信息：费用、设施、活动 ----
+export const COST_LABEL: Record<CostItem, L> = {
+  total: l('全年总额（含捐款和校产费）', 'Yearly total (donations and dues)'),
+  donation: l('捐款（自愿）', 'Donation (voluntary)'), dues: l('必交的校产费', 'Attendance dues'), stationery: l('书本文具', 'Stationery'), uniform: l('校服', 'Uniform'), activity: l('活动和材料费', 'Activities and materials'), camp: l('营地', 'Camps'),
+  device: l('自带电脑', 'Device'), sport: l('体育队', 'Sports teams'), music: l('乐器课', 'Music lessons'), beforeCare: l('课前托管', 'Before-school care'), afterCare: l('课后托管', 'After-school care'), holiday: l('假期托管', 'Holiday programme'),
+  lunch: l('午餐', 'Lunch'), bus: l('校车', 'Bus'), ncea: l('NCEA 考试', 'NCEA'), other: l('其他', 'Other'),
+}
+export const COST_KEYS = Object.keys(COST_LABEL) as CostItem[]
+export const PER_LABEL: Record<CostPer, L> = { year: l('每年', 'a year'), term: l('每学期', 'a term'), week: l('每周', 'a week'), day: l('每天', 'a day'), session: l('每次', 'a session'), item: l('每件', 'each'), once: l('一次性', 'one-off') }
+export const FACILITY_LABEL: Record<FacilityKey, L> = {
+  pool: l('泳池', 'Pool'), gym: l('体育馆', 'Gym'), hall: l('礼堂', 'Hall'), library: l('图书馆', 'Library'), field: l('草场', 'Field'), turf: l('人工草场', 'Turf'), courts: l('球场', 'Courts'), playground: l('游乐场', 'Playground'), music: l('音乐室', 'Music rooms'),
+  theatre: l('剧场', 'Theatre'), art: l('美术室', 'Art rooms'), science: l('实验室', 'Science labs'), tech: l('技术教室', 'Technology rooms'), kitchen: l('烹饪教室', 'Kitchen'), garden: l('菜园或自然区', 'Garden'), fitness: l('健身房', 'Fitness room'), building: l('新建或翻新', 'New or refurbished'), other: l('其他', 'Other'),
+}
+export const CLUB_LABEL: Record<ClubKind, L> = { sport: l('体育', 'Sport'), music: l('音乐', 'Music'), arts: l('艺术', 'Arts'), culture: l('文化', 'Culture'), academic: l('学术', 'Academic'), tech: l('科技', 'Technology'), outdoor: l('户外', 'Outdoor'), service: l('服务', 'Service') }
+export const LUNCH_LABEL = { free: l('学校免费供餐', 'Free school lunches'), order: l('可付费订餐', 'Lunch orders'), canteen: l('有小卖部或食堂', 'Canteen or tuck shop'), bring: l('自带午餐', 'Bring your own') } as const
+export const CARE_LABEL = { before: l('课前托管', 'Before school'), after: l('课后托管', 'After school'), holiday: l('假期托管', 'Holidays') } as const
+export const UNIFORM_LABEL = { yes: l('有统一校服', 'Uniform required'), no: l('没有校服', 'No uniform'), hat: l('只统一帽子', 'Hat only') } as const
+/** 折算成每年；只折算按年和按学期（每年四个学期）的 */
+const perYear = (c: Cost) => (c.amount === null || (c.per !== 'year' && c.per !== 'term') ? null : c.amount * (c.per === 'term' ? 4 : 1))
+const yearly = (s: School, item: CostItem, pick: (list: Cost[]) => Cost[] = (x) => x) => {
+  const v = pick(s.profile?.costs.filter((c) => c.item === item) ?? []).map(perYear).filter((x): x is number => x !== null)
+  return v.length ? Math.max(...v) : null
+}
+
+/** 一个孩子一年要给学校多少：普通公立是捐款；特色公立除了捐款还有必交的校产费等，只认学校写明的全年总额，免得只看一项显得便宜 */
+export const schoolPays = (s: School) =>
+  // 参加政府捐款替代计划的学校不能向家长要捐款（学校营地除外），是真正的 0
+  s.donations.startsWith('Donations should not') ? 0 : yearly(s, s.authority === 'integrated' ? 'total' : 'donation', (x) => x.filter((c) => c.basis === 'child'))
+/** 可以按“官网写明有”筛选的项目 */
+export type HasKey = 'pool' | 'gym' | 'lunch' | 'afterCare'
+export const HAS_LABEL: Record<HasKey, L> = { pool: l('泳池', 'Pool'), gym: l('体育馆', 'Gym'), lunch: l('可以订或买午餐', 'Lunch to order or buy'), afterCare: l('课后托管', 'After-school care') }
+export const HAS_KEYS = Object.keys(HAS_LABEL) as HasKey[]
+export const hasIt = (s: School, k: HasKey) =>
+  !!s.profile && (k === 'lunch' ? s.profile.lunch.some((x) => x.kind !== 'bring') : k === 'afterCare' ? s.profile.care.some((x) => x.kind === 'after') : s.profile.facilities.some((x) => x.key === k))
+
 // ---- 网友反馈（匿名、未经核实）：只做标签和可选的小权重，不进入 concerns() ----
 export const THEME_LABEL: Record<ThemeKey, { name: L; pos: L; neg: L }> = {
   teaching: { name: l('教师', 'Teachers'), pos: l('老师好评', 'Teachers praised'), neg: l('老师差评', 'Teachers criticised') },
@@ -240,7 +275,7 @@ export const eqiFit = fitLine(eligible.map((s) => [s.eqi!, latest(s, 'l3')!.valu
 export const vsExpected = (s: School) =>
   s.eqi !== null && latest(s, 'l3') && !smallCohort(s) ? latest(s, 'l3')!.value - (eqiFit.intercept + eqiFit.slope * s.eqi) : null
 
-export type MetricKey = AttainmentKey | NzqaKey | BandKey | 'landPer' | 'basics' | 'eroMean' | 'eroOld' | 'eroBoth' | 'l3Trend' | 'vsExpected' | 'eqi' | 'roll' | 'intlPct' | 'rollGrowth' | 'yearSize' | 'voice'
+export type MetricKey = 'donation' | AttainmentKey | NzqaKey | BandKey | 'landPer' | 'basics' | 'eroMean' | 'eroOld' | 'eroBoth' | 'l3Trend' | 'vsExpected' | 'eqi' | 'roll' | 'intlPct' | 'rollGrowth' | 'yearSize' | 'voice'
 export interface Metric {
   key: MetricKey
   label: L
@@ -257,6 +292,7 @@ export interface Metric {
   hint: L
 }
 const pct = (v: number) => `${v.toFixed(1)}%`
+const dollars = (v: number) => `$${v.toLocaleString('en-NZ')}`
 const pp = (v: number) => `${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v).toFixed(1)}`
 const JUNIOR: Level[] = ['primary', 'intermediate']
 const EC = l('来源：教育部 Education Counts。', 'Source: Education Counts.')
@@ -298,6 +334,7 @@ export const METRICS: Metric[] = [
   { key: 'yearSize', label: l('平均每年级人数', 'Students per year level'), short: l('每年级', 'Per year'), group: 'context', levels: ['primary', 'intermediate', 'secondary'], better: 0, scale: null, get: yearSize, format: (v) => Math.round(v).toLocaleString('en-NZ'), hint: l('7 月在校人数除以开设的年级数，反映同龄人规模。不是班级人数，教育部不公布每校班级人数。', 'July roll divided by the number of year levels taught: the size of the peer group. This is not class size, which the Ministry does not publish by school.') },
   { key: 'rollGrowth', label: l('五年人数变化', 'Five-year roll change'), short: l('五年增减', '5-yr roll'), group: 'context', levels: ['primary', 'intermediate', 'secondary'], better: 0, scale: null, get: rollGrowth, format: (v) => `${pp(v)}%`, hint: l('最近一次 7 月人数与五年前相比。增减可能来自社区人口、学区调整或新建学校，不代表好坏。建校不足五年或当时不足 50 人的学校不计算。', 'Latest July roll compared with five years earlier. Changes can reflect local population, zone changes or new schools, not quality. Not calculated for schools under five years old or with fewer than 50 students then.') },
   { key: 'landPer', label: l('人均校园面积', 'Campus area per student'), short: l('人均面积', 'Area each'), group: 'context', levels: [], better: 0, scale: null, get: (s) => (s.campus && s.roll ? (s.campus.hectares * 1e4) / s.roll : null), format: (v) => `${Math.round(v)} m²`, hint: l('校园占地（含操场和建筑）除以在校人数。边界来自 OpenStreetMap，由志愿者绘制，只作大致比较。', 'Site area, including fields and buildings, divided by roll. Boundaries are drawn by OpenStreetMap volunteers, so treat this as approximate.') },
+  { key: 'donation', label: l('一个孩子一年交给学校的钱', 'Paid to the school per child per year'), short: l('一年交费', 'Yearly cost'), group: 'context', levels: ['primary', 'intermediate', 'secondary'], better: 0, scale: null, get: schoolPays, format: dollars, hint: l('来自学校官网；各年级不同时取最高的，不含校服、文具和营地。普通公立学校只有捐款，自愿交。特色公立学校还有必交的校产费，所以只用学校写明的全年总额。参加政府捐款替代计划的学校不能要捐款，记 0。只按家庭收取或没有公布的显示“–”。', 'From the school website; the highest if year levels differ. Excludes uniform, stationery and camps. Ordinary state schools only ask for a voluntary donation. State integrated schools also charge compulsory attendance dues, so only their stated yearly total is used. Schools in the government donations scheme may not ask, so they show 0. Schools that charge per family or publish no figure show “–”.') },
   { key: 'intlPct', label: l('国际生占比', 'International students'), short: l('国际生', 'Intl'), group: 'context', levels: [], better: 0, scale: null, get: (s) => (s.roll && s.international !== null ? (100 * s.international) / s.roll : null), format: pct, hint: l('国际付费学生占在校人数的比例。', 'International fee-paying students as a share of the roll.') },
 ]
 export const metricsFor = (level: Level) => METRICS.filter((m) => !m.levels.length || m.levels.includes(level))

@@ -18,4 +18,6 @@ src/components 界面
 - 初中栏 = 所有开设 7–8 年级的学校，不只是独立初中；一所学校可以出现在多栏（`inLevel`）
 - “不推荐”规则只在 `concerns()`：只用官方数据，缺数据不算理由，不采用网友反馈
 - 网友反馈（`data/manual/feedback.json`）只存主题、正负面和链接；逐条正文（隐去人名的双语文本）只放 `data/private/`，不进仓库，不公开发布；只用于标签和综合分里可调的“口碑”
+- 学校官网信息（`data/manual/profiles.json`）每条都带逐字原文和网址，由 `scripts/profile-pack.mjs merge` 核对；不参与评分
+- 综合分用固定标尺（`pointsOf`），规则文案只写在 `SCORE_RULES`
 - 数据缺失显示"–"，绝不显示 0，也绝不编造

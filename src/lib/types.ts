@@ -34,6 +34,26 @@ export interface Review {
   id: string; site: string; url: string; date: string; role: string; sentiment: 1 | 0 | -1
   themes: Partial<Record<ThemeKey, 1 | -1>>; lang: 'zh' | 'en' | 'other'; zh: string; en: string
 }
+interface Bi { zh: string; en: string }
+interface Cited { quote: string; url: string }
+export type CostItem = 'total' | 'donation' | 'dues' | 'stationery' | 'uniform' | 'activity' | 'camp' | 'device' | 'sport' | 'music' | 'beforeCare' | 'afterCare' | 'holiday' | 'lunch' | 'bus' | 'ncea' | 'other'
+export type CostPer = 'year' | 'term' | 'week' | 'day' | 'session' | 'item' | 'once'
+export type FacilityKey = 'pool' | 'gym' | 'hall' | 'library' | 'field' | 'turf' | 'courts' | 'playground' | 'music' | 'theatre' | 'art' | 'science' | 'tech' | 'kitchen' | 'garden' | 'fitness' | 'building' | 'other'
+export type ClubKind = 'sport' | 'music' | 'arts' | 'culture' | 'academic' | 'tech' | 'outdoor' | 'service'
+export interface Cost extends Cited { item: CostItem; years?: string | null; amount: number | null; max?: number | null; per: CostPer | null; basis?: 'child' | 'family' | null; asOf?: number | null; note?: Bi | null }
+/** 学校官网写明的费用、设施和活动；每条附逐字原文。空数组 = 官网上没找到，不等于没有 */
+export interface Profile {
+  retrieved: string
+  costs: Cost[]
+  uniform: (Cited & { value: 'yes' | 'no' | 'hat' }) | null
+  lunch: (Cited & { kind: 'free' | 'order' | 'canteen' | 'bring'; note?: Bi | null })[]
+  facilities: (Cited & { key: FacilityKey; note: Bi; year?: number | null })[]
+  clubs: (Cited & { kind: ClubKind; names: Bi[] })[]
+  camps: (Cited & { years?: string | null; note: Bi })[]
+  care: (Cited & { kind: 'before' | 'after' | 'holiday'; note?: Bi | null })[]
+  teachers: (Cited & { count: number; asOf?: number | null }) | null
+  destinations: (Cited & Bi)[]
+}
 export interface Point { year: number; value: number; source: string; url: string; cohort?: number }
 export interface School {
   id: number; name: string; stage: Stage; type: string; years: [number, number] | null
@@ -47,6 +67,7 @@ export interface School {
   principal: string | null; phone: string | null; email: string | null; website: string | null; opened: string | null
   attainment: Partial<Record<AttainmentKey, Point[]>> | null
   nzqa: Partial<Record<NzqaKey, NzqaPoint[]>> | null
+  profile: Profile | null
   /** 校园面积（公顷），按 OpenStreetMap 边界计算 */
   campus: { hectares: number; url: string } | null
   /** 最近一份 ERO 评估报告中的全校达标/出勤档位，附逐字原文 */
@@ -60,4 +81,4 @@ export interface School {
     summary: Partial<Record<SummaryKey, string>> | null
   } | null
 }
-export interface Dataset { updated: { rolls: number; directory: string; ero: string; attainment: string; feedback: string; nzqa: string; nzqaUrls: { senior: string; litnum: string } }; schools: School[] }
+export interface Dataset { updated: { rolls: number; directory: string; ero: string; attainment: string; feedback: string; profiles: string; nzqa: string; nzqaUrls: { senior: string; litnum: string } }; schools: School[] }

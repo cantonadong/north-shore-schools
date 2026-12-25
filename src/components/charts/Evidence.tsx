@@ -1,11 +1,12 @@
 import type {ReactNode} from 'react'
 import {dataset} from '../../lib/data'
 import {l,Quote,useI18n} from '../../lib/i18n'
-import {AUTHORITY_LABEL,BAND_KEYS,BAND_LABEL,BAND_RANGE,ERO_KEYS,ERO_LABEL,ERO_LEVEL_LABEL,GENDER_LABEL,inLevel,latest,latestNzqa,levelOf,metricByKey,RECENCY_TEXT,REPORT_LABEL,reportKind,sharedKeyOf,sharedLevel,smallCohort,tagsOf,THEME_KEYS,THEME_LABEL,STAGE_LABEL,SUMMARY_LABEL,type MetricKey} from '../../lib/metrics'
+import {AUTHORITY_LABEL,BAND_KEYS,BAND_LABEL,BAND_RANGE,COST_KEYS,COST_LABEL,ERO_KEYS,ERO_LABEL,ERO_LEVEL_LABEL,GENDER_LABEL,inLevel,latest,latestNzqa,levelOf,metricByKey,RECENCY_TEXT,REPORT_LABEL,reportKind,sharedKeyOf,sharedLevel,smallCohort,tagsOf,THEME_KEYS,THEME_LABEL,STAGE_LABEL,SUMMARY_LABEL,type MetricKey} from '../../lib/metrics'
 import type {School,SummaryKey,BandKey,AttainmentKey,EroLevel,NzqaKey} from '../../lib/types'
 import {FeedbackTags,SERIES} from '../shared'
 import {Reviews} from '../Reviews'
 import {Bars} from './Bars'
+import {Costs,Life} from './Profile'
 import {Trend,exams} from './Trend'
 
 export function Link({url,label,children}:{url?:string|null,label?:string,children:ReactNode}){
@@ -122,6 +123,21 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
           {row(t(l('各主题正负条数','Themes, for and against')),s=>s.feedback && Object.keys(s.feedback.themes).length>0 ? <ul>{THEME_KEYS.filter(k=>s.feedback!.themes[k]).map(k=><li key={k} className="flex justify-between gap-2"><span>{t(THEME_LABEL[k].name)}</span><span className="tabular-nums whitespace-nowrap">+{s.feedback!.themes[k]![0]} / −{s.feedback!.themes[k]![1]}</span></li>)}</ul> : null)}
           {row(source,s=>s.feedback && <ul>{s.feedback.sources.map(x=><li key={x.site}>{x.site} · {x.n} {x.urls.slice(0,5).map((u,i)=><span key={u}><Link url={u} label={`${s.name}, ${x.site} ${i+1}`}>[{i+1}]</Link> </span>)}</li>)}</ul>)}
           {drawer && <tr id="reviews" className="border-t border-line"><td colSpan={n} className="px-2 pt-3"><h4 className="font-semibold">{t(l('逐条评价','Every comment'))}</h4><p className="mt-1 text-xs text-muted">{t(l('从新到旧。人名已隐去，中英文互译由 AI 完成，内容未经核实。','Newest first. Names removed, translated by AI, unverified.'))}</p><Reviews school={list[0]}/></td></tr>}
+        </>}
+        {list.some(s=>s.profile) && <>
+          {section(t(l('费用','Costs')))}
+          <tr><td colSpan={n} className="p-2 text-muted">{t(l('取自学校官网，每条都能点开来源，悬停可看原文。“–”表示官网上没找到，不等于不收。价格会变，报名前请向学校确认。这里只列本地学生（公民和居民）的花费；公立学校不收学费。','From school websites. Each item links to its source; hover for the original text. “–” means we found nothing on the website, not that it is free. Prices change, so check with the school. Costs are for domestic students (citizens and residents), who pay no tuition at state schools.'))}</td></tr>
+          {metric('donation')}
+          {COST_KEYS.filter(k=>list.some(s=>s.profile?.costs.some(c=>c.item===k))).map(k=>row(t(COST_LABEL[k]),s=><Costs s={s} item={k}/>))}
+          {section(t(l('学校生活','School life')))}
+          {row(t(l('校服','Uniform')),s=><Life s={s} k="uniform"/>)}
+          {row(t(l('午餐','Lunch')),s=><Life s={s} k="lunch"/>)}
+          {row(t(l('托管','Care')),s=><Life s={s} k="care"/>)}
+          {row(t(l('设施','Facilities')),s=><Life s={s} k="facilities"/>,t(l('只列官网提到的。教育部不公布每所学校的校舍新旧和质量评级。','Only what the website mentions. The Ministry does not publish building age or condition by school.')))}
+          {row(t(l('社团和活动','Clubs and activities')),s=><Life s={s} k="clubs"/>)}
+          {row(t(l('营地和出行','Camps and trips')),s=><Life s={s} k="camps"/>)}
+          {list.some(s=>s.profile?.teachers) && row(t(l('教师人数','Teachers')),s=><Life s={s} k="teachers"/>,t(l('官网写明的人数，口径由学校自定，可能含兼职。','As stated on the website. Schools define this differently and may include part-time staff.')))}
+          {list.some(s=>s.profile?.destinations.length) && row(t(l('毕业去向（学校自述）','Leaver destinations (school’s own account)')),s=><Life s={s} k="destinations"/>,t(l('学校自己公布的内容，口径不一，不宜直接比较。升奥克兰大学、AUT 或海外大学的比例，没有公开的每校统一数据。','Published by the school in its own terms, so not directly comparable. No consistent school-level figures are published for entry to the University of Auckland, AUT or overseas universities.')))}
         </>}
         {section(t(l('背景','Background')))}
         {row(source,s=><Link url={profile(s)}>{t(l('教育部目录','Education Counts'))}</Link>)}

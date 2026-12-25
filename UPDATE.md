@@ -84,6 +84,20 @@ npm run data:build
 - 每个数字都要能追溯到来源链接。
 - 口径只在 `scripts/config.mjs`（范围）和 `src/lib/metrics.ts`（指标、权重、文案）里改。
 
+## 12. NZQA 每校数据（每年约 2–4 月，NZQA 公布信息公开答复后）
+在 https://www2.nzqa.govt.nz/about-us/official-information/oia/information-releases/ 找带每校 UE、优异率、奖学金、读写算统考（CAA）的 Excel，改 `scripts/build-nzqa.mjs` 里的网址，再运行 `npm run data:nzqa`、`npm run data:build`。
+口径：优异率的分母是拿到 3 级的人数；奖学金 = Outstanding + Scholarship 两列之和（与 NZQA 2024 年分科 PDF 核对一致），除以当年 7 月 13 年级人数（来自历年人数文件，所以先跑第 9 步）。
+
+## 13. 校园面积（学校搬迁或新建时）
+`npm run data:campus`，边界取自 OpenStreetMap（ODbL，需署名）。对不上的学校在脚本里列出，留空，不要手填。
+
+## 14. 学校官网信息：费用、校服、午餐、设施、社团、营地（每年 2 月开学后）
+1. 移走 `data/cache/sites/`，运行 `npm run data:sites`；再加 `-- --render` 补抓靠脚本显示内容的网站。遵守 robots.txt，被拒绝就留空。
+2. `node scripts/profile-pack.mjs pack <工作目录>` 打包，让 Claude 子代理按 `docs/codex/12-profile.md` 逐校提取。
+3. `node scripts/profile-pack.mjs merge <工作目录>` 逐条核对原文和金额，对不上的剔除并列出；人工通读全部捐款和校产费后再 `npm run data:build`。
+以下没有公开的每校统一数据（2026-12-25 查过），不要用别的数字代替：升奥克兰大学、AUT 或海外大学的比例，教师族裔，校舍新旧和质量评级，班级人数。
+教育部有“每校教师人数”Excel（https://www.educationcounts.govt.nz/statistics/teacher-numbers），该站拒绝程序访问，需要用户自己在浏览器下载到 `data/inbox/`。
+
 ## 11. ERO 新版与旧版评级
 - 新版（2026 年第 2 学期起）直接给 14 项级别，`npm run data:ero` 会自动解析，不用手工处理。学校换了新版报告后，会自动从旧版榜移到新版榜。
 - 旧版（2025 年至 2026 年 5 月的 School Report）用固定句式，由 `src/lib/metrics.ts` 的 `OLD_WORDING` 换算成 1–4 级。更早的 Evaluation Report 没有统一句式，不换算。

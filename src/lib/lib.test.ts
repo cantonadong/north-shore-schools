@@ -88,7 +88,7 @@ test('回归：EQI 越高预期越低，残差均值为 0', () => {
   expect(r.reduce((a, b) => a + b, 0) / r.length).toBeCloseTo(0, 6)
 })
 test('URL 往返一致；非法参数回落默认值', () => {
-  const s = at('secondary', { view: 'compare', areas: ['albany', 'brownsbay'], q: 'a&b', min: { l3: 80 }, compare: [28, 38], weights: PRESETS.secondary[1].weights, sort: 'ue', zoneOf: 36 })
+  const s = at('secondary', { view: 'compare', areas: ['albany', 'brownsbay'], q: 'a&b', min: { l3: 80 }, compare: [28, 38], has: ['pool', 'afterCare'], weights: PRESETS.secondary[1].weights, sort: 'ue', zoneOf: 36 })
   expect(fromQuery(toQuery(s))).toEqual(s)
   for (const level of LEVELS) expect(fromQuery(toQuery(at(level)))).toEqual(at(level))
   expect(fromQuery('')).toEqual(defaults)
