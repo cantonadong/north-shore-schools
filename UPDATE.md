@@ -95,6 +95,8 @@ npm run data:build
 1. 移走 `data/cache/sites/`，运行 `npm run data:sites`；再加 `-- --render` 补抓靠脚本显示内容的网站。遵守 robots.txt，被拒绝就留空。
 2. `node scripts/profile-pack.mjs pack <工作目录>` 打包，让 Claude 子代理按 `docs/codex/12-profile.md` 逐校提取。
 3. `node scripts/profile-pack.mjs merge <工作目录>` 逐条核对原文和金额，对不上的剔除并列出；人工通读全部捐款和校产费后再 `npm run data:build`。
+4. 只想补新页面时：`npm run data:sites -- --more [学校 ID…]`，保留原有页面，再重新打包提取。
+
 以下没有公开的每校统一数据（2026-12-25 查过），不要用别的数字代替：升奥克兰大学、AUT 或海外大学的比例，教师族裔，校舍新旧和质量评级，班级人数。
 
 ## 15. 教师人数（每年约 5–6 月，教育部公布上一年数据后）

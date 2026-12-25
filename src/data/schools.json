@@ -1172,6 +1172,21 @@
       },
       "quote": "Standard (from 1 st April) One student attending $380",
       "url": "https://www.longbaycollege.com/school-donations/"
+     },
+     {
+      "item": "device",
+      "years": null,
+      "amount": 100,
+      "max": null,
+      "per": "once",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "借用学校电脑的可退押金",
+       "en": "Refundable school laptop bond"
+      },
+      "quote": "School owned devices have an insurance excess of $100. A refundable bond of $100 is required.",
+      "url": "https://www.longbaycollege.com/welcome-aboard/byod/"
      }
     ],
     "uniform": {
@@ -1269,6 +1284,16 @@
       "year": null,
       "quote": "Highly resourced media, computer, and science classrooms",
       "url": "https://www.longbaycollege.com/international-students/international-welcome/"
+     },
+     {
+      "key": "other",
+      "year": null,
+      "note": {
+       "zh": "P3舞蹈室",
+       "en": "P3 dance studio"
+      },
+      "quote": "Location: P3 Dance Studio",
+      "url": "https://www.longbaycollege.com/arts-group/junior-drama-club/"
      }
     ],
     "clubs": [
@@ -1398,9 +1423,201 @@
       ],
       "quote": "including sports, cultural, drama, dance, music, robotics and sustainability.",
       "url": "https://www.longbaycollege.com/international-students/international-welcome/"
+     },
+     {
+      "kind": "culture",
+      "names": [
+       {
+        "zh": "毛利表演",
+        "en": "Kapa Haka"
+       },
+       {
+        "zh": "南非社",
+        "en": "South African Club"
+       },
+       {
+        "zh": "舞龙舞狮",
+        "en": "Dragon and Lion Dance"
+       },
+       {
+        "zh": "新西兰手语社",
+        "en": "NZ Sign Language Club"
+       },
+       {
+        "zh": "中文社",
+        "en": "Chinese Club"
+       },
+       {
+        "zh": "西班牙语社",
+        "en": "Spanish Club"
+       },
+       {
+        "zh": "韩语社",
+        "en": "Korean Club"
+       },
+       {
+        "zh": "韩国小鼓舞",
+        "en": "Korean Sogo (Drum) Dance"
+       }
+      ],
+      "quote": "Kapa Haka\nSouth African Club",
+      "url": "https://www.longbaycollege.com/wp-content/uploads/2026/06/LBC-Domestic-Prospectus-2026-Web-Spreads_3.pdf"
+     },
+     {
+      "kind": "service",
+      "names": [
+       {
+        "zh": "学生志愿队",
+        "en": "Student Volunteer Army"
+       },
+       {
+        "zh": "联合国儿童基金会社",
+        "en": "LBC UNICEF"
+       },
+       {
+        "zh": "关爱社",
+        "en": "Long Bay Cares Club"
+       },
+       {
+        "zh": "可持续发展行动组",
+        "en": "Sustainability Action Group"
+       },
+       {
+        "zh": "给陌生人写信",
+        "en": "Letters to Strangers"
+       }
+      ],
+      "quote": "Student Volunteer Army",
+      "url": "https://www.longbaycollege.com/wp-content/uploads/2026/06/LBC-Domestic-Prospectus-2026-Web-Spreads_3.pdf"
+     },
+     {
+      "kind": "academic",
+      "names": [
+       {
+        "zh": "科学展社",
+        "en": "Science Fair Club"
+       },
+       {
+        "zh": "数学社",
+        "en": "Maths Club"
+       },
+       {
+        "zh": "读书社",
+        "en": "Book Club"
+       },
+       {
+        "zh": "辩论社",
+        "en": "Debate Club"
+       },
+       {
+        "zh": "创业社",
+        "en": "Entrepreneurs Club"
+       }
+      ],
+      "quote": "Science Fair Club\nMaths Club",
+      "url": "https://www.longbaycollege.com/wp-content/uploads/2026/06/LBC-Domestic-Prospectus-2026-Web-Spreads_3.pdf"
+     },
+     {
+      "kind": "music",
+      "names": [
+       {
+        "zh": "管乐团",
+        "en": "Concert Band"
+       },
+       {
+        "zh": "爵士大乐团",
+        "en": "Big Band"
+       },
+       {
+        "zh": "摇滚乐队",
+        "en": "Rock Bands"
+       },
+       {
+        "zh": "合唱团",
+        "en": "Chorale"
+       },
+       {
+        "zh": "星声合唱团",
+        "en": "Stella Voce"
+       }
+      ],
+      "quote": "Concert Band\nBig Band\nRock Bands",
+      "url": "https://www.longbaycollege.com/wp-content/uploads/2026/06/LBC-Domestic-Prospectus-2026-Web-Spreads_3.pdf"
+     },
+     {
+      "kind": "arts",
+      "names": [
+       {
+        "zh": "美术社",
+        "en": "Art Club"
+       },
+       {
+        "zh": "数字艺术社",
+        "en": "Digital Art Club"
+       },
+       {
+        "zh": "编织钩针社",
+        "en": "Knitting and Crochet Club"
+       },
+       {
+        "zh": "校园摄影",
+        "en": "School Photographers"
+       },
+       {
+        "zh": "初级剧团",
+        "en": "Junior Drama Company"
+       }
+      ],
+      "quote": "Art Club\nDigital Art Club",
+      "url": "https://www.longbaycollege.com/wp-content/uploads/2026/06/LBC-Domestic-Prospectus-2026-Web-Spreads_3.pdf"
+     },
+     {
+      "kind": "tech",
+      "names": [
+       {
+        "zh": "三维建模社",
+        "en": "3D Modelling Club"
+       },
+       {
+        "zh": "激光切割社",
+        "en": "Laser Cutting Club"
+       }
+      ],
+      "quote": "3D Modelling Club and Laser Cutting Club",
+      "url": "https://www.longbaycollege.com/wp-content/uploads/2026/08/Annual-Report-2025_FINAL_11.08.26.pdf"
+     },
+     {
+      "kind": "outdoor",
+      "names": [
+       {
+        "zh": "园艺社",
+        "en": "Ecolution Garden Club"
+       }
+      ],
+      "quote": "Ecolution Garden Club",
+      "url": "https://www.longbaycollege.com/wp-content/uploads/2026/06/LBC-Domestic-Prospectus-2026-Web-Spreads_3.pdf"
      }
     ],
-    "camps": [],
+    "camps": [
+     {
+      "years": null,
+      "note": {
+       "zh": "Voxette合唱团营地",
+       "en": "Voxette choir camp"
+      },
+      "quote": "Voxette Camp', which is held at Shakespeare Regional Park.",
+      "url": "https://www.longbaycollege.com/arts-group/voxette-acapella/"
+     },
+     {
+      "years": null,
+      "note": {
+       "zh": "毛利表演团在海军会堂过夜",
+       "en": "Kapa haka stay at Navy Marae"
+      },
+      "quote": "the kapa haka\ngroup participating in a noho at the Navy Marae",
+      "url": "https://www.longbaycollege.com/wp-content/uploads/2026/08/Annual-Report-2025_FINAL_11.08.26.pdf"
+     }
+    ],
     "care": [],
     "teachers": null,
     "destinations": []
@@ -2143,6 +2360,36 @@
       },
       "quote": "Cost: $45 per workshop",
       "url": "https://www.rangitoto.school.nz/academic/academic-support/ncea-revision-programme/"
+     },
+     {
+      "item": "donation",
+      "years": null,
+      "amount": null,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "家长自愿捐款",
+       "en": "Voluntary parent donation"
+      },
+      "quote": "Voluntary parent donations",
+      "url": "https://www.rangitoto.school.nz/parents-students/student-information/course-costs/"
+     },
+     {
+      "item": "stationery",
+      "years": null,
+      "amount": 140,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "数学必备卡西欧绘图计算器",
+       "en": "Required Casio graphing calculator"
+      },
+      "quote": "For Mathematics, a Casio fx-9750 GII Graphics Calculator is compulsory.\nCost: $140.00 (payable at the Finance Window)",
+      "url": "https://www.rangitoto.school.nz/parents-students/student-information/course-costs/"
      }
     ],
     "uniform": {
@@ -2150,7 +2397,26 @@
      "quote": "All Year 9 & 10 students are required to wear the school PE shirt.",
      "url": "https://www.rangitoto.school.nz/uniformshop/"
     },
-    "lunch": [],
+    "lunch": [
+     {
+      "kind": "order",
+      "note": {
+       "zh": "可用Tuckr网上订餐",
+       "en": "Online orders via Tuckr"
+      },
+      "quote": "We’re excited to introduce Tuckr , here to make food ordering simple with an easy-to-use online menu!",
+      "url": "https://www.rangitoto.school.nz/parents-students/student-information/tuck-shop-2/"
+     },
+     {
+      "kind": "canteen",
+      "note": {
+       "zh": "图书馆下层和C楼各有小卖部",
+       "en": "Lower Library and C Block tuckshops"
+      },
+      "quote": "Bottom Tuckshop (Lower Library) Click to Order Here\nTop Tuckshop (C Block) Click to Order Here",
+      "url": "https://www.rangitoto.school.nz/parents-students/student-information/tuck-shop-2/"
+     }
+    ],
     "facilities": [
      {
       "key": "building",
@@ -2181,6 +2447,86 @@
       "year": null,
       "quote": "direct on site adjacent to the lower courts below the gyms.",
       "url": "https://www.rangitoto.school.nz/uniformshop/"
+     },
+     {
+      "key": "turf",
+      "year": null,
+      "note": {
+       "zh": "奥运标准水基曲棍球场",
+       "en": "Olympic-standard hockey turf"
+      },
+      "quote": "an Olympic‑standard water‑based hockey turf",
+      "url": "https://www.rangitoto.school.nz/enrolments/prospectus/sports/sports-facilities/"
+     },
+     {
+      "key": "field",
+      "year": null,
+      "note": {
+       "zh": "带照明和排水系统的运动场",
+       "en": "Floodlit playing fields"
+      },
+      "quote": "Our playing fields are maintained to the highest standard, featuring floodlights, sand‑based drainage, and both artificial and grass cricket wickets.",
+      "url": "https://www.rangitoto.school.nz/enrolments/prospectus/sports/sports-facilities/"
+     },
+     {
+      "key": "courts",
+      "year": null,
+      "note": {
+       "zh": "有顶棚的无挡板篮球场和网球场",
+       "en": "Covered netball and tennis courts"
+      },
+      "quote": "The recently covered outdoor netball and tennis courts add to these indoor spaces",
+      "url": "https://www.rangitoto.school.nz/enrolments/prospectus/sports/sports-facilities/"
+     },
+     {
+      "key": "fitness",
+      "year": null,
+      "note": {
+       "zh": "健身中心",
+       "en": "Fitness centre"
+      },
+      "quote": "a fully equipped fitness centre designed to maximise athlete development and team performance.",
+      "url": "https://www.rangitoto.school.nz/enrolments/prospectus/sports/sports-facilities/"
+     },
+     {
+      "key": "other",
+      "year": null,
+      "note": {
+       "zh": "室内板球中心配发球机",
+       "en": "Indoor cricket centre with bowling machine"
+      },
+      "quote": "an indoor cricket centre with a bowling machine",
+      "url": "https://www.rangitoto.school.nz/enrolments/prospectus/sports/sports-facilities/"
+     },
+     {
+      "key": "music",
+      "year": null,
+      "note": {
+       "zh": "六间音乐教室及录音室",
+       "en": "Six music suites and a recording studio"
+      },
+      "quote": "Facilities include six specialist music suites, rehearsal studios, a purpose‑built dance studio, an architecturally designed Performing Arts venue, a theatrette, computer suite, auditorium, and recording studio.",
+      "url": "https://www.rangitoto.school.nz/enrolments/prospectus/performing-arts-and-clubs/"
+     },
+     {
+      "key": "theatre",
+      "year": null,
+      "note": {
+       "zh": "表演场馆及小剧场",
+       "en": "Performing arts venue and theatrette"
+      },
+      "quote": "an architecturally designed Performing Arts venue, a theatrette",
+      "url": "https://www.rangitoto.school.nz/enrolments/prospectus/performing-arts-and-clubs/"
+     },
+     {
+      "key": "hall",
+      "year": null,
+      "note": {
+       "zh": "礼堂",
+       "en": "Auditorium"
+      },
+      "quote": "computer suite, auditorium, and recording studio.",
+      "url": "https://www.rangitoto.school.nz/enrolments/prospectus/performing-arts-and-clubs/"
      },
      {
       "key": "building",
@@ -2344,6 +2690,195 @@
       ],
       "quote": "Leadership & Mentoring: Duke of Edinburgh, Student Volunteer Army, and Peer Support.",
       "url": "https://www.rangitoto.school.nz/clubs-activities/"
+     },
+     {
+      "kind": "music",
+      "names": [
+       {
+        "zh": "高声部合唱团",
+        "en": "Serenata"
+       },
+       {
+        "zh": "低声部合唱团",
+        "en": "Cambiata"
+       },
+       {
+        "zh": "混声合唱团",
+        "en": "The Fundamentals"
+       },
+       {
+        "zh": "摇滚项目",
+        "en": "rock programme"
+       }
+      ],
+      "quote": "the school's auditioned mixed voices choir, The Fundamentals",
+      "url": "https://www.rangitoto.school.nz/enrolments/prospectus/performing-arts-and-clubs/student-testimonals/"
+     },
+     {
+      "kind": "arts",
+      "names": [
+       {
+        "zh": "剧团",
+        "en": "Drama Company"
+       },
+       {
+        "zh": "街舞",
+        "en": "Hip Hop"
+       },
+       {
+        "zh": "芭蕾",
+        "en": "Ballet"
+       },
+       {
+        "zh": "即兴戏剧",
+        "en": "Theatresports"
+       },
+       {
+        "zh": "音乐剧",
+        "en": "musical productions"
+       },
+       {
+        "zh": "莎士比亚比赛",
+        "en": "Shakespeare competitions"
+       }
+      ],
+      "quote": "From Drama Company to Chamber Music, Hip Hop to Jazz, Rock to Ballet",
+      "url": "https://www.rangitoto.school.nz/enrolments/prospectus/performing-arts-and-clubs/"
+     },
+     {
+      "kind": "culture",
+      "names": [
+       {
+        "zh": "毛利表演",
+        "en": "Kapa Haka"
+       },
+       {
+        "zh": "中国传统舞",
+        "en": "Chinese Traditional Dance Club"
+       },
+       {
+        "zh": "舞狮",
+        "en": "Lion Dance"
+       },
+       {
+        "zh": "韩国扇舞",
+        "en": "Korean Fan Dance Club"
+       },
+       {
+        "zh": "日本文化社",
+        "en": "Japanese Cultural Club"
+       },
+       {
+        "zh": "库克群岛舞",
+        "en": "Cook Islands Dance Club"
+       },
+       {
+        "zh": "东南亚社",
+        "en": "Southeast Asian Society"
+       }
+      ],
+      "quote": "Chinese Traditional Dance Club",
+      "url": "https://www.rangitoto.school.nz/"
+     },
+     {
+      "kind": "academic",
+      "names": [
+       {
+        "zh": "数学奥赛社",
+        "en": "Mathematical Olympiad Club"
+       },
+       {
+        "zh": "物理社",
+        "en": "Physics Club"
+       },
+       {
+        "zh": "天文社",
+        "en": "Astronomy Club"
+       },
+       {
+        "zh": "化学社",
+        "en": "Chemistry Club"
+       },
+       {
+        "zh": "生物探索社",
+        "en": "Biology Explorers Club"
+       },
+       {
+        "zh": "经济社",
+        "en": "Economics Club"
+       },
+       {
+        "zh": "法律社",
+        "en": "Law Club"
+       },
+       {
+        "zh": "医学社",
+        "en": "Medicine Club"
+       }
+      ],
+      "quote": "Mathematical Olympiad Club",
+      "url": "https://www.rangitoto.school.nz/"
+     },
+     {
+      "kind": "tech",
+      "names": [
+       {
+        "zh": "信息学社",
+        "en": "Informatics Club"
+       },
+       {
+        "zh": "音响灯光",
+        "en": "Sound and Lighting"
+       },
+       {
+        "zh": "科学与工程协会",
+        "en": "Science and Engineering Student Association"
+       }
+      ],
+      "quote": "Informatics Club",
+      "url": "https://www.rangitoto.school.nz/"
+     },
+     {
+      "kind": "service",
+      "names": [
+       {
+        "zh": "反危险驾驶",
+        "en": "Students Against Dangerous Driving"
+       },
+       {
+        "zh": "给陌生人写信",
+        "en": "Letters to Strangers"
+       },
+       {
+        "zh": "环保服务组",
+        "en": "Environmental Service Group"
+       },
+       {
+        "zh": "公益助人",
+        "en": "Helping Hands"
+       },
+       {
+        "zh": "高年级辅导",
+        "en": "Year 13 Tutor for Junior Students"
+       }
+      ],
+      "quote": "Students Against Dangerous Driving",
+      "url": "https://www.rangitoto.school.nz/"
+     },
+     {
+      "kind": "outdoor",
+      "names": [
+       {
+        "zh": "园艺社",
+        "en": "Garden Society"
+       },
+       {
+        "zh": "冒险之旅",
+        "en": "Spirit of Adventure"
+       }
+      ],
+      "quote": "Garden Society",
+      "url": "https://www.rangitoto.school.nz/"
      }
     ],
     "camps": [
@@ -2355,6 +2890,15 @@
       },
       "quote": "a broad variety of overseas trips and exchange programmes",
       "url": "https://www.rangitoto.school.nz/our-school/principals-welcome/"
+     },
+     {
+      "years": null,
+      "note": {
+       "zh": "年度合唱团营地",
+       "en": "Annual choir camp"
+      },
+      "quote": "As part of our preparation, we went on our annual choir camp",
+      "url": "https://www.rangitoto.school.nz/enrolments/prospectus/performing-arts-and-clubs/student-testimonals/"
      }
     ],
     "care": [],
@@ -2364,7 +2908,38 @@
      "quote": "with over 250 teachers and 95 support staff.",
      "url": "https://www.rangitoto.school.nz/our-school/staff/"
     },
-    "destinations": []
+    "destinations": [
+     {
+      "zh": "有毕业生接受奥克兰和奥塔哥大学录取",
+      "en": "Offers accepted from Auckland and Otago",
+      "quote": "others accept offers from New Zealand universities such as University of Auckland, University of Otago, and other leading local institutions.",
+      "url": "https://www.rangitoto.school.nz/enrolments/prospectus/academic-curriculum/dual-pathways/"
+     },
+     {
+      "zh": "有学生获美国常春藤和英国名校录取",
+      "en": "US Ivy League and UK university offers",
+      "quote": "students gain acceptance into prestigious universities across the Asia‑Pacific region and further afield, including Ivy League colleges in the United States and top universities in the United Kingdom.",
+      "url": "https://www.rangitoto.school.nz/enrolments/prospectus/academic-curriculum/scholarship-programme/"
+     },
+     {
+      "zh": "表演艺术学生获悉尼、伦敦等地院校录取",
+      "en": "Arts admissions in Sydney, London, New York and Boston",
+      "quote": "Many students gain scholarships and entry into prestigious tertiary institutions worldwide, including in Sydney, London, New York, and Boston .",
+      "url": "https://www.rangitoto.school.nz/enrolments/prospectus/performing-arts-and-clubs/"
+     },
+     {
+      "zh": "两人获最高奖，每年1万纽元，连续三年",
+      "en": "Two Premier awards, $10,000 annually for three years",
+      "quote": "with both students named as premier award winners who will travel to the Beehive in Wellington to receive their monetary award of $10,000 each year for three years.",
+      "url": "https://www.rangitoto.school.nz/enrolments/prospectus/academic-curriculum/scholarship-programme/"
+     },
+     {
+      "zh": "杰出学者奖每年5000纽元，连续三年",
+      "en": "Outstanding Scholar award, $5,000 annually for three years",
+      "quote": "all gained an NZQA outstanding scholar award valued at $5000 each year for three years.",
+      "url": "https://www.rangitoto.school.nz/enrolments/prospectus/academic-curriculum/scholarship-programme/"
+     }
+    ]
    },
    "nzqa": {
     "ueY13": [
@@ -3115,13 +3690,144 @@
    },
    "profile": {
     "retrieved": "2026-12-25",
-    "costs": [],
+    "costs": [
+     {
+      "item": "uniform",
+      "years": "9-10",
+      "amount": 50,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "女生短袖格衬衫",
+       "en": "Girls’ checked blouse"
+      },
+      "quote": "Short Sleeve Black Check Blouse\nSizes: 4-32 $50.00",
+      "url": "https://www.gc.ac.nz/wp-content/uploads/2025/08/Glenfield_College_Junior_Pricelist_2026.pdf"
+     },
+     {
+      "item": "uniform",
+      "years": "9-10",
+      "amount": 50,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "男生短袖格衬衫",
+       "en": "Boys’ checked shirt"
+      },
+      "quote": "Short Sleeve Black Check Shirt\nSizes: 12-16, S-5XL $50.00",
+      "url": "https://www.gc.ac.nz/wp-content/uploads/2025/08/Glenfield_College_Junior_Pricelist_2026.pdf"
+     },
+     {
+      "item": "uniform",
+      "years": "9-10",
+      "amount": 75,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "黑色中长裙",
+       "en": "Black mid-length skirt"
+      },
+      "quote": "Mid Length Skirt Black w Logo\nSizes: 4-32 $75.00",
+      "url": "https://www.gc.ac.nz/wp-content/uploads/2025/08/Glenfield_College_Junior_Pricelist_2026.pdf"
+     },
+     {
+      "item": "uniform",
+      "years": "9-10",
+      "amount": 60,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "男生黑短裤",
+       "en": "Boys’ black shorts"
+      },
+      "quote": "Shorts Black w Logo\nSizes: 62-132 $60.00",
+      "url": "https://www.gc.ac.nz/wp-content/uploads/2025/08/Glenfield_College_Junior_Pricelist_2026.pdf"
+     },
+     {
+      "item": "uniform",
+      "years": "9-10",
+      "amount": 70,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "男生黑长裤",
+       "en": "Boys’ black trousers"
+      },
+      "quote": "Trousers Black w Logo\nSizes: 62-127 $70.00",
+      "url": "https://www.gc.ac.nz/wp-content/uploads/2025/08/Glenfield_College_Junior_Pricelist_2026.pdf"
+     },
+     {
+      "item": "uniform",
+      "years": "9-10",
+      "amount": 110,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "男女通用软壳外套",
+       "en": "Unisex softshell jacket"
+      },
+      "quote": "Unisex Softshell Jacket Black\nSizes 2XS-5XL $110.00",
+      "url": "https://www.gc.ac.nz/wp-content/uploads/2025/08/Glenfield_College_Junior_Pricelist_2026.pdf"
+     },
+     {
+      "item": "uniform",
+      "years": "9-10",
+      "amount": 70,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "双面体育衫",
+       "en": "Reversible PE tee"
+      },
+      "quote": "Reversible PE Tee/House Tee Sizes: K12-K16, S-5XL Mayfield=Blue, Kaipatiki=Red, Tauhinu=Green, Oruama =Yellow $70.00",
+      "url": "https://www.gc.ac.nz/wp-content/uploads/2025/08/Glenfield_College_Junior_Pricelist_2026.pdf"
+     },
+     {
+      "item": "uniform",
+      "years": "9-10",
+      "amount": 40,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "体育短裤",
+       "en": "PE shorts"
+      },
+      "quote": "PE Shorts Code Black\nSizes:\nXS-3XL (Unisex) 2XS-3XL (Ladies) $40.00",
+      "url": "https://www.gc.ac.nz/wp-content/uploads/2025/08/Glenfield_College_Junior_Pricelist_2026.pdf"
+     }
+    ],
     "uniform": {
      "value": "yes",
      "quote": "School uniforms are purchased from NZ Uniforms, either online or from their retail store in Albany",
      "url": "https://www.gc.ac.nz/how-to-enrol/stationery-uniform/"
     },
-    "lunch": [],
+    "lunch": [
+     {
+      "kind": "order",
+      "note": {
+       "zh": "通过Kindo订ezlunch午餐",
+       "en": "Order ezlunch through Kindo"
+      },
+      "quote": "Our school is using Kindo to make life easier by letting you pay for everything your children\nneed online in one place, at a time that suits you - including ordering ezlunch!",
+      "url": "https://www.gc.ac.nz/wp-content/uploads/2025/07/Kindo-Launch-Flyer.pdf"
+     }
+    ],
     "facilities": [
      {
       "key": "theatre",
@@ -3259,6 +3965,49 @@
       ],
       "quote": "MUNA (Mock Model United Nations Assembly)",
       "url": "https://www.gc.ac.nz/activities/school-groups/"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "羽毛球",
+        "en": "Badminton"
+       },
+       {
+        "zh": "沙滩排球",
+        "en": "Beach Volleyball"
+       },
+       {
+        "zh": "越野跑和跑步社",
+        "en": "Cross Country & Running Club"
+       },
+       {
+        "zh": "击剑",
+        "en": "Fencing"
+       },
+       {
+        "zh": "草地滚球",
+        "en": "Lawn Bowls"
+       },
+       {
+        "zh": "定向越野",
+        "en": "Orienteering"
+       },
+       {
+        "zh": "乒乓球",
+        "en": "Table Tennis"
+       },
+       {
+        "zh": "排球",
+        "en": "Volleyball"
+       },
+       {
+        "zh": "水球",
+        "en": "Water Polo"
+       }
+      ],
+      "quote": "Badminton Basketball Beach Volleyball Cheerleading Climbing Cricket Cross Country & Running Club Dragon Boating Fencing Football Hockey Lawn Bowls Netball Orienteering Rugby Table Tennis Tennis Touch",
+      "url": "https://www.gc.ac.nz/sports-available-to-students/"
      }
     ],
     "camps": [
@@ -4021,6 +4770,73 @@
       ],
       "quote": "BC Book Groups are designed to be a relaxed, social group",
       "url": "https://www.birkenhead.school.nz/arts-culture/book-groups"
+     },
+     {
+      "kind": "arts",
+      "names": [
+       {
+        "zh": "两年一次全校演出",
+        "en": "School productions"
+       }
+      ],
+      "quote": "Every second year, Birkenhead College has a whole-school production in which all students are encouraged to take part, whether as cast or backstage crew.",
+      "url": "https://www.birkenhead.school.nz/arts-culture/school-productions"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "女子足球",
+        "en": "Girls football"
+       },
+       {
+        "zh": "羽毛球",
+        "en": "Badminton"
+       },
+       {
+        "zh": "无挡板篮球",
+        "en": "Netball"
+       },
+       {
+        "zh": "网球",
+        "en": "Tennis"
+       }
+      ],
+      "quote": "GIRLS FOOTBALL:\nSecond XI team plays in a Social Division - beginner players welcome.",
+      "url": "https://www.birkenhead.school.nz/archived-activities/Sport/Social-Sport-Opportunites"
+     },
+     {
+      "kind": "tech",
+      "names": [
+       {
+        "zh": "机器人社",
+        "en": "Robotics Club"
+       }
+      ],
+      "quote": "Anybody can join the Birkenhead College Robotics Club, which meets weekly and teaches excellent skills while having a lot of fun!",
+      "url": "https://www.birkenhead.school.nz/archived-activities/School-Groups/Robotics-1"
+     },
+     {
+      "kind": "service",
+      "names": [
+       {
+        "zh": "学生图书管理员",
+        "en": "Student Librarians"
+       }
+      ],
+      "quote": "Being a Student Librarian at Birkenhead College allows students to take on extra responsibilities, work as a team and promote the library and reading in general.",
+      "url": "https://www.birkenhead.school.nz/archived-activities/Service/Student-Librarians"
+     },
+     {
+      "kind": "music",
+      "names": [
+       {
+        "zh": "摇滚乐队比赛",
+        "en": "Smokefree Rockquest"
+       }
+      ],
+      "quote": "Smokefree Rockquest have released their recordings playlist from 2023, which includes Birkenhead College's band Anacrusia (at #1 to boot).",
+      "url": "https://www.birkenhead.school.nz/archived-activities/Music/smokefree-rockquest"
      }
     ],
     "camps": [],
@@ -4639,6 +5455,21 @@
       },
       "quote": "Expect to pay between $600-$850 unless you choose to purchase an Apple device.",
       "url": "https://www.northcote.school.nz/enrolments/byod-information"
+     },
+     {
+      "item": "sport",
+      "years": null,
+      "amount": 200,
+      "max": 220,
+      "per": "once",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "篮球精英及U19队220，双队另加100",
+       "en": "Basketball, upper rate for Premier/U19, $100 extra for two teams"
+      },
+      "quote": "Premier and U19 Grade Boys & Girls:\n$220.00\nAll other Grades:\n$200.00\nPlaying for 2 teams:\n$100.00 extra",
+      "url": "https://www.northcote.school.nz/extra-curricular/sport/sports-offered/basketball"
      }
     ],
     "uniform": {
@@ -4877,9 +5708,73 @@
       ],
       "quote": "Kapa Haka, Tongan Performance Group, Lion Dancers and K-Pop Dance Crew.",
       "url": "https://www.northcote.school.nz/extra-curricular"
+     },
+     {
+      "kind": "service",
+      "names": [
+       {
+        "zh": "学生会",
+        "en": "Student Council"
+       },
+       {
+        "zh": "同伴支持",
+        "en": "Peer Support Leaders"
+       },
+       {
+        "zh": "艺术委员会",
+        "en": "Arts Council"
+       },
+       {
+        "zh": "体育委员会",
+        "en": "Sports Council"
+       },
+       {
+        "zh": "音乐骨干",
+        "en": "Music Leaders"
+       },
+       {
+        "zh": "同伴辅导",
+        "en": "Peer Tutors"
+       },
+       {
+        "zh": "学伴",
+        "en": "Student Buddies"
+       }
+      ],
+      "quote": "Students interested in helping others with their learning can volunteer as a peer tutor.",
+      "url": "https://www.northcote.school.nz/extra-curricular/service"
+     },
+     {
+      "kind": "music",
+      "names": [
+       {
+        "zh": "摇滚乐队指导",
+        "en": "rock bands"
+       },
+       {
+        "zh": "校园音乐剧",
+        "en": "School musicals"
+       },
+       {
+        "zh": "音乐比赛",
+        "en": "Stand Up Stand Out"
+       }
+      ],
+      "quote": "We have a mentorship programme for rock bands that includes access to our recording studio and facilitation in performing in local competitions including Rock Quest and Stand Up Stand Out.",
+      "url": "https://www.northcote.school.nz/teaching-learning/art-drama-dance-and-music/music"
      }
     ],
-    "camps": [],
+    "camps": [
+     {
+      "years": null,
+      "note": {
+       "zh": "校队每年外出比赛约一周，另收费",
+       "en": "Teams travel about a week each year, at extra cost"
+      },
+      "quote": "the teams will be away for approximately 1 week at the chosen location which changes year to year.",
+      "url": "https://www.northcote.school.nz/extra-curricular/sport/sports-offered/basketball"
+     }
+    ],
     "care": [],
     "teachers": null,
     "destinations": []
@@ -5594,6 +6489,171 @@
       },
       "quote": "orchestral instruments for hire at a fee of $150.00 per year.",
       "url": "https://www.carmel.school.nz/student-life/music/"
+     },
+     {
+      "item": "dues",
+      "years": "7-8",
+      "amount": 139,
+      "max": null,
+      "per": "term",
+      "basis": "child",
+      "asOf": 2027,
+      "note": {
+       "zh": "必交校产费",
+       "en": "Required attendance dues"
+      },
+      "quote": "Years 7 & 8\n$136.00 per term\n$139.00 per term",
+      "url": "https://www.carmel.school.nz/enrolment/finance/"
+     },
+     {
+      "item": "dues",
+      "years": "9-13",
+      "amount": 290,
+      "max": null,
+      "per": "term",
+      "basis": "child",
+      "asOf": 2027,
+      "note": {
+       "zh": "必交校产费",
+       "en": "Required attendance dues"
+      },
+      "quote": "Years 9-13\n$281.00 per term\n$290.00 per term",
+      "url": "https://www.carmel.school.nz/enrolment/finance/"
+     },
+     {
+      "item": "donation",
+      "years": "7-8",
+      "amount": 174,
+      "max": null,
+      "per": "term",
+      "basis": "child",
+      "asOf": 2027,
+      "note": {
+       "zh": "一般用途自愿捐款",
+       "en": "General purposes donation"
+      },
+      "quote": "Years 7 & 8 $169.00 per term $174.00 per term",
+      "url": "https://www.carmel.school.nz/enrolment/finance/"
+     },
+     {
+      "item": "donation",
+      "years": "9-13",
+      "amount": 183,
+      "max": null,
+      "per": "term",
+      "basis": "child",
+      "asOf": 2027,
+      "note": {
+       "zh": "一般用途自愿捐款",
+       "en": "General purposes donation"
+      },
+      "quote": "Years 9-13\n$178.00 per term\n$183.00 per term",
+      "url": "https://www.carmel.school.nz/enrolment/finance/"
+     },
+     {
+      "item": "donation",
+      "years": null,
+      "amount": 23,
+      "max": null,
+      "per": "term",
+      "basis": "child",
+      "asOf": 2027,
+      "note": {
+       "zh": "信息技术自愿捐款",
+       "en": "ICT donation"
+      },
+      "quote": "ICT Years 7-13\n$22.00 per term\n$23.00 per term",
+      "url": "https://www.carmel.school.nz/enrolment/finance/"
+     },
+     {
+      "item": "donation",
+      "years": "7-8",
+      "amount": 108,
+      "max": null,
+      "per": "term",
+      "basis": "child",
+      "asOf": 2027,
+      "note": {
+       "zh": "校产方运营自愿捐款",
+       "en": "Proprietor operations donation"
+      },
+      "quote": "Years 7 & 8 $105.00 per term $108.00 per term",
+      "url": "https://www.carmel.school.nz/enrolment/finance/"
+     },
+     {
+      "item": "donation",
+      "years": "9-13",
+      "amount": 122,
+      "max": null,
+      "per": "term",
+      "basis": "child",
+      "asOf": 2027,
+      "note": {
+       "zh": "校产方运营自愿捐款",
+       "en": "Proprietor operations donation"
+      },
+      "quote": "Years 9-13\n$118.00 per term\n$122.00 per term",
+      "url": "https://www.carmel.school.nz/enrolment/finance/"
+     },
+     {
+      "item": "donation",
+      "years": null,
+      "amount": 18,
+      "max": null,
+      "per": "term",
+      "basis": "child",
+      "asOf": 2027,
+      "note": {
+       "zh": "天主教特色教育自愿捐款",
+       "en": "Special character donation"
+      },
+      "quote": "2027: Years 7 to 13 will be $18.00 per term ($72.00 per annum) per student.",
+      "url": "https://www.carmel.school.nz/enrolment/finance/"
+     },
+     {
+      "item": "donation",
+      "years": null,
+      "amount": 188,
+      "max": null,
+      "per": "term",
+      "basis": "family",
+      "asOf": 2027,
+      "note": {
+       "zh": "每户建校自愿捐款",
+       "en": "Development per family donation"
+      },
+      "quote": "2027: Years 7-13 $188.00 per term per family.",
+      "url": "https://www.carmel.school.nz/enrolment/finance/"
+     },
+     {
+      "item": "other",
+      "years": "7-8",
+      "amount": 20,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2027,
+      "note": {
+       "zh": "必租储物柜",
+       "en": "Required locker"
+      },
+      "quote": "All Year 7&8 students are required to have a locker and $20 will be added to student accounts to cover this cost. Lockers will be allocated to students at the beginning of Term 1 by their teacher.",
+      "url": "https://www.carmel.school.nz/student-parent-information/back-to-school/"
+     },
+     {
+      "item": "other",
+      "years": null,
+      "amount": 7.5,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2027,
+      "note": {
+       "zh": "学生证必购，补办15元",
+       "en": "Required ID, replacement $15"
+      },
+      "quote": "This is a compulsory annual purchase ($7.50) and this charge will be added to your daughter’s student account. Please note that a replacement card costs $15. (ID photo day 5th Feb).",
+      "url": "https://www.carmel.school.nz/student-parent-information/back-to-school/"
      }
     ],
     "uniform": {
@@ -5601,7 +6661,17 @@
      "quote": "it is expected that every girl has a blazer and thick black opaque (70 denier +) tights ready to wear",
      "url": "https://www.carmel.school.nz/student-parent-information/uniform/"
     },
-    "lunch": [],
+    "lunch": [
+     {
+      "kind": "canteen",
+      "note": {
+       "zh": "有小卖部，返校通知指定当天停业",
+       "en": "Tuckshop closed on the specified back-to-school day"
+      },
+      "quote": "Students need to bring their devices, packed lunches and water bottles. The tuckshop will NOT be open.",
+      "url": "https://www.carmel.school.nz/student-parent-information/back-to-school/"
+     }
+    ],
     "facilities": [
      {
       "key": "music",
@@ -5672,6 +6742,46 @@
       "year": null,
       "quote": "with park-like grounds and on the banks of peaceful Lake Pupuke.",
       "url": "https://www.carmel.school.nz/enrolment/international-students/"
+     },
+     {
+      "key": "hall",
+      "year": null,
+      "note": {
+       "zh": "礼堂",
+       "en": "School hall"
+      },
+      "quote": "All new students meet in the Hall.",
+      "url": "https://www.carmel.school.nz/student-parent-information/back-to-school/"
+     },
+     {
+      "key": "field",
+      "year": null,
+      "note": {
+       "zh": "下方运动场，须有教职员看护",
+       "en": "Lower field, staff supervision required"
+      },
+      "quote": "The boatshed, behind the gym, the bottom field, fenced off areas and the lake foreshore are out of bounds at all times unless students are being supervised by a member of staff.",
+      "url": "https://www.carmel.school.nz/student-parent-information/student-parent-info/"
+     },
+     {
+      "key": "courts",
+      "year": null,
+      "note": {
+       "zh": "上方球场",
+       "en": "Upper court"
+      },
+      "quote": "At 3.15pm students whose buses arrive in the school bus bay wait on the top court until the duty teacher calls the bus.",
+      "url": "https://www.carmel.school.nz/student-parent-information/student-parent-info/"
+     },
+     {
+      "key": "other",
+      "year": null,
+      "note": {
+       "zh": "船库",
+       "en": "Boatshed"
+      },
+      "quote": "The boatshed, behind the gym, the bottom field",
+      "url": "https://www.carmel.school.nz/student-parent-information/student-parent-info/"
      }
     ],
     "clubs": [
@@ -5809,6 +6919,37 @@
       ],
       "quote": "The following are some of the clubs/groups which Carmel students can be involved with:",
       "url": "https://www.carmel.school.nz/student-life/clubs/"
+     },
+     {
+      "kind": "music",
+      "names": [
+       {
+        "zh": "校际合唱团",
+        "en": "Carmini"
+       },
+       {
+        "zh": "初级弦乐团",
+        "en": "Junior String Ensemble"
+       },
+       {
+        "zh": "长笛合奏团",
+        "en": "Flute Choir"
+       },
+       {
+        "zh": "初级合唱团",
+        "en": "Junior Choir"
+       },
+       {
+        "zh": "摇滚乐队",
+        "en": "rock bands"
+       },
+       {
+        "zh": "无伴奏和声组",
+        "en": "barbershop groups"
+       }
+      ],
+      "quote": "‘Carmini’ – Carmel and Rosmini Colleges Choir",
+      "url": "https://www.carmel.school.nz/music/"
      }
     ],
     "camps": [
@@ -5838,6 +6979,24 @@
       },
       "quote": "This is a week-long expedition which mixes the field work associated with practical assessment",
       "url": "https://www.carmel.school.nz/student-life/outdoor-education/"
+     },
+     {
+      "years": null,
+      "note": {
+       "zh": "2024年塔希提法语体验",
+       "en": "2024 French immersion in Tahiti"
+      },
+      "quote": "During the year ended 31 December 2024, 15 students and two staff members travelled to Tahiti - French language experience",
+      "url": "https://www.carmel.school.nz/wp-content/uploads/2025/06/Carmel-College-Annual-Report-2024.pdf"
+     },
+     {
+      "years": null,
+      "note": {
+       "zh": "2024年赴澳参加足球赛",
+       "en": "2024 football tournament in Australia"
+      },
+      "quote": "Also 15 students and three staff members travelled to Australia for a football tournament",
+      "url": "https://www.carmel.school.nz/wp-content/uploads/2025/06/Carmel-College-Annual-Report-2024.pdf"
      }
     ],
     "care": [],
@@ -6522,7 +7681,128 @@
    },
    "profile": {
     "retrieved": "2026-12-25",
-    "costs": [],
+    "costs": [
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 70,
+      "max": 100,
+      "per": "item",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "常规裙70，长裙100",
+       "en": "Regular or long skirt"
+      },
+      "quote": "SKIRT Regular - Junior/Senior Sizes 4 - 26 $70.00\nSKIRT Long - Junior/Senior Sizes 4 - 26 $100.00",
+      "url": "https://prod-umbraco.takapuna.school.nz/media/gtsjzszo/uniform-pricelist-2026-sheet1-2.pdf"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 50,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "男生短裤",
+       "en": "Boys’ shorts"
+      },
+      "quote": "SHORTS - Junior/Senior Sizes 64 - 112 $50.00",
+      "url": "https://prod-umbraco.takapuna.school.nz/media/gtsjzszo/uniform-pricelist-2026-sheet1-2.pdf"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 50,
+      "max": 55,
+      "per": "item",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "低年级女生衬衫，短袖或长袖",
+       "en": "Junior blouse, short or long sleeve"
+      },
+      "quote": "JUNIOR BLOUSE - Short Sleeve Sizes 4 - 24 $50.00\nJUNIOR BLOUSE - Long Sleeve Sizes 4 - 24 $55.00",
+      "url": "https://prod-umbraco.takapuna.school.nz/media/gtsjzszo/uniform-pricelist-2026-sheet1-2.pdf"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 50,
+      "max": 55,
+      "per": "item",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "低年级男生衬衫，短袖或长袖",
+       "en": "Junior shirt, short or long sleeve"
+      },
+      "quote": "JUNIOR SHIRT - Short Sleeve Sizes 5S - 3XL $50.00\nJUNIOR SHIRT - Long Sleeve Sizes 5S - 3XL $55.00",
+      "url": "https://prod-umbraco.takapuna.school.nz/media/gtsjzszo/uniform-pricelist-2026-sheet1-2.pdf"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 120,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "男女通用Nero外套",
+       "en": "Unisex Nero jacket"
+      },
+      "quote": "NERO JACKET Sizes 11,13,S,M,L,XL,2XL,3XL $120.00",
+      "url": "https://prod-umbraco.takapuna.school.nz/media/gtsjzszo/uniform-pricelist-2026-sheet1-2.pdf"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 25,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "鸭舌帽或渔夫帽",
+       "en": "Cap or bucket hat"
+      },
+      "quote": "CAP OSFA $25.00\nBUCKET HAT Sizes M-L, L-XL $25.00",
+      "url": "https://prod-umbraco.takapuna.school.nz/media/gtsjzszo/uniform-pricelist-2026-sheet1-2.pdf"
+     },
+     {
+      "item": "uniform",
+      "years": "9-10",
+      "amount": 45,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "体育上衣",
+       "en": "PE shirt"
+      },
+      "quote": "PHYS ED SHIRT - Y9 & Y10 only Sizes 12 - 3XL $45.00",
+      "url": "https://prod-umbraco.takapuna.school.nz/media/gtsjzszo/uniform-pricelist-2026-sheet1-2.pdf"
+     },
+     {
+      "item": "uniform",
+      "years": "9-10",
+      "amount": 45,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "体育短裤",
+       "en": "PE shorts"
+      },
+      "quote": "PHYS ED SHORTS - Y9 & Y10 only Sizes 12 - 3XL $45.00",
+      "url": "https://prod-umbraco.takapuna.school.nz/media/gtsjzszo/uniform-pricelist-2026-sheet1-2.pdf"
+     }
+    ],
     "uniform": {
      "value": "yes",
      "quote": "All items of uniform, with the exception of shoes, are sold at our onsite Uniform and Stationery Shop.",
@@ -6561,6 +7841,16 @@
       "url": "https://takapuna.school.nz/our-school/school-information"
      },
      {
+      "key": "library",
+      "year": null,
+      "note": {
+       "zh": "图书馆隔周有桌游活动",
+       "en": "Fortnightly library board games"
+      },
+      "quote": "Board Games Club is a fun club hosted fortnightly at lunch time in the school library.",
+      "url": "https://takapuna.school.nz/student-life/co-curricular-clubs"
+     },
+     {
       "key": "pool",
       "note": {
        "zh": "室外泳池（Sport NZ 名单）",
@@ -6582,6 +7872,282 @@
       ],
       "quote": "weeks, Chinese art club, food festivals",
       "url": "https://prod-umbraco.takapuna.school.nz/media/qx1nb40p/2025-publication-summary-of-achievements.pdf"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "篮球",
+        "en": "Basketball"
+       },
+       {
+        "zh": "曲棍球",
+        "en": "Hockey"
+       },
+       {
+        "zh": "橄榄球",
+        "en": "Rugby"
+       }
+      ],
+      "quote": "arrow_outward Basketball",
+      "url": "https://takapuna.school.nz/student-life/sport"
+     },
+     {
+      "kind": "music",
+      "names": [
+       {
+        "zh": "预备管乐团",
+        "en": "Development Concert Band"
+       },
+       {
+        "zh": "管乐团",
+        "en": "Concert Band"
+       },
+       {
+        "zh": "爵士乐队",
+        "en": "Jazz Band"
+       },
+       {
+        "zh": "室内乐组",
+        "en": "Chamber Groups"
+       },
+       {
+        "zh": "管弦乐团",
+        "en": "Orchestra"
+       },
+       {
+        "zh": "摇滚乐队",
+        "en": "Rock Bands"
+       },
+       {
+        "zh": "莱昂内萨合唱团",
+        "en": "Leonessa"
+       },
+       {
+        "zh": "合唱团",
+        "en": "Chorale"
+       }
+      ],
+      "quote": "We have a range of bands which students can join: Development Concert Band, Concert Band (auditioned), Jazz Band, Chamber Groups, Orchestra, and Rock Bands.",
+      "url": "https://takapuna.school.nz/student-life/performing-arts"
+     },
+     {
+      "kind": "arts",
+      "names": [
+       {
+        "zh": "莎士比亚戏剧",
+        "en": "Shakespeare performances"
+       },
+       {
+        "zh": "即兴戏剧",
+        "en": "Theatresports"
+       },
+       {
+        "zh": "仙人掌舞团",
+        "en": "Cactus Dance"
+       },
+       {
+        "zh": "时光舞团",
+        "en": "Tempus Dance"
+       },
+       {
+        "zh": "芭蕾",
+        "en": "Ballet"
+       },
+       {
+        "zh": "萨尔萨舞",
+        "en": "Salsa"
+       },
+       {
+        "zh": "当代舞",
+        "en": "Contemporary"
+       },
+       {
+        "zh": "街舞",
+        "en": "Hip Hop"
+       },
+       {
+        "zh": "踢踏舞",
+        "en": "Tap Club"
+       },
+       {
+        "zh": "韩流舞蹈",
+        "en": "K-Pop"
+       },
+       {
+        "zh": "扇舞",
+        "en": "Fan Dance Group"
+       },
+       {
+        "zh": "音乐剧",
+        "en": "school musical"
+       }
+      ],
+      "quote": "We have two auditioned Dance Companies - Cactus Dance and Tempus Dance.",
+      "url": "https://takapuna.school.nz/student-life/performing-arts"
+     },
+     {
+      "kind": "culture",
+      "names": [
+       {
+        "zh": "日本文化舞蹈社",
+        "en": "Japanese Cultural Dance Club"
+       },
+       {
+        "zh": "菲律宾社",
+        "en": "Filipino Club"
+       },
+       {
+        "zh": "西班牙语社",
+        "en": "Spanish Club"
+       },
+       {
+        "zh": "法语社",
+        "en": "French Club"
+       },
+       {
+        "zh": "日语社",
+        "en": "Japanese Club"
+       },
+       {
+        "zh": "拉丁语社",
+        "en": "Latin Club"
+       },
+       {
+        "zh": "基督教社",
+        "en": "Jesus Hub (Christian Group)"
+       }
+      ],
+      "quote": "Japanese Cultural Dance Club",
+      "url": "https://takapuna.school.nz/student-life/co-curricular-clubs"
+     },
+     {
+      "kind": "academic",
+      "names": [
+       {
+        "zh": "数学竞赛社",
+        "en": "Maths Olympiad & Competitions Club"
+       },
+       {
+        "zh": "科学奥赛社",
+        "en": "Science Olympiad Club"
+       },
+       {
+        "zh": "国际象棋社",
+        "en": "Chess Club"
+       },
+       {
+        "zh": "读书社",
+        "en": "Book Club"
+       },
+       {
+        "zh": "辩论赛",
+        "en": "Debate Competition"
+       },
+       {
+        "zh": "模拟法庭",
+        "en": "Mock Trial Club"
+       },
+       {
+        "zh": "心理学社",
+        "en": "Psychology Club"
+       },
+       {
+        "zh": "医学科学社",
+        "en": "Medical Science Club"
+       },
+       {
+        "zh": "哲学社",
+        "en": "Philosophy Club"
+       },
+       {
+        "zh": "金融投资社",
+        "en": "Finance & Investment Club"
+       },
+       {
+        "zh": "古典学社",
+        "en": "Classics Club"
+       },
+       {
+        "zh": "化学社",
+        "en": "Alchemists Club"
+       }
+      ],
+      "quote": "Maths Olympiad & Competitions Club",
+      "url": "https://takapuna.school.nz/student-life/co-curricular-clubs"
+     },
+     {
+      "kind": "tech",
+      "names": [
+       {
+        "zh": "航空航天社",
+        "en": "Aviation & Aerospace Club"
+       },
+       {
+        "zh": "机器人社",
+        "en": "Robotics Club"
+       },
+       {
+        "zh": "编程社",
+        "en": "Computer Coding Club"
+       },
+       {
+        "zh": "电子社",
+        "en": "Electronics Club"
+       },
+       {
+        "zh": "工程挑战",
+        "en": "Epro8"
+       },
+       {
+        "zh": "电竞社",
+        "en": "Esports Club"
+       },
+       {
+        "zh": "造船木工",
+        "en": "Carpentry Extension - Boatbuilding"
+       },
+       {
+        "zh": "科学工程社",
+        "en": "Science & Engineering Club"
+       },
+       {
+        "zh": "理工学社",
+        "en": "STEM Scholars Club"
+       }
+      ],
+      "quote": "A new TGS Aviation & Aerospace Club is starting!",
+      "url": "https://takapuna.school.nz/student-life/co-curricular-clubs"
+     },
+     {
+      "kind": "service",
+      "names": [
+       {
+        "zh": "国际特赦组织",
+        "en": "Amnesty International"
+       },
+       {
+        "zh": "联合国儿童基金会社",
+        "en": "UNICEF Club"
+       },
+       {
+        "zh": "环保社",
+        "en": "Enviro Club"
+       }
+      ],
+      "quote": "Amnesty International",
+      "url": "https://takapuna.school.nz/student-life/co-curricular-clubs"
+     },
+     {
+      "kind": "outdoor",
+      "names": [
+       {
+        "zh": "爱丁堡公爵奖",
+        "en": "Duke of Edinburgh"
+       }
+      ],
+      "quote": "Duke of Edinburgh",
+      "url": "https://takapuna.school.nz/student-life/co-curricular-clubs"
      }
     ],
     "camps": [
@@ -6593,6 +8159,24 @@
       },
       "quote": "Overseas tours are organised for various subjects and areas of interest",
       "url": "https://takapuna.school.nz/our-school"
+     },
+     {
+      "years": "10",
+      "note": {
+       "zh": "体育项目汤加里罗一周户外营",
+       "en": "Week-long Sports Institute camp in Tongariro"
+      },
+      "quote": "A highlight of the year 10 program is the opportunity to attend a week-long camp at the Hillary Outdoors Centre in Tongariro.",
+      "url": "https://takapuna.school.nz/curriculum-and-learning/subjects/sports-institute"
+     },
+     {
+      "years": null,
+      "note": {
+       "zh": "年度合唱团营地",
+       "en": "Annual choir camp"
+      },
+      "quote": "Takapuna Grammar School choirs participate in annual choir festivals and competitions, they perform within the school and in community concerts, and they attend an annual choir camp.",
+      "url": "https://takapuna.school.nz/student-life/performing-arts"
      }
     ],
     "care": [],
@@ -7439,19 +9023,319 @@
       "url": "https://westlake.ibcdn.nz/media/2026_11_10_year-12-stationery-2027.pdf"
      },
      {
+      "item": "donation",
+      "years": null,
+      "amount": 675,
+      "max": null,
+      "per": "year",
+      "basis": "child",
+      "asOf": 2027,
+      "note": {
+       "zh": "两名及以上合计900纽元",
+       "en": "Two or more boys $900 total"
+      },
+      "quote": "The 2027 School Donation is $675 for one boy and $900 for two or more boys.",
+      "url": "https://www.westlake.school.nz/enrolment/enrolment-faqs"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 25,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "二手白色长袖或短袖衬衫",
+       "en": "Used White Short & Long-Sleeved Shirt"
+      },
+      "quote": "White Short & Long-Sleeved Shirt\n$25",
+      "url": "https://www.westlake.school.nz/non-menu-pages/second-hand-uniform"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 35,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "二手灰短裤",
+       "en": "Used Grey Shorts"
+      },
+      "quote": "Grey Shorts\n$35",
+      "url": "https://www.westlake.school.nz/non-menu-pages/second-hand-uniform"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 45,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "二手长裤",
+       "en": "Used Trousers"
+      },
+      "quote": "Trousers\n$45",
+      "url": "https://www.westlake.school.nz/non-menu-pages/second-hand-uniform"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 60,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "二手毛衣",
+       "en": "Used Jersey"
+      },
+      "quote": "Jersey\n$60",
+      "url": "https://www.westlake.school.nz/non-menu-pages/second-hand-uniform"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 140,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "二手西装外套",
+       "en": "Used Blazer"
+      },
+      "quote": "Blazer\n$140",
+      "url": "https://www.westlake.school.nz/non-menu-pages/second-hand-uniform"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 65,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "二手绿色雨衣",
+       "en": "Used Green Rain Jacket"
+      },
+      "quote": "Green Rain Jacket\n$65",
+      "url": "https://www.westlake.school.nz/non-menu-pages/second-hand-uniform"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 25,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "二手体育上衣",
+       "en": "Used PE Shirt"
+      },
+      "quote": "PE Shirt\n$25",
+      "url": "https://www.westlake.school.nz/non-menu-pages/second-hand-uniform"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 10,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "二手渔夫帽",
+       "en": "Used Bucket Hat"
+      },
+      "quote": "Bucket Hat\n$10",
+      "url": "https://www.westlake.school.nz/non-menu-pages/second-hand-uniform"
+     },
+     {
+      "item": "stationery",
+      "years": "13",
+      "amount": 50,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": 2027,
+      "note": {
+       "zh": "校服店材料包，科目未注明",
+       "en": "Uniform shop pack, subject unspecified"
+      },
+      "quote": "Complete pack available to buy from Uniform\nShop $50.00",
+      "url": "https://westlake.ibcdn.nz/media/2026_11_10_year-13-stationery-2027.pdf"
+     },
+     {
+      "item": "other",
+      "years": "13",
+      "amount": 10,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2027,
+      "note": {
+       "zh": "全年各科打印费",
+       "en": "Printing for all subjects"
+      },
+      "quote": "$10 on Student card for all printing needed throughout the year, covering all subjects.",
+      "url": "https://westlake.ibcdn.nz/media/2026_11_10_year-13-stationery-2027.pdf"
+     },
+     {
+      "item": "other",
+      "years": "13",
+      "amount": 10,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2027,
+      "note": {
+       "zh": "Creative Cloud软件费",
+       "en": "Creative Cloud licence"
+      },
+      "quote": "$10 for Creative Cloud—paid online through My Monitor Portal. (Valid for 1 year only)",
+      "url": "https://westlake.ibcdn.nz/media/2026_11_10_year-13-stationery-2027.pdf"
+     },
+     {
       "item": "music",
       "years": null,
       "amount": 150,
       "max": null,
       "per": "year",
       "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "巡回音乐课，每种乐器单独收费",
+       "en": "Itinerant lessons per instrument"
+      },
+      "quote": "The cost of Itinerant music lessons is a $150 per instrument",
+      "url": "https://westlake.ibcdn.nz/media/2026_09_03_fees-for-co-curricular-music-groups-at-wbhs.pdf"
+     },
+     {
+      "item": "music",
+      "years": null,
+      "amount": 100,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "中级乐团参加多个只收一次",
+       "en": "One fee for all intermediate ensembles"
+      },
+      "quote": "Involvement in one-or-more Intermediate level ensembles, will generate a single $100 co-curricular music fee.",
+      "url": "https://westlake.ibcdn.nz/media/2026_09_03_fees-for-co-curricular-music-groups-at-wbhs.pdf"
+     },
+     {
+      "item": "music",
+      "years": null,
+      "amount": 200,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "高级乐团，兼报中级不另收费",
+       "en": "Premier fee also covers intermediate groups"
+      },
+      "quote": "Involvement in one-or-more Premier level ensembles, will generate a singe $200 co-curricular music fee.",
+      "url": "https://westlake.ibcdn.nz/media/2026_09_03_fees-for-co-curricular-music-groups-at-wbhs.pdf"
+     },
+     {
+      "item": "camp",
+      "years": null,
+      "amount": 250,
+      "max": null,
+      "per": "once",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "管乐团与交响乐团器乐营（估价）",
+       "en": "Band and orchestra camp estimate"
+      },
+      "quote": "Instrumental Camp for Concert Band and Symphony Orchestra – 6-9 May:\n$250 approx.",
+      "url": "https://westlake.ibcdn.nz/media/2026_09_03_fees-for-co-curricular-music-groups-at-wbhs.pdf"
+     },
+     {
+      "item": "camp",
+      "years": null,
+      "amount": 180,
+      "max": null,
+      "per": "once",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "Voicemale合唱团三天营（估价）",
+       "en": "Three-day Voicemale camp estimate"
+      },
+      "quote": "Voicemale Choir Camp – 3 days in late May:\n$180 approx.",
+      "url": "https://westlake.ibcdn.nz/media/2026_09_03_fees-for-co-curricular-music-groups-at-wbhs.pdf"
+     },
+     {
+      "item": "sport",
+      "years": null,
+      "amount": 4750,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "2026/27赛季划手费，含春夏营",
+       "en": "2026/27 rower incl. spring and summer camps"
+      },
+      "quote": "Rower* $4,750",
+      "url": "https://westlake.ibcdn.nz/media/2026_08_07_wbhs-rowing-fees-2026.pdf"
+     },
+     {
+      "item": "sport",
+      "years": null,
+      "amount": 1800,
+      "max": 2700,
+      "per": "once",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "入选马迪杯另付，含赛前营",
+       "en": "Maadi Cup incl. finishing camp"
+      },
+      "quote": "The fees typically range between $1,800 – $2,700. Attending this regatta is on a selection only basis and typically onl",
+      "url": "https://westlake.ibcdn.nz/media/2026_08_07_wbhs-rowing-fees-2026.pdf"
+     },
+     {
+      "item": "sport",
+      "years": null,
+      "amount": 2000,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2027,
+      "note": {
+       "zh": "沙滩赛艇队，不含假期营",
+       "en": "Beach Team excluding holiday camps"
+      },
+      "quote": "The total cost for the Beach Team programme is $2,000, which includes:",
+      "url": "https://westlake.ibcdn.nz/media/2026_07_21_westlake-boys-high-school-rowing-the-beach-pathway-a5.pdf"
+     },
+     {
+      "item": "sport",
+      "years": null,
+      "amount": 40,
+      "max": null,
+      "per": "term",
+      "basis": null,
       "asOf": 2025,
       "note": {
-       "zh": "乐器课年度管理费",
-       "en": "Annual admin fee for music lessons"
+       "zh": "赛艇入门课估价",
+       "en": "Learn to Row estimate"
       },
-      "quote": "A one-off annual administration fee of $150 applies for itinerant music lessons.",
-      "url": "https://westlake.ibcdn.nz/media/2025_11_25_music-lessons-faq.pdf"
+      "quote": "The Learn to Row (LTR) programme fees are\napproximately $40 per term.",
+      "url": "https://westlake.ibcdn.nz/media/2025_07_28_wbhs-rowing-novice-handbook-20251.pdf"
      }
     ],
     "uniform": {
@@ -7470,6 +9354,46 @@
       "year": null,
       "quote": "Mr David Squire (Auditions at the start of WBHS Auditorium dsq@westlake.school.nz",
       "url": "https://westlake.ibcdn.nz/media/2026_09_08_co-curricular-ensembles-2027.pdf"
+     },
+     {
+      "key": "gym",
+      "year": null,
+      "note": {
+       "zh": "学校体育馆",
+       "en": "School gym"
+      },
+      "quote": "WBHS gym or Lake Pupuke – parent pick up",
+      "url": "https://westlake.ibcdn.nz/media/2025_07_28_wbhs-rowing-novice-handbook-20251.pdf"
+     },
+     {
+      "key": "fitness",
+      "year": null,
+      "note": {
+       "zh": "健身中心",
+       "en": "Fitness centre"
+      },
+      "quote": "Training – WBHS Fitness Centre",
+      "url": "https://westlake.ibcdn.nz/media/2025_07_28_wbhs-rowing-novice-handbook-20251.pdf"
+     },
+     {
+      "key": "music",
+      "year": null,
+      "note": {
+       "zh": "音乐部练习室",
+       "en": "Music practice rooms"
+      },
+      "quote": "Find a practice room at the back of the music department",
+      "url": "https://www.westlake.school.nz/westlake-life/music-concert-band"
+     },
+     {
+      "key": "turf",
+      "year": null,
+      "note": {
+       "zh": "赛艇训练馆旁的人造草场",
+       "en": "Artificial turf by the rowing gym"
+      },
+      "quote": "the rowing gym by the artificial turf",
+      "url": "https://westlake.ibcdn.nz/media/2024_08_16_101-rowing-parents.pdf"
      }
     ],
     "clubs": [
@@ -7657,6 +9581,75 @@
       ],
       "quote": "Apart from Music, Sport, Drama, Kapa Haka and Debating",
       "url": "https://www.westlake.school.nz/westlake-life/extra-curricular-opportunities"
+     },
+     {
+      "kind": "service",
+      "names": [
+       {
+        "zh": "慈善委员会",
+        "en": "Charity Council"
+       },
+       {
+        "zh": "Interact 公益社",
+        "en": "Interact"
+       }
+      ],
+      "quote": "A few examples are: Chess Club Charity Council Code Club Diversity Group Duke of Edinburgh Engineering Enviro Council E-Sports Film Club Future Problem Solving Interact Maths Club Peer Tutoring Photography Club Science Club Student Librarians UNICEF Well Foundation Westlake Community Garden",
+      "url": "https://www.westlake.school.nz/westlake-life/extra-curricular-opportunities"
+     },
+     {
+      "kind": "music",
+      "names": [
+       {
+        "zh": "室内乐团",
+        "en": "Chamber Orchestra"
+       },
+       {
+        "zh": "合唱团",
+        "en": "Choralation Choir"
+       },
+       {
+        "zh": "管乐团",
+        "en": "Concert Band"
+       },
+       {
+        "zh": "爵士小组",
+        "en": "Jazz Combos"
+       },
+       {
+        "zh": "合唱团",
+        "en": "Momentum Choir"
+       },
+       {
+        "zh": "管弦乐团",
+        "en": "Taharoto Orchestra"
+       },
+       {
+        "zh": "理发店和声",
+        "en": "Barbershop"
+       }
+      ],
+      "quote": "Chamber Orchestra\nChoralation Choir\nConcert Band",
+      "url": "https://westlake.ibcdn.nz/media/2026_05_27_3-wbhs-prospectus-2026.pdf"
+     },
+     {
+      "kind": "arts",
+      "names": [
+       {
+        "zh": "舞团",
+        "en": "Wāna Dance Crew"
+       },
+       {
+        "zh": "特效化妆社",
+        "en": "Special FX Club"
+       },
+       {
+        "zh": "音乐剧",
+        "en": "Musical Shows"
+       }
+      ],
+      "quote": "Wāna Dance Crew, Special FX Club",
+      "url": "https://westlake.ibcdn.nz/media/2026_05_27_3-wbhs-prospectus-2026.pdf"
      }
     ],
     "camps": [
@@ -7668,6 +9661,42 @@
       },
       "quote": "Summer Camp Thursday 14th - Thursday 21st January",
       "url": "https://www.westlake.school.nz/sport/summer-sports"
+     },
+     {
+      "years": null,
+      "note": {
+       "zh": "管乐团与交响乐团器乐营",
+       "en": "Band and orchestra camp"
+      },
+      "quote": "Instrumental Camp for Concert Band and Symphony Orchestra – 6-9 May:\n$250 approx.",
+      "url": "https://westlake.ibcdn.nz/media/2026_09_03_fees-for-co-curricular-music-groups-at-wbhs.pdf"
+     },
+     {
+      "years": null,
+      "note": {
+       "zh": "Voicemale合唱团三天营",
+       "en": "Three-day Voicemale camp"
+      },
+      "quote": "Voicemale Choir Camp – 3 days in late May:\n$180 approx.",
+      "url": "https://westlake.ibcdn.nz/media/2026_09_03_fees-for-co-curricular-music-groups-at-wbhs.pdf"
+     },
+     {
+      "years": null,
+      "note": {
+       "zh": "赛艇春营可选，不参加减300纽元",
+       "en": "Skip optional rowing spring camp to save $300"
+      },
+      "quote": "If your son is not attending Spring Camp (the only optional camp of the season), you can reduce\nyour fee amount by $300.",
+      "url": "https://westlake.ibcdn.nz/media/2026_08_07_wbhs-rowing-fees-2026.pdf"
+     },
+     {
+      "years": null,
+      "note": {
+       "zh": "高年级赛艇队Epic营",
+       "en": "Senior rowing squad Epic Camp"
+      },
+      "quote": "Epic Camp\nHeld 29 November - 2 December for the senior\nsquad only.",
+      "url": "https://westlake.ibcdn.nz/media/2026_08_07_wbhs-rowing-fees-2026.pdf"
      }
     ],
     "care": [],
@@ -8463,6 +10492,81 @@
       },
       "quote": "Tennis - Learn to Play TBC (approx. $10 per session)",
       "url": "https://www.westlakegirls.school.nz/student-life/practical-information/payments/sport-fees/"
+     },
+     {
+      "item": "sport",
+      "years": null,
+      "amount": 100,
+      "max": 350,
+      "per": "once",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "篮球赛季费，按组别，赛事另付",
+       "en": "Basketball by grade, events extra"
+      },
+      "quote": "Premier – $350\nOpen A – $200\nJunior A – $200\nUnder 17 / Junior – $160\n3×3 – $100\n(Season fee excludes tournaments and event fees)",
+      "url": "https://www.westlakegirls.school.nz/student-life/sports/basketball/"
+     },
+     {
+      "item": "sport",
+      "years": null,
+      "amount": 40,
+      "max": null,
+      "per": "once",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "毛利传统球赛季费",
+       "en": "Ki-O-Rahi season"
+      },
+      "quote": "Ki-O-Rahi season – $40",
+      "url": "https://www.westlakegirls.school.nz/student-life/sports/ki-o-rahi/"
+     },
+     {
+      "item": "sport",
+      "years": null,
+      "amount": 150,
+      "max": null,
+      "per": "once",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "袋棍球赛季费，装备自购",
+       "en": "Lacrosse season, gear extra"
+      },
+      "quote": "Season Fee – $150\nEquipment: Students will need to purchase their own stick, mouth guard and protective eyewear",
+      "url": "https://www.westlakegirls.school.nz/student-life/sports/lacrosse/"
+     },
+     {
+      "item": "sport",
+      "years": null,
+      "amount": 50,
+      "max": null,
+      "per": "once",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "羽毛球港湾联赛",
+       "en": "Badminton Harbour competition"
+      },
+      "quote": "$50 – Harbour Competition",
+      "url": "https://www.westlakegirls.school.nz/student-life/sports/badminton/"
+     },
+     {
+      "item": "sport",
+      "years": null,
+      "amount": 100,
+      "max": null,
+      "per": "once",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "板球一队",
+       "en": "Premier cricket"
+      },
+      "quote": "$100 for Premier Team",
+      "url": "https://www.westlakegirls.school.nz/student-life/sports/cricket/"
      }
     ],
     "uniform": {
@@ -8531,6 +10635,16 @@
       "year": null,
       "quote": "students in our Dance studio.",
       "url": "https://www.westlakegirls.school.nz/wp-content/uploads/2026/07/Clubs-and-Activities-2026.pdf"
+     },
+     {
+      "key": "fitness",
+      "note": {
+       "zh": "校内健身房",
+       "en": "School fitness centre"
+      },
+      "year": null,
+      "quote": "Training includes Wednesday morning strength and conditioning sessions in the school fitness centre",
+      "url": "https://www.westlakegirls.school.nz/student-life/sports/cycling/"
      },
      {
       "key": "pool",
@@ -8726,6 +10840,54 @@
       ],
       "quote": "Chinese Club aims to bring students together",
       "url": "https://www.westlakegirls.school.nz/wp-content/uploads/2026/07/Clubs-and-Activities-2026.pdf"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "公路自行车",
+        "en": "Road Cycling"
+       },
+       {
+        "zh": "山地自行车",
+        "en": "Mountain Biking"
+       }
+      ],
+      "quote": "Cycling at Westlake Girls includes both Road Cycling and Mountain Biking (MTB)",
+      "url": "https://www.westlakegirls.school.nz/student-life/sports/cycling/"
+     },
+     {
+      "kind": "tech",
+      "names": [
+       {
+        "zh": "机器人",
+        "en": "Robotics"
+       }
+      ],
+      "quote": "from robotics and sustainability projects to more than 40 sports.",
+      "url": "https://www.westlakegirls.school.nz/about/why-westlake/"
+     },
+     {
+      "kind": "service",
+      "names": [
+       {
+        "zh": "可持续发展项目",
+        "en": "Sustainability projects"
+       }
+      ],
+      "quote": "from robotics and sustainability projects to more than 40 sports.",
+      "url": "https://www.westlakegirls.school.nz/about/why-westlake/"
+     },
+     {
+      "kind": "academic",
+      "names": [
+       {
+        "zh": "奖学金考试辅导",
+        "en": "Extramural Scholarship classes"
+       }
+      ],
+      "quote": "Extramural Scholarship classes for\nYear 11 to 13.",
+      "url": "https://www.westlakegirls.school.nz/wp-content/uploads/2026/03/Scholarship-info-evening-2026-with-speaker-notes.pdf"
      }
     ],
     "camps": [
@@ -9582,6 +11744,36 @@
       },
       "quote": "These lessons are 30 minutes long and cost around $35.",
       "url": "https://www.rosmini.school.nz/life-rosmini/music-arts"
+     },
+     {
+      "item": "sport",
+      "years": null,
+      "amount": 40,
+      "max": null,
+      "per": "term",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "运动员体能训练，每人每学期",
+       "en": "Athlete development per student"
+      },
+      "quote": "Cost: $40 per term, per student",
+      "url": "https://www.rosmini.school.nz/life-rosmini/sport/athlete-development"
+     },
+     {
+      "item": "donation",
+      "years": null,
+      "amount": null,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "建校基金和学校运营捐款可抵税，含在年费中",
+       "en": "Building and school donations included, tax rebate available"
+      },
+      "quote": "The Building Fund, School Contribution and Special Character are considered as donations by\nthe IRD and can therefore generate a tax rebate.",
+      "url": "https://rosmini2022.ibcdn.nz/media/2025_12_11_school-information-2026.pdf"
      }
     ],
     "uniform": {
@@ -9589,7 +11781,17 @@
      "quote": "All students are required to wear the correct school uniform at school, while travelling to and",
      "url": "https://rosmini2022.ibcdn.nz/media/2026_12_11_school-information-2027-1.pdf"
     },
-    "lunch": [],
+    "lunch": [
+     {
+      "kind": "canteen",
+      "note": {
+       "zh": "有校内小卖部",
+       "en": "School tuck shop"
+      },
+      "quote": "Stay close to the tuck shop so students can clearly see a duty member when they are\nin the queue.",
+      "url": "https://rosmini2022.ibcdn.nz/media/2026_02_09_2026-reliever-handbook.pdf"
+     }
+    ],
     "facilities": [
      {
       "key": "field",
@@ -9660,6 +11862,36 @@
       "year": 2020,
       "quote": "and the Mary Thomas Building in 2020.",
       "url": "https://www.rosmini.school.nz/about-rosmini"
+     },
+     {
+      "key": "fitness",
+      "year": null,
+      "note": {
+       "zh": "力量训练室",
+       "en": "Weight room"
+      },
+      "quote": "Weight Room",
+      "url": "https://www.rosmini.school.nz/life-rosmini/sport/athlete-development"
+     },
+     {
+      "key": "courts",
+      "year": null,
+      "note": {
+       "zh": "网球场",
+       "en": "Tennis courts"
+      },
+      "quote": "Tuck Shop Tennis Courts",
+      "url": "https://rosmini2022.ibcdn.nz/media/2026_02_09_2026-reliever-handbook.pdf"
+     },
+     {
+      "key": "other",
+      "year": null,
+      "note": {
+       "zh": "校内小教堂",
+       "en": "School chapel"
+      },
+      "quote": "A voluntary lunchtime Mass is said every Wednesday in the chapel at lunchtime.",
+      "url": "https://rosmini2022.ibcdn.nz/media/2026_02_09_2026-reliever-handbook.pdf"
      }
     ],
     "clubs": [
@@ -9764,6 +11996,155 @@
       ],
       "quote": "successfully launched Oceania’s first light aircraft building club",
       "url": "https://rosmini2022.ibcdn.nz/media/2026_07_20_international-student-prospectus-july-26.pdf"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "射箭",
+        "en": "ARCHERY CLUB"
+       },
+       {
+        "zh": "羽毛球",
+        "en": "BADMINTON CLUB"
+       },
+       {
+        "zh": "足球",
+        "en": "FOOTBALL"
+       },
+       {
+        "zh": "五人制足球",
+        "en": "FUTSAL"
+       },
+       {
+        "zh": "高尔夫",
+        "en": "GOLF"
+       },
+       {
+        "zh": "曲棍球",
+        "en": "HOCKEY"
+       },
+       {
+        "zh": "雪上运动",
+        "en": "SNOW SPORTS"
+       },
+       {
+        "zh": "排球",
+        "en": "VOLLEYBALL"
+       },
+       {
+        "zh": "水球",
+        "en": "WATER POLO"
+       },
+       {
+        "zh": "跑步训练",
+        "en": "HIGH PERFORMANCE RUNNING CLUB"
+       }
+      ],
+      "quote": "ARCHERY CLUB BADMINTON CLUB",
+      "url": "https://rosmini2022.ibcdn.nz/media/2025_02_28_rosmini-college-extra-curricular-activities-2025.pdf"
+     },
+     {
+      "kind": "music",
+      "names": [
+       {
+        "zh": "校际合唱团",
+        "en": "CARMINI CHOIR"
+       },
+       {
+        "zh": "爵士小乐队",
+        "en": "JAZZ COMBO"
+       },
+       {
+        "zh": "大乐队",
+        "en": "BIG BAND"
+       }
+      ],
+      "quote": "CARMINI CHOIR ORCHESTRA",
+      "url": "https://rosmini2022.ibcdn.nz/media/2025_02_28_rosmini-college-extra-curricular-activities-2025.pdf"
+     },
+     {
+      "kind": "arts",
+      "names": [
+       {
+        "zh": "戏剧社",
+        "en": "Drama Club"
+       }
+      ],
+      "quote": "The Rosmini Drama Club -\nall Year Levels.",
+      "url": "https://rosmini2022.ibcdn.nz/media/2025_02_28_rosmini-college-extra-curricular-activities-2025.pdf"
+     },
+     {
+      "kind": "academic",
+      "names": [
+       {
+        "zh": "国际象棋",
+        "en": "CHESS CLUB"
+       },
+       {
+        "zh": "初级数学奖学金小组",
+        "en": "JUNIOR MATHS SCHOLARSHIP"
+       }
+      ],
+      "quote": "CHEF FOR COMPASSION CHESS CLUB",
+      "url": "https://rosmini2022.ibcdn.nz/media/2025_02_28_rosmini-college-extra-curricular-activities-2025.pdf"
+     },
+     {
+      "kind": "culture",
+      "names": [
+       {
+        "zh": "韩国文化社",
+        "en": "KOREAN CLUB"
+       },
+       {
+        "zh": "太平洋岛裔交流会",
+        "en": "PASIFIKA FONO"
+       }
+      ],
+      "quote": "KOREAN CLUB",
+      "url": "https://rosmini2022.ibcdn.nz/media/2025_02_28_rosmini-college-extra-curricular-activities-2025.pdf"
+     },
+     {
+      "kind": "tech",
+      "names": [
+       {
+        "zh": "编程社",
+        "en": "CODING CLUB"
+       },
+       {
+        "zh": "乐高社",
+        "en": "LEGO CLUB"
+       },
+       {
+        "zh": "影音社",
+        "en": "AV CLUB"
+       },
+       {
+        "zh": "设备回收社",
+        "en": "RAD CLUB"
+       }
+      ],
+      "quote": "CODING CLUB DEBATING",
+      "url": "https://rosmini2022.ibcdn.nz/media/2025_02_28_rosmini-college-extra-curricular-activities-2025.pdf"
+     },
+     {
+      "kind": "service",
+      "names": [
+       {
+        "zh": "青年慈善小组",
+        "en": "JUNIOR VINNIES"
+       },
+       {
+        "zh": "环保组",
+        "en": "ENVIROGROUP"
+       },
+       {
+        "zh": "爱心烹饪",
+        "en": "CHEF FOR COMPASSION"
+       }
+      ],
+      "quote": "JUNIOR MATHS SCHOLARSHIP JUNIOR VINNIES",
+      "url": "https://rosmini2022.ibcdn.nz/media/2025_02_28_rosmini-college-extra-curricular-activities-2025.pdf"
      }
     ],
     "camps": [
@@ -9775,6 +12156,15 @@
       },
       "quote": "Camps\" during term weekends to provide deep-dive technical experience.",
       "url": "https://rosmini2022.ibcdn.nz/media/2026_07_20_international-student-prospectus-july-26.pdf"
+     },
+     {
+      "years": "8",
+      "note": {
+       "zh": "八年级营地",
+       "en": "Year 8 camp"
+      },
+      "quote": "Year 8 Camp",
+      "url": "https://rosmini2022.ibcdn.nz/media/2026_02_09_2026-reliever-handbook.pdf"
      }
     ],
     "care": [],
@@ -10481,6 +12871,40 @@
       ],
       "quote": "Continued development of Junior, Senior and Intermediate Kapa Haka group.",
       "url": "https://www.westminster.school.nz/uploads/2025/05/Te-Tiriti-o-Waitangi-Annual-Report-2024-1.pdf"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "垒球",
+        "en": "Softball"
+       },
+       {
+        "zh": "曲棍球",
+        "en": "Hockey"
+       },
+       {
+        "zh": "排球",
+        "en": "Volleyball"
+       },
+       {
+        "zh": "乒乓球",
+        "en": "Table Tennis"
+       }
+      ],
+      "quote": "● Softball - School and Club\n● Winter and Summer Hockey\n● Touch Rugby\n● Winter and Summer Football\n● Volleyball\n● Table Tennis",
+      "url": "https://www.westminster.school.nz/uploads/2023/02/School-Sports-Programme.pdf"
+     },
+     {
+      "kind": "academic",
+      "names": [
+       {
+        "zh": "国际象棋",
+        "en": "Chess"
+       }
+      ],
+      "quote": "● Table Tennis\n● Chess",
+      "url": "https://www.westminster.school.nz/uploads/2023/02/School-Sports-Programme.pdf"
      }
     ],
     "camps": [
@@ -11323,6 +13747,261 @@
       },
       "quote": "Cost for Teams: The team participation fee is $900 per student .",
       "url": "https://kingsway.school.nz/sport-culture/sports-offered/aims-games-information/"
+     },
+     {
+      "item": "dues",
+      "years": null,
+      "amount": 2236,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "必交校产费，可分期",
+       "en": "Required attendance dues, instalments available"
+      },
+      "quote": "Attendance Dues can be paid in annual, quarterly or monthly instalments. Below are the amounts:\nAnnual amount in advance x1 payment (due date 1st February) – $2,236.00",
+      "url": "https://kingsway.school.nz/enrolment/school-costs/"
+     },
+     {
+      "item": "donation",
+      "years": null,
+      "amount": 780,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "自愿捐款，支持学校特色教育",
+       "en": "Voluntary special character donation"
+      },
+      "quote": "We also request a Special Character Donation of $780.00 per annum.",
+      "url": "https://kingsway.school.nz/enrolment/school-costs/"
+     },
+     {
+      "item": "activity",
+      "years": "2",
+      "amount": 220,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2027,
+      "note": {
+       "zh": "活动、课程和学习资料合计",
+       "en": "Activities, subjects and resources"
+      },
+      "quote": "Total Cost $220.00",
+      "url": "https://cdn.kingsway.school.nz/wp-content/uploads/2026/12/2027-PS-Activity-Costs-Year-2-Print.pdf"
+     },
+     {
+      "item": "activity",
+      "years": "3",
+      "amount": 287,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2027,
+      "note": {
+       "zh": "活动、课程和学习资料合计",
+       "en": "Activities, subjects and resources"
+      },
+      "quote": "Total Cost $287.00",
+      "url": "https://cdn.kingsway.school.nz/wp-content/uploads/2026/12/2027-PS-Activity-Costs-Year-3-Print.pdf"
+     },
+     {
+      "item": "activity",
+      "years": "4",
+      "amount": 248,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2027,
+      "note": {
+       "zh": "活动、课程和学习资料合计",
+       "en": "Activities, subjects and resources"
+      },
+      "quote": "Total Cost $248.00",
+      "url": "https://cdn.kingsway.school.nz/wp-content/uploads/2026/12/2027-PS-Activity-Costs-Year-4-Print.pdf"
+     },
+     {
+      "item": "activity",
+      "years": "5",
+      "amount": 301,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2027,
+      "note": {
+       "zh": "活动、课程和学习资料合计",
+       "en": "Activities, subjects and resources"
+      },
+      "quote": "Total Cost $301.00",
+      "url": "https://cdn.kingsway.school.nz/wp-content/uploads/2026/12/2027-PS-Activity-Costs-Year-5-Print.pdf"
+     },
+     {
+      "item": "activity",
+      "years": "6",
+      "amount": 307,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2027,
+      "note": {
+       "zh": "活动、课程和学习资料合计",
+       "en": "Activities, subjects and resources"
+      },
+      "quote": "Total Cost $307.00",
+      "url": "https://cdn.kingsway.school.nz/wp-content/uploads/2026/12/2027-PS-Activity-Costs-Year-6-Print.pdf"
+     },
+     {
+      "item": "activity",
+      "years": "7",
+      "amount": 345,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2027,
+      "note": {
+       "zh": "活动、课程和学习资料合计",
+       "en": "Activities, subjects and resources"
+      },
+      "quote": "TOTAL $ 345.00",
+      "url": "https://cdn.kingsway.school.nz/wp-content/uploads/2026/10/2027-Y7-Activity-Subject-Subscription-Costs.pdf"
+     },
+     {
+      "item": "activity",
+      "years": "8",
+      "amount": 395,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2027,
+      "note": {
+       "zh": "活动、课程和学习资料合计",
+       "en": "Activities, subjects and resources"
+      },
+      "quote": "TOTAL $ 395.00",
+      "url": "https://cdn.kingsway.school.nz/wp-content/uploads/2026/10/2027-Y8-Activity-Subject-Subscription-Costs.pdf"
+     },
+     {
+      "item": "activity",
+      "years": "9",
+      "amount": 170,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2027,
+      "note": {
+       "zh": "基础小计，选修和营地另计",
+       "en": "Subtotal excluding options and camp"
+      },
+      "quote": "Subtotal $ 170.00",
+      "url": "https://cdn.kingsway.school.nz/wp-content/uploads/2026/10/2027-Y9-Activity-Subject-Subscription-Costs-1.pdf"
+     },
+     {
+      "item": "activity",
+      "years": "10",
+      "amount": 522,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2027,
+      "note": {
+       "zh": "小计含营地，选修另计",
+       "en": "Subtotal including camp, excluding options"
+      },
+      "quote": "Subtotal $ 522.00",
+      "url": "https://cdn.kingsway.school.nz/wp-content/uploads/2026/10/2027-Y10-Activity-Subject-Workbook-Costs.pdf"
+     },
+     {
+      "item": "camp",
+      "years": "6",
+      "amount": 400,
+      "max": null,
+      "per": "once",
+      "basis": null,
+      "asOf": 2027,
+      "note": {
+       "zh": "营地另计，预估价",
+       "en": "Estimated camp cost, extra"
+      },
+      "quote": "Year 6 Camp is over and above these activity costs.\nCurrently camp costs around $400.",
+      "url": "https://cdn.kingsway.school.nz/wp-content/uploads/2026/12/2027-PS-Activity-Costs-Year-6-Print.pdf"
+     },
+     {
+      "item": "camp",
+      "years": "10",
+      "amount": 312,
+      "max": null,
+      "per": "once",
+      "basis": null,
+      "asOf": 2027,
+      "note": {
+       "zh": "第四学期营地，已含在小计中",
+       "en": "Term 4 camp included in subtotal"
+      },
+      "quote": "Year 10 Camp Term 4 $ 312.00",
+      "url": "https://cdn.kingsway.school.nz/wp-content/uploads/2026/10/2027-Y10-Activity-Subject-Workbook-Costs.pdf"
+     },
+     {
+      "item": "other",
+      "years": "11-13",
+      "amount": 18,
+      "max": null,
+      "per": "once",
+      "basis": null,
+      "asOf": 2027,
+      "note": {
+       "zh": "可选租储物柜",
+       "en": "Optional locker hire"
+      },
+      "quote": "Locker – Optional\n$18",
+      "url": "https://kingsway.school.nz/our-schools/senior-years/life-at-senior-school/senior-school-activity-stationery-costs/"
+     },
+     {
+      "item": "sport",
+      "years": null,
+      "amount": 450,
+      "max": 650,
+      "per": "once",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "高中篮球北方杯，预估",
+       "en": "Senior basketball Northern Cup estimate"
+      },
+      "quote": "The cost per student is expected to be in the region $450.00 – $650.00.",
+      "url": "https://kingsway.school.nz/sport-culture/sports-offered/premier-teams-information/"
+     },
+     {
+      "item": "sport",
+      "years": null,
+      "amount": 750,
+      "max": 1000,
+      "per": "once",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "足球一队冬季赛，预估",
+       "en": "Football winter tournament estimate"
+      },
+      "quote": "The cost per student is expected to be in the region $750.00 – $1000.00.",
+      "url": "https://kingsway.school.nz/sport-culture/sports-offered/premier-teams-information/"
+     },
+     {
+      "item": "sport",
+      "years": null,
+      "amount": 750,
+      "max": 950,
+      "per": "once",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "曲棍球一队锦标赛，预估",
+       "en": "Hockey tournament estimate"
+      },
+      "quote": "The cost per student is expected to be in the region $750.00 – $950.00.",
+      "url": "https://kingsway.school.nz/sport-culture/sports-offered/premier-teams-information/"
      }
     ],
     "uniform": {
@@ -11350,7 +14029,18 @@
       "url": "https://kingsway.school.nz/school-services/tuckshop/"
      }
     ],
-    "facilities": [],
+    "facilities": [
+     {
+      "key": "library",
+      "year": null,
+      "note": {
+       "zh": "高中部图书馆",
+       "en": "Senior school library"
+      },
+      "quote": "Location: Senior School Library",
+      "url": "https://kingsway.school.nz/our-schools/senior-years/careers/"
+     }
+    ],
     "clubs": [
      {
       "kind": "sport",
@@ -11385,6 +14075,84 @@
       ],
       "quote": "extending the opportunity for students to excel in the realm of musical theatre",
       "url": "https://kingsway.school.nz/sport-culture/arts/our-productions/"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "羽毛球",
+        "en": "Badminton"
+       },
+       {
+        "zh": "板球",
+        "en": "Cricket"
+       },
+       {
+        "zh": "攀岩",
+        "en": "Climbing Series"
+       },
+       {
+        "zh": "高尔夫",
+        "en": "Golf"
+       },
+       {
+        "zh": "曲棍球",
+        "en": "Hockey"
+       },
+       {
+        "zh": "跑步",
+        "en": "Running Club"
+       },
+       {
+        "zh": "橄榄球",
+        "en": "Rugby"
+       },
+       {
+        "zh": "乒乓球",
+        "en": "Table Tennis"
+       },
+       {
+        "zh": "网球",
+        "en": "Tennis"
+       },
+       {
+        "zh": "触式橄榄球",
+        "en": "Touch Rugby"
+       },
+       {
+        "zh": "水球",
+        "en": "Water Polo"
+       },
+       {
+        "zh": "山地自行车",
+        "en": "Mountain Biking"
+       }
+      ],
+      "quote": "Badminton (rackets provided)",
+      "url": "https://kingsway.school.nz/sport-culture/sport-at-kingsway/sport-information/"
+     },
+     {
+      "kind": "service",
+      "names": [
+       {
+        "zh": "道路巡逻",
+        "en": "Road Patrol Council"
+       },
+       {
+        "zh": "图书馆服务",
+        "en": "Library Council"
+       },
+       {
+        "zh": "社区传教",
+        "en": "Missions Council"
+       },
+       {
+        "zh": "体育服务",
+        "en": "Sports Council"
+       }
+      ],
+      "quote": "Road Patrol Council",
+      "url": "https://kingsway.school.nz/sport-culture/student-leadership/primary-school-leadership/"
      }
     ],
     "camps": [
@@ -11396,6 +14164,33 @@
       },
       "quote": "However, overnight camps are NOT INCLUDED in their International costs.",
       "url": "https://kingsway.school.nz/our-schools/junior-years/life-at-primary-school/primary-activity-stationery-costs/"
+     },
+     {
+      "years": "6",
+      "note": {
+       "zh": "营地另计，预估价",
+       "en": "Estimated camp cost, extra"
+      },
+      "quote": "Year 6 Camp is over and above these activity costs.\nCurrently camp costs around $400.",
+      "url": "https://cdn.kingsway.school.nz/wp-content/uploads/2026/12/2027-PS-Activity-Costs-Year-6-Print.pdf"
+     },
+     {
+      "years": "9",
+      "note": {
+       "zh": "第四学期自选营地，另收费",
+       "en": "Optional Term 4 camp, extra"
+      },
+      "quote": "The optional Year 9 Camp in Term 4 will be extra to these costs.",
+      "url": "https://cdn.kingsway.school.nz/wp-content/uploads/2026/10/2027-Y9-Activity-Subject-Subscription-Costs-1.pdf"
+     },
+     {
+      "years": "10",
+      "note": {
+       "zh": "第四学期营地，已含在小计中",
+       "en": "Term 4 camp included in subtotal"
+      },
+      "quote": "Year 10 Camp Term 4 $ 312.00",
+      "url": "https://cdn.kingsway.school.nz/wp-content/uploads/2026/10/2027-Y10-Activity-Subject-Workbook-Costs.pdf"
      }
     ],
     "care": [
@@ -12891,8 +15686,31 @@
       "url": "https://www.scottpointschool.nz/information"
      }
     ],
-    "uniform": null,
-    "lunch": [],
+    "uniform": {
+     "value": "yes",
+     "quote": "School uniforms\nThese are compulsory; school hats must be worn in Terms 1 and 4.",
+     "url": "https://www.scottpointschool.nz/information"
+    },
+    "lunch": [
+     {
+      "kind": "bring",
+      "note": {
+       "zh": "自带午餐、上午点心和水",
+       "en": "Bring lunch, morning snack and water"
+      },
+      "quote": "Children should bring a snack for morning tea and a packed lunch together with a full water bottle.",
+      "url": "https://www.scottpointschool.nz/information"
+     },
+     {
+      "kind": "order",
+      "note": {
+       "zh": "周二可用ezlunch订赛百味",
+       "en": "Tuesday Subway via ezlunch"
+      },
+      "quote": "We work with ezlunch to provide the following delivered school lunches.\nTuesday - Subway",
+      "url": "https://www.scottpointschool.nz/information"
+     }
+    ],
     "facilities": [
      {
       "key": "building",
@@ -12922,6 +15740,16 @@
       },
       "year": null,
       "quote": "From 3:00 pm on the School Fields",
+      "url": "https://www.scottpointschool.nz/information"
+     },
+     {
+      "key": "hall",
+      "year": null,
+      "note": {
+       "zh": "校内礼堂",
+       "en": "School hall"
+      },
+      "quote": "Year 3-8 students, from 7:45 am in the school hall.",
       "url": "https://www.scottpointschool.nz/information"
      }
     ],
@@ -12974,6 +15802,37 @@
        }
       ],
       "quote": "Guitar, Piano, Keyboard and Singing lessons are provided by teachers from the NZ Modern School of Music.",
+      "url": "https://www.scottpointschool.nz/information"
+     },
+     {
+      "kind": "tech",
+      "names": [
+       {
+        "zh": "编程",
+        "en": "Coding"
+       },
+       {
+        "zh": "机器人",
+        "en": "Robotics"
+       },
+       {
+        "zh": "3D打印",
+        "en": "3D printing"
+       },
+       {
+        "zh": "电子",
+        "en": "Electronics"
+       },
+       {
+        "zh": "科学",
+        "en": "Science"
+       },
+       {
+        "zh": "我的世界",
+        "en": "Minecraft"
+       }
+      ],
+      "quote": "STEM-based classes in topics that include coding, robotics, 3D printing, electronics, science, and Minecraft.",
       "url": "https://www.scottpointschool.nz/information"
      }
     ],
@@ -13312,6 +16171,15 @@
       },
       "quote": "there is no tuck shop and all children need to bring their brain food, morning tea and lunch to school.",
       "url": "https://www.ahutoetoe.school.nz/information-for-parents/parent-a-z"
+     },
+     {
+      "kind": "bring",
+      "note": {
+       "zh": "禁带坚果，可带标注可能含微量坚果的食品",
+       "en": "Nut-free, trace warnings allowed"
+      },
+      "quote": "W e are nut-free to ensure the safety of children with severe nut allergies. Packaged food that states \"may contain traces of nuts\" are permitted.",
+      "url": "https://www.ahutoetoe.school.nz/information-for-parents/parent-a-z"
      }
     ],
     "facilities": [
@@ -13363,6 +16231,16 @@
       },
       "year": null,
       "quote": "celebrate successes in the classroom and on the sports fields",
+      "url": "https://www.ahutoetoe.school.nz/information-for-parents/parent-a-z"
+     },
+     {
+      "key": "garden",
+      "note": {
+       "zh": "校园花园",
+       "en": "School gardens"
+      },
+      "year": null,
+      "quote": "help in classrooms, the library, the gardens or on the sports field.",
       "url": "https://www.ahutoetoe.school.nz/information-for-parents/parent-a-z"
      }
     ],
@@ -13423,6 +16301,53 @@
       ],
       "quote": "including music tuition in guitar and keyboard.",
       "url": "https://www.ahutoetoe.school.nz/international-students"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "板球",
+        "en": "Cricket"
+       },
+       {
+        "zh": "极限飞盘",
+        "en": "Ultimate Frisbee"
+       },
+       {
+        "zh": "游泳",
+        "en": "Swimming"
+       },
+       {
+        "zh": "撕带橄榄球",
+        "en": "Rippa Rugby"
+       },
+       {
+        "zh": "足球",
+        "en": "Football"
+       },
+       {
+        "zh": "曲棍球",
+        "en": "Hockey"
+       },
+       {
+        "zh": "越野跑",
+        "en": "Cross Country"
+       },
+       {
+        "zh": "垒球",
+        "en": "Softball"
+       },
+       {
+        "zh": "腰旗橄榄球",
+        "en": "Tag"
+       },
+       {
+        "zh": "田径",
+        "en": "Athletics"
+       }
+      ],
+      "quote": "Cricket, Ultimate Frisbee, Swimming, Rippa Rugby, Football, Hockey, Cross Country, Softball, Tag and Athletics.",
+      "url": "https://www.ahutoetoe.school.nz/our-learning/health-pe-and-sport"
      }
     ],
     "camps": [
@@ -13462,6 +16387,15 @@
        "en": "PKC holiday programme"
       },
       "quote": "Premium Kids Care offer a Holiday Programme",
+      "url": "https://www.ahutoetoe.school.nz/information-for-parents/parent-a-z"
+     },
+     {
+      "kind": "holiday",
+      "note": {
+       "zh": "周一至五7:30至18点，教师日也开",
+       "en": "Weekdays 7:30am–6pm, including teacher-only days"
+      },
+      "quote": "Premium Kids Care offer a Holiday Programme and are available during Teacher Only Day. These run from 7:30am – 6:00pm Monday – Friday and are approximately $65.00 per child per day.",
       "url": "https://www.ahutoetoe.school.nz/information-for-parents/parent-a-z"
      }
     ],
@@ -14540,6 +17474,16 @@
       "year": null,
       "quote": "We have large, outdoor spaces that include a field, adventure playgrounds, and court areas for playing.",
       "url": "https://www.redbeach.school.nz/international-students"
+     },
+     {
+      "key": "hall",
+      "year": null,
+      "note": {
+       "zh": "全校集会礼堂",
+       "en": "School assembly hall"
+      },
+      "quote": "Parents and visitors are asked to be seated at the back of the Hall to allow space for the whole school to fit in.",
+      "url": "https://www.redbeach.school.nz/parent-information"
      }
     ],
     "clubs": [
@@ -14564,6 +17508,25 @@
       ],
       "quote": "Opportunities to join in this group and the school choir are available",
       "url": "https://www.redbeach.school.nz/international-students"
+     },
+     {
+      "kind": "arts",
+      "names": [
+       {
+        "zh": "戏剧",
+        "en": "Drama"
+       },
+       {
+        "zh": "舞蹈",
+        "en": "Dance"
+       },
+       {
+        "zh": "表演",
+        "en": "Performance"
+       }
+      ],
+      "quote": "We teach classes for children and teens aged 4-18 for a variety of disciplines including drama, dance & performance in Red Beach.",
+      "url": "https://www.redbeach.school.nz/parent-information"
      }
     ],
     "camps": [
@@ -14941,6 +17904,66 @@
       },
       "quote": "A4 Double sided lapboard (lined) – available from the school office $9 1",
       "url": "http://www.albany.school.nz"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 20,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": 2025,
+      "note": {
+       "zh": "二手无挡板篮球裙，偶有存货",
+       "en": "Used netball dress when available"
+      },
+      "quote": "Occasionally we have secondhand dresses which are available for $20",
+      "url": "http://www.albany.school.nz"
+     },
+     {
+      "item": "lunch",
+      "years": null,
+      "amount": 10.8,
+      "max": 16.8,
+      "per": "item",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "炸鸡卷5或8件",
+       "en": "Fried chicken roll, 5 or 8"
+      },
+      "quote": "Fried Chicken Roll\n(5pcs)$10.8\n(8pcs)$16.8",
+      "url": "http://www.albany.school.nz"
+     },
+     {
+      "item": "lunch",
+      "years": null,
+      "amount": 12.5,
+      "max": 19.8,
+      "per": "item",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "三文鱼牛油果卷5或8件",
+       "en": "Salmon avocado roll, 5 or 8"
+      },
+      "quote": "Salmon Avocado Roll\n(5pcs)$12.5\n(8pcs)$ 19.8",
+      "url": "http://www.albany.school.nz"
+     },
+     {
+      "item": "lunch",
+      "years": null,
+      "amount": 11.8,
+      "max": 18.8,
+      "per": "item",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "炸三文鱼卷5或8件",
+       "en": "Fried salmon roll, 5 or 8"
+      },
+      "quote": "Fried Salmon Roll\n(5pcs)$ 11.8\n(8pcs)$18.8",
+      "url": "http://www.albany.school.nz"
      }
     ],
     "uniform": {
@@ -14957,6 +17980,15 @@
       },
       "quote": "Sushi service available for Wednesday lunch only.",
       "url": "https://www.albany.school.nz/information/school-lunches"
+     },
+     {
+      "kind": "bring",
+      "note": {
+       "zh": "开学首日自带午餐和水瓶",
+       "en": "Bring lunch and water on day one"
+      },
+      "quote": "On their first day of school your child will need to be wearing\nschool uniform, have their stationery (to be handed to the class teacher) and bring their morning tea,\nlunch and water bottle (plastic).",
+      "url": "http://www.albany.school.nz"
      }
     ],
     "facilities": [
@@ -14999,6 +18031,26 @@
       "year": null,
       "quote": "allows students access to the School vegetable gardens",
       "url": "https://www.albany.school.nz/about-us/learning-at-aps/clubs-and-student-leadership-opportunities"
+     },
+     {
+      "key": "field",
+      "note": {
+       "zh": "运动场修复",
+       "en": "Field restoration"
+      },
+      "year": 2024,
+      "quote": "July – September 2024: Removal of portacoms and field restoration",
+      "url": "https://www.albany.school.nz/about-us/history-of-albany-primary"
+     },
+     {
+      "key": "playground",
+      "note": {
+       "zh": "中年级游乐场翻新",
+       "en": "Middle school playground upgrade"
+      },
+      "year": 2022,
+      "quote": "2022:\nMiddle school playground updated",
+      "url": "https://www.albany.school.nz/about-us/history-of-albany-primary"
      }
     ],
     "clubs": [
@@ -15061,6 +18113,29 @@
       ],
       "quote": "Kapa haka is a cultural club run once a week during lunchtime and open to all year levels",
       "url": "https://www.albany.school.nz/about-us/learning-at-aps/clubs-and-student-leadership-opportunities"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "越野跑",
+        "en": "Cross Country"
+       },
+       {
+        "zh": "足球",
+        "en": "Football"
+       },
+       {
+        "zh": "撕带和擒抱式橄榄球",
+        "en": "Rippa and Tackle Rugby"
+       },
+       {
+        "zh": "游泳",
+        "en": "Swimming"
+       }
+      ],
+      "quote": "Additionally, we may offer the following in-school sports opportunities to specific year levels:  Athletics  Cross Country  Football  Rippa and Tackle Rugby  Swimming",
+      "url": "http://www.albany.school.nz"
      }
     ],
     "camps": [],
@@ -16359,10 +19434,52 @@
       "year": null,
       "quote": "After School Care (ASC) is held in the BHPS Hall from 3:00pm – 5:45pm.",
       "url": "https://www.beachhaven.school.nz/afterschool-care/"
+     },
+     {
+      "key": "library",
+      "year": null,
+      "note": {
+       "zh": "学校图书馆",
+       "en": "School library"
+      },
+      "quote": "This tour finishes in our library",
+      "url": "https://www.beachhaven.school.nz/in-zone-enrolment-form/"
+     },
+     {
+      "key": "building",
+      "year": null,
+      "note": {
+       "zh": "卫生间翻新项目",
+       "en": "Toilet refurbishment project"
+      },
+      "quote": "Toilet Refurbishments 245752",
+      "url": "https://www.beachhaven.school.nz/wp-content/uploads/2026/06/Audited-Financial-Statements-for-the-year-ended-31.12.25.pdf"
      }
     ],
-    "clubs": [],
-    "camps": [],
+    "clubs": [
+     {
+      "kind": "culture",
+      "names": [
+       {
+        "zh": "毛利歌舞",
+        "en": "Kapa Haka"
+       }
+      ],
+      "quote": "BHS Kapa Haka",
+      "url": "https://www.beachhaven.school.nz/bhs-kapa-haka/"
+     }
+    ],
+    "camps": [
+     {
+      "years": null,
+      "note": {
+       "zh": "营地可通过Kindo付款",
+       "en": "Camp payments via Kindo"
+      },
+      "quote": "This user-friendly platform will allow you to purchase and pay for school items including camp, stationery, sports, etc and support fundraisers 24/7, with one convenient account for the whole family.",
+      "url": "https://www.beachhaven.school.nz/kindo/"
+     }
+    ],
     "care": [
      {
       "kind": "before",
@@ -16949,6 +20066,56 @@
       "year": null,
       "quote": "In all Science and Technology rooms,",
       "url": "https://cdn.prod.website-files.com/5e37cc707c077b62c1f034d9/69e589ca88dc2774ce6623d7_UniformCommunication_ForWebsite.pdf"
+     },
+     {
+      "key": "art",
+      "year": null,
+      "note": {
+       "zh": "美术室",
+       "en": "Art room"
+      },
+      "quote": "We currently have 23 homerooms, six specialist rooms (science, food technology, materials technology, art, languages and music).",
+      "url": "https://www.belmontint.school.nz/our-learning/facilities"
+     },
+     {
+      "key": "music",
+      "year": null,
+      "note": {
+       "zh": "音乐室",
+       "en": "Music room"
+      },
+      "quote": "We currently have 23 homerooms, six specialist rooms (science, food technology, materials technology, art, languages and music).",
+      "url": "https://www.belmontint.school.nz/our-learning/facilities"
+     },
+     {
+      "key": "kitchen",
+      "year": null,
+      "note": {
+       "zh": "食品技术教室",
+       "en": "Food technology room"
+      },
+      "quote": "We currently have 23 homerooms, six specialist rooms (science, food technology, materials technology, art, languages and music).",
+      "url": "https://www.belmontint.school.nz/our-learning/facilities"
+     },
+     {
+      "key": "other",
+      "year": null,
+      "note": {
+       "zh": "语言教室",
+       "en": "Language room"
+      },
+      "quote": "We currently have 23 homerooms, six specialist rooms (science, food technology, materials technology, art, languages and music).",
+      "url": "https://www.belmontint.school.nz/our-learning/facilities"
+     },
+     {
+      "key": "turf",
+      "year": null,
+      "note": {
+       "zh": "人造草皮球场",
+       "en": "Artificial turf courts"
+      },
+      "quote": "Our extensive grounds, well maintained sports fields and high quality artificial turf courts are popular with our students and local community during the school day and at weekends.",
+      "url": "https://www.belmontint.school.nz/our-learning/facilities"
      }
     ],
     "clubs": [
@@ -17027,6 +20194,37 @@
       ],
       "quote": "jazz band, kapa haka, orchestra and rock",
       "url": "https://cdn.prod.website-files.com/5e37cc707c077b62c1f034d9/645844963968c04eb9ba2305_Prospectus%202023.pdf"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "游泳",
+        "en": "Swimming"
+       },
+       {
+        "zh": "越野跑",
+        "en": "Cross-country"
+       },
+       {
+        "zh": "田径",
+        "en": "Athletics"
+       },
+       {
+        "zh": "足球",
+        "en": "Football"
+       },
+       {
+        "zh": "橄榄球",
+        "en": "Rugby"
+       },
+       {
+        "zh": "体操",
+        "en": "Gymnastics"
+       }
+      ],
+      "quote": "Zone day teams for swimming, cross-country and athletics are selected from participants of the school’s swimming sports, cross country and athletics days.",
+      "url": "https://www.belmontint.school.nz/our-learning/school-sports-events-zone-days"
      }
     ],
     "camps": [
@@ -19615,6 +22813,81 @@
       },
       "quote": "Full Year 1st and 2nd child $280.00",
       "url": "https://www.brownsbay.school.nz/index.php/school-information/school-donation"
+     },
+     {
+      "item": "sport",
+      "years": null,
+      "amount": 30,
+      "max": null,
+      "per": "term",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "春季篮网球，无裁判每队每场另付$15",
+       "en": "Spring netball, umpire $15/team/game if needed"
+      },
+      "quote": "The cost for 2026 Spring Netball is $30 and if the team can not supply their own umpire, then there is a cost of $15 a game per team each week.",
+      "url": "https://www.brownsbay.school.nz/index.php/sports/netball"
+     },
+     {
+      "item": "sport",
+      "years": null,
+      "amount": 70,
+      "max": null,
+      "per": "once",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "冬季篮网球，无裁判每场另付$15",
+       "en": "Winter Kidzplay netball, umpire $15/game if needed"
+      },
+      "quote": "The registration cost for 2026 is $70 and if the team can not supply their own umpire, then there is a cost of $15 a game for one.",
+      "url": "https://www.brownsbay.school.nz/index.php/sports/netball"
+     },
+     {
+      "item": "sport",
+      "years": "5-6",
+      "amount": 90,
+      "max": null,
+      "per": "once",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "北港冬季篮网球，裁判每场另收$15",
+       "en": "North Harbour winter netball, umpire $15/game extra"
+      },
+      "quote": "The registration cost for 202 is $90pp and then there is a cost of $15 a game for umpires each week.",
+      "url": "https://www.brownsbay.school.nz/index.php/sports/netball"
+     },
+     {
+      "item": "uniform",
+      "years": "4-6",
+      "amount": 10,
+      "max": null,
+      "per": "term",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "春季篮网球队服租金",
+       "en": "Spring netball uniform hire"
+      },
+      "quote": "Players need to hire a school netball uniform which is $10 for the Term.",
+      "url": "https://www.brownsbay.school.nz/index.php/sports/netball"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 20,
+      "max": null,
+      "per": "once",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "冬季篮网球队服租金",
+       "en": "Winter netball uniform hire"
+      },
+      "quote": "Teams play in the school netball dress ( with a different option for boys), which is hired for the season and then returned. In 2026, this fee will be $20 for Winter Netball.",
+      "url": "https://www.brownsbay.school.nz/index.php/sports/netball"
      }
     ],
     "uniform": {
@@ -19653,6 +22926,16 @@
       "year": null,
       "quote": "LIBRARY ADMIN & RESOURCES",
       "url": "https://www.brownsbay.school.nz/index.php/about-us/staff-directory"
+     },
+     {
+      "key": "playground",
+      "note": {
+       "zh": "游乐场",
+       "en": "Playground"
+      },
+      "year": null,
+      "quote": "The playground and pedestrian crossings are supervised from 8:30am.",
+      "url": "https://www.brownsbay.school.nz/index.php/school-information/term-dates"
      },
      {
       "key": "pool",
@@ -19754,6 +23037,47 @@
       ],
       "quote": "THE STUDIO Kapa Haka Te Reo Maori",
       "url": "https://www.brownsbay.school.nz/index.php/cultural/classes"
+     },
+     {
+      "kind": "service",
+      "names": [
+       {
+        "zh": "绿色出行小组",
+        "en": "Travelwise Team"
+       }
+      ],
+      "quote": "Our Year 5 Student team work continuously throughout the year to promote the use of sustainable transport.",
+      "url": "https://www.brownsbay.school.nz/school-information/travelwise/our-travelwise-team"
+     },
+     {
+      "kind": "arts",
+      "names": [
+       {
+        "zh": "音乐剧",
+        "en": "Musical production"
+       },
+       {
+        "zh": "视觉艺术集训",
+        "en": "Visual arts intensive"
+       }
+      ],
+      "quote": "Every alternate year, our school presents a musical production towards the end of Term 3.",
+      "url": "https://www.brownsbay.school.nz/cultural/production"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "越野跑",
+        "en": "Cross-Country"
+       },
+       {
+        "zh": "水上安全活动",
+        "en": "Waterwise"
+       }
+      ],
+      "quote": "Waterwise at Waiake on Wednesdays Level 5 students only Y5 & Y6 Term 1 & 4",
+      "url": "https://www.brownsbay.school.nz/sports/sports-overview"
      }
     ],
     "camps": [
@@ -21172,6 +24496,46 @@
       "year": null,
       "quote": "Our school pool is located just offsite between the playcentre and the Coatesville Hall.",
       "url": "https://www.coatesville.school.nz/school-information.html"
+     },
+     {
+      "key": "art",
+      "note": {
+       "zh": "Artec手工活动室",
+       "en": "Artec room for arts and crafts"
+      },
+      "year": null,
+      "quote": "On Tuesday we had arts and crafts in the Artec room at lunchtime.",
+      "url": "https://www.coatesville.school.nz/student-leadership-team-blog"
+     },
+     {
+      "key": "library",
+      "note": {
+       "zh": "图书馆",
+       "en": "Library"
+      },
+      "year": null,
+      "quote": "Librarians are trained to help keep the library functional and tidy",
+      "url": "https://www.coatesville.school.nz/student-leadership-team.html"
+     },
+     {
+      "key": "playground",
+      "note": {
+       "zh": "游乐场",
+       "en": "Playground"
+      },
+      "year": null,
+      "quote": "Peer Mediators support positive student behaviour in the playground during lunchtimes.",
+      "url": "https://www.coatesville.school.nz/student-leadership-team.html"
+     },
+     {
+      "key": "garden",
+      "note": {
+       "zh": "种植园",
+       "en": "Garden"
+      },
+      "year": null,
+      "quote": "to tidy up the garden, ready for winter planting.",
+      "url": "https://www.coatesville.school.nz/latest-school-news/garden-club-working-bee"
      }
     ],
     "clubs": [
@@ -21227,9 +24591,77 @@
       ],
       "quote": "Extension instrumental groups for those playing violin, marimba and recorder",
       "url": "https://www.coatesville.school.nz/music.html"
+     },
+     {
+      "kind": "service",
+      "names": [
+       {
+        "zh": "学生领导团队",
+        "en": "Student Leadership Team"
+       },
+       {
+        "zh": "同伴调解员",
+        "en": "Peer Mediators"
+       },
+       {
+        "zh": "体育助理",
+        "en": "PE Monitors"
+       },
+       {
+        "zh": "图书管理员",
+        "en": "Librarians"
+       }
+      ],
+      "quote": "Student Leadership Team, Peer Mediators, PE Monitors, Librarians.",
+      "url": "https://www.coatesville.school.nz/student-leadership-team.html"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "双板滑雪",
+        "en": "Skiing"
+       },
+       {
+        "zh": "单板滑雪",
+        "en": "Snowboarding"
+       }
+      ],
+      "quote": "This program is designed for any Coatesville students who are interested in learning to ski or snowboard, looking to improve technique and ability or wanting to learn race or freestyle skiing.",
+      "url": "https://www.coatesville.school.nz/snow-sports.html"
+     },
+     {
+      "kind": "outdoor",
+      "names": [
+       {
+        "zh": "园艺社",
+        "en": "Garden Club"
+       }
+      ],
+      "quote": "Last Tuesday the Garden Club held a 'Working Bee', to tidy up the garden, ready for winter planting.",
+      "url": "https://www.coatesville.school.nz/latest-school-news/garden-club-working-bee"
      }
     ],
-    "camps": [],
+    "camps": [
+     {
+      "years": "5-6",
+      "note": {
+       "zh": "每年第四学期露营3至4天",
+       "en": "Annual 3–4 day camp in Term 4"
+      },
+      "quote": "Our Year 5-6 students enjoy a 3-4 day camp in Term 4 of every year.",
+      "url": "https://www.coatesville.school.nz/eotc.html"
+     },
+     {
+      "years": "4",
+      "note": {
+       "zh": "梅纳德营地两天一夜",
+       "en": "Two days and one night at Camp Maynard"
+      },
+      "quote": "a 2 day adventure at Camp Maynard, Albany. Year 4 students stay overnight.",
+      "url": "https://www.coatesville.school.nz/eotc.html"
+     }
+    ],
     "care": [
      {
       "kind": "after",
@@ -21558,6 +24990,66 @@
       },
       "quote": "Hats ($20) and Beanies ($12) are available from the school office.",
       "url": "https://www.dairyflat.school.nz/uniform/"
+     },
+     {
+      "item": "sport",
+      "amount": 165,
+      "per": "once",
+      "years": null,
+      "asOf": 2026,
+      "max": null,
+      "basis": null,
+      "note": {
+       "zh": "篮球或迷你篮球，上半年总价",
+       "en": "Basketball or miniball, semester one"
+      },
+      "quote": "Total cost per player : $165 for Semester One",
+      "url": "https://www.dairyflat.school.nz/sports/"
+     },
+     {
+      "item": "sport",
+      "amount": 120,
+      "per": "once",
+      "years": null,
+      "asOf": 2026,
+      "max": null,
+      "basis": null,
+      "note": {
+       "zh": "冬季无挡板篮球约价，含租衣和裁判费",
+       "en": "Winter netball estimate incl. kit and umpire"
+      },
+      "quote": "Fees will be approximately $120 per child – this includes a uniform hire fee plus umpire fees.",
+      "url": "https://www.dairyflat.school.nz/sports/"
+     },
+     {
+      "item": "sport",
+      "amount": 195,
+      "per": "once",
+      "years": "3-6",
+      "asOf": 2026,
+      "max": null,
+      "basis": null,
+      "note": {
+       "zh": "曲棍球赛季约价，含租衣、场地和裁判费",
+       "en": "Hockey estimate incl. kit, turf and umpire"
+      },
+      "quote": "Year 3-6 $195 per child",
+      "url": "https://www.dairyflat.school.nz/sports/"
+     },
+     {
+      "item": "sport",
+      "amount": 160,
+      "per": "once",
+      "years": "0-2",
+      "asOf": 2026,
+      "max": null,
+      "basis": null,
+      "note": {
+       "zh": "曲棍球赛季约价，含租衣、场地和裁判费",
+       "en": "Hockey estimate incl. kit, turf and umpire"
+      },
+      "quote": "Year 0-2 $160 per child",
+      "url": "https://www.dairyflat.school.nz/sports/"
      }
     ],
     "uniform": {
@@ -21565,7 +25057,17 @@
      "quote": "All students must wear a school uniform shirt teamed with shorts, a skort, or trousers",
      "url": "https://www.dairyflat.school.nz/uniform/"
     },
-    "lunch": [],
+    "lunch": [
+     {
+      "kind": "order",
+      "note": {
+       "zh": "可订午餐，仍需自带上午点心",
+       "en": "Bring morning snacks on lunch order days"
+      },
+      "quote": "Children will need to bring own brain food and morning tea on days they order lunch",
+      "url": "https://www.dairyflat.school.nz/school-lunches/"
+     }
+    ],
     "facilities": [
      {
       "key": "pool",
@@ -21606,6 +25108,16 @@
       "year": null,
       "quote": "Garden to Table - kitchen",
       "url": "https://www.dairyflat.school.nz/staff/"
+     },
+     {
+      "key": "courts",
+      "year": null,
+      "note": {
+       "zh": "室外球场",
+       "en": "Outdoor court"
+      },
+      "quote": "Practices can be in the school hall or on the outside court before or after school.",
+      "url": "https://www.dairyflat.school.nz/sports/"
      }
     ],
     "clubs": [
@@ -21630,6 +25142,49 @@
       ],
       "quote": "including specific art and music tuition, a range of team sports",
       "url": "https://www.dairyflat.school.nz/international/"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "田径",
+        "en": "Athletics"
+       },
+       {
+        "zh": "足球",
+        "en": "Football"
+       },
+       {
+        "zh": "腰旗橄榄球",
+        "en": "Rippa Rugby"
+       },
+       {
+        "zh": "曲棍球",
+        "en": "Hockey"
+       },
+       {
+        "zh": "越野跑",
+        "en": "Cross Country"
+       },
+       {
+        "zh": "摘带橄榄球",
+        "en": "TAG"
+       },
+       {
+        "zh": "篮球",
+        "en": "Basketball"
+       },
+       {
+        "zh": "迷你篮球",
+        "en": "Miniball"
+       },
+       {
+        "zh": "无挡板篮球",
+        "en": "Netball"
+       }
+      ],
+      "quote": "Basketball/Miniball are now running on a two term sign up and commitment.",
+      "url": "https://www.dairyflat.school.nz/sports/"
      }
     ],
     "camps": [
@@ -21940,6 +25495,96 @@
       },
       "quote": "For $120, parents can hire a key and visit the pool with their children after school",
       "url": "https://devonport.school.nz/"
+     },
+     {
+      "item": "activity",
+      "amount": 110,
+      "per": "year",
+      "years": null,
+      "asOf": 2026,
+      "max": null,
+      "basis": null,
+      "note": {
+       "zh": "每生全年，也可每学期付27.50元",
+       "en": "Per child, or $27.50 per term"
+      },
+      "quote": "For the year: $110.00 per child Per term: $27.50 per child",
+      "url": "https://devonport.school.nz/a/u0WPwmD"
+     },
+     {
+      "item": "uniform",
+      "amount": 30,
+      "per": "item",
+      "years": null,
+      "asOf": null,
+      "max": null,
+      "basis": null,
+      "note": {
+       "zh": "学院T恤",
+       "en": "House T-shirt"
+      },
+      "quote": "Price: $30.00 per shirt.\nSizes: Available in sizes 8, 10, 12, 14",
+      "url": "https://devonport.school.nz/a/u0WPwmD"
+     },
+     {
+      "item": "holiday",
+      "amount": 85,
+      "per": "day",
+      "years": null,
+      "asOf": 2027,
+      "max": null,
+      "basis": null,
+      "note": {
+       "zh": "一月8:30至15点，含餐和交通",
+       "en": "January 8:30am–3pm incl. meals and transport"
+      },
+      "quote": "1 CHILD\n8:30 AM - 3:00 PM\n$85.00\nDAILY FEES:Meals + snacks\nincluded\nAny transport\nfees included",
+      "url": "https://assets.hail-cdn.com/attachments/e580f4e1-97e1-45a6-b1e5-ff9ef10e86d7"
+     },
+     {
+      "item": "holiday",
+      "amount": 95,
+      "per": "day",
+      "years": null,
+      "asOf": 2027,
+      "max": null,
+      "basis": null,
+      "note": {
+       "zh": "一月8:30至16点，含餐和交通",
+       "en": "January 8:30am–4pm incl. meals and transport"
+      },
+      "quote": "1 CHILD\n8:30 AM - 4:00 PM\n$95.00Meals + snacks\nincluded\nAny transport\nfees included",
+      "url": "https://assets.hail-cdn.com/attachments/e580f4e1-97e1-45a6-b1e5-ff9ef10e86d7"
+     },
+     {
+      "item": "holiday",
+      "amount": 105,
+      "per": "day",
+      "years": null,
+      "asOf": 2027,
+      "max": null,
+      "basis": null,
+      "note": {
+       "zh": "一月8:30至17点，含餐和交通",
+       "en": "January 8:30am–5pm incl. meals and transport"
+      },
+      "quote": "1 CHILD\n8:30 AM - 5:00 PM\n$105.00Meals + snacks\nincluded\nAny transport\nfees included",
+      "url": "https://assets.hail-cdn.com/attachments/e580f4e1-97e1-45a6-b1e5-ff9ef10e86d7"
+     },
+     {
+      "item": "holiday",
+      "amount": 20,
+      "per": "session",
+      "years": null,
+      "asOf": 2027,
+      "max": null,
+      "basis": null,
+      "note": {
+       "zh": "一月假期班外出另收费，每人每次",
+       "en": "January holiday outing surcharge per child"
+      },
+      "quote": "JAN 2027 SCHOOL HOLIDAYS2 SIBLINGS 10% OFF 3 SIBLINGS 20% OFF $20 OUTING FEE PER CHILD",
+      "url": "https://assets.hail-cdn.com/attachments/e580f4e1-97e1-45a6-b1e5-ff9ef10e86d7"
      }
     ],
     "uniform": null,
@@ -21951,6 +25596,15 @@
        "en": "Lunch or sushi orders daily"
       },
       "quote": "From 2026, we are pleased to announce that you are able to order food for your child’s lunch every day of the week!",
+      "url": "https://devonport.school.nz/"
+     },
+     {
+      "kind": "bring",
+      "note": {
+       "zh": "每天自带上午点心和午餐",
+       "en": "Bring morning tea and lunch"
+      },
+      "quote": "our students bring to school: brain snack (fruit) morning tea lunch",
       "url": "https://devonport.school.nz/"
      }
     ],
@@ -22043,6 +25697,36 @@
       },
       "year": null,
       "quote": "a smaller breakout room including arts and music resources.",
+      "url": "https://devonport.school.nz/"
+     },
+     {
+      "key": "other",
+      "year": null,
+      "note": {
+       "zh": "旧图书馆改为情绪舒缓室",
+       "en": "Calming space in former library"
+      },
+      "quote": "we decided to convert the old library (opposite the office) into a calming space.",
+      "url": "https://devonport.school.nz/"
+     },
+     {
+      "key": "theatre",
+      "year": null,
+      "note": {
+       "zh": "户外表演舞台",
+       "en": "Outdoor performance stage"
+      },
+      "quote": "These rooms flow out into two outdoor areas, one of which has a stage for performances.",
+      "url": "https://devonport.school.nz/"
+     },
+     {
+      "key": "art",
+      "year": null,
+      "note": {
+       "zh": "小组活动室配有美术资源",
+       "en": "Art resources in breakout room"
+      },
+      "quote": "This consists of our library, a large multi-function room, and a smaller breakout room including arts and music resources.",
       "url": "https://devonport.school.nz/"
      }
     ],
@@ -22139,6 +25823,32 @@
        }
       ],
       "quote": "This popular club challenges students to solve practical engineering and mechanical problems in teams.",
+      "url": "https://devonport.school.nz/"
+     },
+     {
+      "kind": "service",
+      "names": [
+       {
+        "zh": "学生图书管理员",
+        "en": "Student librarians"
+       },
+       {
+        "zh": "护学岗",
+        "en": "Road patrollers"
+       }
+      ],
+      "quote": "Student librarians We have a number of students who help to run the library at lunchtime. They have responsibility for issuing and returning books and keeping the library tidy. Road patrollers",
+      "url": "https://devonport.school.nz/a/u0WPwmD"
+     },
+     {
+      "kind": "arts",
+      "names": [
+       {
+        "zh": "两年一度全校演出",
+        "en": "Biennial whole-school performance"
+       }
+      ],
+      "quote": "our biennial whole-school performance",
       "url": "https://devonport.school.nz/"
      }
     ],
@@ -22537,6 +26247,21 @@
       },
       "quote": "Bucket Hats $17.00",
       "url": "https://forresthill.school.nz/our-school"
+     },
+     {
+      "item": "uniform",
+      "amount": 50,
+      "per": "item",
+      "years": null,
+      "asOf": null,
+      "max": null,
+      "basis": null,
+      "note": {
+       "zh": "大码校服衬衫（S至XL）",
+       "en": "School shirt, S–XL"
+      },
+      "quote": "S - XL\nSchool Shirts (Larger sizes)\n$50.00",
+      "url": "https://forresthill.school.nz/our-school"
      }
     ],
     "uniform": {
@@ -22576,6 +26301,15 @@
        "en": "Kids Klub on site"
       },
       "quote": "Kids Klub operate at Forrest Hill School before and after school.",
+      "url": "https://forresthill.school.nz/our-school"
+     },
+     {
+      "kind": "holiday",
+      "note": {
+       "zh": "Kids Klub 假期班",
+       "en": "Kids Klub holiday programmes"
+      },
+      "quote": "Kids Klub\nBefore School, After School, Holiday Programmes and Childcare.",
       "url": "https://forresthill.school.nz/our-school"
      }
     ],
@@ -24351,13 +28085,23 @@
     "facilities": [
      {
       "key": "pool",
-      "note": {
-       "zh": "室外泳池（Sport NZ 名单）",
-       "en": "Outdoor pool (Sport NZ list)"
-      },
       "year": null,
-      "quote": "Greenhithe School … Swimming pool (outdoor)",
-      "url": "https://sportnz.org.nz/media/yyak0c55/auckland-aquatics-fpt-rst-validated-data.pdf"
+      "note": {
+       "zh": "学校泳池",
+       "en": "School pool"
+      },
+      "quote": "Greenhithe School Pool",
+      "url": "https://www.greenhithe.school.nz/sport/swimming/"
+     },
+     {
+      "key": "playground",
+      "year": null,
+      "note": {
+       "zh": "校内游乐设施",
+       "en": "Playground equipment"
+      },
+      "quote": "playground equipment before school starts and must play in the designated areas only.",
+      "url": "https://www.greenhithe.school.nz/wp-content/uploads/2025/12/2026-Greenhithe-School-Information-updated-compressed.pdf"
      }
     ],
     "clubs": [
@@ -24402,6 +28146,50 @@
       ],
       "quote": "Students in years four to six can volunteer to participate in Kapa Haka",
       "url": "https://www.greenhithe.school.nz/te-reo-kapa-haka/"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "游泳",
+        "en": "Swimming"
+       }
+      ],
+      "quote": "This event, organised by our school includes Albany, Upper Harbour, Ridgeview and Coatesville Primary as participating schools.",
+      "url": "https://www.greenhithe.school.nz/sport/swimming/"
+     },
+     {
+      "kind": "arts",
+      "names": [
+       {
+        "zh": "美术",
+        "en": "Art"
+       }
+      ],
+      "quote": "We also host private onsite activities after school such as, Bricks 4 Kidz, Playball, Mandarin and art classes.",
+      "url": "https://www.greenhithe.school.nz/wp-content/uploads/2025/12/2026-Greenhithe-School-Information-updated-compressed.pdf"
+     },
+     {
+      "kind": "culture",
+      "names": [
+       {
+        "zh": "普通话",
+        "en": "Mandarin"
+       }
+      ],
+      "quote": "We also host private onsite activities after school such as, Bricks 4 Kidz, Playball, Mandarin and art classes.",
+      "url": "https://www.greenhithe.school.nz/wp-content/uploads/2025/12/2026-Greenhithe-School-Information-updated-compressed.pdf"
+     },
+     {
+      "kind": "tech",
+      "names": [
+       {
+        "zh": "积木课",
+        "en": "Bricks 4 Kidz"
+       }
+      ],
+      "quote": "We also host private onsite activities after school such as, Bricks 4 Kidz, Playball, Mandarin and art classes.",
+      "url": "https://www.greenhithe.school.nz/wp-content/uploads/2025/12/2026-Greenhithe-School-Information-updated-compressed.pdf"
      }
     ],
     "camps": [],
@@ -25502,6 +29290,21 @@
       },
       "quote": "Uniform: School branded navy sports singlet (singlets are hired @ $10 per sporting season on www.mykindo.co.nz )",
       "url": "https://www.hobsonville.school.nz/our-learning/sports/"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 10,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "无挡板篮球裙租金",
+       "en": "Netball dress hire"
+      },
+      "quote": "Basketball singlets and netball dresses are hired from the school. Order via Kindo – $10.00 each",
+      "url": "https://www.hobsonville.school.nz/school-life/school-info/"
      }
     ],
     "uniform": {
@@ -25708,6 +29511,70 @@
        }
       ],
       "quote": "On Fridays, the students will participate in STEAM sessions.",
+      "url": "https://www.hobsonville.school.nz/our-learning/academic/"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "羽毛球",
+        "en": "Badminton"
+       },
+       {
+        "zh": "撕带橄榄球",
+        "en": "Rippa"
+       },
+       {
+        "zh": "腰旗橄榄球",
+        "en": "Tag"
+       },
+       {
+        "zh": "乒乓球",
+        "en": "Table tennis"
+       },
+       {
+        "zh": "体操",
+        "en": "Gymnastics"
+       }
+      ],
+      "quote": "Hobsonville School has competed in basketball, football, table tennis and gymnastics.",
+      "url": "https://www.hobsonville.school.nz/our-learning/sports/"
+     },
+     {
+      "kind": "tech",
+      "names": [
+       {
+        "zh": "水下机器人",
+        "en": "Aquabots"
+       }
+      ],
+      "quote": "l Touch Out of School Basketball Badminton North West Sport Aquabots Chess Drama AIMs Games Mathex Leadership Roles Cultural Lea",
+      "url": "https://www.hobsonville.school.nz/our-learning/academic/"
+     },
+     {
+      "kind": "music",
+      "names": [
+       {
+        "zh": "尤克里里",
+        "en": "Ukulele"
+       }
+      ],
+      "quote": "Choir\nUkulele",
+      "url": "https://www.hobsonville.school.nz/our-learning/academic/"
+     },
+     {
+      "kind": "service",
+      "names": [
+       {
+        "zh": "图书馆值勤",
+        "en": "Library Monitor"
+       },
+       {
+        "zh": "路口护导",
+        "en": "Road Patrol"
+       }
+      ],
+      "quote": "Library Monitor (Yrs 6–8)\nRoad Patrol (Yrs 4–8)",
       "url": "https://www.hobsonville.school.nz/our-learning/academic/"
      }
     ],
@@ -27090,10 +30957,291 @@
    "attainment": null,
    "profile": {
     "retrieved": "2026-12-25",
-    "costs": [],
-    "uniform": null,
-    "lunch": [],
-    "facilities": [],
+    "costs": [
+     {
+      "item": "donation",
+      "years": null,
+      "amount": 260,
+      "max": null,
+      "per": "year",
+      "basis": "child",
+      "asOf": 2026,
+      "note": {
+       "zh": "每人自愿捐款，可分期",
+       "en": "Voluntary, instalments available"
+      },
+      "quote": "Your generous donation of $260 per student directly contributes to addressing funding Shortfalls",
+      "url": "https://www.mairangibay.school.nz/school-information/payment/contributions"
+     },
+     {
+      "item": "activity",
+      "years": null,
+      "amount": 90,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "校外交通、门票及到校活动",
+       "en": "Trips and visiting performers"
+      },
+      "quote": "Activity ($90): Covers direct costs including transportation and entry fees for school trips, experts and performers who visit the school to contribute to learning programmes.",
+      "url": "https://www.mairangibay.school.nz/school-information/payment/contributions"
+     },
+     {
+      "item": "activity",
+      "years": null,
+      "amount": 75,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "游泳小班课及巴士",
+       "en": "Swimming lessons and bus"
+      },
+      "quote": "Swimming tuition cost ($75): Joint venture with local swimming facilities.",
+      "url": "https://www.mairangibay.school.nz/school-information/payment/contributions"
+     },
+     {
+      "item": "camp",
+      "years": "5",
+      "amount": 165,
+      "max": null,
+      "per": "once",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "含交通、餐食和教练",
+       "en": "Transport, meals and instructors"
+      },
+      "quote": "Camp (Years 5, $165 & Years 6, $325): Covers all expenses including transport, food and instructors.",
+      "url": "https://www.mairangibay.school.nz/school-information/payment/contributions"
+     },
+     {
+      "item": "camp",
+      "years": "6",
+      "amount": 325,
+      "max": null,
+      "per": "once",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "含交通、餐食和教练",
+       "en": "Transport, meals and instructors"
+      },
+      "quote": "Camp (Years 5, $165 & Years 6, $325): Covers all expenses including transport, food and instructors.",
+      "url": "https://www.mairangibay.school.nz/school-information/payment/contributions"
+     },
+     {
+      "item": "activity",
+      "years": "5-6",
+      "amount": 20,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "菜园到餐桌课程耗材",
+       "en": "Garden to Table supplies"
+      },
+      "quote": "Garden-to-table (Years 5&6: $20): Supports a successful programme with consumable items covered by the cost.",
+      "url": "https://www.mairangibay.school.nz/school-information/payment/contributions"
+     },
+     {
+      "item": "activity",
+      "years": "5-6",
+      "amount": 18,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "青春期课程，可退出",
+       "en": "Optional puberty programme"
+      },
+      "quote": "Puberty Programme (Years 5&6: $18): A highly recommended programme delivered by experts designed to prepare our students for the changes at puberty.",
+      "url": "https://www.mairangibay.school.nz/school-information/payment/contributions"
+     },
+     {
+      "item": "other",
+      "years": "3-6",
+      "amount": 25,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "Linewize上网安全服务",
+       "en": "Linewize online safety"
+      },
+      "quote": "Linewize (Years 3-6: $25): We have partnered with an online safety provider called Linewize.",
+      "url": "https://www.mairangibay.school.nz/school-information/payment/contributions"
+     },
+     {
+      "item": "other",
+      "years": null,
+      "amount": 25,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "年鉴，选购",
+       "en": "Optional yearbook"
+      },
+      "quote": "Yearbook (optional)\n$25.00",
+      "url": "https://www.mairangibay.school.nz/school-information/payment/contributions"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 20,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "夏季必戴宽檐帽",
+       "en": "Required summer hat"
+      },
+      "quote": "There are 3 sizes available: 55 inch, 57 inch, and 59 inch. $20 each",
+      "url": "https://www.mairangibay.school.nz/school-information/uniform"
+     },
+     {
+      "item": "uniform",
+      "years": null,
+      "amount": 15,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "校袜三双装",
+       "en": "Three pairs of socks"
+      },
+      "quote": "Navy and white socks from the school office, or through our online ordering system. Available in shoe sizes 9-12, 13-3, or 4-6 at $15 for a 3 pair pack",
+      "url": "https://www.mairangibay.school.nz/school-information/uniform"
+     }
+    ],
+    "uniform": {
+     "value": "yes",
+     "quote": "School uniform is compulsory for all students at every year level across the school.",
+     "url": "https://www.mairangibay.school.nz/school-information/uniform"
+    },
+    "lunch": [
+     {
+      "kind": "order",
+      "note": {
+       "zh": "午餐可用Kindo付款",
+       "en": "Pay for lunch via Kindo"
+      },
+      "quote": "Sports, uniform, lunch orders and other items can also be paid via online school shop Kindo.",
+      "url": "https://www.mairangibay.school.nz/school-information/payment"
+     }
+    ],
+    "facilities": [
+     {
+      "key": "field",
+      "note": {
+       "zh": "大运动场",
+       "en": "Large playing field"
+      },
+      "year": null,
+      "quote": "Our site includes a large playing field",
+      "url": "http://www.mairangibay.school.nz"
+     },
+     {
+      "key": "playground",
+      "note": {
+       "zh": "两个游乐场、沙坑和泥巴厨房",
+       "en": "Two playgrounds, sandpit and mud kitchen"
+      },
+      "year": null,
+      "quote": "two\nplaygrounds, a sandpit and mud kitchen",
+      "url": "http://www.mairangibay.school.nz"
+     },
+     {
+      "key": "turf",
+      "note": {
+       "zh": "全天候多用途运动场",
+       "en": "All-weather sports turf"
+      },
+      "year": null,
+      "quote": "an all-weather multi-\nsport turf",
+      "url": "http://www.mairangibay.school.nz"
+     },
+     {
+      "key": "hall",
+      "note": {
+       "zh": "演出礼堂",
+       "en": "Performance hall"
+      },
+      "year": null,
+      "quote": "a performance hall",
+      "url": "http://www.mairangibay.school.nz"
+     },
+     {
+      "key": "music",
+      "note": {
+       "zh": "音乐室",
+       "en": "Music room"
+      },
+      "year": null,
+      "quote": "a music room",
+      "url": "http://www.mairangibay.school.nz"
+     },
+     {
+      "key": "library",
+      "note": {
+       "zh": "图书馆",
+       "en": "Library"
+      },
+      "year": null,
+      "quote": "a well-resourced library",
+      "url": "http://www.mairangibay.school.nz"
+     },
+     {
+      "key": "garden",
+      "note": {
+       "zh": "菜园到餐桌户外课堂",
+       "en": "Garden to Table classroom"
+      },
+      "year": null,
+      "quote": "Our Garden to Table\nKaitiakitanga outdoor classroom supports hands-on sustainability learning",
+      "url": "http://www.mairangibay.school.nz"
+     },
+     {
+      "key": "kitchen",
+      "note": {
+       "zh": "新厨房",
+       "en": "New kitchen"
+      },
+      "year": null,
+      "quote": "Recent upgrades include a new school hall and kitchen",
+      "url": "http://www.mairangibay.school.nz"
+     },
+     {
+      "key": "building",
+      "note": {
+       "zh": "低年级教学楼已翻新",
+       "en": "Refurbished junior block"
+      },
+      "year": null,
+      "quote": "Our junior block has been refurbished",
+      "url": "http://www.mairangibay.school.nz"
+     },
+     {
+      "key": "theatre",
+      "note": {
+       "zh": "带顶棚的露天剧场",
+       "en": "Covered amphitheatre"
+      },
+      "year": null,
+      "quote": "A quiet space is also available under the canopy of the amphitheatre.",
+      "url": "http://www.mairangibay.school.nz"
+     }
+    ],
     "clubs": [
      {
       "kind": "music",
@@ -27120,10 +31268,103 @@
       ],
       "quote": "Saturday 14 November North Shore Winds and Marimba Concert 11am - 5pm: Marimba Group - Rosmini College",
       "url": "https://www.mairangibay.school.nz/"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "迷你篮球",
+        "en": "Miniball"
+       },
+       {
+        "zh": "水球",
+        "en": "Splashpolo"
+       },
+       {
+        "zh": "无挡板篮球",
+        "en": "Netball"
+       },
+       {
+        "zh": "曲棍球",
+        "en": "Hockey"
+       },
+       {
+        "zh": "触式橄榄球",
+        "en": "Touch Rugby"
+       },
+       {
+        "zh": "游泳",
+        "en": "Swimming"
+       },
+       {
+        "zh": "田径",
+        "en": "Athletics"
+       },
+       {
+        "zh": "足球",
+        "en": "Football"
+       },
+       {
+        "zh": "体操",
+        "en": "Gymnastics"
+       },
+       {
+        "zh": "网球",
+        "en": "Tennis"
+       },
+       {
+        "zh": "撕带橄榄球",
+        "en": "Rippa Rugby"
+       }
+      ],
+      "quote": "Miniball Yrs 1-6\nSplashpolo Yrs 2-6\nNetball Yrs 1-6\nHockey Yrs 3-6\nTouch Rugby Yrs 1-6",
+      "url": "http://www.mairangibay.school.nz"
+     },
+     {
+      "kind": "music",
+      "names": [
+       {
+        "zh": "低年级歌唱社",
+        "en": "Sing Club"
+       }
+      ],
+      "quote": "Sing Club Year 1-3",
+      "url": "http://www.mairangibay.school.nz"
+     },
+     {
+      "kind": "culture",
+      "names": [
+       {
+        "zh": "毛利表演",
+        "en": "Kapa Haka"
+       }
+      ],
+      "quote": "Tuakana Team - Senior Kapa Haka Programme",
+      "url": "http://www.mairangibay.school.nz"
      }
     ],
-    "camps": [],
-    "care": [],
+    "camps": [
+     {
+      "years": "6",
+      "note": {
+       "zh": "Carey Park三天两晚",
+       "en": "Carey Park, three days and two nights"
+      },
+      "quote": "Year 6 students visit Carey Park Camp in Henderson for a two night, three day\noutside education experience.",
+      "url": "http://www.mairangibay.school.nz"
+     }
+    ],
+    "care": [
+     {
+      "kind": "after",
+      "note": {
+       "zh": "SKIDS课后托管",
+       "en": "SKIDS after-school care"
+      },
+      "quote": "you may enroll your child in our SKIDS after-school care program for continued supervision and engagement.",
+      "url": "https://www.mairangibay.school.nz/school-information/opening-and-closing-hours"
+     }
+    ],
     "teachers": null,
     "destinations": []
    },
@@ -27608,6 +31849,39 @@
       ],
       "quote": "The Music Education Centre students have the convenience and choice of either learning at the MEC centre or at their school.",
       "url": "https://manuka.school.nz/"
+     },
+     {
+      "kind": "tech",
+      "names": [
+       {
+        "zh": "课后积木课",
+        "en": "Bricks4Kidz"
+       }
+      ],
+      "quote": "Bricks4Kidz after-school activity",
+      "url": "https://manuka.school.nz/"
+     },
+     {
+      "kind": "arts",
+      "names": [
+       {
+        "zh": "钩针",
+        "en": "Crochet"
+       }
+      ],
+      "quote": "Crochet/Knitting",
+      "url": "https://manuka.school.nz/"
+     },
+     {
+      "kind": "service",
+      "names": [
+       {
+        "zh": "五六年级护学岗",
+        "en": "Crossing monitors"
+       }
+      ],
+      "quote": "Year 5 and 6 trained crossing monitors operate before and after school",
+      "url": "https://manuka.school.nz/"
      }
     ],
     "camps": [],
@@ -27968,6 +32242,16 @@
       "url": "https://www.marlboroughprimary.school.nz/wp-content/uploads/2026/05/Marlborough-Primary-School-INTERNATIONAL-STUDENT-PROSPECTUS-2026.docx-2.pdf"
      },
      {
+      "key": "building",
+      "year": null,
+      "note": {
+       "zh": "医务室改造和卫生间翻新",
+       "en": "Sick bay and toilet upgrades"
+      },
+      "quote": "Sick Bay Alt & toilet refurbishments",
+      "url": "https://www.marlboroughprimary.school.nz/wp-content/uploads/2026/09/Financial-Statement-signed.pdf"
+     },
+     {
       "key": "pool",
       "note": {
        "zh": "室外泳池（Sport NZ 名单）",
@@ -28056,7 +32340,26 @@
       "url": "https://www.marlboroughprimary.school.nz/eotc/"
      }
     ],
-    "care": [],
+    "care": [
+     {
+      "kind": "before",
+      "note": {
+       "zh": "sKids课前托管",
+       "en": "sKids before school care"
+      },
+      "quote": "Before and Afterschool Care – Te Tiaki o mua me muri o te kura\nsKids Marlborough Welcome Newsletter",
+      "url": "https://www.marlboroughprimary.school.nz/before-and-afterschool-care/"
+     },
+     {
+      "kind": "after",
+      "note": {
+       "zh": "sKids课后托管",
+       "en": "sKids after school care"
+      },
+      "quote": "Before and Afterschool Care – Te Tiaki o mua me muri o te kura\nsKids Marlborough Welcome Newsletter",
+      "url": "https://www.marlboroughprimary.school.nz/before-and-afterschool-care/"
+     }
+    ],
     "teachers": null,
     "destinations": []
    },
@@ -28391,6 +32694,36 @@
       "year": null,
       "quote": "The final phase is the construction of a 10-classroom block, scheduled to begin in January 2027 and be completed by January 2028.",
       "url": "https://milford.school.nz/"
+     },
+     {
+      "key": "library",
+      "year": null,
+      "note": {
+       "zh": "图书馆",
+       "en": "Library"
+      },
+      "quote": "Resources | Library",
+      "url": "https://milford.school.nz/a/Pj7ad3s"
+     },
+     {
+      "key": "playground",
+      "year": null,
+      "note": {
+       "zh": "游乐场和户外学习区",
+       "en": "Playground and outdoor learning spaces"
+      },
+      "quote": "Playground improvements and outdoor learning spaces",
+      "url": "https://milford.school.nz/a/Pj7ad3s"
+     },
+     {
+      "key": "hall",
+      "year": null,
+      "note": {
+       "zh": "学校礼堂",
+       "en": "School hall"
+      },
+      "quote": "the administration block, and the hall",
+      "url": "https://milford.school.nz/a/Pj7ad3s"
      }
     ],
     "clubs": [
@@ -28418,6 +32751,36 @@
        }
       ],
       "quote": "We have a strong kapa haka group",
+      "url": "https://milford.school.nz/"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "篮球",
+        "en": "Basketball"
+       },
+       {
+        "zh": "浅水水球",
+        "en": "Flippa Ball"
+       },
+       {
+        "zh": "无挡板篮球",
+        "en": "Netball"
+       }
+      ],
+      "quote": "grown in many codes, such as Basketball, Flippa Ball and Netball.",
+      "url": "https://assets.hail-cdn.com/attachments/910c4938-7b39-43a3-9266-1197bf848bd7"
+     },
+     {
+      "kind": "academic",
+      "names": [
+       {
+        "zh": "校报团队",
+        "en": "Kura Times"
+       }
+      ],
+      "quote": "We’re so proud of our Kura Times team!",
       "url": "https://milford.school.nz/"
      }
     ],
@@ -28682,7 +33045,98 @@
    "attainment": null,
    "profile": {
     "retrieved": "2026-12-25",
-    "costs": [],
+    "costs": [
+     {
+      "item": "donation",
+      "amount": 345,
+      "per": "year",
+      "years": null,
+      "asOf": 2027,
+      "max": null,
+      "basis": "child",
+      "note": {
+       "zh": "单个学生捐款",
+       "en": "Single student donation"
+      },
+      "quote": "One Student $345.00",
+      "url": "https://static1.squarespace.com/static/5e814a21598f9f6f7a842f6c/t/6b1f1ed26cf31e43cf2e4090/1797201618715/2027+Year+7+Student+Donations+and+Contributions.pdf"
+     },
+     {
+      "item": "donation",
+      "amount": 515,
+      "per": "year",
+      "years": null,
+      "asOf": 2027,
+      "max": null,
+      "basis": "family",
+      "note": {
+       "zh": "家庭捐款",
+       "en": "Family donation"
+      },
+      "quote": "Family $515.00",
+      "url": "https://static1.squarespace.com/static/5e814a21598f9f6f7a842f6c/t/6b1f1ed26cf31e43cf2e4090/1797201618715/2027+Year+7+Student+Donations+and+Contributions.pdf"
+     },
+     {
+      "item": "activity",
+      "amount": 77,
+      "per": "year",
+      "years": null,
+      "asOf": 2027,
+      "max": null,
+      "basis": null,
+      "note": {
+       "zh": "体育、到校演出和科技活动合计",
+       "en": "PE, visiting performers and science/technology"
+      },
+      "quote": "Physical Education $31.50\nVisiting Performers $10.50\nScience and Technology $35.00\n$77.00",
+      "url": "https://static1.squarespace.com/static/5e814a21598f9f6f7a842f6c/t/6b1f1ed26cf31e43cf2e4090/1797201618715/2027+Year+7+Student+Donations+and+Contributions.pdf"
+     },
+     {
+      "item": "activity",
+      "amount": 174,
+      "per": "year",
+      "years": "7",
+      "asOf": 2027,
+      "max": null,
+      "basis": null,
+      "note": {
+       "zh": "七年级户外教育",
+       "en": "Outdoor education"
+      },
+      "quote": "Year 7 Outdoor Education\nSchool Donation\nPhysical Education $31.50\nVisiting Performers $10.50\nScience and Technology $35.00\n$77.00\n$20.00\n$174.00",
+      "url": "https://static1.squarespace.com/static/5e814a21598f9f6f7a842f6c/t/6b1f1ed26cf31e43cf2e4090/1797201618715/2027+Year+7+Student+Donations+and+Contributions.pdf"
+     },
+     {
+      "item": "camp",
+      "amount": 550,
+      "per": "once",
+      "years": "8",
+      "asOf": 2027,
+      "max": null,
+      "basis": null,
+      "note": {
+       "zh": "八年级营地",
+       "en": "Year 8 camp"
+      },
+      "quote": "School Yearbook\nYear 8 Camp\nSchool Donation\nPhysical Education $31.50\nVisiting Performers $10.50\nScience and Technology $35.00\n$77.00\n$20.00\n$550.00",
+      "url": "https://static1.squarespace.com/static/5e814a21598f9f6f7a842f6c/t/6b1f1ef4bf881175d2c0000a/1797201652225/2027+Year+8+Donations+and+Contributions.pdf"
+     },
+     {
+      "item": "other",
+      "amount": 20,
+      "per": "item",
+      "years": "8",
+      "asOf": 2027,
+      "max": null,
+      "basis": null,
+      "note": {
+       "zh": "学校年鉴",
+       "en": "School yearbook"
+      },
+      "quote": "School Yearbook\nYear 8 Camp\nSchool Donation\nPhysical Education $31.50\nVisiting Performers $10.50\nScience and Technology $35.00\n$77.00\n$20.00",
+      "url": "https://static1.squarespace.com/static/5e814a21598f9f6f7a842f6c/t/6b1f1ef4bf881175d2c0000a/1797201652225/2027+Year+8+Donations+and+Contributions.pdf"
+     }
+    ],
     "uniform": {
      "value": "yes",
      "quote": "students are expected to wear the correct uniform and ensure it is clean and cared for.",
@@ -28751,7 +33205,31 @@
       "url": "https://www.mbi.school.nz/senior-leadership-team"
      }
     ],
-    "clubs": [],
+    "clubs": [
+     {
+      "kind": "music",
+      "names": [
+       {
+        "zh": "单簧管",
+        "en": "Clarinet"
+       },
+       {
+        "zh": "声乐",
+        "en": "Vocals"
+       },
+       {
+        "zh": "合唱团",
+        "en": "Notable’s Choir"
+       },
+       {
+        "zh": "萨克斯",
+        "en": "Saxophone"
+       }
+      ],
+      "quote": "Vocals and Notable's Choir Tutor",
+      "url": "https://www.mbi.school.nz/staff-contacts/2023-1"
+     }
+    ],
     "camps": [
      {
       "years": "8",
@@ -29188,6 +33666,126 @@
       },
       "quote": "It's possible to get a Chromebook suitable for student needs under $500",
       "url": "https://murraysbay.school.nz/school-information/"
+     },
+     {
+      "item": "beforeCare",
+      "years": null,
+      "amount": 14.5,
+      "max": null,
+      "per": "day",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "课前7:00–8:30",
+       "en": "Before school 7–8:30am"
+      },
+      "quote": "Daily rate 7.00am -8.30am $14.50",
+      "url": "https://murraysbay.school.nz/wp-content/uploads/2026/05/carekids-terms-and-conditions-draft-changes-09.02.15.2.pdf"
+     },
+     {
+      "item": "beforeCare",
+      "years": null,
+      "amount": 68,
+      "max": null,
+      "per": "week",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "课前7:00–8:30",
+       "en": "Before school 7–8:30am"
+      },
+      "quote": "Weekly rate 7.00am -8.30am $68.00",
+      "url": "https://murraysbay.school.nz/wp-content/uploads/2026/05/carekids-terms-and-conditions-draft-changes-09.02.15.2.pdf"
+     },
+     {
+      "item": "beforeCare",
+      "years": null,
+      "amount": 20,
+      "max": null,
+      "per": "session",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "课前临时托管，有空位才收",
+       "en": "Casual if space allows"
+      },
+      "quote": "Casual Rate, only if there is space available:\n7:00am – 8:30am $20.00",
+      "url": "https://murraysbay.school.nz/wp-content/uploads/2026/05/carekids-terms-and-conditions-draft-changes-09.02.15.2.pdf"
+     },
+     {
+      "item": "afterCare",
+      "years": null,
+      "amount": 18.8,
+      "max": null,
+      "per": "day",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "15:00–18:00含下午茶",
+       "en": "3–6pm with afternoon tea"
+      },
+      "quote": "Daily rate 3.00pm- 6.00pm $18.80 (afternoon tea provided)",
+      "url": "https://murraysbay.school.nz/wp-content/uploads/2026/05/carekids-terms-and-conditions-draft-changes-09.02.15.2.pdf"
+     },
+     {
+      "item": "afterCare",
+      "years": null,
+      "amount": 85,
+      "max": null,
+      "per": "week",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "15:00–18:00含下午茶",
+       "en": "3–6pm with afternoon tea"
+      },
+      "quote": "Weekly rate 3.00pm- 6.00pm $85.00 (afternoon tea provided)",
+      "url": "https://murraysbay.school.nz/wp-content/uploads/2026/05/carekids-terms-and-conditions-draft-changes-09.02.15.2.pdf"
+     },
+     {
+      "item": "lunch",
+      "years": null,
+      "amount": 12.5,
+      "max": null,
+      "per": "item",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "周一饺子8个",
+       "en": "Monday dumplings, 8"
+      },
+      "quote": "MONDAY - Dumplings 8pcs $12.50",
+      "url": "https://murraysbay.school.nz/wp-content/uploads/2026/05/Menu.pdf"
+     },
+     {
+      "item": "lunch",
+      "years": null,
+      "amount": 7.3,
+      "max": 8.1,
+      "per": "item",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "周二披萨",
+       "en": "Tuesday pizza"
+      },
+      "quote": "TUESDAY - Pizza Smoked Salmon & Spinach $8.10Tue\nTUESDAY - Pizza cheese & ham $7.30Tue",
+      "url": "https://murraysbay.school.nz/wp-content/uploads/2026/05/Menu.pdf"
+     },
+     {
+      "item": "lunch",
+      "years": null,
+      "amount": 8.7,
+      "max": 12.4,
+      "per": "item",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "周三照烧鸡饭，小份至大份",
+       "en": "Wednesday teriyaki rice"
+      },
+      "quote": "WEDNESDAY - LARGE Teriyaki chicken on rice $12.40Wed\nWEDNESDAY - SMALL Teriyaki chicken on rice $8.70Wed",
+      "url": "https://murraysbay.school.nz/wp-content/uploads/2026/05/Menu.pdf"
      }
     ],
     "uniform": {
@@ -29280,6 +33878,56 @@
       ],
       "quote": "Our FUN and EDUCATIONAL LEGO® Robotics STEAM after school classes",
       "url": "https://murraysbay.school.nz/school-information/"
+     },
+     {
+      "kind": "arts",
+      "names": [
+       {
+        "zh": "小厨师课",
+        "en": "Little Cooks"
+       }
+      ],
+      "quote": "After School Lessons\nLittle Cooks",
+      "url": "https://murraysbay.school.nz/school-information/"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "触式橄榄球",
+        "en": "Touch Rugby"
+       },
+       {
+        "zh": "篮球",
+        "en": "Basketball"
+       },
+       {
+        "zh": "水球",
+        "en": "Splash Polo"
+       },
+       {
+        "zh": "足球",
+        "en": "Football"
+       },
+       {
+        "zh": "无挡板篮球",
+        "en": "Netball"
+       },
+       {
+        "zh": "曲棍球",
+        "en": "Hockey"
+       },
+       {
+        "zh": "撕带橄榄球",
+        "en": "Rippa Rugby"
+       },
+       {
+        "zh": "单板滑雪",
+        "en": "Snowboard"
+       }
+      ],
+      "quote": "Touch Rugby is played in Term 4 on Monday afternoons at Sunnynook Park.",
+      "url": "https://murraysbay.school.nz/wp-content/uploads/2026/10/Sports20Newsletter2023620August.pdf"
      }
     ],
     "camps": [],
@@ -29301,6 +33949,15 @@
       },
       "quote": "Carekids Limited Before & After School Care Programme",
       "url": "https://murraysbay.school.nz/school-information/"
+     },
+     {
+      "kind": "holiday",
+      "note": {
+       "zh": "CareKids假期班8:00–17:30",
+       "en": "CareKids 8am–5:30pm"
+      },
+      "quote": "A school holiday programme will also be provided between 8:00am – 5:30pm",
+      "url": "https://murraysbay.school.nz/wp-content/uploads/2026/05/carekids-terms-and-conditions-draft-changes-09.02.15.2.pdf"
      }
     ],
     "teachers": null,
@@ -29660,7 +34317,7 @@
        "zh": "乐器私教课大约价",
        "en": "Approx. private music lessons"
       },
-      "quote": "&#8220;Private Lessons&#8221; means about $20 – $40 per week",
+      "quote": "“Private Lessons” means about $20 – $40 per week",
       "url": "https://northcoteint.school.nz/music/"
      },
      {
@@ -30227,7 +34884,17 @@
      }
     ],
     "uniform": null,
-    "lunch": [],
+    "lunch": [
+     {
+      "kind": "order",
+      "note": {
+       "zh": "Ezlunch 当天早9点前订餐",
+       "en": "Order via Ezlunch before 9am"
+      },
+      "quote": "View the latest lunch menu and place your order before 9am on the required lunch day.",
+      "url": "https://northcoteprimary.school.nz/kindo-shop/"
+     }
+    ],
     "facilities": [
      {
       "key": "pool",
@@ -30729,6 +35396,21 @@
       },
       "quote": "Free Range Chicken Petita $7.00",
       "url": "https://www.northcross.school.nz/wp-content/uploads/2024/02/NX-ezlunch-menu-feb-2024-1.pdf"
+     },
+     {
+      "item": "sport",
+      "years": null,
+      "amount": 25,
+      "max": null,
+      "per": "once",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "年度游泳选拔赛，不退款",
+       "en": "Annual swim trial, non-refundable"
+      },
+      "quote": "$25 per swimmer\nPlease note this fee is non-refundable.",
+      "url": "https://www.northcross.school.nz/swimming/"
      }
     ],
     "uniform": {
@@ -30881,6 +35563,56 @@
       ],
       "quote": "Our After-School Language programme has been operating for over 15 years.",
       "url": "https://www.northcross.school.nz/afterschool-languages/"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "游泳校队",
+        "en": "NX Swim Team"
+       }
+      ],
+      "quote": "The NX Swim Meet is an annual event held at Northern Arena and serves as our official trial to select the NX Swim Team for the NH Zone Swim Competition .",
+      "url": "https://www.northcross.school.nz/swimming/"
+     },
+     {
+      "kind": "music",
+      "names": [
+       {
+        "zh": "初级乐队",
+        "en": "Stage Band"
+       },
+       {
+        "zh": "管乐团",
+        "en": "Concert Band"
+       },
+       {
+        "zh": "圆号",
+        "en": "French Horn"
+       },
+       {
+        "zh": "次中音萨克斯",
+        "en": "Tenor Saxophone"
+       },
+       {
+        "zh": "小提琴",
+        "en": "Violin"
+       },
+       {
+        "zh": "低音单簧管",
+        "en": "Bass Clarinet"
+       },
+       {
+        "zh": "上低音萨克斯",
+        "en": "Baritone Saxophone"
+       },
+       {
+        "zh": "次中音号",
+        "en": "Euphonium"
+       }
+      ],
+      "quote": "We a lso require the regular attendance of either Stage Band our beginner music band or Concert Band, in order to ensure the students are getting the best out of their experience",
+      "url": "https://www.northcross.school.nz/music-tuition/cello-viola/"
      }
     ],
     "camps": [
@@ -31565,6 +36297,21 @@
       },
       "quote": "The school bucket hat must be worn in terms 1 and 4, they are $23.50 each.",
       "url": "https://www.orewabeach.school.nz/for-parents/"
+     },
+     {
+      "item": "donation",
+      "years": null,
+      "amount": null,
+      "max": null,
+      "per": "year",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "加入政府捐款计划，不收费也不收捐款",
+       "en": "In donation scheme: no fees or donations"
+      },
+      "quote": "In 2026 our school has opted into the Government Donation Scheme. This means there are no fees or donations to be paid.",
+      "url": "https://www.orewabeach.school.nz/our-school/our-day-at-school/"
      }
     ],
     "uniform": {
@@ -31592,7 +36339,18 @@
       "url": "https://www.skoolsites.co.nz/resources/sites/373/files/picker/international-student-guide-2027.pdf"
      }
     ],
-    "facilities": [],
+    "facilities": [
+     {
+      "key": "library",
+      "note": {
+       "zh": "图书馆（学生当管理员）",
+       "en": "Library with student librarians"
+      },
+      "year": null,
+      "quote": "performing arts, sports, kaimahi, librarian duty and wet lunch monitors.",
+      "url": "https://www.orewabeach.school.nz/learning/takahe-team/"
+     }
+    ],
     "clubs": [
      {
       "kind": "music",
@@ -31652,6 +36410,37 @@
       ],
       "quote": "performing arts, gardening club, and interschool competitions",
       "url": "https://www.orewabeach.school.nz/learning/weka-team/"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "足球",
+        "en": "Football"
+       },
+       {
+        "zh": "触式橄榄球",
+        "en": "TAG"
+       },
+       {
+        "zh": "无挡板篮球",
+        "en": "Netball"
+       },
+       {
+        "zh": "橄榄球",
+        "en": "Rugby"
+       },
+       {
+        "zh": "游泳",
+        "en": "Swimming"
+       },
+       {
+        "zh": "垒球",
+        "en": "Softball"
+       }
+      ],
+      "quote": "- Netball/Rugby School Interchange x 6 relief days",
+      "url": "https://www.skoolsites.co.nz/resources/sites/373/files/picker/orewa-beach-school-ar-and-ar-1-1.pdf"
      }
     ],
     "camps": [],
@@ -31952,6 +36741,21 @@
       },
       "quote": "Basketball Singlet $10 per year",
       "url": "https://www.orewaprimary.school.nz/our-learning/sports/after-school-sports"
+     },
+     {
+      "item": "donation",
+      "years": null,
+      "amount": 160,
+      "max": null,
+      "per": "year",
+      "basis": "child",
+      "asOf": 2026,
+      "note": {
+       "zh": "一个孩子 $160，全家 $220，可按学期交",
+       "en": "$160 per child or $220 per family; can be paid by term"
+      },
+      "quote": "They are: $160 for one student, or $220 per family",
+      "url": "http://www.orewaprimary.school.nz"
      }
     ],
     "uniform": {
@@ -31979,6 +36783,36 @@
       },
       "year": null,
       "quote": "Kelly Club provides before and after school care, Monday to Friday, onsite in the school hall.",
+      "url": "http://www.orewaprimary.school.nz"
+     },
+     {
+      "key": "library",
+      "note": {
+       "zh": "图书馆（学生当管理员）",
+       "en": "Library with student monitors"
+      },
+      "year": null,
+      "quote": "- Library Monitors",
+      "url": "http://www.orewaprimary.school.nz"
+     },
+     {
+      "key": "garden",
+      "note": {
+       "zh": "菜园到餐桌项目",
+       "en": "Garden to Table programme"
+      },
+      "year": null,
+      "quote": "● Funding for the garden to table program",
+      "url": "http://www.orewaprimary.school.nz"
+     },
+     {
+      "key": "playground",
+      "note": {
+       "zh": "游乐区升级改善",
+       "en": "Upgraded playground spaces"
+      },
+      "year": null,
+      "quote": "● Playground spaces/learning spaces upgraded and enhanced to optimise",
       "url": "http://www.orewaprimary.school.nz"
      }
     ],
@@ -32028,6 +36862,59 @@
       ],
       "quote": "Kapa Haka: All students engage in Kapa Haka",
       "url": "https://www.orewaprimary.school.nz/our-learning/cultural-responsiveness"
+     },
+     {
+      "kind": "academic",
+      "names": [
+       {
+        "zh": "国际象棋",
+        "en": "Chess"
+       }
+      ],
+      "quote": "activities, such as STEMQuest, Bricks for Kids, Chess, Art,",
+      "url": "http://www.orewaprimary.school.nz"
+     },
+     {
+      "kind": "tech",
+      "names": [
+       {
+        "zh": "STEMQuest",
+        "en": "STEMQuest"
+       },
+       {
+        "zh": "积木课",
+        "en": "Bricks for Kids"
+       },
+       {
+        "zh": "ICT小队",
+        "en": "ICT Team"
+       }
+      ],
+      "quote": "activities, such as STEMQuest, Bricks for Kids, Chess, Art,",
+      "url": "http://www.orewaprimary.school.nz"
+     },
+     {
+      "kind": "service",
+      "names": [
+       {
+        "zh": "交通安全岗",
+        "en": "Road Patrol"
+       },
+       {
+        "zh": "图书管理员",
+        "en": "Library Monitors"
+       },
+       {
+        "zh": "同伴调解员",
+        "en": "Peer mediators"
+       },
+       {
+        "zh": "环保小队",
+        "en": "Sustainability Team"
+       }
+      ],
+      "quote": "- Road Patrol",
+      "url": "http://www.orewaprimary.school.nz"
      }
     ],
     "camps": [
@@ -32332,6 +37219,21 @@
       },
       "quote": "Royal blue bucket hat $18",
       "url": "https://www.ridgeview.school.nz/information-for-parents/"
+     },
+     {
+      "item": "uniform",
+      "amount": 40,
+      "per": "item",
+      "years": null,
+      "asOf": null,
+      "max": null,
+      "basis": null,
+      "note": {
+       "zh": "校服T恤",
+       "en": "T-shirt"
+      },
+      "quote": "T-shirt $40",
+      "url": "https://www.ridgeview.school.nz/information-2/"
      }
     ],
     "uniform": {
@@ -36321,6 +41223,40 @@
       ],
       "quote": "can take part in lunchtime music activities such as rock band, choir and more advanced ukulele lessons.",
       "url": "https://www.stanmore.school.nz/music"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "板球",
+        "en": "Cricket"
+       },
+       {
+        "zh": "橄榄球",
+        "en": "Rugby"
+       },
+       {
+        "zh": "游泳",
+        "en": "Swimming"
+       },
+       {
+        "zh": "垒球",
+        "en": "Softball"
+       }
+      ],
+      "quote": "§ Cricket, Rugby, Swimming, Sohball",
+      "url": "https://static1.squarespace.com/static/63cdb756764ff9137364b5c7/t/6a5d8b73b074ac0232ab574a/1784515443507/2025+Audited+Financial+Statements+%28COMPLETE%29.pdf"
+     },
+     {
+      "kind": "culture",
+      "names": [
+       {
+        "zh": "毛利歌舞",
+        "en": "Kapa Haka"
+       }
+      ],
+      "quote": "participating in kapa haka (traditional Māori performing arts)",
+      "url": "https://static1.squarespace.com/static/63cdb756764ff9137364b5c7/t/6a5d8b73b074ac0232ab574a/1784515443507/2025+Audited+Financial+Statements+%28COMPLETE%29.pdf"
      }
     ],
     "camps": [],
@@ -37521,6 +42457,21 @@
       },
       "quote": "$45$48 - $50$85P.E TOPP.E SHORT$44$35",
       "url": "https://tnisschool.syd1.cdn.digitaloceanspaces.com/wp-content/uploads/2026/12/TNIS-Uniform-PricingGuide.pdf"
+     },
+     {
+      "item": "sport",
+      "years": null,
+      "amount": 60,
+      "max": null,
+      "per": "once",
+      "basis": null,
+      "asOf": 2026,
+      "note": {
+       "zh": "课后排球每人报名费",
+       "en": "After-school volleyball, per player"
+      },
+      "quote": "0th of October to 4th of December at Carmel College Teams must have 4/5 players and are created by the students. Cost = $60 per player",
+      "url": "https://tnis.school.nz/"
      }
     ],
     "uniform": {
@@ -37654,6 +42605,17 @@
       ],
       "quote": "lessons during school hours with experienced tutors in guitar, bass, drums, vocals piano, violin",
       "url": "https://tnis.school.nz/music-tuition/"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "排球",
+        "en": "Volleyball"
+       }
+      ],
+      "quote": "After School Volleyball Registrations",
+      "url": "https://tnis.school.nz/"
      }
     ],
     "camps": [
@@ -41373,6 +46335,82 @@
       ],
       "quote": "Teams play weekly games against other intermediate schools across the North Shore",
       "url": "https://wairau.school.nz/sports/"
+     },
+     {
+      "kind": "music",
+      "names": [
+       {
+        "zh": "合唱团",
+        "en": "Choir"
+       },
+       {
+        "zh": "马林巴",
+        "en": "Marimba"
+       },
+       {
+        "zh": "室内乐团",
+        "en": "Chamber orchestra"
+       },
+       {
+        "zh": "尤克里里",
+        "en": "Ukulele"
+       },
+       {
+        "zh": "摇滚乐队",
+        "en": "Rock band"
+       }
+      ],
+      "quote": "of perfomance groups such as Kapa Haka, choir, marimba, chamber orchestra,",
+      "url": "https://wairau.school.nz/wp-content/uploads/sites/62/2026/06/Prospectus-booklet-merged-compressed.pdf"
+     },
+     {
+      "kind": "culture",
+      "names": [
+       {
+        "zh": "毛利歌舞",
+        "en": "Kapa Haka"
+       }
+      ],
+      "quote": "of perfomance groups such as Kapa Haka, choir, marimba, chamber orchestra,",
+      "url": "https://wairau.school.nz/wp-content/uploads/sites/62/2026/06/Prospectus-booklet-merged-compressed.pdf"
+     },
+     {
+      "kind": "arts",
+      "names": [
+       {
+        "zh": "舞蹈团",
+        "en": "Dance groups"
+       }
+      ],
+      "quote": "ukelele, rock band and dance groups in a variety of styles.",
+      "url": "https://wairau.school.nz/wp-content/uploads/sites/62/2026/06/Prospectus-booklet-merged-compressed.pdf"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "乒乓球",
+        "en": "Table Tennis"
+       },
+       {
+        "zh": "越野跑",
+        "en": "Cross Country"
+       },
+       {
+        "zh": "体育舞蹈",
+        "en": "Dance Sport"
+       },
+       {
+        "zh": "国际象棋",
+        "en": "Chess"
+       },
+       {
+        "zh": "游泳",
+        "en": "Swimming"
+       }
+      ],
+      "quote": "students can develop their skills and compete in teams such as:",
+      "url": "https://wairau.school.nz/wp-content/uploads/sites/62/2026/06/Prospectus-booklet-merged-compressed.pdf"
      }
     ],
     "camps": [
@@ -42008,21 +47046,40 @@
     "costs": [
      {
       "item": "donation",
-      "years": null,
-      "amount": null,
-      "max": null,
+      "amount": 160,
       "per": "year",
-      "basis": null,
+      "years": null,
       "asOf": null,
+      "max": null,
+      "basis": "child",
       "note": {
-       "zh": "请家长每年捐款，未列金额",
-       "en": "Annual donation asked; no amount"
+       "zh": "一个孩子160元，两个及以上共260元",
+       "en": "One child $160, two or more $260"
       },
-      "quote": "We therefore ask parents to make an annual donation, which the Board of Trustees tries to keep to a minimum",
-      "url": "https://www.wgp.school.nz/get-it-done"
+      "quote": "School Donation Request\n1 Child: $160\n2+ Children: $260",
+      "url": "https://www.wgp.school.nz/payments"
+     },
+     {
+      "item": "stationery",
+      "amount": 7,
+      "per": "once",
+      "years": null,
+      "asOf": null,
+      "max": null,
+      "basis": null,
+      "note": {
+       "zh": "各年级必交的统一采购材料费",
+       "en": "Compulsory bulk supplies"
+      },
+      "quote": "Compulsory Bulk Purchase Items Fee - For all year levels $7.00 is requested.",
+      "url": "https://www.wgp.school.nz/order-uniform-and-stationery"
      }
     ],
-    "uniform": null,
+    "uniform": {
+     "value": "yes",
+     "quote": "The school uniform is compulsory for all children.",
+     "url": "https://www.wgp.school.nz/order-uniform-and-stationery"
+    },
     "lunch": [],
     "facilities": [
      {
@@ -42066,7 +47123,35 @@
       "url": "https://www.wgp.school.nz/eotc"
      }
     ],
-    "care": [],
+    "care": [
+     {
+      "kind": "before",
+      "note": {
+       "zh": "学校提供课前托管",
+       "en": "Before school care"
+      },
+      "quote": "Whangaparaoa School Management and Board of Trustees is proud to provide our community with Before School Care, After School Care and Holiday Care.",
+      "url": "https://www.wgp.school.nz/before-and-after-school-care"
+     },
+     {
+      "kind": "after",
+      "note": {
+       "zh": "学校提供课后托管",
+       "en": "After school care"
+      },
+      "quote": "Whangaparaoa School Management and Board of Trustees is proud to provide our community with Before School Care, After School Care and Holiday Care.",
+      "url": "https://www.wgp.school.nz/before-and-after-school-care"
+     },
+     {
+      "kind": "holiday",
+      "note": {
+       "zh": "学校提供假期托管",
+       "en": "Holiday care"
+      },
+      "quote": "Whangaparaoa School Management and Board of Trustees is proud to provide our community with Before School Care, After School Care and Holiday Care.",
+      "url": "https://www.wgp.school.nz/before-and-after-school-care"
+     }
+    ],
     "teachers": null,
     "destinations": []
    },
@@ -42564,6 +47649,16 @@
       "url": "https://www.whenuapai.school.nz/our-school/facilities/"
      },
      {
+      "key": "other",
+      "note": {
+       "zh": "自行车道和学校自行车",
+       "en": "Bike track and bike fleet"
+      },
+      "year": null,
+      "quote": "equipment, computers, ipads, software), library books, subsidised trips and maintenance of our bike",
+      "url": "https://www.whenuapai.school.nz/wp-content/uploads/2026/01/Parent-Handbook-2026.docx-1_compressed.pdf"
+     },
+     {
       "key": "building",
       "note": {
        "zh": "获批新建 6 间教室，预计 2026 年第 4 季度完工",
@@ -42616,6 +47711,37 @@
       ],
       "quote": "We offer a Junior (0-4) and Senior (5-8) rōpū, with over one third of the school participating.",
       "url": "https://www.whenuapai.school.nz/kapa-haka/"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "触式橄榄球",
+        "en": "Touch"
+       },
+       {
+        "zh": "无挡板篮球",
+        "en": "Netball"
+       },
+       {
+        "zh": "水球",
+        "en": "Waterpolo"
+       },
+       {
+        "zh": "曲棍球",
+        "en": "Hockey"
+       },
+       {
+        "zh": "夏季足球",
+        "en": "Summer Football"
+       },
+       {
+        "zh": "篮球",
+        "en": "Basketball"
+       }
+      ],
+      "quote": "Interschool Sports Teams",
+      "url": "https://www.whenuapai.school.nz/wp-content/uploads/2026/01/Parent-Handbook-2026.docx-1_compressed.pdf"
      }
     ],
     "camps": [
@@ -42656,6 +47782,24 @@
       },
       "quote": "Their programmes include after school care Stay and Play, and their action-packed holiday programme Holiday HQ.",
       "url": "https://www.whenuapai.school.nz/information/after-school-care/"
+     },
+     {
+      "kind": "before",
+      "note": {
+       "zh": "空军基地托管，限基地家长",
+       "en": "On-base care for Air Force families"
+      },
+      "quote": "Whenuapai Air Force Before and After School Care (WASC): this programme is for those",
+      "url": "https://www.whenuapai.school.nz/wp-content/uploads/2026/01/Parent-Handbook-2026.docx-1_compressed.pdf"
+     },
+     {
+      "kind": "after",
+      "note": {
+       "zh": "空军基地托管，限基地家长",
+       "en": "On-base care for Air Force families"
+      },
+      "quote": "Whenuapai Air Force Before and After School Care (WASC): this programme is for those",
+      "url": "https://www.whenuapai.school.nz/wp-content/uploads/2026/01/Parent-Handbook-2026.docx-1_compressed.pdf"
      }
     ],
     "teachers": null,
@@ -44737,6 +49881,26 @@
       "year": null,
       "quote": "The school has 3 outdoor courts, one of which is turf, equipped with netball and basketball hoops.",
       "url": "https://marinav.school.nz/our-school/facilities/"
+     },
+     {
+      "key": "other",
+      "note": {
+       "zh": "自行车泵道",
+       "en": "Pump track"
+      },
+      "year": null,
+      "quote": "Pump Track",
+      "url": "https://marinav.school.nz/wp-content/uploads/2026/06/MAVS_9328_School-Map_Mar26_Proof-4.pdf"
+     },
+     {
+      "key": "garden",
+      "note": {
+       "zh": "菜园",
+       "en": "Vege garden"
+      },
+      "year": null,
+      "quote": "Vege Garden",
+      "url": "https://marinav.school.nz/wp-content/uploads/2026/06/MAVS_9328_School-Map_Mar26_Proof-4.pdf"
      }
     ],
     "clubs": [
@@ -46696,6 +51860,41 @@
       ],
       "quote": "The Recycle a Device (RAD) Club is proud to partner with Whangaparāoa Public",
       "url": "https://www.wgpcollege.school.nz/"
+     },
+     {
+      "kind": "sport",
+      "names": [
+       {
+        "zh": "篮球",
+        "en": "Basketball"
+       },
+       {
+        "zh": "足球",
+        "en": "Football"
+       },
+       {
+        "zh": "曲棍球",
+        "en": "Hockey"
+       },
+       {
+        "zh": "无挡板篮球",
+        "en": "Netball"
+       },
+       {
+        "zh": "联盟式橄榄球",
+        "en": "Rugby League"
+       },
+       {
+        "zh": "橄榄球",
+        "en": "Rugby"
+       },
+       {
+        "zh": "排球",
+        "en": "Volleyball"
+       }
+      ],
+      "quote": "Basketball Website info.pdf",
+      "url": "https://wgpcollege.ibcdn.nz/media/2026_11_25_2027-sports-programme.pdf"
      }
     ],
     "camps": [],
@@ -48912,51 +54111,6 @@
       "url": "https://www.ajhs.school.nz/wp-content/uploads/2026/12/2027-Enrolment-Booklet-2.pdf"
      },
      {
-      "item": "camp",
-      "years": "8",
-      "amount": 400,
-      "max": null,
-      "per": "once",
-      "basis": null,
-      "asOf": 2027,
-      "note": {
-       "zh": "8 年级营地约数",
-       "en": "Year 8 camp, approx."
-      },
-      "quote": "Year 8 Camp, Term 3 $400",
-      "url": "https://www.ajhs.school.nz/wp-content/uploads/2026/12/2027-Enrolment-Booklet-2.pdf"
-     },
-     {
-      "item": "camp",
-      "years": "9",
-      "amount": 330,
-      "max": null,
-      "per": "once",
-      "basis": null,
-      "asOf": 2027,
-      "note": {
-       "zh": "9 年级营地约数",
-       "en": "Year 9 camp, approx."
-      },
-      "quote": "Year 9 Camp, Term 3 $330",
-      "url": "https://www.ajhs.school.nz/wp-content/uploads/2026/12/2027-Enrolment-Booklet-2.pdf"
-     },
-     {
-      "item": "camp",
-      "years": "10",
-      "amount": 500,
-      "max": null,
-      "per": "once",
-      "basis": null,
-      "asOf": 2027,
-      "note": {
-       "zh": "10 年级营地约数",
-       "en": "Year 10 camp, approx."
-      },
-      "quote": "Year 10 Camp, Term 4 $500",
-      "url": "https://www.ajhs.school.nz/wp-content/uploads/2026/12/2027-Enrolment-Booklet-2.pdf"
-     },
-     {
       "item": "uniform",
       "years": null,
       "amount": 59,
@@ -49134,6 +54288,66 @@
        "en": "Badminton, approx."
       },
       "quote": "Intermediate Boys and Girls (Year 7 and 8) $110 approx",
+      "url": "https://www.ajhs.school.nz/sports-codes/"
+     },
+     {
+      "item": "camp",
+      "years": "8",
+      "amount": 440,
+      "max": null,
+      "per": "once",
+      "basis": null,
+      "asOf": 2027,
+      "note": {
+       "zh": "8 年级营地约数",
+       "en": "Year 8 camp, approx."
+      },
+      "quote": "Year 8 Camp, Term 3 $440",
+      "url": "https://www.ajhs.school.nz/wp-content/uploads/2026/12/AJHS-2027-School-Donation-and-Contribution_.docx.pdf"
+     },
+     {
+      "item": "camp",
+      "years": "9",
+      "amount": 350,
+      "max": null,
+      "per": "once",
+      "basis": null,
+      "asOf": 2027,
+      "note": {
+       "zh": "9 年级营地约数",
+       "en": "Year 9 camp, approx."
+      },
+      "quote": "Year 9 Camp, Term 3 $350",
+      "url": "https://www.ajhs.school.nz/wp-content/uploads/2026/12/AJHS-2027-School-Donation-and-Contribution_.docx.pdf"
+     },
+     {
+      "item": "camp",
+      "years": "10",
+      "amount": 535,
+      "max": null,
+      "per": "once",
+      "basis": null,
+      "asOf": 2027,
+      "note": {
+       "zh": "10 年级营地约数",
+       "en": "Year 10 camp, approx."
+      },
+      "quote": "Year 10 Camp, Term 4 $535",
+      "url": "https://www.ajhs.school.nz/wp-content/uploads/2026/12/AJHS-2027-School-Donation-and-Contribution_.docx.pdf"
+     },
+     {
+      "item": "sport",
+      "years": "7-8",
+      "amount": 225,
+      "max": null,
+      "per": "once",
+      "basis": null,
+      "asOf": null,
+      "note": {
+       "zh": "曲棍球报名费",
+       "en": "Hockey registration"
+      },
+      "quote": "Year 7 & 8 registration Fee $225.00",
       "url": "https://www.ajhs.school.nz/sports-codes/"
      }
     ],
@@ -49315,6 +54529,21 @@
       ],
       "quote": "We enter teams in the Badminton North Harbour Intermediate and Junior College Competitions",
       "url": "https://www.ajhs.school.nz/sports-codes/"
+     },
+     {
+      "kind": "academic",
+      "names": [
+       {
+        "zh": "ICAS 竞赛",
+        "en": "ICAS"
+       },
+       {
+        "zh": "澳洲数学竞赛",
+        "en": "Australian Mathematics Competition"
+       }
+      ],
+      "quote": "ICAS and Australian Mathematics Competition Test entry fees",
+      "url": "https://www.ajhs.school.nz/wp-content/uploads/2026/12/AJHS-2027-School-Donation-and-Contribution_.docx.pdf"
      }
     ],
     "camps": [

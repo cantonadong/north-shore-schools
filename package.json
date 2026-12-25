@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "npm run data:build && tsc --noEmit && vite build",
+    "html": "npm run data:build && tsc --noEmit && node scripts/build-html.mjs",
     "preview": "vite preview",
     "test": "vitest run --exclude tools/**",
     "data:directory": "node scripts/fetch-directory.mjs",

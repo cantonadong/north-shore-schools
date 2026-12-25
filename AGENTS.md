@@ -12,7 +12,7 @@ src/lib/       指标、评分、筛选、双语；所有口径在这里，UI �
 src/components 界面
 ```
 
-- 开发：`npm run dev`（端口 5199）；测试：`npm test`；构建：`npm run build`
+- 开发：`npm run dev`（端口 5199）；测试：`npm test`；构建：`npm run build`；生成根目录可双击打开的 `学校对比.html`：`npm run html`（改动数据或界面后重跑；含评价正文，不进仓库、不公开发布）
 - 界面文字一律写成 `t(l('中文', 'English'))`；ERO 英文原文用 `<Quote>` 显示
 - 颜色只用 `src/index.css` 里的令牌
 - 初中栏 = 所有开设 7–8 年级的学校，不只是独立初中；一所学校可以出现在多栏（`inLevel`）

@@ -72,6 +72,8 @@ if (mode === 'pack') {
     }
     // 有时效的下载链接过几分钟就失效，改指学校主页
     for (const v of [...Object.values(out).flat()]) if (/[?&]X-Amz-/i.test(v?.url ?? '')) v.url = j.website
+    // 核对过后再还原网页转义符（&#038; → &），免得页面上露出代码
+    for (const v of Object.values(out).flat()) if (v?.quote) v.quote = v.quote.replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
     old.schools[id] = out
   }
   await writeJson(file, { retrieved: today(), schools: old.schools })

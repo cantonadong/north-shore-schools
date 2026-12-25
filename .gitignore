@@ -3,6 +3,8 @@ dist
 data/cache
 data/private
 src/data/reviews.json
+# 双击打开的单个网页，含评价正文；用 npm run html 生成
+/学校对比.html
 *.log
 # 官方原始大文件，按 UPDATE.md 重新下载
 data/inbox/*.zip

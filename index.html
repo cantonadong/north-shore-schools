@@ -7,6 +7,8 @@
   <title>北岸公立学校对比</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 10L16 3L30 10L16 17Z M6 16V23Q16 31 26 23V16L16 21Z'/%3E%3C/svg%3E">
   <script>
+    // 源码不能直接双击打开，转到打包好的单个网页
+    if (location.protocol === 'file:' && /\/index\.html$/.test(location.pathname)) location.replace('学校对比.html' + location.search)
     let theme
     try { theme = localStorage.getItem('theme') } catch {}
     document.documentElement.dataset.theme = theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
