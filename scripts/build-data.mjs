@@ -1,6 +1,6 @@
 ﻿// 合并 data/sources + data/manual → src/data/schools.json，并做一致性校验。校验失败即退出非零，不产出坏数据。
 import { readFile } from 'node:fs/promises'
-import { areaOf, authorityOf, boardOf, ERO_AREAS, path, readJson, writeJson } from './config.mjs'
+import { areaOf, authorityOf, boardOf, districtOf, ERO_AREAS, path, readJson, writeJson } from './config.mjs'
 
 const METRICS = ['l1', 'l2', 'l3', 'ue', 'retention17', 'tertiary', 'degree']
 const directory = await readJson(path('data/sources/directory.json'))
@@ -100,7 +100,7 @@ const schools = directory.records.map((r) => {
     id: r.School_Id,
     name: r.Org_Name.replace(/ \((?:Auckland|Browns Bay|Devonport|Takapuna|Northcote|Mairangi Bay)\)$/, ''),
     stage: stageOf(r.Org_Type), type: r.Org_Type, years: yearsOf(r.Org_Type),
-    authority: authorityOf(r), area: areaOf(r), board: boardOf(r),
+    authority: authorityOf(r), area: areaOf(r), district: districtOf(r), board: boardOf(r),
     suburb: r.Add1_Suburb || r.Add1_City || boardOf(r),
     address: [r.Add1_Line1, r.Add1_Suburb, r.Add1_City].filter(Boolean).join(', '),
     lat: r.Latitude, lng: r.Longitude,

@@ -2,6 +2,7 @@ import { expect, test } from 'vitest'
 import { schoolById, schools } from './data'
 import { basicsMean, concerns, eqiFit, eroBoth, eroMean, eroOld, latest, LEVELS, inLevel, levelOf, PRESETS, reportKind, rollGrowth, scoreOf, SHARED_KEYS, sharedLevel, tagsOf, voice, VOICE_MEAN, vsExpected, WEIGHT_KEYS } from './metrics'
 import { defaults, filterSchools, fromQuery, rankSchools, type State, switchLevel, toQuery } from './query'
+import { compactAreas, DISTRICT_KEYS, DISTRICTS_OF } from './metrics'
 import { inZone, zoneById, zones } from './zones'
 
 const by = (id: number) => schoolById.get(id)!
@@ -43,6 +44,13 @@ test('历年人数：每校都有、年份连续、各年级之和等于总数�
   expect(rollGrowth(by(28))).toBeCloseTo((100 * (4166 - 3191)) / 3191, 6)
   expect(rollGrowth(by(764))).toBeNull()
 })
+test('区域：每个小区只属于一个大区且都有学校；旧的大区链接仍可用', () => {
+  expect(Object.values(DISTRICTS_OF).flat().sort()).toEqual([...DISTRICT_KEYS].sort())
+  const core = fromQuery('areas=core').areas
+  expect(filterSchools(schools, at('primary', { areas: core })).length).toBe(filterSchools(schools, at('primary')).filter((s) => s.area === 'core').length)
+  expect(compactAreas([...core, 'orewa'])).toEqual(['core', 'orewa'])
+  expect(filterSchools(schools, at('secondary', { areas: ['albany'] })).map((s) => s.name).sort()).toEqual(['Albany Junior High School', 'Albany Senior High School', 'Vanguard Military School'])
+})
 test('设了门槛时，缺数据的学校被排除', () => {
   const r = filterSchools(schools, at('secondary', { min: { l3: 85 } }))
   expect(r.length).toBeGreaterThan(0)
@@ -79,7 +87,7 @@ test('回归：EQI 越高预期越低，残差均值为 0', () => {
   expect(r.reduce((a, b) => a + b, 0) / r.length).toBeCloseTo(0, 6)
 })
 test('URL 往返一致；非法参数回落默认值', () => {
-  const s = at('secondary', { view: 'compare', areas: ['core'], q: 'a&b', min: { l3: 80 }, compare: [28, 38], weights: PRESETS.secondary[1].weights, sort: 'ue', zoneOf: 36 })
+  const s = at('secondary', { view: 'compare', areas: ['albany', 'brownsbay'], q: 'a&b', min: { l3: 80 }, compare: [28, 38], weights: PRESETS.secondary[1].weights, sort: 'ue', zoneOf: 36 })
   expect(fromQuery(toQuery(s))).toEqual(s)
   for (const level of LEVELS) expect(fromQuery(toQuery(at(level)))).toEqual(at(level))
   expect(fromQuery('')).toEqual(defaults)

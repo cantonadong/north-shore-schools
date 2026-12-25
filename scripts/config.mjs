@@ -27,6 +27,23 @@ export function areaOf(r) {
 }
 
 // [key, 报告中的标题, 小学版别名]
+/** 小区：按目录登记的街区归并，名称见 src/lib/metrics.ts 的 DISTRICT_LABEL。新街区没有归属时构建失败，请在这里补上 */
+const DISTRICTS = {
+  albany: ['Albany', 'Oteha', 'Pinehill', 'Rosedale'], greenhithe: ['Greenhithe', 'Paremoremo'], torbay: ['Torbay'], brownsbay: ['Browns Bay'],
+  mairangi: ['Mairangi Bay', 'Murrays Bay', 'Castor Bay'], forresthill: ['Forrest Hill', 'Takapuna North', 'Totara Vale'], milford: ['Milford'], takapuna: ['Takapuna', 'Hauraki'],
+  devonport: ['Devonport', 'Stanley Point', 'Belmont', 'Bayswater-Auckland'], northcote: ['Northcote', 'Hillcrest'], glenfield: ['Glenfield'], birkenhead: ['Birkenhead'], birkdale: ['Birkdale', 'Beach Haven'],
+  orewa: ['Orewa'], silverdale: ['Silverdale', 'Red Beach'], whangaparaoa: ['Whangaparaoa', 'Manly', 'Stanmore Bay'],
+  hobsonville: ['Hobsonville', 'Hobsonville Point'], whenuapai: ['Whenuapai', 'West Harbour'],
+  coatesville: ['Dairy Flat'], riverhead: ['Riverhead'], wainui: ['Wainui'],
+}
+/** 目录登记的街区不准的：Coatesville 登记为 Albany，Nukumea（Orewa）只写了 Auckland */
+const DISTRICT_BY_ID = { 1252: 'coatesville', 767: 'orewa' }
+export const districtOf = (r) => {
+  const d = DISTRICT_BY_ID[r.School_Id] ?? Object.keys(DISTRICTS).find((k) => DISTRICTS[k].includes(r.Add1_Suburb ?? r.Add1_City))
+  if (!d) throw new Error(`${r.School_Id} ${r.Org_Name}：街区 ${r.Add1_Suburb ?? r.Add1_City} 还没有归入小区`)
+  return d
+}
+
 export const ERO_AREAS = [
   ['achievement', 'Student achievement'],
   ['progress', 'Student progress'],

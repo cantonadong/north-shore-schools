@@ -1,7 +1,7 @@
 // 筛选 + 排序 + URL 状态（可分享链接）
 import { schoolById } from './data'
-import { concerns, inLevel, LEVELS, type MetricKey, metricByKey, metricsFor, PRESETS, reportKind, type Score, scoreOf, smallCohort, TAG_KEYS, type TagKey, tagsOf, WEIGHT_KEYS, weightKeysFor, type Weights } from './metrics'
-import type { Area, Level, School } from './types'
+import { compactAreas, concerns, DISTRICT_KEYS, DISTRICTS_OF, inLevel, LEVELS, type MetricKey, metricByKey, metricsFor, PRESETS, reportKind, type Score, scoreOf, smallCohort, TAG_KEYS, type TagKey, tagsOf, WEIGHT_KEYS, weightKeysFor, type Weights } from './metrics'
+import type { Area, District, Level, School } from './types'
 
 export type View = 'rank' | 'map' | 'scatter' | 'compare'
 export type SortKey = MetricKey | 'score' | 'name'
@@ -11,7 +11,8 @@ export interface State {
   level: Level
   /** 年级范围。小学：6 = 读到 6 年级，8 = 读到 8 年级或更高；初中：mid = 只有 7–8 年级，low = 从小学读上来，high = 可继续读高年级 */
   upTo: 'any' | '6' | '8' | 'mid' | 'low' | 'high'
-  areas: Area[]
+  /** 小区；网址里整个大区都选中时写成大区名 */
+  areas: District[]
   authority: ('state' | 'integrated')[]
   gender: ('coed' | 'girls' | 'boys')[]
   zone: 'any' | 'yes' | 'no'
@@ -65,7 +66,7 @@ export function filterSchools(list: School[], f: State) {
   return list.filter(
     (s) =>
       (!q || [s.name, s.suburb, s.board, s.address].some((t) => t.toLowerCase().includes(q))) &&
-      inLevel(s, f.level) && matchesYears(s, f.upTo) && pick(f.areas, s.area) && pick(f.authority, s.authority) && pick(f.gender, s.gender) &&
+      inLevel(s, f.level) && matchesYears(s, f.upTo) && pick(f.areas, s.district) && pick(f.authority, s.authority) && pick(f.gender, s.gender) &&
       (f.zone === 'any' || s.zoned === (f.zone === 'yes')) &&
       (f.showLow || !concerns(s).length) && tagOk(s) &&
       (f.report === 'any' || reportKind(s) === f.report) &&
@@ -99,11 +100,10 @@ export function rankSchools(list: School[], f: Pick<State, 'sort' | 'dir' | 'wei
 
 // ---- URL ----
 const ALLOWED = {
-  areas: ['core', 'hibiscus', 'northwest', 'rodney'],
   authority: ['state', 'integrated'],
   gender: ['coed', 'girls', 'boys'],
 }
-const LISTS = ['areas', 'authority', 'gender'] as const
+const LISTS = ['authority', 'gender'] as const
 const weightString = (w: Weights) => WEIGHT_KEYS.map((k) => w[k]).join('-')
 
 export function toQuery(s: State) {
@@ -112,6 +112,7 @@ export function toQuery(s: State) {
   if (s.level !== defaults.level) p.set('level', s.level)
   if (s.upTo !== 'any') p.set('upto', s.upTo)
   if (s.q) p.set('q', s.q)
+  if (s.areas.length) p.set('areas', compactAreas(s.areas).join())
   for (const k of LISTS) if (s[k].join() !== defaults[k].join()) p.set(k, s[k].join())
   if (s.zone !== 'any') p.set('zone', s.zone)
   if (s.report !== 'any') p.set('ero', s.report)
@@ -155,7 +156,7 @@ export function fromQuery(query: string): State {
     view: oneOf(p.get('view'), ['rank', 'map', 'scatter', 'compare'], 'rank'),
     q: p.get('q') ?? '',
     level, upTo: oneOf(p.get('upto'), UPTO[level], 'any'),
-    areas: list('areas'), authority: list('authority'), gender: list('gender'),
+    areas: DISTRICT_KEYS.filter((d) => (p.get('areas') ?? '').split(',').some((x) => x === d || DISTRICTS_OF[x as Area]?.includes(d))), authority: list('authority'), gender: list('gender'),
     zone: oneOf(p.get('zone'), ['any', 'yes', 'no'], 'any'),
     report: p.get('ero') === '1' ? 'new' : oneOf(p.get('ero'), ['any', 'new', 'old'], 'any'), // 旧链接用 1 表示新版
     noDonations: p.get('nodonation') === '1', showLow: p.get('low') === '1',

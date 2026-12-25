@@ -1,5 +1,8 @@
 export type Stage = 'primary' | 'intermediate' | 'secondary' | 'composite' | 'specialist'
 export type Area = 'core' | 'hibiscus' | 'northwest' | 'rodney'
+export type District =
+  | 'albany' | 'greenhithe' | 'torbay' | 'brownsbay' | 'mairangi' | 'forresthill' | 'milford' | 'takapuna' | 'devonport' | 'northcote' | 'glenfield' | 'birkenhead' | 'birkdale'
+  | 'orewa' | 'silverdale' | 'whangaparaoa' | 'hobsonville' | 'whenuapai' | 'coatesville' | 'riverhead' | 'wainui'
 /** 顶层学段：不同学段口径不同，不放在一起排名 */
 export type Level = 'primary' | 'intermediate' | 'secondary' | 'specialist'
 export type BandKey = 'reading' | 'writing' | 'maths' | 'attendance'
@@ -22,7 +25,7 @@ export interface Feedback {
 export interface Point { year: number; value: number; source: string; url: string; cohort?: number }
 export interface School {
   id: number; name: string; stage: Stage; type: string; years: [number, number] | null
-  authority: 'state' | 'integrated'; area: Area; board: string; suburb: string; address: string
+  authority: 'state' | 'integrated'; area: Area; district: District; board: string; suburb: string; address: string
   lat: number; lng: number; gender: 'coed' | 'girls' | 'boys'; genderNote: string
   zoned: boolean; boarding: boolean; language: string; donations: string
   rolls: { year: number; value: number }[]; levels: number[] | null

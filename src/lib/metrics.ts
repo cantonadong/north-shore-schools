@@ -1,7 +1,7 @@
 // 所有指标、标签与评分口径。UI 只从这里取，不自行计算。
 import { schools } from './data'
 import { type L, type Lang, l } from './i18n'
-import type { Area, AttainmentKey, Band, BandKey, EroKey, EroLevel, Level, School, Stage, SummaryKey, ThemeKey } from './types'
+import type { Area, AttainmentKey, Band, BandKey, District, EroKey, EroLevel, Level, School, Stage, SummaryKey, ThemeKey } from './types'
 
 export const LEVEL_LABEL: Record<Level, L> = { primary: l('小学', 'Primary'), intermediate: l('初中', 'Intermediate'), secondary: l('高中', 'Secondary'), specialist: l('特教', 'Specialist') }
 export const levelOf = (s: School): Level => (s.stage === 'composite' ? 'secondary' : s.stage)
@@ -11,6 +11,19 @@ export const inLevel = (s: School, level: Level) =>
   levelOf(s) === level || (level === 'primary' && s.stage === 'composite') || (level === 'intermediate' && s.stage !== 'specialist' && !!s.years && s.years[0] <= 7 && s.years[1] >= 8)
 export const STAGE_LABEL: Record<Stage, L> = { primary: l('小学', 'Primary'), intermediate: l('初中', 'Intermediate'), secondary: l('高中', 'Secondary'), composite: l('一贯制', 'Composite'), specialist: l('特教', 'Specialist') }
 export const AREA_LABEL: Record<Area, L> = { core: l('北岸核心', 'North Shore'), hibiscus: l('Hibiscus Coast', 'Hibiscus Coast'), northwest: l('Hobsonville 一带', 'Hobsonville area'), rodney: l('Rodney 邻近', 'Nearby Rodney') }
+export const DISTRICT_LABEL: Record<District, L> = {
+  albany: l('Albany（含 Oteha、Pinehill）', 'Albany, Oteha, Pinehill'), greenhithe: l('Greenhithe、Paremoremo', 'Greenhithe, Paremoremo'), torbay: l('Torbay、Long Bay', 'Torbay, Long Bay'), brownsbay: l('Browns Bay', 'Browns Bay'),
+  mairangi: l('Mairangi Bay、Murrays Bay', 'Mairangi Bay, Murrays Bay'), forresthill: l('Forrest Hill、Sunnynook', 'Forrest Hill, Sunnynook'), milford: l('Milford', 'Milford'), takapuna: l('Takapuna', 'Takapuna'),
+  devonport: l('Devonport、Belmont', 'Devonport, Belmont'), northcote: l('Northcote、Hillcrest', 'Northcote, Hillcrest'), glenfield: l('Glenfield', 'Glenfield'), birkenhead: l('Birkenhead', 'Birkenhead'), birkdale: l('Birkdale、Beach Haven', 'Birkdale, Beach Haven'),
+  orewa: l('Orewa', 'Orewa'), silverdale: l('Silverdale、Red Beach', 'Silverdale, Red Beach'), whangaparaoa: l('Whangaparaoa', 'Whangaparaoa'), hobsonville: l('Hobsonville', 'Hobsonville'), whenuapai: l('Whenuapai、West Harbour', 'Whenuapai, West Harbour'),
+  coatesville: l('Coatesville、Dairy Flat', 'Coatesville, Dairy Flat'), riverhead: l('Riverhead', 'Riverhead'), wainui: l('Wainui', 'Wainui'),
+}
+export const DISTRICT_KEYS = Object.keys(DISTRICT_LABEL) as District[]
+/** 每个大区包含的小区 */
+export const DISTRICTS_OF = Object.fromEntries((Object.keys(AREA_LABEL) as Area[]).map((a) => [a, DISTRICT_KEYS.filter((d) => schools.some((s) => s.area === a && s.district === d))])) as Record<Area, District[]>
+/** 整个大区都选中时合并成大区名，用于网址和筛选摘要 */
+export const compactAreas = (list: District[]): (Area | District)[] =>
+  (Object.keys(DISTRICTS_OF) as Area[]).flatMap((a): (Area | District)[] => (DISTRICTS_OF[a].every((d) => list.includes(d)) ? [a] : DISTRICTS_OF[a].filter((d) => list.includes(d))))
 export const AUTHORITY_LABEL = { state: l('公立', 'State'), integrated: l('特色公立（多为教会学校）', 'State integrated') } as const
 export const GENDER_LABEL = { coed: l('混校', 'Co-ed'), girls: l('女校', 'Girls'), boys: l('男校', 'Boys') } as const
 export const ERO_LEVEL_LABEL: Record<EroLevel, L> = { 4: l('卓越', 'Excelling'), 3: l('良好', 'Doing well'), 2: l('努力中', 'Working towards'), 1: l('需改进', 'Improvement required') }

@@ -1,7 +1,8 @@
 import { schools } from '../lib/data'
 import { l, useI18n, type L } from '../lib/i18n'
-import { AREA_LABEL, AUTHORITY_LABEL, BAND_KEYS, BAND_LABEL, GENDER_LABEL, inLevel, metricByKey, type MetricKey, TAG_KEYS, tagLabel, tagsOf } from '../lib/metrics'
+import { AREA_LABEL, AUTHORITY_LABEL, BAND_KEYS, BAND_LABEL, compactAreas, DISTRICT_KEYS, DISTRICT_LABEL, DISTRICTS_OF, GENDER_LABEL, inLevel, metricByKey, type MetricKey, TAG_KEYS, tagLabel, tagsOf } from '../lib/metrics'
 import { defaults, filterSchools, UPTO, type State } from '../lib/query'
+import type { Area, District } from '../lib/types'
 import type { ViewProps } from './shared'
 
 export const clearFilters = {
@@ -17,7 +18,7 @@ const donations = l('除学校露营外不征求捐款','No donation requests ex
 const maxRoll = Math.max(...schools.map(s => s.roll ?? 0))
 
 export function activeFilters(s:State,t:(v:L)=>string) {
-  return [s.q.trim(), s.upTo !== 'any' && t(years[s.upTo]), ...s.areas.map(a=>t(AREA_LABEL[a])),
+  return [s.q.trim(), s.upTo !== 'any' && t(years[s.upTo]), ...compactAreas(s.areas).map(a=>t({...AREA_LABEL,...DISTRICT_LABEL}[a])),
     ...s.authority.map(a=>t(AUTHORITY_LABEL[a])), ...s.gender.map(g=>t(GENDER_LABEL[g])),
     s.zone !== 'any' && t(l(`招生分区：${zone[s.zone].zh}`,`Enrolment zone: ${zone[s.zone].en}`)),
     s.report !== 'any' && t(l(`ERO 报告：${report[s.report].zh}`,`ERO report: ${report[s.report].en}`)), s.noDonations && t(donations),
@@ -30,7 +31,7 @@ export function activeFilters(s:State,t:(v:L)=>string) {
 const select = 'min-h-10 max-w-full rounded-lg border border-line bg-surface px-2'
 export function FilterPanel({state:s,set}:ViewProps) {
   const {t,lang} = useI18n()
-  function choices(key:'areas'|'authority'|'gender', title:L, labels:Record<string,L>) {
+  function choices(key:'authority'|'gender', title:L, labels:Record<string,L>) {
     const selected:string[] = s[key]
     return <fieldset><legend className="mb-1 font-semibold">{t(title)}</legend>
       {Object.entries(labels).map(([id,label]) => {
@@ -43,6 +44,28 @@ export function FilterPanel({state:s,set}:ViewProps) {
       })}
     </fieldset>
   }
+  const countIn = (areas:District[]) => filterSchools(schools,{...s,areas}).length
+  const pickAreas = (list:District[],on:boolean) => set({areas:DISTRICT_KEYS.filter(d=>list.includes(d)?on:s.areas.includes(d))})
+  const box = 'flex min-h-10 cursor-pointer items-center gap-2 rounded-lg px-2 hover:bg-sunken has-checked:bg-sea-soft'
+  const areas = <fieldset><legend className="mb-1 font-semibold">{t(l('区域','Area'))}</legend>
+    {(Object.keys(DISTRICTS_OF) as Area[]).map(a=>{
+      const list = DISTRICTS_OF[a]
+      const on = list.filter(d=>s.areas.includes(d)).length
+      return <div key={a} className="my-1">
+        <label className={box+' font-medium'}>
+          <input type="checkbox" checked={on===list.length} ref={e=>{ if (e) e.indeterminate = on>0 && on<list.length }} onChange={()=>pickAreas(list,on<list.length)}/>
+          {t(AREA_LABEL[a])}<span className="ml-auto text-muted">{countIn(list)}</span>
+        </label>
+        <div className="ml-4 border-l border-line pl-1">{list.map(d=>{
+          const n = countIn([d])
+          return (n>0 || s.areas.includes(d)) && <label key={d} className={box}>
+            <input type="checkbox" checked={s.areas.includes(d)} onChange={e=>pickAreas([d],e.target.checked)}/>
+            {t(DISTRICT_LABEL[d])}<span className="ml-auto text-muted">{n}</span>
+          </label>
+        })}</div>
+      </div>
+    })}
+  </fieldset>
   function bound(side:'min'|'max',key:MetricKey,v:number) {
     const next = {...s[side]}
     if (v) next[key]=v
@@ -70,7 +93,7 @@ export function FilterPanel({state:s,set}:ViewProps) {
         {UPTO[s.level].map(k=><option key={k} value={k}>{t(years[k])}</option>)}
       </select>
     </label>}
-    {choices('areas',l('区域','Area'),AREA_LABEL)}
+    {areas}
     {choices('authority',l('性质','Authority'),AUTHORITY_LABEL)}
     {(s.level==='secondary'||s.level==='intermediate') && choices('gender',l('性别','Gender'),GENDER_LABEL)}
     <label className="flex items-center justify-between">{t(l('招生分区','Enrolment zone'))}
