@@ -77,3 +77,12 @@ npm run data:build
 - 没有数据就留空。不估算、不插值、不凭记忆填。
 - 每个数字都要能追溯到来源链接。
 - 口径只在 `scripts/config.mjs`（范围）和 `src/lib/metrics.ts`（指标、权重、文案）里改。
+
+## 11. ERO 新版与旧版评级
+- 新版（2026 年第 2 学期起）直接给 14 项级别，`npm run data:ero` 会自动解析，不用手工处理。学校换了新版报告后，会自动从旧版榜移到新版榜。
+- 旧版（2025 年至 2026 年 5 月的 School Report）用固定句式，由 `src/lib/metrics.ts` 的 `OLD_WORDING` 换算成 1–4 级。更早的 Evaluation Report 没有统一句式，不换算。
+- 依据：ERO 说明四级标尺没有改变（ERO School Reports: Explainer for schools and boards）；级别措辞见 School Improvement Framework Guide；
+  2026-12-25 抽查全国 720 个学校页，其中 118 份旧版报告：学业、课程、持续改进、参与归属各只有四种句式，与四级一一对应。
+  “教学”有五种，good 和 high quality 都算 3 级，这是本站的判断。用 143 份报告检验：high 的学校在学业、持续改进上平均 3.0 级（excellent 为 3.7），
+  good 平均 2.4 级，所以 good 可能略偏高。
+- 遇到认不出的句式，测试会失败。请查官方措辞后再补，不要猜。

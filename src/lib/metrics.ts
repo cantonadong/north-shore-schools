@@ -56,6 +56,41 @@ export const eroMean = (s: School) => {
   return v.reduce((a, b) => a + b.level, 0) / v.length
 }
 
+// ---- ERO 新旧两版报告 ----
+/** new = 2026 年第 2 学期起的新版（14 项四级评级）；old = 之前写有质量结论的报告；null = 只有合规声明等，没有结论 */
+export const reportKind = (s: School): 'new' | 'old' | null => (s.ero?.ratings ? 'new' : s.ero?.summary || s.bands ? 'old' : null)
+export const REPORT_LABEL = { new: l('新版', 'New'), old: l('旧版', 'Older') } as const
+/** 新旧两版都评的五个领域 */
+export type SharedKey = 'success' | 'teaching' | 'curriculum' | 'improvement' | 'engagement'
+export const SHARED_LABEL: Record<SharedKey, L> = { success: l('学业与进步', 'Success'), teaching: ERO_LABEL.teaching, curriculum: ERO_LABEL.curriculum, improvement: ERO_LABEL.improvement, engagement: l('参与归属', 'Engagement') }
+export const SHARED_KEYS = Object.keys(SHARED_LABEL) as SharedKey[]
+/**
+ * 旧版报告每个问题只用几种固定句式。ERO 说明新旧版沿用同一套四级标尺，级别措辞见其 School Improvement Framework。
+ * 依据和全国抽样结果见 UPDATE.md。“教学”有五种说法：最低两句是 1、2 级，excellent 是 4 级，中间的 good 和 high 都算 3 级。
+ */
+const OLD_WORDING: Record<SharedKey, [SummaryKey, Record<EroLevel, RegExp>]> = {
+  success: ['learners', { 4: /^Learners experience high levels of success/, 3: /^Success and progress for all learners is increasing/, 2: /^The school is working towards high levels of success/, 1: /^Improvements are required/ }],
+  teaching: ['teaching', { 4: /^Learners benefit from excellent quality teaching/, 3: /^Learners benefit from (?:good|high) quality teaching/, 2: /^The school is improving teaching/, 1: /^The school needs to improve teaching/ }],
+  curriculum: ['curriculum', { 4: /^Learners have rich opportunities/, 3: /^Learners have sufficient opportunities/, 2: /^Learners have some opportunities/, 1: /^Learners have limited opportunities/ }],
+  improvement: ['improvement', { 4: /driving excellent school performance/, 3: /are well established/, 2: /^The school is establishing planning/, 1: /^The school has not yet established/ }],
+  engagement: ['inclusion', { 4: /^The school successfully promotes/, 3: /^The school reasonably promotes/, 2: /^The school is taking steps to improve/, 1: /^The school needs to improve/ }],
+}
+/** 两版可比的五项级别（1–4）；旧版由固定句式换算，“学业与进步”在新版里是两项的平均。认不出的句式为 null */
+export function sharedLevel(s: School, k: SharedKey): number | null {
+  const r = s.ero?.ratings
+  if (r) return k === 'success' ? (r.achievement.level + r.progress.level) / 2 : r[k].level
+  const [q, wording] = OLD_WORDING[k]
+  const text = s.ero?.summary?.[q]
+  return (text && ([4, 3, 2, 1] as const).find((n) => wording[n].test(text))) || null
+}
+export const sharedKeyOf = (q: SummaryKey) => SHARED_KEYS.find((k) => OLD_WORDING[k][0] === q)
+/** 五项齐全才给平均 */
+export const eroBoth = (s: School) => {
+  const v = SHARED_KEYS.map((k) => sharedLevel(s, k))
+  return v.every((x) => x !== null) ? v.reduce<number>((a, b) => a + b!, 0) / v.length : null
+}
+export const eroOld = (s: School) => (reportKind(s) === 'old' ? eroBoth(s) : null)
+
 /** NCEA 3 级首末年变化（百分点） */
 export const l3Trend = (s: School) => {
   const p = s.attainment?.l3
@@ -158,7 +193,7 @@ export const eqiFit = fitLine(eligible.map((s) => [s.eqi!, latest(s, 'l3')!.valu
 export const vsExpected = (s: School) =>
   s.eqi !== null && latest(s, 'l3') && !smallCohort(s) ? latest(s, 'l3')!.value - (eqiFit.intercept + eqiFit.slope * s.eqi) : null
 
-export type MetricKey = AttainmentKey | BandKey | 'basics' | 'eroMean' | 'l3Trend' | 'vsExpected' | 'eqi' | 'roll' | 'intlPct' | 'rollGrowth' | 'yearSize' | 'voice'
+export type MetricKey = AttainmentKey | BandKey | 'basics' | 'eroMean' | 'eroOld' | 'eroBoth' | 'l3Trend' | 'vsExpected' | 'eqi' | 'roll' | 'intlPct' | 'rollGrowth' | 'yearSize' | 'voice'
 export interface Metric {
   key: MetricKey
   label: L
@@ -198,7 +233,9 @@ export const METRICS: Metric[] = [
   att('retention17', l('留校', 'Retention'), '离校生中读到 17 岁或以上才离校的比例。', 'Share of leavers who stayed to age 17 or older.'),
   att('degree', l('读学位', 'Degree'), '离校一年后在新西兰就读学士或以上课程的比例。最新一届是 2024 年离校生；出国留学或间隔年的学生不计入。', 'Share of leavers studying at bachelor level or above in New Zealand one year after leaving. Latest cohort: 2024 leavers. Study overseas and gap years are not counted.'),
   att('tertiary', l('升学', 'Tertiary'), '离校一年后在新西兰就读任何大专课程（含职业课程）的比例。最新一届是 2024 年离校生；出国留学或间隔年的学生不计入。', 'Share of leavers in any tertiary study in New Zealand, vocational included, one year after leaving. Latest cohort: 2024 leavers. Study overseas and gap years are not counted.'),
-  { key: 'eroMean', label: l('ERO 平均评级', 'ERO average rating'), short: l('ERO', 'ERO'), group: 'ero', levels: [], better: 1, scale: [0, 4], get: eroMean, format: (v) => v.toFixed(2), hint: l('教育评估署 2026 年新版报告 14 个领域的平均档位（满分 4）。平均值由本站计算，ERO 本身不给总评。', 'Average of the 14 judgements in ERO reports since mid-2026 (out of 4). Calculated by this site; ERO gives no overall grade.') },
+  { key: 'eroBoth', label: l('ERO 新旧版合并', 'ERO, new and older reports'), short: l('ERO 合并', 'ERO all'), group: 'ero', levels: JUNIOR, better: 1, scale: [0, 4], get: eroBoth, format: (v) => `${v.toFixed(1)}/4`, hint: l('只取新旧两版报告都评的五个领域（学业与进步、教学、课程、持续改进、参与归属），平均后放在一起排。旧版没有直接给级别，由本站按 ERO 的固定句式换算。两版报告的写法和时间不同，合并名次只供参考。', 'Average of the five areas judged in both formats: success and progress, teaching, curriculum, school improvement and engagement. Older reports state no levels, so this site converts ERO’s standard wording. Formats and dates differ, so treat combined ranks as a guide.') },
+  { key: 'eroMean', label: l('ERO 新版评级', 'ERO, new reports'), short: l('ERO 新版', 'ERO new'), group: 'ero', levels: [], better: 1, scale: [0, 4], get: eroMean, format: (v) => v.toFixed(2), hint: l('教育评估署 2026 年新版报告 14 个领域的平均档位（满分 4）。平均值由本站计算，ERO 本身不给总评。', 'Average of the 14 judgements in ERO reports since mid-2026 (out of 4). Calculated by this site; ERO gives no overall grade.') },
+  { key: 'eroOld', label: l('ERO 旧版评价', 'ERO, older reports'), short: l('ERO 旧版', 'ERO older'), group: 'ero', levels: JUNIOR, better: 1, scale: [0, 4], get: eroOld, format: (v) => `${v.toFixed(1)}/4`, hint: l('2025 年至 2026 年 5 月的旧版报告用固定句式回答问题。本站按 ERO 的四级标尺把其中五项换算成 1–4 级再平均。更早的报告没有统一句式，不换算。', 'Reports from 2025 to May 2026 answer set questions in standard wording. This site converts five of them to ERO’s four-point scale and averages them. Earlier reports have no standard wording and are not converted.') },
   { key: 'vsExpected', label: l('超出预期', 'Versus expected'), short: l('超预期', 'vs exp.'), group: 'derived', levels: ['secondary'], better: 1, scale: null, get: vsExpected, format: pp, hint: l(`NCEA 3 级达成率减去同等 EQI 学校的预期值（百分点）。本站用 ${eqiFit.n} 所学校线性回归估算，仅供参考。`, `NCEA Level 3 rate minus the rate expected for the school's EQI (percentage points). A linear estimate by this site from ${eqiFit.n} schools; indicative only.`) },
   { key: 'l3Trend', label: l('三年变化', 'Three-year change'), short: l('变化', 'Change'), group: 'derived', levels: ['secondary'], better: 1, scale: null, get: l3Trend, format: pp, hint: l('NCEA 3 级达成率从最早到最新一年的变化（百分点），通常为 2023 至 2025 年。', 'Change in the NCEA Level 3 rate from the first to the latest year (percentage points), usually 2023 to 2025.') },
   { key: 'voice', label: l('网友口碑（未经核实）', 'Online feedback (unverified)'), short: l('口碑', 'Feedback'), group: 'voice', levels: ['primary', 'intermediate', 'secondary'], better: 1, scale: [0, 100], get: voice, format: (v) => String(Math.round(v)), hint: l(`公开网站上匿名评论的好评度（0–100），由本站计算：好评算 1、中评算一半，评论越少越向全体平均（${Math.round(VOICE_MEAN)}）靠拢，不足 ${MIN_REVIEWS} 条不计算。发评论的人往往有强烈不满或强烈好感，中学评论远多于小学，不能代表全体家长。`, `Share of positive anonymous comments on public sites (0–100), calculated by this site. Mixed comments count half, small samples are pulled towards the overall average (${Math.round(VOICE_MEAN)}), and fewer than ${MIN_REVIEWS} comments give no score. People who post tend to feel strongly, and secondary schools get far more comments than primaries, so this does not represent all families.`) },
@@ -212,7 +249,7 @@ export const metricsFor = (level: Level) => METRICS.filter((m) => !m.levels.leng
 export const metricByKey = Object.fromEntries(METRICS.map((m) => [m.key, m])) as Record<MetricKey, Metric>
 
 // ---- 综合分：用户自定权重 ----
-export type WeightKey = Exclude<MetricKey, 'basics' | 'l1' | 'tertiary' | 'eqi' | 'roll' | 'intlPct' | 'rollGrowth' | 'yearSize'>
+export type WeightKey = Exclude<MetricKey, 'basics' | 'eroOld' | 'eroBoth' | 'l1' | 'tertiary' | 'eqi' | 'roll' | 'intlPct' | 'rollGrowth' | 'yearSize'>
 export type Weights = Record<WeightKey, number>
 export const WEIGHT_KEYS: WeightKey[] = ['reading', 'writing', 'maths', 'attendance', 'ue', 'l3', 'l2', 'retention17', 'degree', 'eroMean', 'vsExpected', 'l3Trend', 'voice']
 const weights = (w: Partial<Weights>) => Object.fromEntries(WEIGHT_KEYS.map((k) => [k, w[k] ?? 0])) as Weights

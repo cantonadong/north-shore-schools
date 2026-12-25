@@ -1,6 +1,6 @@
 // 筛选 + 排序 + URL 状态（可分享链接）
 import { schoolById } from './data'
-import { concerns, inLevel, LEVELS, type MetricKey, metricByKey, metricsFor, PRESETS, type Score, scoreOf, smallCohort, TAG_KEYS, type TagKey, tagsOf, WEIGHT_KEYS, weightKeysFor, type Weights } from './metrics'
+import { concerns, inLevel, LEVELS, type MetricKey, metricByKey, metricsFor, PRESETS, reportKind, type Score, scoreOf, smallCohort, TAG_KEYS, type TagKey, tagsOf, WEIGHT_KEYS, weightKeysFor, type Weights } from './metrics'
 import type { Area, Level, School } from './types'
 
 export type View = 'rank' | 'map' | 'scatter' | 'compare'
@@ -15,7 +15,8 @@ export interface State {
   authority: ('state' | 'integrated')[]
   gender: ('coed' | 'girls' | 'boys')[]
   zone: 'any' | 'yes' | 'no'
-  hasEro: boolean
+  /** ERO 报告版本 */
+  report: 'any' | 'new' | 'old'
   noDonations: boolean
   /** 显示“不推荐”的学校（默认隐藏） */
   showLow: boolean
@@ -36,7 +37,7 @@ export interface State {
 }
 export const MAX_COMPARE = 4
 export const defaults: State = {
-  view: 'rank', q: '', level: 'primary', upTo: 'any', areas: [], authority: [], gender: [], zone: 'any', hasEro: false, noDonations: false, showLow: false, tags: [],
+  view: 'rank', q: '', level: 'primary', upTo: 'any', areas: [], authority: [], gender: [], zone: 'any', report: 'any', noDonations: false, showLow: false, tags: [],
   min: {}, max: {}, sort: 'basics', dir: 'desc', weights: PRESETS.primary[0].weights, focus: null, zoneOf: null, compare: [], open: null,
 }
 
@@ -67,7 +68,7 @@ export function filterSchools(list: School[], f: State) {
       inLevel(s, f.level) && matchesYears(s, f.upTo) && pick(f.areas, s.area) && pick(f.authority, s.authority) && pick(f.gender, s.gender) &&
       (f.zone === 'any' || s.zoned === (f.zone === 'yes')) &&
       (f.showLow || !concerns(s).length) && tagOk(s) &&
-      (!f.hasEro || !!s.ero?.ratings) &&
+      (f.report === 'any' || reportKind(s) === f.report) &&
       (!f.noDonations || s.donations.startsWith('Donations should not')) &&
       within(s, f.min, (v, b) => v >= b) &&
       within(s, f.max, (v, b) => v <= b),
@@ -113,7 +114,7 @@ export function toQuery(s: State) {
   if (s.q) p.set('q', s.q)
   for (const k of LISTS) if (s[k].join() !== defaults[k].join()) p.set(k, s[k].join())
   if (s.zone !== 'any') p.set('zone', s.zone)
-  if (s.hasEro) p.set('ero', '1')
+  if (s.report !== 'any') p.set('ero', s.report)
   if (s.noDonations) p.set('nodonation', '1')
   if (s.showLow) p.set('low', '1')
   if (s.tags.length) p.set('tags', s.tags.join())
@@ -156,7 +157,8 @@ export function fromQuery(query: string): State {
     level, upTo: oneOf(p.get('upto'), UPTO[level], 'any'),
     areas: list('areas'), authority: list('authority'), gender: list('gender'),
     zone: oneOf(p.get('zone'), ['any', 'yes', 'no'], 'any'),
-    hasEro: p.get('ero') === '1', noDonations: p.get('nodonation') === '1', showLow: p.get('low') === '1',
+    report: p.get('ero') === '1' ? 'new' : oneOf(p.get('ero'), ['any', 'new', 'old'], 'any'), // 旧链接用 1 表示新版
+    noDonations: p.get('nodonation') === '1', showLow: p.get('low') === '1',
     tags: TAG_KEYS.filter((k) => (p.get('tags') ?? '').split(',').includes(k)),
     min: bounds('min'), max: bounds('max'),
     sort: (sort === 'score' || sort === 'name' || Object.hasOwn(metricByKey, sort) ? sort : base.sort) as SortKey,

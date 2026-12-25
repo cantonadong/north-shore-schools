@@ -1,8 +1,8 @@
 import type {ReactNode} from 'react'
 import {dataset} from '../../lib/data'
 import {l,Quote,useI18n} from '../../lib/i18n'
-import {AUTHORITY_LABEL,BAND_KEYS,BAND_LABEL,BAND_RANGE,ERO_KEYS,ERO_LABEL,ERO_LEVEL_LABEL,GENDER_LABEL,inLevel,latest,levelOf,metricByKey,smallCohort,tagsOf,THEME_KEYS,THEME_LABEL,STAGE_LABEL,SUMMARY_LABEL,type MetricKey} from '../../lib/metrics'
-import type {School,SummaryKey,BandKey,AttainmentKey} from '../../lib/types'
+import {AUTHORITY_LABEL,BAND_KEYS,BAND_LABEL,BAND_RANGE,ERO_KEYS,ERO_LABEL,ERO_LEVEL_LABEL,GENDER_LABEL,inLevel,latest,levelOf,metricByKey,REPORT_LABEL,reportKind,sharedKeyOf,sharedLevel,smallCohort,tagsOf,THEME_KEYS,THEME_LABEL,STAGE_LABEL,SUMMARY_LABEL,type MetricKey} from '../../lib/metrics'
+import type {School,SummaryKey,BandKey,AttainmentKey,EroLevel} from '../../lib/types'
 import {FeedbackTags,SERIES} from '../shared'
 import {Bars} from './Bars'
 import {Trend,exams} from './Trend'
@@ -54,7 +54,7 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
           {m.format(v,lang)}{' '}
           {point && <Link url={point.url}>{point.year}</Link>}
           {k==='roll' && s.rollDate && <small> · {s.rollDate}</small>}
-          {k==='eroMean' && <small>{s.ero?.latest?.date.slice(0,7)}</small>}
+          {m.group==='ero' && <small>{s.ero?.latest?.date.slice(0,7)}</small>}
           {m.group==='attainment' && (!drawer?<div className="relative my-3 h-px bg-line"><span className="absolute size-3 -translate-1/2 rounded-full" style={{left:v+'%',background:SERIES[i]}}/></div>:k!=='retention17' && (s.attainment?.[k as AttainmentKey]?.length??0)>1 && <Trend list={[s]} mini={k as AttainmentKey}/>)}
         </>}
         {best && <span className="ml-1 rounded bg-sea-soft px-1 text-xs text-sea">{t(l('最高','Highest'))}</span>}
@@ -62,6 +62,7 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
     },t(m.hint))
   }
   const report=(s:School)=><Link url={s.ero?.reportUrl??s.ero?.pageUrl}>{t(l('ERO 报告','ERO report'))} {s.ero?.latest?.date.slice(0,7)??'–'}</Link>
+  const tile=(level:EroLevel)=>({style:{background:'var(--ero-'+level+')'},className:'rounded-lg p-2.5 '+(level===1?'text-ink':level===2?'text-ink dark:text-on-accent':'text-on-accent')})
   const bandSource=(s:School)=>s.bands?<Link url={s.bands.url}>{s.bands.date.slice(0,7)}</Link>:junior(s)?<>{report(s)} · {t(s.bandsPending?l('新报告尚未整理','New report not processed yet'):l('未包含学业达标结论','No attainment judgement reported'))}</>:na
   const source=t(l('来源','Source'))
   const hasSenior=list.some(s=>levelOf(s)==='secondary')
@@ -85,16 +86,22 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
           {!list.some(junior) && list.some(s=>s.bands?.attendance) && <>{row(source,bandSource)}{metric('attendance')}</>}
         </>}
         {section(t(l('ERO 教育评估','ERO review')))}
-        {row(source,report)}
+        {row(source,s=><>{report(s)}{reportKind(s) && <small className="text-muted"> · {t(REPORT_LABEL[reportKind(s)!])}</small>}</>)}
+        {list.some(s=>metricByKey.eroBoth.get(s)!==null) && metric('eroBoth')}
         {!(drawer&&hasSenior) && list.some(s=>s.ero?.ratings) && metric('eroMean')}
         {(Object.keys(SUMMARY_LABEL) as SummaryKey[]).filter(k=>list.some(s=>s.ero?.summary?.[k])).map(k=>row(t(SUMMARY_LABEL[k]),s=>{
           const answer=s.ero?.summary?.[k]
-          return answer && <Quote text={answer}/>
-        }))}
+          const shared=sharedKeyOf(k)
+          const ratings=s.ero?.ratings
+          // 新版学校在同一行显示对应的官方级别，便于和旧版并排比较
+          if(ratings && shared) return (shared==='success'?['achievement','progress'] as const:[shared]).map(k=><p key={k} {...tile(ratings[k].level)} className={'mb-1.5 '+tile(ratings[k].level).className}>{t(ERO_LEVEL_LABEL[ratings[k].level])} <small>{t(ERO_LABEL[k])} · {t(l('新版评级','new format'))}</small></p>)
+          const level=answer && shared && sharedLevel(s,shared) as EroLevel|null
+          return answer && <>{level && <p style={tile(level).style} className={'mb-1.5 '+tile(level).className}>{t(ERO_LEVEL_LABEL[level])} <small>{t(l('按句式换算','converted from wording'))}</small></p>}<Quote text={answer}/></>
+        },t(l('旧版报告的问答，原文没有直接给级别；新版学校显示对应的官方评级。','Questions from older reports, which state no levels. Schools with new reports show the matching official rating.'))))}
         {list.some(s=>s.ero?.ratings) && ERO_KEYS.map(k=>row(t(ERO_LABEL[k]),s=>{
           const r=s.ero?.ratings?.[k]
           return r && <details onFocus={e=>{if(e.target.matches('summary:focus-visible')) e.currentTarget.open=true}}>
-            <summary style={{background:'var(--ero-'+r.level+')'}} className={'rounded-lg p-2.5 '+(r.level===1?'text-ink':r.level===2?'text-ink dark:text-on-accent':'text-on-accent')}>{t(ERO_LEVEL_LABEL[r.level])}</summary>
+            <summary {...tile(r.level)}>{t(ERO_LEVEL_LABEL[r.level])}</summary>
             <Quote text={r.note}/>
           </details>
         }))}

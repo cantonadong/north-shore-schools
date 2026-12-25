@@ -1,5 +1,44 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
+exports[`ERO 新旧版：旧版句式全部认得出；两版互斥；合并 = 两版之和；名单变化需人工核对 1`] = `
+[
+  "4.0 new Rangitoto College 4 4 4 4 4",
+  "4.0 new KingsWay School 4 4 4 4 4",
+  "4.0 new Belmont Intermediate 4 4 4 4 4",
+  "4.0 old Hauraki School 4 4 4 4 4",
+  "4.0 old Murrays Bay Intermediate 4 4 4 4 4",
+  "4.0 old Whangaparaoa School 4 4 4 4 4",
+  "3.9 new Riverhead School 3.5 4 4 4 4",
+  "3.8 new Northcote College 3 4 4 4 4",
+  "3.8 old Chelsea School 4 3 4 4 4",
+  "3.8 old Devonport Primary School 4 4 4 3 4",
+  "3.8 old Milford School 4 3 4 4 4",
+  "3.6 new Westlake Girls' High School 4 3 4 4 3",
+  "3.4 old Ahutoetoe School 3 3 4 3 4",
+  "3.4 old Nukumea Primary School - Te Kura Tuatahi O Nukumea 3 3 4 3 4",
+  "3.4 old Belmont School 3 3 4 3 4",
+  "3.4 new Birkenhead School 3 4 3 3 4",
+  "3.4 old Glamorgan School 3 3 4 3 4",
+  "3.4 old Hobsonville School 3 3 4 3 4",
+  "3.4 old Long Bay School 3 3 4 3 4",
+  "3.4 old Northcote Intermediate 3 3 4 3 4",
+  "3.4 old Northcross Intermediate 3 3 4 3 4",
+  "3.4 old St Mary's School 3 3 4 3 4",
+  "3.4 old Stanley Bay School 3 3 4 3 4",
+  "3.4 old Stanmore Bay School 3 3 4 3 4",
+  "3.4 old Vauxhall School 3 3 4 3 4",
+  "3.4 old Wairau Intermediate 3 3 4 3 4",
+  "3.4 old Gulf Harbour School 3 3 4 3 4",
+  "3.4 old Upper Harbour Primary School 3 3 4 3 4",
+  "3.2 new Westminster Christian School 3 3 3 3 4",
+  "3.2 old Timatanga Community School 3 3 4 2 4",
+  "3.0 new Sherwood School 3 3 3 3 3",
+  "3.0 old Torbay School 2 2 4 3 4",
+  "2.8 old Windy Ridge School 3 2 3 2 4",
+  "2.6 old Birkdale Intermediate 2 3 3 2 3",
+]
+`;
+
 exports[`不推荐：默认隐藏；缺数据和小样本不算理由；名单变化需人工核对 1`] = `
 [
   "Nukumea Primary School - Te Kura Tuatahi O Nukumea",

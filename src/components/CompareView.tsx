@@ -30,13 +30,14 @@ export default function CompareView({state,set,toggleCompare}:ViewProps){
   if(list.length>=2){
     const metrics=mixed||!shared?[metricByKey.roll,metricByKey.eqi,metricByKey.intlPct]:metricsFor(shared)
     for(const m of metrics){
+      if(m.key==='eroOld') continue // 与合并项数值相同
       const data=list.flatMap(s=>{
         const v=m.get(s)
         return v===null || (m.better && smallCohort(s))?[]:[{s,v}]
       }).sort((a,b)=>b.v-a.v)
       if(data.length<2) continue
       const describe=({s,v}:typeof data[number])=>{
-        const date=m.group==='basics'?s.bands?.date:m.key==='eroMean'?s.ero?.latest?.date:null
+        const date=m.group==='basics'?s.bands?.date:m.group==='ero'?s.ero?.latest?.date:null
         return s.name+' ('+m.format(v,lang)+(date?', '+date.slice(0,7):'')+')'
       }
       const a=describe(data[0]),b=describe(data.at(-1)!),label=t(m.label)

@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest'
 import { schoolById, schools } from './data'
-import { basicsMean, concerns, eqiFit, eroMean, latest, LEVELS, inLevel, levelOf, PRESETS, rollGrowth, scoreOf, tagsOf, voice, VOICE_MEAN, vsExpected, WEIGHT_KEYS } from './metrics'
+import { basicsMean, concerns, eqiFit, eroBoth, eroMean, eroOld, latest, LEVELS, inLevel, levelOf, PRESETS, reportKind, rollGrowth, scoreOf, SHARED_KEYS, sharedLevel, tagsOf, voice, VOICE_MEAN, vsExpected, WEIGHT_KEYS } from './metrics'
 import { defaults, filterSchools, fromQuery, rankSchools, type State, switchLevel, toQuery } from './query'
 import { inZone, zoneById, zones } from './zones'
 
@@ -112,6 +112,20 @@ test('网友反馈：计数一致；标签至少两人；评论不足不给口�
   expect(got).toBeCloseTo(without * (1 - share) + VOICE_MEAN * share, 6)
   const kept = filterSchools(schools, at('secondary', { tags: ['-bullying'] }))
   expect(kept.some((s) => tagsOf(s).some((x) => x.key === '-bullying'))).toBe(false)
+})
+test('ERO 新旧版：旧版句式全部认得出；两版互斥；合并 = 两版之和；名单变化需人工核对', () => {
+  for (const s of schools) {
+    if (s.ero?.summary) expect(SHARED_KEYS.map((k) => sharedLevel(s, k)), s.name).not.toContain(null)
+    expect(eroMean(s) !== null && eroOld(s) !== null, s.name).toBe(false)
+    expect(eroBoth(s) !== null, s.name).toBe(eroMean(s) !== null || eroOld(s) !== null)
+  }
+  // 原文分别为：working towards / good quality / sufficient / establishing / reasonably
+  expect(SHARED_KEYS.map((k) => sharedLevel(by(1228), k))).toEqual([2, 3, 3, 2, 3])
+  const kinds = (['new', 'old'] as const).map((report) => filterSchools(schools, at('primary', { report })))
+  expect(kinds[0].every((s) => reportKind(s) === 'new') && kinds[1].every((s) => reportKind(s) === 'old')).toBe(true)
+  expect(fromQuery('ero=1').report).toBe('new')
+  expect(fromQuery(toQuery(at('primary', { report: 'old', sort: 'eroBoth' })))).toEqual(at('primary', { report: 'old', sort: 'eroBoth' }))
+  expect(schools.filter((s) => eroBoth(s) !== null).sort((a, b) => eroBoth(b)! - eroBoth(a)! || a.id - b.id).map((s) => `${eroBoth(s)!.toFixed(1)} ${reportKind(s)} ${s.name} ${SHARED_KEYS.map((k) => sharedLevel(s, k)).join(' ')}`)).toMatchSnapshot()
 })
 test('学区：目录标为有学区的学校都有边界或列入 missing；学校都在自己的学区内', () => {
   expect(schools.filter((s) => s.zoned && !zoneById.has(s.id)).map((s) => s.id).sort()).toEqual([...zones.missing].sort())

@@ -6,13 +6,13 @@ import type { ViewProps } from './shared'
 
 export const clearFilters = {
   q:'', upTo:defaults.upTo, areas:[], authority:[], gender:[], zone:defaults.zone,
-  hasEro:false, noDonations:false, tags:[], min:{}, max:{},
+  report:defaults.report, noDonations:false, tags:[], min:{}, max:{},
 }
 const any = l('不限','Any')
 const zone = {any, yes:l('有','Yes'), no:l('无','No')}
 const years = {any, '6':l('读到 6 年级','To Year 6'), '8':l('读到 8 年级或更高','To Year 8 or above'),
   mid:l('独立初中（只有 7–8 年级）','Years 7–8 only'), low:l('从小学一路读上来','Starts in primary'), high:l('可继续读 9 年级以上','Continues past Year 8')}
-const ero = l('只看有 ERO 14 项评级','With all 14 ERO ratings')
+const report = {any, new:l('新版（2026 年中起）','New (from mid-2026)'), old:l('旧版','Older')}
 const donations = l('除学校露营外不征求捐款','No donation requests except school camps')
 const maxRoll = Math.max(...schools.map(s => s.roll ?? 0))
 
@@ -20,7 +20,7 @@ export function activeFilters(s:State,t:(v:L)=>string) {
   return [s.q.trim(), s.upTo !== 'any' && t(years[s.upTo]), ...s.areas.map(a=>t(AREA_LABEL[a])),
     ...s.authority.map(a=>t(AUTHORITY_LABEL[a])), ...s.gender.map(g=>t(GENDER_LABEL[g])),
     s.zone !== 'any' && t(l(`招生分区：${zone[s.zone].zh}`,`Enrolment zone: ${zone[s.zone].en}`)),
-    s.hasEro && t(ero), s.noDonations && t(donations),
+    s.report !== 'any' && t(l(`ERO 报告：${report[s.report].zh}`,`ERO report: ${report[s.report].en}`)), s.noDonations && t(donations),
     ...s.tags.map(k=>k[0]==='-'?t(l(`排除：${tagLabel(k).zh}`,`Excluding: ${tagLabel(k).en}`)):t(tagLabel(k))),
     ...(['min','max'] as const).flatMap(b => Object.entries(s[b]).map(([k,v]) =>
       t(metricByKey[k as MetricKey].short) + (b==='min'?' ≥ ':' ≤ ') + v))
@@ -55,7 +55,7 @@ export function FilterPanel({state:s,set}:ViewProps) {
     const floor = key==='eqi' ? 343 : 0
     return <label className="block" title={t(m.hint)}>
       <span className="flex justify-between gap-1"><span>{t(m.short)} {side==='min'?'≥':'≤'}</span>{v == null?t(any):m.format(v,lang)}</span>
-      <input className="h-10 w-full" type="range" min={floor} max={m.scale?.[1] ?? maxRoll} step={key==='eroMean'?0.1:1}
+      <input className="h-10 w-full" type="range" min={floor} max={m.scale?.[1] ?? maxRoll} step={m.group==='ero'?0.1:1}
         value={v ?? floor} onChange={e=>bound(side,key,+e.target.value===floor?0:+e.target.value)}/>
     </label>
   }
@@ -78,9 +78,14 @@ export function FilterPanel({state:s,set}:ViewProps) {
         {Object.entries(zone).map(([k,v])=><option key={k} value={k}>{t(v)}</option>)}
       </select>
     </label>
-    <div>{(['hasEro','noDonations'] as const).map(k=><label key={k} className="flex min-h-10 items-center gap-2">
-      <input type="checkbox" checked={s[k]} onChange={()=>set({[k]:!s[k]})}/>{t(k==='hasEro'?ero:donations)}
-    </label>)}</div>
+    <label className="flex items-center justify-between gap-2"><span className="shrink-0">{t(l('ERO 报告','ERO report'))}</span>
+      <select className={select+' min-w-0'} value={s.report} onChange={e=>set({report:e.target.value as State['report']})}>
+        {Object.entries(report).map(([k,v])=><option key={k} value={k}>{t(v)}</option>)}
+      </select>
+    </label>
+    <label className="flex min-h-10 items-center gap-2">
+      <input type="checkbox" checked={s.noDonations} onChange={()=>set({noDonations:!s.noDonations})}/>{t(donations)}
+    </label>
     {(['+','-'] as const).map(sign=>{
       const options = TAG_KEYS.filter(k=>(k[0]==='-')===(sign==='-')).map(k=>({k,n:schools.filter(x=>inLevel(x,s.level)&&tagsOf(x).some(g=>g.key===k)).length})).filter(o=>o.n||s.tags.includes(o.k))
       return options.length>0 && <details key={sign} open={options.some(o=>s.tags.includes(o.k))}>
@@ -102,7 +107,9 @@ export function FilterPanel({state:s,set}:ViewProps) {
             {([3,4,5,6] as const).map(n=><option key={n} value={n}>{t(BAND_LABEL[n])}</option>)}
           </select>
         </label>)}
-      {s.level!=='specialist' && slider('eroMean')}
+      {s.level!=='specialist' && slider(s.level==='secondary'?'eroMean':'eroBoth')}
+      {/* 旧链接可能带着新版评级的门槛，要能调整 */}
+      {s.level!=='secondary' && s.min.eroMean!=null && slider('eroMean')}
       {slider('eqi','max')}{slider('roll')}{slider('roll','max')}
     </section>
   </div>

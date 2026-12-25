@@ -1,8 +1,9 @@
 import { motion, useReducedMotion } from 'motion/react'
 import { ArrowDown, ArrowUp, Check, Plus } from 'lucide-react'
 import { l, Quote, useI18n } from '../lib/i18n'
-import { AUTHORITY_LABEL, BAND_KEYS, BAND_LABEL, BAND_RANGE, metricByKey, metricsFor, smallCohort, type MetricKey } from '../lib/metrics'
-import type { Row, SortKey } from '../lib/query'
+import { AUTHORITY_LABEL, BAND_KEYS, BAND_LABEL, BAND_RANGE, metricByKey, metricsFor, REPORT_LABEL, reportKind, SHARED_KEYS, SHARED_LABEL, sharedLevel, smallCohort, type MetricKey, type SharedKey } from '../lib/metrics'
+import { schools } from '../lib/data'
+import { filterSchools, type Row, type SortKey } from '../lib/query'
 import type { BandKey, School } from '../lib/types'
 import { FeedbackTags, LowBadge, TideStrip, type ViewProps } from './shared'
 import { activeFilters, clearFilters } from './FilterPanel'
@@ -26,8 +27,21 @@ function BandCell({school,k}:{school:School;k:BandKey}) {
   </>
 }
 
+function LevelCell({school,k}:{school:School;k:SharedKey}) {
+  const {t} = useI18n()
+  const v = sharedLevel(school,k)
+  if (v===null) return <>–</>
+  return <>
+    <div className="mx-auto mb-1.5 flex max-w-20 gap-0.5" aria-hidden>
+      {[1,2,3,4].map(i=><span key={i} className="h-2 flex-1 overflow-hidden rounded-xs bg-sunken"><span className="block h-full bg-sea" style={{width:Math.max(0,Math.min(1,v-i+1))*100+'%'}}/></span>)}
+    </div>
+    <span className="tabular-nums">{v}/4</span>
+    <span className="sr-only">{t(SHARED_LABEL[k])}</span>
+  </>
+}
+
 const grid = 'items-center gap-3 @min-[940px]:gap-y-1.5 @min-[940px]:grid-cols-[3rem_minmax(0,1fr)_minmax(0,1.35fr)_145px_40px]'
-const cells = 'grid grid-cols-4 gap-2 text-center'
+const cells = 'grid gap-2 text-center '
 const names = l('校名','School name')
 const score = l('综合分','Score')
 const eqi = metricByKey.eqi
@@ -40,6 +54,12 @@ export function RankView(props:ViewProps & {rows:Row[]}) {
   const specialist = level==='specialist'
   const junior = level==='primary' || level==='intermediate'
   const columns:MetricKey[] = junior ? BAND_KEYS : ['l3','ue','degree','eqi']
+  // 按 ERO 排名时，改为显示新旧两版都有的五项
+  const byEro = junior && (sort==='eroBoth'||sort==='eroMean'||sort==='eroOld')
+  const cols = byEro?'grid-cols-5':'grid-cols-4'
+  const systems:SortKey[] = junior?['basics','eroBoth','eroMean','eroOld']:['l3','eroMean']
+  const pool = filterSchools(schools,state)
+  const counted = (k:SortKey)=>pool.filter(s=>metricByKey[k as MetricKey].get(s)!==null && !(k==='l3' && smallCohort(s))).length
   const metric = sort==='score'||sort==='name'?null:metricByKey[sort]
   const diverges = sort==='l3Trend'||sort==='vsExpected'||sort==='rollGrowth'
   const extent = Math.max(1,...rows.map(r=>Math.abs(r.value ?? 0)))
@@ -58,6 +78,7 @@ export function RankView(props:ViewProps & {rows:Row[]}) {
     const date = s.bands?.date ?? s.ero?.latest?.date
     const url = s.bands?.url ?? s.ero?.reportUrl ?? s.ero?.pageUrl
     const older = junior && !s.bands && date
+    const kind = reportKind(s)
     const coverage = Math.round(result.coverage*100)
     const start = diverges?50:0
     const end = 100*((value ?? lo)-lo)/(hi-lo)
@@ -88,8 +109,8 @@ export function RankView(props:ViewProps & {rows:Row[]}) {
         {sort==='score' && value!==null && coverage<100 && <p className="text-xs text-muted">{t(l(`有 ${100-coverage}% 权重的数据缺失，按其余项折算`,`${100-coverage}% of the weighting has no data; scored on the rest`))}</p>}
         {rank===null && !small && <p className="text-xs text-muted">{sort==='score'?t(l(`数据覆盖不足（${coverage}%）`,`Insufficient coverage (${coverage}%)`)):t(l('暂无该项数据','Measure unavailable'))}</p>}
       </div>}
-      {!specialist && <div className={cells+' col-span-full text-xs @min-[940px]:col-span-1 @min-[940px]:col-start-3 @min-[940px]:row-span-2 @min-[940px]:row-start-1'}>
-        {columns.map(k=>{
+      {!specialist && <div className={cells+cols+' col-span-full text-xs @min-[940px]:col-span-1 @min-[940px]:col-start-3 @min-[940px]:row-span-2 @min-[940px]:row-start-1'}>
+        {byEro ? SHARED_KEYS.map(k=><div key={k} className="min-w-0 wrap-anywhere"><span className="mb-1 block text-muted @min-[940px]:hidden" aria-hidden>{t(SHARED_LABEL[k])}</span><LevelCell school={s} k={k}/></div>) : columns.map(k=>{
           const m = metricByKey[k]
           const v = m.get(s)
           return <div key={k} className="min-w-0 wrap-anywhere">
@@ -102,6 +123,7 @@ export function RankView(props:ViewProps & {rows:Row[]}) {
         <TideStrip school={s}/>
         {level!=='secondary' && <span title={t(eqi.hint)}>{t(eqi.short)} {s.eqi ?? '–'}</span>}
         <a href={url} onClick={e=>e.stopPropagation()} target="_blank" rel="noreferrer" className="py-3 text-sea underline underline-offset-4">{t(l(`ERO ${date ?? '–'}`,`ERO ${date ?? '–'}`))}</a>
+        {kind && <span className={'rounded px-1.5 py-0.5 '+(kind==='new'?'bg-sea-soft text-sea':'bg-sunken')} title={t(kind==='new'?l('2026 年中启用的新版报告，直接给出 14 项级别','New format since mid-2026, with 14 stated levels'):l('新版启用前的报告，没有直接给级别','Published before the new format; states no levels'))}>{t(REPORT_LABEL[kind])}</span>}
         {s.bands && s.ero?.ratings && s.ero.latest?.date!==date && <span>{t(l(`评级 ${s.ero.latest?.date ?? '–'}`,`Ratings ${s.ero.latest?.date ?? '–'}`))}</span>}
       </div>
       {older && <a href={url} onClick={e=>e.stopPropagation()} target="_blank" rel="noreferrer" className="col-span-full text-xs text-sea underline underline-offset-4">{t(s.bandsPending?l(`${date} 的新 ERO 报告尚未整理`,`The new ERO report (${date}) has not been processed yet.`):l(`最近一次 ERO 报告为 ${date}，未包含学业达标结论`,`The latest ERO report (${date}) does not include achievement findings.`))}</a>}
@@ -119,17 +141,25 @@ export function RankView(props:ViewProps & {rows:Row[]}) {
         <button aria-label={t(dir==='asc'?l('切换为降序','Sort descending'):l('切换为升序','Sort ascending'))} onClick={()=>choose(sort)} className="grid size-10 shrink-0 place-items-center rounded-lg bg-sunken">{arrow}</button>
       </div>}
     </div>
+    {!specialist && <div className="mb-4">
+      <div role="group" aria-label={t(l('排名体系','Ranking system'))} className="grid grid-cols-2 gap-1 rounded-xl bg-sunken p-1 sm:flex">
+        {systems.map(k=><button key={k} aria-pressed={sort===k} title={t(metricByKey[k as MetricKey].hint)} onClick={()=>sort!==k && set({sort:k,dir:'desc'})} className="min-h-10 flex-1 rounded-lg px-2 py-1.5 aria-pressed:bg-surface aria-pressed:font-semibold aria-pressed:text-sea">
+          {t(k==='basics'?l('学业达标','Attainment'):k==='l3'?metricByKey.l3.label:metricByKey[k as MetricKey].short)} <span className="text-xs font-normal text-muted">{t(l(`${counted(k)} 所`,`${counted(k)}`))}</span>
+        </button>)}
+      </div>
+      {metric?.group==='ero' && <p className="mt-2 text-xs leading-5 text-muted">{t(metric.hint)}{level==='secondary' && t(l('高中的旧版报告没有统一句式，无法换算，所以没有旧版榜和合并榜。',' Older secondary reports have no standard wording to convert, so there is no older or combined ranking.'))}</p>}
+    </div>}
     {sort==='score' && <WeightPanel {...props}/>}
     {!rows.length?<div className="wrap-anywhere">
       <p>{t(l('没有学校同时符合这些条件：','No schools match this combination: '))}{activeFilters(state,t).join(' · ')}</p>
       <button className="min-h-10 text-sea underline" onClick={()=>set(clearFilters)}>{t(l('清除全部','Clear all'))}</button>
     </div>:<>
-      {junior && <p className="mb-3 text-xs leading-5 text-muted">{t(l('ERO 只公布档位，不公布百分比，所以并列很常见。缺少新报告不代表学校表现差。','ERO publishes bands without exact percentages, so ties are common. An older report does not imply poor performance.'))}</p>}
+      {junior && !byEro && <p className="mb-3 text-xs leading-5 text-muted">{t(l('ERO 只公布档位，不公布百分比，所以并列很常见。缺少新报告不代表学校表现差。','ERO publishes bands without exact percentages, so ties are common. An older report does not imply poor performance.'))}</p>}
       {!specialist && <Distribution {...props}/>}
       {!specialist && <div className={grid+' sticky top-0 z-10 hidden bg-surface text-xs font-semibold text-muted @min-[940px]:grid'}>
         <span/><div className="flex flex-wrap gap-x-3">{heading('name')}{sort!=='name' && heading(sort)}</div>
-        <div className={cells}>{columns.map(heading)}</div>
-        <div className="flex justify-center gap-2">{junior && heading('eqi')}{heading('eroMean')}</div>
+        <div className={cells+cols}>{byEro?SHARED_KEYS.map(k=><span key={k} className="self-center">{t(SHARED_LABEL[k])}</span>):columns.map(heading)}</div>
+        <div className="flex justify-center gap-2">{junior && heading('eqi')}{!byEro && heading(junior?'eroBoth':'eroMean')}</div>
       </div>}
       {rows.slice(0,missing<0?rows.length:missing).map(renderRow)}
       {missing>=0 && <>
