@@ -76,7 +76,7 @@ npm run data:build
    之后每次只处理新帖：`split-new.mjs` → 两个模型互不看答案各归类一遍 → `compare.mjs`（只收一致的，其余看原文裁定）→ `merge.mjs`。SchoolParrot 的主题用 `parrot-agree.mjs` 核对两份。Facebook 公共主页用 `facebook.mjs`，天维网指定帖用 `skykiwi.mjs`。
    合并后再审一遍全部新记录（打卡、广告、玩笑、转述），裁定写进 `data/manual/feedback-review.json`，合并时自动套用。
 5. “网友怎么说”：`merge.mjs` 会在工作目录写出 `gist-in.json`（含原文，不进仓库）。让 Claude 为满 4 条的学校各写两三句中英文概括，存进 `data/manual/feedback-gist.json`，`n` 填当时的评论条数；条数变了页面会自动隐藏旧概括，`data:build` 会列出要重写的学校。不引原话，不涉及个人，说法与人数相符。
-6. 逐条评价：新记录要有双语正文，存进 `data/private/review-text.json`（`{ "<记录 id>": { lang, zh, en } }`，id 见 `gist-in.json`）。忠实翻译，人名一律隐去，性侵和自伤不写细节。这个文件和 `src/data/reviews.json` 不进仓库；`dist` 会带上正文，所以构建结果只供自己使用，要公开发布先删掉它们再构建。
+6. 逐条评价：新记录要有双语正文，存进 `data/private/review-text.json`（`{ "<记录 id>": { lang, zh, en } }`，id 见 `gist-in.json`）。忠实翻译，人名一律隐去，性侵和自伤不写细节。这个文件和 `src/data/reviews.json` 不进仓库；`dist` 会带上正文，所以构建结果只供自己使用，不要公开发布。公开网站由 GitHub Actions 用仓库里的文件构建，不含正文。
 7. 其他需要并行读网页的场合用 `tools/reader`（无头，可复用登录）。Reddit 拒绝无头访问，不要伪装。
 
 ## 原则

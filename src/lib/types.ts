@@ -41,6 +41,7 @@ export type CostPer = 'year' | 'term' | 'week' | 'day' | 'session' | 'item' | 'o
 export type FacilityKey = 'pool' | 'gym' | 'hall' | 'library' | 'field' | 'turf' | 'courts' | 'playground' | 'music' | 'theatre' | 'art' | 'science' | 'tech' | 'kitchen' | 'garden' | 'fitness' | 'building' | 'other'
 export type ClubKind = 'sport' | 'music' | 'arts' | 'culture' | 'academic' | 'tech' | 'outdoor' | 'service'
 export interface Cost extends Cited { item: CostItem; years?: string | null; amount: number | null; max?: number | null; per: CostPer | null; basis?: 'child' | 'family' | null; asOf?: number | null; note?: Bi | null }
+export type CostCore = Pick<Cost, 'item' | 'amount' | 'per' | 'basis'>
 /** 学校官网写明的费用、设施和活动；每条附逐字原文。空数组 = 官网上没找到，不等于没有 */
 export interface Profile {
   retrieved: string
@@ -57,6 +58,7 @@ export interface Profile {
 export type UniformKind = 'shortTop' | 'longTop' | 'shorts' | 'skort' | 'skirt' | 'dress' | 'trousers' | 'warm' | 'jacket' | 'blazer' | 'hat' | 'socks' | 'sport' | 'other'
 /** 校服网店的公开标价（每件，新西兰元） */
 export interface UniformShop { shop: string; url: string; retrieved: string; items: { kind: UniformKind; name: string; price: number }[] }
+export interface Details { profile: Profile; uniformShop: UniformShop | null }
 export interface Point { year: number; value: number; source: string; url: string; cohort?: number }
 export interface School {
   id: number; name: string; stage: Stage; type: string; years: [number, number] | null
@@ -70,8 +72,9 @@ export interface School {
   principal: string | null; phone: string | null; email: string | null; website: string | null; opened: string | null
   attainment: Partial<Record<AttainmentKey, Point[]>> | null
   nzqa: Partial<Record<NzqaKey, NzqaPoint[]>> | null
-  profile: Profile | null
-  uniformShop: UniformShop | null
+  /** 只含筛选和排名要用的字段；原文和来源在 Details，按需加载 */
+  profile: { costs: CostCore[]; lunch: Pick<Profile['lunch'][number], 'kind'>[]; facilities: Pick<Profile['facilities'][number], 'key'>[]; care: Pick<Profile['care'][number], 'kind'>[] } | null
+  uniformShop: { items: Pick<UniformShop['items'][number], 'kind' | 'price'>[] } | null
   /** 校园面积（公顷），按 OpenStreetMap 边界计算 */
   campus: { hectares: number; url: string } | null
   /** 历年教师人数 head 和折合全职人数 ftte（2014 年起），不含临时代课 */

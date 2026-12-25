@@ -1,4 +1,3 @@
-import { motion, useReducedMotion } from 'motion/react'
 import { ArrowDown, ArrowUp, Check, Plus } from 'lucide-react'
 import { l, Quote, useI18n } from '../lib/i18n'
 import { AUTHORITY_LABEL, BAND_KEYS, BAND_LABEL, BAND_RANGE, metricByKey, metricsFor, REPORT_LABEL, reportKind, SHARED_KEYS, SHARED_LABEL, sharedLevel, smallCohort, type MetricKey, type SharedKey } from '../lib/metrics'
@@ -50,7 +49,6 @@ export function RankView(props:ViewProps & {rows:Row[]}) {
   const {state,set,rows,toggleCompare} = props
   const {level,sort,dir,compare} = state
   const {t,lang} = useI18n()
-  const reduced = useReducedMotion()
   const specialist = level==='specialist'
   const junior = level==='primary' || level==='intermediate'
   const columns:MetricKey[] = junior ? BAND_KEYS : ['l3','ueY13','excellence','litnum']
@@ -83,8 +81,7 @@ export function RankView(props:ViewProps & {rows:Row[]}) {
     const start = diverges?50:0
     const end = 100*((value ?? lo)-lo)/(hi-lo)
     const action = selected?l(`从对比移除 ${s.name}`,`Remove ${s.name} from comparison`):l(`加入对比 ${s.name}`,`Add ${s.name} to comparison`)
-    return <motion.article key={s.id} layout={reduced?false:'position'} transition={{duration:0.2}}
-      onClick={()=>set({open:s.id})} className={grid+' grid cursor-pointer [content-visibility:auto] [contain-intrinsic-size:auto_110px] grid-cols-[2.5rem_minmax(0,1fr)_40px] border-t border-line py-5 hover:bg-bg @min-[940px]:py-3.5'}>
+    return <article key={s.id} onClick={()=>set({open:s.id})} className={grid+' grid cursor-pointer [content-visibility:auto] [contain-intrinsic-size:auto_110px] grid-cols-[2.5rem_minmax(0,1fr)_40px] border-t border-line py-5 hover:bg-bg @min-[940px]:py-3.5'}>
       <div className="self-start text-center tabular-nums @min-[940px]:row-span-2 @min-[940px]:self-center">
         <span className="text-2xl font-semibold tracking-tight text-sea">{rank ?? (sort==='name'?'':'–')}</span>
         {tied && <span className="block text-xs text-muted">{t(l('并列','Tied'))}</span>}
@@ -127,7 +124,7 @@ export function RankView(props:ViewProps & {rows:Row[]}) {
         {s.bands && s.ero?.ratings && s.ero.latest?.date!==date && <span>{t(l(`评级 ${s.ero.latest?.date ?? '–'}`,`Ratings ${s.ero.latest?.date ?? '–'}`))}</span>}
       </div>
       {older && <a href={url} onClick={e=>e.stopPropagation()} target="_blank" rel="noreferrer" className="col-span-full text-xs text-sea underline underline-offset-4">{t(s.bandsPending?l(`${date} 的新 ERO 报告尚未整理`,`The new ERO report (${date}) has not been processed yet.`):l(`最近一次 ERO 报告为 ${date}，未包含学业达标结论`,`The latest ERO report (${date}) does not include achievement findings.`))}</a>}
-    </motion.article>
+    </article>
   }
   return <section className="@container rounded-xl bg-surface px-3 py-5 sm:px-5">
     <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
@@ -151,7 +148,7 @@ export function RankView(props:ViewProps & {rows:Row[]}) {
     </div>}
     {sort==='score' && <WeightPanel {...props}/>}
     {!rows.length?<div className="wrap-anywhere">
-      <p>{t(l('没有学校同时符合这些条件：','No schools match this combination: '))}{activeFilters(state,t).join(' · ')}</p>
+      <p>{t(l('没有学校同时符合这些条件：','No schools match this combination: '))}{activeFilters(state,t).map(x=>x.label).join(' · ')}</p>
       <button className="min-h-10 text-sea underline" onClick={()=>set(clearFilters)}>{t(l('清除全部','Clear all'))}</button>
     </div>:<>
       {junior && !byEro && <p className="mb-3 text-xs leading-5 text-muted">{t(l('ERO 只公布档位，不公布百分比，所以并列很常见。缺少新报告不代表学校表现差。','ERO publishes bands without exact percentages, so ties are common. An older report does not imply poor performance.'))}</p>}

@@ -1,0 +1,45 @@
+# 推送到 main 后测试并发布到 GitHub Pages。仓库里没有评价正文，发布的网站也不会带
+name: pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run data:build
+      # 数据和仓库里的不一致，说明改了来源却没重新生成
+      - run: git diff --exit-code -- src/data
+      - run: npm test
+      - run: npx tsc --noEmit
+      - run: npx vite build
+      - name: 确认没有评价正文
+        run: node -e "const r=Object.values(require('./src/data/reviews.json')).flat();if(!r.length||r.some(x=>x.zh||x.en))process.exit(1)"
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5

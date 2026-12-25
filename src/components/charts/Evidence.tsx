@@ -1,7 +1,8 @@
 import type {ReactNode} from 'react'
 import {dataset} from '../../lib/data'
+import {useDetails} from '../../lib/details'
 import {l,Quote,useI18n} from '../../lib/i18n'
-import {AUTHORITY_LABEL,BAND_KEYS,BAND_LABEL,BAND_RANGE,COST_KEYS,COST_LABEL,ERO_KEYS,ERO_LABEL,ERO_LEVEL_LABEL,GENDER_LABEL,inLevel,latest,latestNzqa,levelOf,metricByKey,RECENCY_TEXT,RTLB_LEAD,REPORT_LABEL,reportKind,sharedKeyOf,sharedLevel,smallCohort,tagsOf,THEME_KEYS,THEME_LABEL,STAGE_LABEL,SUMMARY_LABEL,type MetricKey} from '../../lib/metrics'
+import {AUTHORITY_LABEL,BAND_KEYS,BAND_LABEL,BAND_RANGE,COST_KEYS,COST_LABEL,ERO_KEYS,ERO_LABEL,ERO_LEVEL_LABEL,GENDER_LABEL,inLevel,latest,latestNzqa,levelOf,metricByKey,RECENCY_TEXT,RTLB_LEAD,REPORT_LABEL,reportKind,sharedKeyOf,sharedLevel,smallCohort,tagsOf,THEME_KEYS,THEME_LABEL,STAGE_LABEL,SUMMARY_LABEL,ZONE_RULE,type MetricKey} from '../../lib/metrics'
 import type {School,SummaryKey,BandKey,AttainmentKey,EroLevel,NzqaKey} from '../../lib/types'
 import {FeedbackTags,SERIES} from '../shared'
 import {Reviews} from '../Reviews'
@@ -27,9 +28,10 @@ const profile=(s:School)=>'https://www.educationcounts.govt.nz/find-school/schoo
 export function Evidence({list,header}:{list:School[],header?:(s:School,i:number)=>ReactNode}){
   const {t,lang}=useI18n()
   const drawer=!header
+  const details=useDetails()
   const na=t(l('不适用','Not applicable'))
   const n=list.length+1
-  const section=(title:string)=><tr><th colSpan={n} className="pt-7 pb-2 text-lg"><span className="sticky left-2">{title}</span></th></tr>
+  const section=(title:string,id?:string)=><tr id={drawer&&id?'sec-'+id:undefined}><th colSpan={n} className="pt-7 pb-2 text-lg"><span className="sticky left-2">{title}</span></th></tr>
   // 对比时所有学校用同一比例尺，柱高才可比
   const most=(get:(s:School)=>number[])=>Math.max(1,...list.flatMap(get))
   let rowId=0
@@ -79,13 +81,13 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
       {header && <thead className="sticky top-0 z-30 bg-surface"><tr><th className="sticky left-0 bg-surface px-2">{t(l('学校','School'))}</th>{list.map((s,i)=><th scope="col" key={s.id} className="p-3">{header(s,i)}</th>)}</tr></thead>}
       <tbody>
         {list.some(junior) && <>
-          {section(t(l('学业达标','Attainment')))}
+          {section(t(l('学业达标','Attainment')),'results')}
           {row(source,bandSource)}
           {list.some(s=>junior(s)&&!s.bands)&&<tr><td colSpan={n} className="p-2 text-muted">{t(l('早期报告没有这些档位，不代表学校表现较差。','Earlier reports omit these bands. This does not indicate weaker performance.'))}</td></tr>}
           {list.some(s=>s.bands) && BAND_KEYS.map(metric)}
         </>}
         {hasSenior && <>
-          {section(t(l('NCEA 与升学','NCEA and pathways')))}
+          {section(t(l('NCEA 与升学','NCEA and pathways')),list.some(junior)?undefined:'results')}
           {!drawer && <tr><td colSpan={n}>{t(l('各行圆点均按 0–100% 标示。','All dots use a 0–100% scale.'))}</td></tr>}
           {(['litnum','ueY13','excellence','scholarship'] as const).map(metric)}
           {exams.map(metric)}
@@ -93,7 +95,7 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
           {drawer && metric('eroMean')}
           {!list.some(junior) && list.some(s=>s.bands?.attendance) && <>{row(source,bandSource)}{metric('attendance')}</>}
         </>}
-        {section(t(l('ERO 教育评估','ERO review')))}
+        {section(t(l('ERO 教育评估','ERO review')),'ero')}
         {row(source,s=><>{report(s)}{reportKind(s) && <small className="text-muted"> · {t(REPORT_LABEL[reportKind(s)!])}</small>}</>)}
         {list.some(s=>metricByKey.eroBoth.get(s)!==null) && metric('eroBoth')}
         {!(drawer&&hasSenior) && list.some(s=>s.ero?.ratings) && metric('eroMean')}
@@ -114,7 +116,7 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
           </details>
         }))}
         {list.some(s=>s.feedback) && <>
-          {section(t(l('网友反馈（匿名，未经核实）','Online feedback (anonymous, unverified)')))}
+          {section(t(l('网友反馈（匿名，未经核实）','Online feedback (anonymous, unverified)')),'feedback')}
           <tr><td colSpan={n} className="p-2 text-muted">{t(l(`按公开网站上 2024 年起的评论归纳，同一帖里每人每校只计一次，主题由 AI 标注。算口碑分和判断关键词正负时，越新的评论权重越高（${RECENCY_TEXT}）；页面上的条数不加权。发言的人往往感受强烈，不代表多数家庭，也不影响“不推荐”的判断。`,`Summarised from comments posted on public sites since 2024, counted once per person per school within a thread, with themes labelled by AI. Newer comments weigh more in the feedback score and in whether a keyword is positive or negative (${RECENCY_TEXT}); the counts shown are unweighted. People who post tend to feel strongly. This does not represent most families and never affects the “not recommended” mark.`))}</td></tr>
           {list.some(s=>s.feedback?.gist) && row(t(l('网友怎么说','What people say')),s=>s.feedback?.gist && t(s.feedback.gist),t(l('由 AI 根据这些评论概括，不是原话，也未经核实。','Summarised by AI from these comments. Not quotes, and unverified.')))}
           {metric('voice')}
@@ -122,24 +124,24 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
           {row(t(l('关键词','Keywords')),s=>tagsOf(s).length>0 ? <FeedbackTags school={s}/> : null,t(l('至少两条评论、且占该校评论一成以上说到，并且加权后一边多于另一边时，才列为关键词。霸凌、歧视和安全问题（打架、侵害、威胁、毒品等）例外：有一条就醒目标出。这类反映通常无法核实。数字是评论条数。','A keyword needs at least two comments and a tenth of the school’s total, with more weight on that side than the other. Bullying, discrimination and safety (fights, assault, threats, drugs) are the exception: a single report is enough and is highlighted. Such reports can rarely be verified. Numbers are comments.')))}
           {row(t(l('各主题正负条数','Themes, for and against')),s=>s.feedback && Object.keys(s.feedback.themes).length>0 ? <ul>{THEME_KEYS.filter(k=>s.feedback!.themes[k]).map(k=><li key={k} className="flex justify-between gap-2"><span>{t(THEME_LABEL[k].name)}</span><span className="tabular-nums whitespace-nowrap">+{s.feedback!.themes[k]![0]} / −{s.feedback!.themes[k]![1]}</span></li>)}</ul> : null)}
           {row(source,s=>s.feedback && <ul>{s.feedback.sources.map(x=><li key={x.site}>{x.site} · {x.n} {x.urls.slice(0,5).map((u,i)=><span key={u}><Link url={u} label={`${s.name}, ${x.site} ${i+1}`}>[{i+1}]</Link> </span>)}</li>)}</ul>)}
-          {drawer && <tr id="reviews" className="border-t border-line"><td colSpan={n} className="px-2 pt-3"><h4 className="font-semibold">{t(l('逐条评价','Every comment'))}</h4><p className="mt-1 text-xs text-muted">{t(l('从新到旧。人名已隐去，中英文互译由 AI 完成，内容未经核实。','Newest first. Names removed, translated by AI, unverified.'))}</p><Reviews school={list[0]}/></td></tr>}
+          {drawer && <tr id="reviews" className="border-t border-line"><td colSpan={n} className="px-2 pt-3"><h4 className="font-semibold">{t(l('逐条评价','Every comment'))}</h4><Reviews school={list[0]}/></td></tr>}
         </>}
-        {list.some(s=>s.profile) && <>
-          {section(t(l('费用','Costs')))}
+        {section(t(l('费用','Costs')),'costs')}
+        {!details ? <tr><td colSpan={n} className="p-2 text-muted">{t(details===false?l('费用和学校生活没有加载成功，请刷新页面。','Costs and school life could not be loaded. Please refresh.'):l('加载中…','Loading…'))}</td></tr> : <>
           <tr><td colSpan={n} className="p-2 text-muted">{t(l('取自学校官网，每条都能点开来源，悬停可看原文。“–”表示官网上没找到，不等于不收。价格会变，报名前请向学校确认。这里只列本地学生（公民和居民）的花费；公立学校不收学费。','From school websites. Each item links to its source; hover for the original text. “–” means we found nothing on the website, not that it is free. Prices change, so check with the school. Costs are for domestic students (citizens and residents), who pay no tuition at state schools.'))}</td></tr>
           {metric('donation')}{metric('uniformSet')}
-          {list.some(s=>s.uniformShop) && row(t(l('校服网店标价','Uniform shop prices')),s=><UniformShop s={s}/>,t(l('每件的标价，悬停可看具体商品。来自学校校服供应商的公开网店，已去掉鞋、书包、二手和清仓商品。','Listed price per item; hover for the products. From the public online shop of the school’s uniform supplier, leaving out shoes, bags, second-hand and clearance items.')))}
-          {COST_KEYS.filter(k=>list.some(s=>s.profile?.costs.some(c=>c.item===k))).map(k=>row(t(COST_LABEL[k]),s=><Costs s={s} item={k}/>))}
-          {section(t(l('学校生活','School life')))}
-          {row(t(l('校服','Uniform')),s=><Life s={s} k="uniform"/>)}
-          {row(t(l('午餐','Lunch')),s=><Life s={s} k="lunch"/>)}
-          {row(t(l('托管','Care')),s=><Life s={s} k="care"/>)}
-          {row(t(l('设施','Facilities')),s=><Life s={s} k="facilities"/>,t(l('来自学校官网，以及 Sport NZ 泳池名单和教育部扩建名单。泳池目前是否开放请问学校。校舍新旧和质量没有每校的公开评级。','From school websites, plus Sport NZ’s pool list and the Ministry’s list of funded classrooms. Ask the school whether its pool is in use. Building age and condition are not published by school.')))}
-          {row(t(l('社团和活动','Clubs and activities')),s=><Life s={s} k="clubs"/>)}
-          {row(t(l('营地和出行','Camps and trips')),s=><Life s={s} k="camps"/>)}
-          {list.some(s=>s.profile?.destinations.length) && row(t(l('毕业去向（学校自述）','Leaver destinations (school’s own account)')),s=><Life s={s} k="destinations"/>,t(l('学校自己公布的内容，口径不一，不宜直接比较。升奥克兰大学、AUT 或海外大学的比例，没有公开的每校统一数据。','Published by the school in its own terms, so not directly comparable. No consistent school-level figures are published for entry to the University of Auckland, AUT or overseas universities.')))}
+          {list.some(s=>s.uniformShop) && row(t(l('校服网店标价','Uniform shop prices')),s=><UniformShop d={details[s.id]}/>,t(l('每件的标价，悬停可看具体商品。来自学校校服供应商的公开网店，已去掉鞋、书包、二手和清仓商品。','Listed price per item; hover for the products. From the public online shop of the school’s uniform supplier, leaving out shoes, bags, second-hand and clearance items.')))}
+          {COST_KEYS.filter(k=>list.some(s=>details[s.id].profile.costs.some(c=>c.item===k))).map(k=>row(t(COST_LABEL[k]),s=><Costs d={details[s.id]} item={k}/>))}
+          {section(t(l('学校生活','School life')),'life')}
+          {row(t(l('校服','Uniform')),s=><Life d={details[s.id]} k="uniform"/>)}
+          {row(t(l('午餐','Lunch')),s=><Life d={details[s.id]} k="lunch"/>)}
+          {row(t(l('托管','Care')),s=><Life d={details[s.id]} k="care"/>)}
+          {row(t(l('设施','Facilities')),s=><Life d={details[s.id]} k="facilities"/>,t(l('来自学校官网，以及 Sport NZ 泳池名单和教育部扩建名单。泳池目前是否开放请问学校。校舍新旧和质量没有每校的公开评级。','From school websites, plus Sport NZ’s pool list and the Ministry’s list of funded classrooms. Ask the school whether its pool is in use. Building age and condition are not published by school.')))}
+          {row(t(l('社团和活动','Clubs and activities')),s=><Life d={details[s.id]} k="clubs"/>)}
+          {row(t(l('营地和出行','Camps and trips')),s=><Life d={details[s.id]} k="camps"/>)}
+          {list.some(s=>details[s.id].profile.destinations.length) && row(t(l('毕业去向（学校自述）','Leaver destinations (school’s own account)')),s=><Life d={details[s.id]} k="destinations"/>,t(l('学校自己公布的内容，口径不一，不宜直接比较。升奥克兰大学、AUT 或海外大学的比例，没有公开的每校统一数据。','Published by the school in its own terms, so not directly comparable. No consistent school-level figures are published for entry to the University of Auckland, AUT or overseas universities.')))}
         </>}
-        {section(t(l('背景','Background')))}
+        {section(t(l('背景','Background')),'background')}
         {row(source,s=><Link url={profile(s)}>{t(l('教育部目录','Education Counts'))}</Link>)}
         {metric('roll')}
         {row(t(l('历年人数','Roll history')),(s,i)=>s.rolls.length>1 && <Bars max={most(s=>s.rolls.map(p=>p.value))} data={s.rolls.map(p=>[String(p.year),p.value])} color={drawer?'var(--sea)':SERIES[i]}/>,t(l('每年 7 月 1 日的在校人数，来源：教育部。','Students on 1 July each year. Source: Ministry of Education.')))}
@@ -156,14 +158,14 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
           return v===null?'–':<>{v}{!!s.roll && <div className="h-1 bg-sunken"><div className="h-full bg-sea" style={{width:100*v/s.roll+'%'}}/></div>}</>
         }))}
         {drawer && <>
-          {section(t(l('实用信息','Practical information')))}
+          {section(t(l('实用信息','Practical information')),'contact')}
           {row(source,s=><Link url={profile(s)}>{t(l('教育部目录','Education Counts'))}</Link>)}
           {row(t(l('校长','Principal')),s=>s.principal)}
           {row(t(l('电话','Phone')),s=>s.phone&&<Link url={'tel:'+s.phone}>{s.phone}</Link>)}
           {row(t(l('邮箱','Email')),s=>s.email&&<Link url={'mailto:'+s.email}>{s.email}</Link>)}
           {row(t(l('网站','Website')),s=>s.website&&<Link url={s.website}>{s.website}</Link>)}
         </>}
-        {row(t(l('学区','Enrolment zone')),s=>s.zoned?<Link url={s.website}>{t(s.website?l('有，查看学校网站地图','Yes, see map on school website'):l('有','Yes'))}</Link>:t(l('无','No')))}
+        {row(t(l('学区','Enrolment zone')),s=>s.zoned?<Link url={s.website}>{t(s.website?l('有，查看学校网站地图','Yes, see map on school website'):l('有','Yes'))}</Link>:t(l('无','No')),t(ZONE_RULE))}
         {row(t(l('捐款','Donations')),s=>t(s.donations.startsWith('Donations should not')?l('仅限学校露营','School camps only'):l('可能征求捐款','Donations may be requested')))}
         {drawer && row(t(l('建校年份','Opened')),s=>s.opened?.slice(0,4))}
         {row(t(l('性别','Gender')),s=>t(GENDER_LABEL[s.gender]))}

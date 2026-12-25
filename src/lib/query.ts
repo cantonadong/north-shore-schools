@@ -56,8 +56,14 @@ const matchesYears = (s: School, upTo: State['upTo']) => {
   return { any: true, '6': to === 6, '8': to >= 8, mid: from === 7 && to === 8, low: from < 7, high: to > 8 }[upTo]
 }
 
+const plain = (x: string) => x.normalize('NFD').replace(/[\u0300-\u036f'’.]/g, '').toLowerCase()
+/** 搜索：不分大小写，忽略撇号和长音符号；多个词要都出现 */
+export function matchesText(s: School, q: string) {
+  const text = plain([s.name, s.suburb, s.board, s.address].join(' '))
+  return plain(q).split(/\s+/).every((w) => text.includes(w))
+}
+
 export function filterSchools(list: School[], f: State) {
-  const q = f.q.trim().toLowerCase()
   const pick = <T,>(sel: T[], v: T) => !sel.length || sel.includes(v)
   const within = (s: School, bounds: State['min'], ok: (v: number, b: number) => boolean) =>
     Object.entries(bounds).every(([k, b]) => {
@@ -67,7 +73,7 @@ export function filterSchools(list: School[], f: State) {
   const tagOk = (s: School) => f.tags.every((k) => tagsOf(s).some((x) => x.key === k) === (k[0] !== '-'))
   return list.filter(
     (s) =>
-      (!q || [s.name, s.suburb, s.board, s.address].some((t) => t.toLowerCase().includes(q))) &&
+      matchesText(s, f.q) &&
       inLevel(s, f.level) && matchesYears(s, f.upTo) && pick(f.areas, s.district) && pick(f.authority, s.authority) && pick(f.gender, s.gender) &&
       (f.zone === 'any' || s.zoned === (f.zone === 'yes')) &&
       (f.showLow || !concerns(s).length) && tagOk(s) && f.has.every((k) => hasIt(s, k)) &&

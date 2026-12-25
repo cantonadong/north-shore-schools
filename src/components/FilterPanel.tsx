@@ -1,8 +1,8 @@
 import { schools } from '../lib/data'
 import { l, useI18n, type L } from '../lib/i18n'
-import { AREA_LABEL, AUTHORITY_LABEL, BAND_KEYS, BAND_LABEL, compactAreas, DISTRICT_KEYS, DISTRICT_LABEL, DISTRICTS_OF, GENDER_LABEL, HAS_KEYS, HAS_LABEL, hasIt, inLevel, metricByKey, type MetricKey, TAG_KEYS, tagLabel, tagsOf } from '../lib/metrics'
+import { AREA_LABEL, AUTHORITY_LABEL, BAND_KEYS, BAND_LABEL, compactAreas, DISTRICT_KEYS, DISTRICT_LABEL, DISTRICTS_OF, GENDER_LABEL, HAS_KEYS, HAS_LABEL, hasIt, inLevel, metricByKey, type MetricKey, TAG_KEYS, tagLabel, tagsOf, ZONE_RULE, ZONE_URL } from '../lib/metrics'
 import { defaults, filterSchools, UPTO, type State } from '../lib/query'
-import type { Area, District } from '../lib/types'
+import type { Area, Band, District } from '../lib/types'
 import type { ViewProps } from './shared'
 
 export const clearFilters = {
@@ -17,16 +17,20 @@ const report = {any, new:l('新版（2026 年中起）','New (from mid-2026)'), 
 const donations = l('除学校露营外不征求捐款','No donation requests except school camps')
 const maxRoll = Math.max(...schools.map(s => s.roll ?? 0))
 
+/** 正在生效的筛选，以及去掉它要改的状态 */
 export function activeFilters(s:State,t:(v:L)=>string) {
-  return [s.q.trim(), s.upTo !== 'any' && t(years[s.upTo]), ...compactAreas(s.areas).map(a=>t({...AREA_LABEL,...DISTRICT_LABEL}[a])),
-    ...s.authority.map(a=>t(AUTHORITY_LABEL[a])), ...s.gender.map(g=>t(GENDER_LABEL[g])),
-    s.zone !== 'any' && t(l(`招生分区：${zone[s.zone].zh}`,`Enrolment zone: ${zone[s.zone].en}`)),
-    s.report !== 'any' && t(l(`ERO 报告：${report[s.report].zh}`,`ERO report: ${report[s.report].en}`)), s.noDonations && t(donations),
-    ...s.has.map(k=>t(l(`有${HAS_LABEL[k].zh}`,`Has: ${HAS_LABEL[k].en}`))),
-    ...s.tags.map(k=>k[0]==='-'?t(l(`排除：${tagLabel(k).zh}`,`Excluding: ${tagLabel(k).en}`)):t(tagLabel(k))),
-    ...(['min','max'] as const).flatMap(b => Object.entries(s[b]).map(([k,v]) =>
-      t(metricByKey[k as MetricKey].short) + (b==='min'?' ≥ ':' ≤ ') + v))
-  ].filter(Boolean)
+  const without = <T,>(list:T[],x:T) => list.filter(y=>y!==x)
+  const on = (label:string|false,patch:Partial<State>) => label ? [{label,patch}] : []
+  return [...on(s.q.trim(),{q:''}), ...on(s.upTo !== 'any' && t(years[s.upTo]),{upTo:'any'}),
+    ...compactAreas(s.areas).flatMap(a=>on(t({...AREA_LABEL,...DISTRICT_LABEL}[a]),{areas:s.areas.filter(d=>d!==a && !DISTRICTS_OF[a as Area]?.includes(d))})),
+    ...s.authority.flatMap(a=>on(t(AUTHORITY_LABEL[a]),{authority:without(s.authority,a)})), ...s.gender.flatMap(g=>on(t(GENDER_LABEL[g]),{gender:without(s.gender,g)})),
+    ...on(s.zone !== 'any' && t(l(`学区：${zone[s.zone].zh}`,`Enrolment zone: ${zone[s.zone].en}`)),{zone:'any'}),
+    ...on(s.report !== 'any' && t(l(`ERO 报告：${report[s.report].zh}`,`ERO report: ${report[s.report].en}`)),{report:'any'}), ...on(s.noDonations && t(donations),{noDonations:false}),
+    ...s.has.flatMap(k=>on(t(l(`有${HAS_LABEL[k].zh}`,`Has: ${HAS_LABEL[k].en}`)),{has:without(s.has,k)})),
+    ...s.tags.flatMap(k=>on(k[0]==='-'?t(l(`排除：${tagLabel(k).zh}`,`Excluding: ${tagLabel(k).en}`)):t(tagLabel(k)),{tags:without(s.tags,k)})),
+    ...(['min','max'] as const).flatMap(b => Object.entries(s[b]).flatMap(([k,v]) =>
+      on(t(metricByKey[k as MetricKey].short) + (b==='min'?' ≥ ':' ≤ ') + (metricByKey[k as MetricKey].group==='basics'?t(BAND_LABEL[v as Band]):v),{[b]:Object.fromEntries(Object.entries(s[b]).filter(([x])=>x!==k))})))
+  ]
 }
 
 const select = 'min-h-10 max-w-full rounded-lg border border-line bg-surface px-2'
@@ -97,11 +101,13 @@ export function FilterPanel({state:s,set}:ViewProps) {
     {areas}
     {choices('authority',l('性质','Authority'),AUTHORITY_LABEL)}
     {(s.level==='secondary'||s.level==='intermediate') && choices('gender',l('性别','Gender'),GENDER_LABEL)}
-    <label className="flex items-center justify-between">{t(l('招生分区','Enrolment zone'))}
+    <div><label className="flex items-center justify-between">{t(l('学区','Enrolment zone'))}
       <select className={select} value={s.zone} onChange={e=>set({zone:e.target.value as State['zone']})}>
         {Object.entries(zone).map(([k,v])=><option key={k} value={k}>{t(v)}</option>)}
       </select>
     </label>
+      <details className="text-xs leading-5 text-muted"><summary className="py-2">{t(l('学区对入学有什么影响','How zones affect enrolment'))}</summary>{t(ZONE_RULE)} <button className="min-h-8 text-sea underline underline-offset-2" onClick={()=>set({view:'map'})}>{t(l('在地图上查住址','Check an address on the map'))}</button> · <a className="text-sea underline underline-offset-2" href={ZONE_URL} target="_blank" rel="noreferrer">{t(l('教育部说明','Ministry guidance'))}</a></details>
+    </div>
     <label className="flex items-center justify-between gap-2"><span className="shrink-0">{t(l('ERO 报告','ERO report'))}</span>
       <select className={select+' min-w-0'} value={s.report} onChange={e=>set({report:e.target.value as State['report']})}>
         {Object.entries(report).map(([k,v])=><option key={k} value={k}>{t(v)}</option>)}

@@ -2,7 +2,7 @@ import {useState} from 'react'
 import {schoolById,schools} from '../lib/data'
 import {l,useI18n} from '../lib/i18n'
 import {LEVELS,LEVEL_LABEL,concerns,inLevel,levelOf,metricsFor,metricByKey,smallCohort} from '../lib/metrics'
-import {MAX_COMPARE} from '../lib/query'
+import {matchesText,MAX_COMPARE} from '../lib/query'
 import type {School} from '../lib/types'
 import {LowBadge,SERIES,type ViewProps} from './shared'
 import {Evidence,Tags} from './charts/Evidence'
@@ -59,7 +59,7 @@ export default function CompareView({state,set,toggleCompare}:ViewProps){
       <summary className="py-3 font-medium text-sea">{t(l('添加学校（最多四所）','Add schools (up to four)'))}</summary>
       <input type="search" value={q} onChange={e=>search(e.target.value)} aria-label={t(l('搜索学校','Search schools'))} placeholder={t(l('校名或街区','School or suburb'))} className="min-h-10 w-full rounded-lg bg-surface px-3"/>
       <div className="max-h-56 overflow-auto">{LEVELS.map(k=>{
-        const matches=visible.filter(s=>levelOf(s)===k&&!list.includes(s)&&(s.name+' '+s.suburb).toLowerCase().includes(q.trim().toLowerCase()))
+        const matches=visible.filter(s=>levelOf(s)===k&&!list.includes(s)&&matchesText(s,q))
         return matches.length>0 && <div key={k}><h3 className="py-2 font-semibold">{t(LEVEL_LABEL[k])}</h3>{matches.map(s=><button key={s.id} className="min-h-10 px-2 text-left hover:bg-sea-soft" onClick={()=>{toggleCompare(s.id);search('')}}>+ {s.name} <LowBadge school={s}/></button>)}</div>
       })}</div>
     </details>}

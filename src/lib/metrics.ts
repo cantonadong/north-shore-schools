@@ -1,7 +1,7 @@
 // 所有指标、标签与评分口径。UI 只从这里取，不自行计算。
 import { schools } from './data'
 import { type L, type Lang, l } from './i18n'
-import type { Area, AttainmentKey, Band, BandKey, ClubKind, Cost, CostItem, CostPer, District, EroKey, EroLevel, FacilityKey, Feedback, Level, NzqaKey, School, Stage, SummaryKey, ThemeKey, UniformKind } from './types'
+import type { Area, AttainmentKey, Band, BandKey, ClubKind, CostCore, CostItem, CostPer, District, EroKey, EroLevel, FacilityKey, Feedback, Level, NzqaKey, School, Stage, SummaryKey, ThemeKey, UniformKind } from './types'
 
 export const LEVEL_LABEL: Record<Level, L> = { primary: l('小学', 'Primary'), intermediate: l('初中', 'Intermediate'), secondary: l('高中', 'Secondary'), specialist: l('特教', 'Specialist') }
 export const levelOf = (s: School): Level => (s.stage === 'composite' ? 'secondary' : s.stage)
@@ -139,7 +139,6 @@ export function concerns(s: School): L[] {
   return out
 }
 
-/** 最近一次 7 月人数相对五年前的变化（%）。基数不足 50 人时百分比没有意义 */
 /** 巡回辅导老师（RTLB）服务的牵头学校：编制里可能有服务整片区域的老师，算师生比会虚低。名单见教育部 Find an RTLB service */
 export const RTLB_LEAD = new Set([1194, 1223])
 /** 每位全职教师对应多少学生：最新教师数据那一年的 FTTE，配同一年 7 月的人数 */
@@ -148,6 +147,7 @@ export const perTeacher = (s: School) => {
   const roll = s.rolls.find((r) => r.year === x?.year)?.value
   return x?.ftte && roll && !RTLB_LEAD.has(s.id) ? roll / x.ftte : null
 }
+/** 最近一次 7 月人数相对五年前的变化（%）。基数不足 50 人时百分比没有意义 */
 export const rollGrowth = (s: School) => {
   const now = s.rolls.at(-1)
   const then = now && s.rolls.find((p) => p.year === now.year - 5)
@@ -174,8 +174,8 @@ export const LUNCH_LABEL = { free: l('学校免费供餐', 'Free school lunches'
 export const CARE_LABEL = { before: l('课前托管', 'Before school'), after: l('课后托管', 'After school'), holiday: l('假期托管', 'Holidays') } as const
 export const UNIFORM_LABEL = { yes: l('有统一校服', 'Uniform required'), no: l('没有校服', 'No uniform'), hat: l('只统一帽子', 'Hat only') } as const
 /** 折算成每年；只折算按年和按学期（每年四个学期）的 */
-const perYear = (c: Cost) => (c.amount === null || (c.per !== 'year' && c.per !== 'term') ? null : c.amount * (c.per === 'term' ? 4 : 1))
-const yearly = (s: School, item: CostItem, pick: (list: Cost[]) => Cost[] = (x) => x) => {
+const perYear = (c: CostCore) => (c.amount === null || (c.per !== 'year' && c.per !== 'term') ? null : c.amount * (c.per === 'term' ? 4 : 1))
+const yearly = (s: School, item: CostItem, pick: (list: CostCore[]) => CostCore[] = (x) => x) => {
   const v = pick(s.profile?.costs.filter((c) => c.item === item) ?? []).map(perYear).filter((x): x is number => x !== null)
   return v.length ? Math.max(...v) : null
 }
@@ -183,7 +183,7 @@ const yearly = (s: School, item: CostItem, pick: (list: Cost[]) => Cost[] = (x) 
 /** 一个孩子一年要给学校多少：普通公立是捐款；特色公立除了捐款还有必交的校产费等，只认学校写明的全年总额，免得只看一项显得便宜 */
 export const schoolPays = (s: School) =>
   // 参加政府捐款替代计划的学校不能向家长要捐款（学校营地除外），是真正的 0
-  s.donations.startsWith('Donations should not') ? 0 : yearly(s, s.authority === 'integrated' ? 'total' : 'donation', (x) => x.filter((c) => c.basis === 'child'))
+  s.donations.startsWith('Donations should not') ? 0 : yearly(s, s.authority === 'integrated' ? 'total' : 'donation', (x) => x.filter((c) => c.basis !== 'family'))
 export const UNIFORM_KIND_LABEL: Record<UniformKind, L> = {
   shortTop: l('短袖上衣', 'Short-sleeve top'), longTop: l('长袖上衣', 'Long-sleeve top'), shorts: l('短裤', 'Shorts'), skort: l('裙裤', 'Skort or culottes'), skirt: l('裙子', 'Skirt'), dress: l('连衣裙', 'Dress'), trousers: l('长裤', 'Trousers'),
   warm: l('保暖上衣', 'Warm top'), jacket: l('外套', 'Jacket'), blazer: l('西装外套', 'Blazer'), hat: l('帽子', 'Hat'), socks: l('袜子', 'Socks or tights'), sport: l('运动服', 'Sports kit'), other: l('其他', 'Other'),
@@ -195,6 +195,9 @@ export const uniformSet = (s: School) => {
   const set = [cheapest('shortTop'), cheapest('shorts', 'skort', 'skirt'), cheapest('warm')]
   return set.every((x) => x !== undefined) ? set : null
 }
+/** 学区规则。来源：教育部 School zones and enrolment schemes（2026-08-19 更新） */
+export const ZONE_RULE = l('有学区：住在学区内保证有位；住在学区外要申请，有空位才收，人多时抽签。没有学区：不按住址限制。特色公立学校（多为教会学校）的录取规则由学校定。', 'With a zone: a place is guaranteed if you live in it. Outside it you apply for any spare places, by ballot if needed. Without a zone: no limit by address. State integrated schools set their own rules.')
+export const ZONE_URL = 'https://www.education.govt.nz/parents-and-caregivers/schools-year-0-13/starting-school/school-zones-and-enrolment-schemes'
 /** 可以按“官网写明有”筛选的项目 */
 export type HasKey = 'pool' | 'gym' | 'lunch' | 'afterCare'
 export const HAS_LABEL: Record<HasKey, L> = { pool: l('泳池', 'Pool'), gym: l('体育馆', 'Gym'), lunch: l('可以订或买午餐', 'Lunch to order or buy'), afterCare: l('课后托管', 'After-school care') }
@@ -311,7 +314,7 @@ export interface Metric {
   hint: L
 }
 const pct = (v: number) => `${v.toFixed(1)}%`
-const dollars = (v: number) => `$${v.toLocaleString('en-NZ')}`
+const dollars = (v: number) => `$${v.toLocaleString('en-NZ', { minimumFractionDigits: Number.isInteger(v) ? 0 : 2 })}`
 const pp = (v: number) => `${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v).toFixed(1)}`
 const JUNIOR: Level[] = ['primary', 'intermediate']
 const EC = l('来源：教育部 Education Counts。', 'Source: Education Counts.')
@@ -355,7 +358,7 @@ export const METRICS: Metric[] = [
   { key: 'teachers', label: l('教师人数', 'Teachers'), short: l('教师', 'Teachers'), group: 'context', levels: [], better: 0, scale: null, get: (s) => s.teachers.at(-1)?.head ?? null, format: (v) => String(v), hint: l('在职教师人头数，含兼职，不含临时代课。来源：教育部。', 'Number of teachers employed, including part-time, excluding day relief. Source: Ministry of Education.') },
   { key: 'perTeacher', label: l('每位老师对应学生数', 'Students per teacher'), short: l('生师比', 'Per teacher'), group: 'context', levels: ['primary', 'intermediate', 'secondary'], better: 0, scale: null, get: perTeacher, format: (v) => v.toFixed(1), hint: l('在校人数除以折合全职的教师人数，两者取同一年。越小，老师相对越充足。这不是班级人数：不是每位老师都带班。高中分科教学，数字通常比小学低，宜在同类学校之间比较。区域巡回辅导老师的牵头学校不计算。', 'Roll divided by full-time-equivalent teachers in the same year. Lower means more teachers per student. This is not class size, because not every teacher takes a class. Secondary schools teach by subject and usually have lower figures, so compare similar schools. Not calculated for lead schools of the regional learning and behaviour service.') },
   { key: 'landPer', label: l('人均校园面积', 'Campus area per student'), short: l('人均面积', 'Area each'), group: 'context', levels: [], better: 0, scale: null, get: (s) => (s.campus && s.roll ? (s.campus.hectares * 1e4) / s.roll : null), format: (v) => `${Math.round(v)} m²`, hint: l('校园占地（含操场和建筑）除以在校人数。边界来自 OpenStreetMap，由志愿者绘制，只作大致比较。', 'Site area, including fields and buildings, divided by roll. Boundaries are drawn by OpenStreetMap volunteers, so treat this as approximate.') },
-  { key: 'donation', label: l('一个孩子一年交给学校的钱', 'Paid to the school per child per year'), short: l('一年交费', 'Yearly cost'), group: 'context', levels: ['primary', 'intermediate', 'secondary'], better: 0, scale: null, get: schoolPays, format: dollars, hint: l('来自学校官网；各年级不同时取最高的，不含校服、文具和营地。普通公立学校只有捐款，自愿交。特色公立学校还有必交的校产费，所以只用学校写明的全年总额。参加政府捐款替代计划的学校不能要捐款，记 0。只按家庭收取或没有公布的显示“–”。', 'From the school website; the highest if year levels differ. Excludes uniform, stationery and camps. Ordinary state schools only ask for a voluntary donation. State integrated schools also charge compulsory attendance dues, so only their stated yearly total is used. Schools in the government donations scheme may not ask, so they show 0. Schools that charge per family or publish no figure show “–”.') },
+  { key: 'donation', label: l('一个孩子一年交给学校的钱', 'Paid to the school per child per year'), short: l('一年交费', 'Yearly cost'), group: 'context', levels: ['primary', 'intermediate', 'secondary'], better: 0, scale: null, get: schoolPays, format: dollars, hint: l('来自学校官网；各年级不同时取最高的，不含校服、文具和营地。普通公立学校只有捐款，自愿交。特色公立学校还有必交的校产费，所以只用学校写明的全年总额。参加政府捐款替代计划的学校不能要捐款，记 0。学校没写明按孩子还是按家庭收的，按一个孩子计。只按家庭收取或没有公布的显示“–”。', 'From the school website; the highest if year levels differ. Excludes uniform, stationery and camps. Ordinary state schools only ask for a voluntary donation. State integrated schools also charge compulsory attendance dues, so only their stated yearly total is used. Schools in the government donations scheme may not ask, so they show 0. If a school does not say whether the amount is per child or per family, it is counted for one child. Schools that charge per family or publish no figure show “–”.') },
   { key: 'uniformSet', label: l('校服基本三件', 'Basic uniform, three items'), short: l('校服三件', 'Uniform'), group: 'context', levels: ['primary', 'intermediate', 'secondary'], better: 0, scale: null, get: (s) => uniformSet(s)?.reduce((a, x) => a + x.price, 0) ?? null, format: dollars, hint: l('短袖上衣、下装（短裤、裙裤或裙子）和保暖上衣各一件，按学校校服网店的最低标价相加，方便各校对比。实际通常要多买几件换洗，还有帽子、鞋袜和运动服，花费会更高。网店没有公开标价，或三件不全的，显示“–”。', 'One short-sleeve top, one bottom (shorts, skort or skirt) and one warm top, at the lowest listed price in the school’s uniform shop, so schools can be compared. You will usually need spares, plus a hat, shoes, socks and sports kit, so expect to spend more. Shown as “–” if the shop lists no prices or lacks one of the three.') },
   { key: 'intlPct', label: l('国际生占比', 'International students'), short: l('国际生', 'Intl'), group: 'context', levels: [], better: 0, scale: null, get: (s) => (s.roll && s.international !== null ? (100 * s.international) / s.roll : null), format: pct, hint: l('国际付费学生占在校人数的比例。', 'International fee-paying students as a share of the roll.') },
 ]

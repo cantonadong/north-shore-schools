@@ -1,11 +1,12 @@
-import { lazy, Suspense, useEffect, useRef, useState } from 'react'
-import { Moon, Sun, Link2, Info, SlidersHorizontal, Waves } from 'lucide-react'
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
+import { Moon, Sun, Link2, Info, SlidersHorizontal, Waves, X } from 'lucide-react'
 import { dataset, schools, schoolById } from './lib/data'
+import { loadDetails } from './lib/details'
 import { l, useI18n } from './lib/i18n'
 import { LEVELS, LEVEL_LABEL, LEVEL_YEARS, concerns, inLevel, metricsFor } from './lib/metrics'
-import { filterSchools, fromQuery, MAX_COMPARE, rankSchools, switchLevel, toQuery, type State, type View } from './lib/query'
+import { filterSchools, fromQuery, matchesText, MAX_COMPARE, rankSchools, switchLevel, toQuery, type State, type View } from './lib/query'
 import { AboutDialog } from './components/AboutDialog'
-import { activeFilters, FilterPanel } from './components/FilterPanel'
+import { activeFilters, clearFilters, FilterPanel } from './components/FilterPanel'
 import { CompareTray } from './components/CompareTray'
 import { RankView } from './components/RankView'
 import { SchoolDrawer } from './components/SchoolDrawer'
@@ -27,6 +28,14 @@ function readState() {
   return s
 }
 
+function hrefOf(state:State,lang:string) {
+  const params = new URLSearchParams(toQuery(state))
+  if (lang==='en') params.set('lang',lang)
+  const url = new URL(location.href)
+  url.search = params.toString()
+  return url.href
+}
+
 export default function App() {
   const {t,lang,setLang} = useI18n()
   const [state,update] = useState(readState)
@@ -37,8 +46,12 @@ export default function App() {
   const sheet = useRef<HTMLDialogElement>(null)
   const about = useRef<HTMLDialogElement>(null)
   const previous = useRef(state)
+  /** 还没写进网址的改动 */
+  const pending = useRef<string|null>(null)
+  const [sheetOpen,openSheet] = useState(false)
   useEffect(()=>{
     const pop = ()=>{
+      pending.current = null
       previous.current = readState()
       update(previous.current)
       setLang(new URLSearchParams(location.search).get('lang')==='en'?'en':'zh')
@@ -51,13 +64,24 @@ export default function App() {
   useEffect(()=>{
     const old = previous.current
     const push = old.view!==view || old.level!==level || (open && old.open!==open)
-    const params = new URLSearchParams(toQuery(state))
-    if (lang==='en') params.set('lang',lang)
-    const url = new URL(location.href)
-    url.search = params.toString()
-    history[push?'pushState':'replaceState'](null,'',url)
+    const url = hrefOf(state,lang)
     previous.current = state
+    // 拖滑块、打字时合并写入：浏览器限制改写网址的频率，Safari 超限会报错
+    if (push) {
+      if (pending.current) history.replaceState(null,'',pending.current)
+      pending.current = null
+      history.pushState(null,'',url)
+      return
+    }
+    pending.current = url
+    const timer = setTimeout(()=>{history.replaceState(null,'',url); pending.current = null},250)
+    return ()=>clearTimeout(timer)
   },[state,lang,view,level,open])
+  useEffect(()=>{
+    // 首屏空闲后再读详情数据，打开学校时基本不用等
+    const timer = setTimeout(()=>loadDetails().catch(()=>{}),1500)
+    return ()=>clearTimeout(timer)
+  },[])
   useEffect(()=>{
     const media = matchMedia('(prefers-color-scheme: dark)')
     const sync = ()=>{
@@ -86,7 +110,12 @@ export default function App() {
     else set({compare:[...compare,id]})
   }
   const props = {state,set,toggleCompare}
-  const rows = rankSchools(filterSchools(schools,state),state)
+  // 打开详情、加入对比不影响名单，不用重算
+  const deps = [state.q,level,state.upTo,state.areas,state.authority,state.gender,state.zone,state.report,state.noDonations,state.showLow,state.tags,state.has,state.min,state.max,state.sort,state.dir,state.weights]
+  const rows = useMemo(()=>rankSchools(filterSchools(schools,state),state),deps)
+  const active = activeFilters(state,t)
+  /** 搜得到、但不在当前名单里的学校：在别的学段，或被筛掉了 */
+  const elsewhere = state.q.trim() ? schools.filter(s=>matchesText(s,state.q) && !rows.some(r=>r.school===s)).slice(0,8) : []
   const low = filterSchools(schools,{...state,showLow:true}).filter(s=>concerns(s).length).length
   const tabs = {rank:l('排名','Ranking'),map:l('地图','Map'),scatter:l('背景与成绩','Context & results'),compare:l(`对比 (${compare.length})`,`Compare (${compare.length})`)}
   const copy = t(copied?l('已复制','Copied'):l('复制链接','Copy link'))
@@ -108,8 +137,8 @@ export default function App() {
           setDark(!dark)
         }}>{dark?<Sun size={18}/>:<Moon size={18}/>}</button>
         <button className={controls} title={copy} aria-label={copy} onClick={async()=>{
-          try { await navigator.clipboard.writeText(location.href); feedback(true) }
-          catch { window.prompt(copy,location.href) }
+          try { await navigator.clipboard.writeText(hrefOf(state,lang)); feedback(true) }
+          catch { window.prompt(copy,hrefOf(state,lang)) }
         }}><Link2 size={18}/><span role="status" className={copied?'':'hidden sm:inline'}>{copy}</span></button>
         <button className={controls} title={info} aria-label={info} onClick={()=>about.current?.showModal()}><Info size={18}/><span className="hidden sm:inline">{info}</span></button>
       </div>
@@ -126,7 +155,7 @@ export default function App() {
         {(Object.keys(tabs) as View[]).map(k=><button key={k} aria-pressed={view===k} onClick={()=>set({view:k})} onPointerEnter={()=>preload(k)} onFocus={()=>preload(k)}
           className="flex-1 border-b-2 border-transparent px-1 text-muted aria-pressed:border-sea aria-pressed:font-semibold aria-pressed:text-sea md:flex-auto md:px-6">{t(tabs[k])}</button>)}
       </nav>
-      {view!=='compare' && <button className={controls+' bg-surface lg:hidden'} onClick={()=>sheet.current?.showModal()}><SlidersHorizontal size={16}/>{filters} ({activeFilters(state,t).length})</button>}
+      {view!=='compare' && <button className={controls+' bg-surface lg:hidden'} onClick={()=>{openSheet(true);sheet.current?.showModal()}}><SlidersHorizontal size={16}/>{filters} ({active.length})</button>}
     </div>
     <div className={view==='compare'?'':'lg:grid lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-5'}>
       {view!=='compare' && <aside className="sticky top-3 hidden max-h-[calc(100dvh-1.5rem)] overflow-auto lg:block"><FilterPanel {...props}/></aside>}
@@ -135,16 +164,24 @@ export default function App() {
           <p>{t(state.showLow?l(`正在显示 ${low} 所不推荐的学校`,`Showing ${low} not recommended`):l(`已隐藏 ${low} 所不推荐的学校`,`${low} not recommended, hidden`))} <span className="text-xs text-muted">{t(l('依据官方数据：读写数、NCEA 或 ERO 评级偏低','Based on official data: low reading, writing and maths, NCEA or ERO results'))}</span></p>
           <button className="min-h-10 font-semibold text-sea underline underline-offset-4" onClick={()=>set({showLow:!state.showLow})}>{t(state.showLow?l('隐藏','Hide'):l('显示','Show'))}</button>
         </div>}
+        {view!=='compare' && active.length>0 && <div className="mb-3 flex flex-wrap items-center gap-2">
+          {active.map(f=><button key={f.label} aria-label={t(l(`去掉筛选：${f.label}`,`Remove filter: ${f.label}`))} onClick={()=>set(f.patch)} className="inline-flex min-h-9 items-center gap-1.5 rounded-lg bg-sea-soft px-3 text-sea">{f.label}<X size={14} aria-hidden/></button>)}
+          {active.length>1 && <button className="min-h-9 px-2 text-sea underline underline-offset-4" onClick={()=>set(clearFilters)}>{t(l('清除全部','Clear all'))}</button>}
+        </div>}
+        {view!=='compare' && elsewhere.length>0 && <div className="mb-3 rounded-xl bg-surface px-4 py-3">
+          <p className="text-muted">{t(l('也符合搜索，但在其他学段或被筛掉了：','Also match your search, but are in another level or filtered out:'))}</p>
+          <div className="flex flex-wrap gap-x-4">{elsewhere.map(s=><button key={s.id} className="min-h-10 text-left font-medium text-sea underline underline-offset-2" onClick={()=>set({open:s.id})}>{s.name}</button>)}</div>
+        </div>}
         <Suspense fallback={<p>{t(l('加载中…','Loading…'))}</p>}>
           {view==='rank'?<RankView {...props} rows={rows}/>:view==='map'?<MapView {...props} rows={rows}/>:view==='scatter'?<ScatterView {...props} rows={rows}/>:<CompareView {...props}/>}
         </Suspense>
       </main>
     </div>
-    <dialog ref={sheet} aria-label={filters} className="m-0 h-dvh max-h-dvh w-96 max-w-full bg-surface text-ink">
+    <dialog ref={sheet} aria-label={filters} onClose={()=>openSheet(false)} className="m-0 h-dvh max-h-dvh w-96 max-w-full bg-surface text-ink">
       <form method="dialog" className="sticky top-0 z-10 flex items-center justify-between border-b border-line bg-surface px-4 py-2">
         <strong>{filters}</strong><button className={controls+' text-sea'}>{t(l(`查看 ${rows.length} 所学校`,`Show schools (${rows.length})`))}</button>
       </form>
-      <FilterPanel {...props}/>
+      {sheetOpen && <FilterPanel {...props}/>}
     </dialog>
     <CompareTray {...props} full={full}/>
     <AboutDialog ref={about}/>

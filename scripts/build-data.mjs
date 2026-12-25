@@ -148,10 +148,21 @@ function shopOf(id) {
   const items = x.items.filter((i) => !SKIP_ITEM.test(i.name)).map((i) => ({ kind: UNIFORM_KINDS.find(([, re]) => re.test(i.name))?.[0] ?? 'other', name: i.name, price: i.price }))
   return { shop: x.shop, url: x.url, retrieved: uniforms.retrieved, items }
 }
-/** 目录里登记的网址打不开（证书只对不带 www 的地址有效），换成能打开的 */
-const SITE_FIX = { 'www.forresthill.school.nz': 'https://forresthill.school.nz' }
-const website = (u) => SITE_FIX[u?.replace(/^https?:\/\/|\/$/g, '')] ?? (!u ? null : /^https?:\/\//.test(u) ? u : `http://${u}`)
+/** 目录里登记的网址打不开（证书只对不带 www 的地址有效，或已搬家），换成能打开的 */
+const SITE_FIX = { 'www.forresthill.school.nz': 'https://forresthill.school.nz', 'www.hobsonvillepoint.school.nz': 'https://sites.google.com/hobsonvillepoint.school.nz/hps' }
+/** 目录多写成 http；2026-12-25 逐所试过，其余学校都支持 https */
+const website = (u) => SITE_FIX[u?.replace(/^https?:\/\/|\/$/g, '')] ?? (u ? u.replace(/^(?:https?:\/\/)?/, 'https://') : null)
 
+/** 首屏只带筛选和排名要用的字段；原文、来源和商品名放 details.json，打开详情或对比时才读 */
+const details = {}
+function core(id) {
+  const p = withOfficial(id), shop = shopOf(id)
+  details[id] = { profile: p, uniformShop: shop }
+  return {
+    profile: { costs: p.costs.map((c) => ({ item: c.item, amount: c.amount, per: c.per, basis: c.basis })), lunch: p.lunch.map((x) => ({ kind: x.kind })), facilities: p.facilities.map((x) => ({ key: x.key })), care: p.care.map((x) => ({ kind: x.kind })) },
+    uniformShop: shop && { items: shop.items.map((x) => ({ kind: x.kind, price: x.price })) },
+  }
+}
 const schools = directory.records.map((r) => {
   const e = ero.schools[r.School_Id]
   const n = e?.ratings ? Object.keys(e.ratings).length : 0
@@ -179,7 +190,7 @@ const schools = directory.records.map((r) => {
     principal: r.Contact1_Name, phone: r.Telephone, email: r.Email, website: website(r.URL),
     opened: r.DateSchoolOpened?.slice(0, 4) ?? null,
     attainment: byId[r.School_Id] ?? null,
-    profile: withOfficial(r.School_Id), uniformShop: shopOf(r.School_Id),
+    ...core(r.School_Id),
     nzqa: nzqa.schools[r.School_Id] ?? null, campus: campus.schools[r.School_Id] ?? null, teachers: teachers.schools[r.School_Id] ?? [],
     bands: bands[r.School_Id] ?? null,
     // 有新报告但档位还没人工提取：界面要说"待整理"，不能说"报告没写"
@@ -201,6 +212,7 @@ const noRolls = schools.filter((s) => !s.rolls.length)
 if (noRolls.length) console.warn(`待办：没有历年人数的学校 ${noRolls.map((s) => s.id).join(', ')}（见 UPDATE.md 第 9 步）`)
 const c = (f) => schools.filter(f).length
 console.log(`输出 ${schools.length} 所：ERO 评级 ${c((s) => s.ero?.ratings)}，ERO 问答 ${c((s) => s.ero?.summary)}，ERO 达标档位 ${c((s) => s.bands?.reading?.band)}，NCEA ${c((s) => s.attainment)}，网友反馈 ${c((s) => s.feedback)}（${feedbackFile.records.length} 条）`)
+await writeJson(path('src/data/details.json'), details)
 await writeJson(path('src/data/reviews.json'), reviews)
 if (untold.length) console.warn(`待办：${untold.length} 条评价还没有双语正文（见 UPDATE.md 第 10 步）`)
 if (oldGists.length) console.warn(`待办：网友反馈概括已过期 ${oldGists.join(', ')}（见 UPDATE.md 第 10 步）`)

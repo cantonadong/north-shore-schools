@@ -1,8 +1,9 @@
 import { expect, test } from 'vitest'
-import type { ThemeKey } from './types'
+import details from '../data/details.json'
+import type { Details, ThemeKey } from './types'
 import { schoolById, schools } from './data'
 import { basicsMean, concerns, eqiFit, eroBoth, eroMean, eroOld, latest, LEVELS, metricByKey, pointsOf, inLevel, isSerious, levelOf, mixedOf, PRESETS, recency, reportKind, rollGrowth, scoreOf, SERIOUS, SHARED_KEYS, sharedLevel, tagsOf, voice, VOICE_MEAN, vsExpected, WEIGHT_KEYS } from './metrics'
-import { defaults, filterSchools, fromQuery, rankSchools, type State, switchLevel, toQuery } from './query'
+import { defaults, filterSchools, fromQuery, matchesText, rankSchools, type State, switchLevel, toQuery } from './query'
 import { compactAreas, DISTRICT_KEYS, DISTRICTS_OF } from './metrics'
 import { inZone, zoneById, zones } from './zones'
 
@@ -70,6 +71,21 @@ test('小样本学校（TKKM）与缺数据学校没有名次，且排最后', (
   const firstNull = rows.findIndex((r) => r.rank === null)
   expect(rows.slice(firstNull).every((r) => r.rank === null)).toBe(true)
   expect(rankSchools(schools, { ...at('secondary'), sort: 'l3', dir: 'asc' })[0].rank).toBe(1)
+})
+test('搜索：忽略撇号、长音和词序', () => {
+  expect(matchesText(by(1492), 'st johns')).toBe(true)
+  expect(matchesText(by(28), 'college rangitoto')).toBe(true)
+  expect(matchesText(by(28), 'rangitoto primary')).toBe(false)
+  expect(filterSchools(schools, at('primary', { q: ' ' })).length).toBe(filterSchools(schools, at('primary')).length)
+})
+test('首屏数据不带原文；详情数据每校都有且一致', () => {
+  for (const s of schools) {
+    const d = (details as unknown as Record<string, Details>)[s.id]
+    expect(JSON.stringify(s.profile), s.name).not.toContain('quote')
+    expect(d.profile.costs.map((c) => c.amount), s.name).toEqual(s.profile!.costs.map((c) => c.amount))
+    expect(d.uniformShop?.items.map((x) => x.price), s.name).toEqual(s.uniformShop?.items.map((x) => x.price))
+    expect(s.website, s.name).toMatch(/^https:/)
+  }
 })
 test('综合分：不随筛选变化；在 0–100 内；无 ERO 评估报告的小学不给分', () => {
   const score = (list: typeof schools) => rankSchools(list, at('secondary')).find((r) => r.school.id === 28)!.score.value

@@ -132,6 +132,8 @@ export default function MapView({ rows, state, set }: ViewProps & { rows: Row[] 
     // 给左上角的说明面板留位置：宽屏让左边，窄屏让上边
     const wide = host.current!.clientWidth>800
     map.current!.fitBounds(box,{padding:{top:wide?70:230,left:wide?350:30,right:30,bottom:wide?50:80},maxZoom:z?22:14,duration:0})
+    // 手机上地图在页面下方，先滚到眼前
+    if (!wide) host.current!.scrollIntoView({block:'start'})
     // 圈出这所学校；被筛选隐藏时也能看到位置
     const ring = document.createElement('span')
     ring.className = 'pointer-events-none size-10 rounded-full border-4 border-accent'
@@ -154,7 +156,7 @@ export default function MapView({ rows, state, set }: ViewProps & { rows: Row[] 
     </div>
     <section aria-live="polite" className="max-h-80 max-w-sm space-y-1 overflow-auto rounded-xl bg-surface p-3">
       {one && <div className="flex items-start justify-between gap-3">
-        <p className="py-2"><strong>{one.name}</strong> {zoneById.has(one.id)?t(l('的学区','enrolment zone')):!one.zoned?t(l('没有学区，不按住址限制招生。','has no enrolment zone, so home address does not limit enrolment.')):t(l('有学区，但官方文件没有给出边界，请看学校网站。','has a zone, but the official file has no boundary. Check the school website.'))} <span className="text-muted">{later(zoneById.get(one.id))}</span></p>
+        <p className="py-2"><strong>{one.name}</strong> {zoneById.has(one.id)?t(l('的学区','enrolment zone')):!one.zoned?t(one.authority==='integrated'?l('没有学区，录取规则由学校定，请看学校网站。','has no enrolment zone and sets its own entry rules. Check the school website.'):l('没有学区，不按住址限制招生。','has no enrolment zone, so home address does not limit enrolment.')):t(l('有学区，但官方文件没有给出边界，请看学校网站。','has a zone, but the official file has no boundary. Check the school website.'))} <span className="text-muted">{later(zoneById.get(one.id))}</span></p>
         <button className={clear} onClick={()=>set({zoneOf:null})}>{t(l('清除','Clear'))}</button>
       </div>}
       {!pin ? <>
