@@ -1,10 +1,11 @@
 // 收集网友反馈的原始帖子：node scripts/collect-feedback.mjs xhs|reddit
-// 在用户自己的 CentBrowser（已登录，以 --remote-debugging-port=9222 运行）里单开几个窗口并行，只读，不点赞、不评论。
+// 小红书用 tools/reader 无头单页读取（2026-12-25 试过 3 页并行，马上出现“安全限制”，不要并行），只借用 9222 端口上已登录 CentBrowser 的登录状态；Reddit 仍在用户窗口里读。只读，不点赞、不评论。
 // 不加载图片和视频，内容出现就读；每读一页都存盘，可随时中断续跑，出错的学校下次重试。
-// 遇到验证、限流或封锁立即停止并提示用户处理。不要改成无头浏览器：Reddit 会直接拒绝（2026-12-25 试过），伪装属于绕过，不做。
+// 遇到验证、限流或封锁立即停止并提示用户处理。Reddit 不要改成无头：它会直接拒绝（2026-12-25 试过），伪装属于绕过，不做。
 // 原文只放在 data/cache/（不进仓库），归类后按 docs/codex/11-feedback-tag.md 汇总到 data/manual/feedback.json。
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import puppeteer from 'puppeteer-core'
+import { openReader } from '../tools/reader/index.mjs'
 import { path } from './config.mjs'
 
 const site = process.argv[2]
@@ -12,7 +13,7 @@ const SITES = {
   xhs: {
     // 综合话题：小学常在这类帖子里被一起提到
     topics: ['奥克兰北岸小学', '奥克兰北岸 公立小学 推荐', '北岸小学 怎么选', '奥克兰北岸 初中 推荐', '奥克兰北岸 学区 选校', '奥克兰 天主教小学 北岸', 'Albany 小学 奥克兰', 'Takapuna 小学 奥克兰', 'Glenfield Birkenhead 小学', 'Orewa Silverdale 小学 奥克兰', 'Hobsonville 小学 奥克兰', '奥克兰北岸 插班 小学 体验'],
-    host: 'www.xiaohongshu.com', workers: 1, gap: [5000, 10000], ready: 'section.note-item',
+    host: 'www.xiaohongshu.com', headless: true, workers: 1, gap: [5000, 10000], ready: 'section.note-item',
     topicSearch: (q) => `https://www.xiaohongshu.com/search_result?keyword=${encodeURIComponent(q)}`,
     search: (n) => `https://www.xiaohongshu.com/search_result?keyword=${encodeURIComponent(n + ' 奥克兰')}`,
     links: () => [...document.querySelectorAll('section.note-item')].map((n) => ({ t: n.innerText.replace(/\s+/g, ' '), u: n.querySelector('a[href*="xsec_token"]')?.href })).filter((x) => x.u),
@@ -54,10 +55,63 @@ const core = (n) => n.replace(/ (High School|School|College|Primary School|Prima
 const wait = (ms) => new Promise((r) => setTimeout(r, ms))
 const pause = () => wait(S.gap[0] + Math.random() * (S.gap[1] - S.gap[0]))
 
-const browser = await puppeteer.connect({ browserURL: 'http://127.0.0.1:9222', defaultViewport: null, protocolTimeout: 60000, targetFilter: (t) => t.type() !== 'page' || t.url() === '' || t.url().startsWith('about:blank') || t.url().startsWith(`https://${S.host}/`) })
-const cdp = await browser.target().createCDPSession()
 const queue = [...S.topics.map((q) => ({ id: 't:' + q, name: q, topic: true })), ...schools].filter((s) => !db.done[s.id] || db.done[s.id].error)
 let halt = null
+function report() {
+  if (halt) console.log(site, halt.message)
+  save()
+  const v = Object.values(db.items)
+  console.log(site, halt ? '中途停止' : '全部完成', '学校', Object.keys(db.done).length, '帖子', v.length, '评论', v.reduce((a, x) => a + x.comments.length, 0), '不完整', v.filter((x) => x.incomplete).length, '空帖', v.filter((x) => !x.title && !x.body).length, '出错学校', Object.entries(db.done).filter(([, x]) => x.error).map(([k]) => k).join() || '无')
+  process.exit(halt ? 2 : 0)
+}
+const linksFor = (s, name, raw) => {
+  const seen = new Set()
+  const links = raw.filter((x) => !seen.has(S.key(x.u)) && seen.add(S.key(x.u)))
+  if (site === 'xhs' && !s.topic) links.sort((a, b) => Number(b.t.toLowerCase().includes(core(name))) - Number(a.t.toLowerCase().includes(core(name))))
+  return { found: links.length, pick: links.slice(0, s.topic ? 10 : S.limit((s.years?.[1] ?? 0) > 6)) }
+}
+if (S.headless) {
+  const reader = await openReader({ domains: [S.host.replace(/^www\./, '')], concurrency: S.workers, gapMs: S.gap })
+  // 页内函数要自包含：内容出现就读，最多等 ms 毫秒
+  const recipe = (ready, extract, ms) => ({
+    ready: new Function(`globalThis.__t ??= Date.now(); return !!(${ready})() || Date.now() - globalThis.__t > ${ms}`),
+    extract: new Function(`return { url: location.href, page: document.title, value: (${extract})() }`),
+  })
+  const read = async (url, rec) => {
+    const x = await reader.read(url, rec)
+    if (/\/(login|website-login|captcha|404)/.test(new URL(x.url).pathname) || /安全限制|安全验证|访问频繁|账号异常/.test(x.page)) throw Object.assign(new Error('需要用户处理，已停止：' + x.page + ' ' + new URL(x.url).pathname), { stop: true })
+    return x.value
+  }
+  const search = recipe(`() => document.querySelector(${JSON.stringify(S.ready)})`, S.links, 10000), post = recipe(S.postReady, S.post, 7000)
+  await Promise.all(Array.from({ length: S.workers }, async () => {
+    while (queue.length && !halt) {
+      const s = queue.shift(), name = s.name.replace(/ - Te Kura.*$/, '')
+      try {
+        const { found, pick } = linksFor(s, name, await read(s.topic ? S.topicSearch(name) : S.search(name), search))
+        let opened = 0
+        for (const x of pick) {
+          if (halt) return
+          const key = S.key(x.u)
+          if (db.items[key]) { if (!db.items[key].for.includes(s.id)) db.items[key].for.push(s.id); continue }
+          const slot = (db.items[key] = { pending: true, comments: [], for: [s.id] })
+          try {
+            const it = await read(x.u, post)
+            if (!it.title && !it.body) throw new Error('帖子没有内容')
+            db.items[key] = { ...it, for: slot.for, ...(it.declared > 0 && !it.comments.length ? { incomplete: true } : {}) }
+          } catch (e) { delete db.items[key]; throw e }
+          opened++; save()
+        }
+        db.done[s.id] = { found, opened }; save()
+      } catch (e) {
+        if (e.stop || e.name === 'BlockedError') { halt ??= e; return }
+        db.done[s.id] = { error: e.message.slice(0, 120) }; save()
+      }
+    }
+  }))
+  console.log(reader.stats()); await reader.close().catch(() => {}); report()
+}
+const browser = await puppeteer.connect({ browserURL: 'http://127.0.0.1:9222', defaultViewport: null, protocolTimeout: 60000, targetFilter: (t) => t.type() !== 'page' || t.url() === '' || t.url().startsWith('about:blank') || t.url().startsWith(`https://${S.host}/`) })
+const cdp = await browser.target().createCDPSession()
 async function worker() {
 // 单独开窗，避免后台标签页被降速
 const { targetId } = await cdp.send('Target.createTarget', { url: 'about:blank', newWindow: true, width: 1200, height: 900 })
@@ -76,11 +130,9 @@ try {
     try {
       await p.goto(s.topic ? S.topicSearch(name) : S.search(name), { waitUntil: 'domcontentloaded', timeout: 30000 })
       await p.waitForSelector(S.ready, { timeout: 10000 }).catch(() => {}); await wait(700); await check()
-      const seen = new Set()
-      const links = (await p.evaluate(S.links)).filter((x) => !seen.has(S.key(x.u)) && seen.add(S.key(x.u)))
-      if (site === 'xhs' && !s.topic) links.sort((a, b) => Number(b.t.toLowerCase().includes(core(name))) - Number(a.t.toLowerCase().includes(core(name))))
+      const { found, pick } = linksFor(s, name, await p.evaluate(S.links))
       let opened = 0
-      for (const x of links.slice(0, s.topic ? 10 : S.limit((s.years?.[1] ?? 0) > 6))) {
+      for (const x of pick) {
         const key = S.key(x.u)
         if (db.items[key]) { if (!db.items[key].for.includes(s.id)) db.items[key].for.push(s.id); continue }
         // 先占位，避免两个窗口同时读同一帖
@@ -96,16 +148,11 @@ try {
         } catch (e) { delete db.items[key]; throw e }
         opened++; save()
       }
-      db.done[s.id] = { found: links.length, opened }; save()
+      db.done[s.id] = { found, opened }; save()
       await pause()
     } catch (e) { if (e.stop) throw e; db.done[s.id] = { error: e.message.slice(0, 120) }; save(); await wait(4000) }
   }
 } catch (e) { halt ??= e } finally { await p.close().catch(() => {}) }
 }
 await Promise.all(Array.from({ length: S.workers }, worker))
-const stopped = !!halt
-if (halt) console.log(site, halt.message)
-save(); browser.disconnect()
-const v = Object.values(db.items)
-console.log(site, stopped ? '中途停止' : '全部完成', '学校', Object.keys(db.done).length, '帖子', v.length, '评论', v.reduce((a, x) => a + x.comments.length, 0), '不完整', v.filter((x) => x.incomplete).length, '空帖', v.filter((x) => !x.title && !x.body).length, '出错学校', Object.entries(db.done).filter(([, x]) => x.error).map(([k]) => k).join() || '无')
-process.exit(stopped ? 2 : 0)
+browser.disconnect(); report()
