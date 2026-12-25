@@ -93,6 +93,8 @@ if (S.headless) {
       const s = queue.shift(), name = s.name.replace(/ - Te Kura.*$/, '')
       try {
         const { found, pick } = linksFor(s, name, await read(s.topic ? S.topicSearch(name) : S.search(name), search))
+        // 小红书搜什么都会给出结果；0 条说明页面没加载出来，记为失败，下次重试
+        if (!found) throw new Error('搜索页没有加载出结果')
         let opened = 0
         for (const x of pick) {
           if (halt) return

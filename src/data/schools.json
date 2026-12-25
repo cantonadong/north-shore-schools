@@ -7763,15 +7763,15 @@
    "bands": null,
    "bandsPending": false,
    "feedback": {
-    "n": 1,
-    "pos": 1,
+    "n": 2,
+    "pos": 2,
     "mixed": 0,
     "neg": 0,
     "from": "2024-08",
-    "to": "2024-08",
+    "to": "2026-02",
     "themes": {
      "pastoral": [
-      1,
+      2,
       0
      ],
      "bullying": [
@@ -7781,6 +7781,22 @@
      "academics": [
       0,
       1
+     ],
+     "activities": [
+      1,
+      0
+     ],
+     "teaching": [
+      1,
+      0
+     ],
+     "settling": [
+      1,
+      0
+     ],
+     "community": [
+      1,
+      0
      ]
     },
     "years": {
@@ -7804,14 +7820,44 @@
         1
        ]
       }
+     },
+     "2026": {
+      "all": [
+       1,
+       0,
+       0
+      ],
+      "themes": {
+       "activities": [
+        1,
+        0
+       ],
+       "teaching": [
+        1,
+        0
+       ],
+       "pastoral": [
+        1,
+        0
+       ],
+       "settling": [
+        1,
+        0
+       ],
+       "community": [
+        1,
+        0
+       ]
+      }
      }
     },
     "sources": [
      {
       "site": "xiaohongshu.com",
-      "n": 1,
+      "n": 2,
       "urls": [
-       "https://www.xiaohongshu.com/explore/66afa1cc0000000005031dd8"
+       "https://www.xiaohongshu.com/explore/66afa1cc0000000005031dd8",
+       "https://www.xiaohongshu.com/explore/699995520000000028020c25"
       ]
      }
     ],
@@ -8643,8 +8689,8 @@
    },
    "bandsPending": false,
    "feedback": {
-    "n": 4,
-    "pos": 4,
+    "n": 5,
+    "pos": 5,
     "mixed": 0,
     "neg": 0,
     "from": "2024-08",
@@ -8670,7 +8716,7 @@
     "years": {
      "2024": {
       "all": [
-       1,
+       2,
        0,
        0
       ],
@@ -8710,17 +8756,18 @@
     "sources": [
      {
       "site": "xiaohongshu.com",
-      "n": 4,
+      "n": 5,
       "urls": [
        "https://www.xiaohongshu.com/explore/66afa1cc0000000005031dd8",
+       "https://www.xiaohongshu.com/explore/66d456da000000001f01fb5a",
        "https://www.xiaohongshu.com/explore/67ddfe49000000001201fb5a",
        "https://www.xiaohongshu.com/explore/67f1f5c40000000009015cd3"
       ]
      }
     ],
     "gist": {
-     "zh": "评论都是好评。有两人认为它比较重视学习，有人喜欢它规模不大。一位新入学孩子的家长说老师很贴心，孩子很快乐。",
-     "en": "All comments are positive. Two people see it as fairly focused on learning, and one likes that it is not too big. The parent of a new pupil says the teacher is caring and the child is happy."
+     "zh": "评论都是好评。有人喜欢它规模不大，一位新入学孩子的家长说老师很贴心，孩子很快乐。对学习的说法不一：有两人认为它比较重视，另一位家长说它偏重音乐艺术，不参加 ICAS 考试和一些体育比赛。",
+     "en": "All comments are positive. One person likes that it is not too big, and the parent of a new pupil says the teacher is caring and the child is happy. Accounts of its focus differ: two people see it as fairly academic, while another parent says it leans towards music and the arts and skips ICAS and some sports competitions."
     }
    },
    "ero": {
@@ -9932,16 +9979,20 @@
    },
    "bandsPending": false,
    "feedback": {
-    "n": 22,
-    "pos": 11,
+    "n": 24,
+    "pos": 12,
     "mixed": 3,
-    "neg": 8,
+    "neg": 9,
     "from": "2024-08",
     "to": "2026-11",
     "themes": {
      "academics": [
       1,
       0
+     ],
+     "leadership": [
+      0,
+      4
      ],
      "facilities": [
       2,
@@ -9954,10 +10005,6 @@
      "activities": [
       2,
       0
-     ],
-     "leadership": [
-      0,
-      3
      ],
      "settling": [
       0,
@@ -9975,14 +10022,18 @@
     "years": {
      "2024": {
       "all": [
-       1,
+       2,
        0,
-       0
+       1
       ],
       "themes": {
        "academics": [
         1,
         0
+       ],
+       "leadership": [
+        0,
+        1
        ]
       }
      },
@@ -10056,9 +10107,10 @@
      },
      {
       "site": "xiaohongshu.com",
-      "n": 19,
+      "n": 21,
       "urls": [
        "https://www.xiaohongshu.com/explore/66afa1cc0000000005031dd8",
+       "https://www.xiaohongshu.com/explore/66d456da000000001f01fb5a",
        "https://www.xiaohongshu.com/explore/67aaf68d0000000018007742",
        "https://www.xiaohongshu.com/explore/67d23d92000000000e007cd9",
        "https://www.xiaohongshu.com/explore/67f1f5c40000000009015cd3",
@@ -10069,8 +10121,8 @@
      }
     ],
     "gist": {
-     "zh": "名气很大，不少人把它看作北岸最好的小学之一，好处是活动和比赛多、硬件好。2026 年的批评明显增多，有几人说换了管理层后不如从前，也有人说老师水平不一。常见的顾虑还有学生太多、关注不够，以及华人多、不利于练英语。",
-     "en": "It has a strong name, and many see it as one of the best primaries on the North Shore, with plenty of activities and good facilities. Criticism grew in 2026: several people say it has slipped since the leadership changed, and some find teaching uneven. Other worries are its size, limited individual attention, and fewer chances to practise English because many pupils speak Chinese."
+     "zh": "名气很大，不少人把它看作北岸最好的小学之一，好处是活动和比赛多、硬件好。2024 年底起有人说学校下滑，2026 年的批评明显增多，有几人说换了管理层后不如从前，也有人说老师水平不一。常见的顾虑还有学生太多、关注不够，以及华人多、不利于练英语。",
+     "en": "It has a strong name, and many see it as one of the best primaries on the North Shore, with plenty of activities and good facilities. One person said it was slipping in late 2024, and criticism grew in 2026: several people say it is not what it was since the leadership changed, and some find teaching uneven. Other worries are its size, limited individual attention, and fewer chances to practise English because many pupils speak Chinese."
     }
    },
    "ero": {
@@ -10379,7 +10431,53 @@
    "attainment": null,
    "bands": null,
    "bandsPending": false,
-   "feedback": null,
+   "feedback": {
+    "n": 3,
+    "pos": 3,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2024-10",
+    "to": "2025-05",
+    "themes": {
+     "support": [
+      1,
+      0
+     ]
+    },
+    "years": {
+     "2024": {
+      "all": [
+       2,
+       0,
+       0
+      ],
+      "themes": {}
+     },
+     "2025": {
+      "all": [
+       1,
+       0,
+       0
+      ],
+      "themes": {
+       "support": [
+        1,
+        0
+       ]
+      }
+     }
+    },
+    "sources": [
+     {
+      "site": "xiaohongshu.com",
+      "n": 3,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/67058de4000000001b023932"
+      ]
+     }
+    ],
+    "gist": null
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1252/",
     "reportUrl": null,
@@ -11860,8 +11958,8 @@
    },
    "bandsPending": false,
    "feedback": {
-    "n": 4,
-    "pos": 4,
+    "n": 6,
+    "pos": 6,
     "mixed": 0,
     "neg": 0,
     "from": "2024-08",
@@ -11875,7 +11973,7 @@
     "years": {
      "2024": {
       "all": [
-       1,
+       3,
        0,
        0
       ],
@@ -11911,17 +12009,18 @@
     "sources": [
      {
       "site": "xiaohongshu.com",
-      "n": 4,
+      "n": 6,
       "urls": [
        "https://www.xiaohongshu.com/explore/66afa1cc0000000005031dd8",
+       "https://www.xiaohongshu.com/explore/66d456da000000001f01fb5a",
        "https://www.xiaohongshu.com/explore/67f1f5c40000000009015cd3",
        "https://www.xiaohongshu.com/explore/6ad3c491000000001301879e"
       ]
      }
     ],
     "gist": {
-     "zh": "评论不多，都是好评。有两人认为它比较重视学习，有人喜欢它规模较小、感觉温馨。",
-     "en": "There are few comments, all positive. Two people see it as fairly focused on learning, and one likes its smaller size and warmer feel."
+     "zh": "都是好评，有人认为它是北岸最好的公立小学。有两人觉得它比较重视学习，也有家长提到学校每年参加 ICAS 考试、华人孩子稍多。还有人喜欢它规模较小、感觉温馨。",
+     "en": "All positive, and one person calls it the best state primary on the North Shore. Two people see it as fairly focused on learning, and a parent notes that it takes part in ICAS every year and has slightly more Chinese pupils. Another likes its smaller size and warmer feel."
     }
    },
    "ero": {
@@ -13038,7 +13137,53 @@
     }
    },
    "bandsPending": false,
-   "feedback": null,
+   "feedback": {
+    "n": 1,
+    "pos": 1,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2026-02",
+    "to": "2026-02",
+    "themes": {
+     "settling": [
+      1,
+      0
+     ],
+     "pastoral": [
+      1,
+      0
+     ]
+    },
+    "years": {
+     "2026": {
+      "all": [
+       1,
+       0,
+       0
+      ],
+      "themes": {
+       "settling": [
+        1,
+        0
+       ],
+       "pastoral": [
+        1,
+        0
+       ]
+      }
+     }
+    },
+    "sources": [
+     {
+      "site": "xiaohongshu.com",
+      "n": 1,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/68aa19cb000000001d0206d3"
+      ]
+     }
+    ],
+    "gist": null
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1350/",
     "reportUrl": null,
@@ -16698,12 +16843,12 @@
    },
    "bandsPending": false,
    "feedback": {
-    "n": 1,
-    "pos": 1,
+    "n": 2,
+    "pos": 2,
     "mixed": 0,
     "neg": 0,
     "from": "2025-10",
-    "to": "2025-10",
+    "to": "2026-02",
     "themes": {
      "support": [
       1,
@@ -16714,7 +16859,7 @@
       0
      ],
      "settling": [
-      1,
+      2,
       0
      ],
      "community": [
@@ -16747,14 +16892,28 @@
         0
        ]
       }
+     },
+     "2026": {
+      "all": [
+       1,
+       0,
+       0
+      ],
+      "themes": {
+       "settling": [
+        1,
+        0
+       ]
+      }
      }
     },
     "sources": [
      {
       "site": "xiaohongshu.com",
-      "n": 1,
+      "n": 2,
       "urls": [
-       "https://www.xiaohongshu.com/explore/68eb67dd0000000007003a5f"
+       "https://www.xiaohongshu.com/explore/68eb67dd0000000007003a5f",
+       "https://www.xiaohongshu.com/explore/6989af70000000001a02642e"
       ]
      }
     ],
@@ -18525,7 +18684,35 @@
     }
    },
    "bandsPending": false,
-   "feedback": null,
+   "feedback": {
+    "n": 1,
+    "pos": 1,
+    "mixed": 0,
+    "neg": 0,
+    "from": "2026-04",
+    "to": "2026-04",
+    "themes": {},
+    "years": {
+     "2026": {
+      "all": [
+       1,
+       0,
+       0
+      ],
+      "themes": {}
+     }
+    },
+    "sources": [
+     {
+      "site": "xiaohongshu.com",
+      "n": 1,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/69ef0582000000003700e7ff"
+      ]
+     }
+    ],
+    "gist": null
+   },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1543/",
     "reportUrl": null,
@@ -22240,9 +22427,9 @@
    "bands": null,
    "bandsPending": false,
    "feedback": {
-    "n": 2,
+    "n": 3,
     "pos": 2,
-    "mixed": 0,
+    "mixed": 1,
     "neg": 0,
     "from": "2024-06",
     "to": "2025-10",
@@ -22269,7 +22456,7 @@
      "2025": {
       "all": [
        1,
-       0,
+       1,
        0
       ],
       "themes": {}
@@ -22285,8 +22472,9 @@
      },
      {
       "site": "xiaohongshu.com",
-      "n": 1,
+      "n": 2,
       "urls": [
+       "https://www.xiaohongshu.com/explore/67d56b68000000001201e992",
        "https://www.xiaohongshu.com/explore/68f6b78f000000000402b416"
       ]
      }
