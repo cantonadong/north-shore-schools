@@ -3729,7 +3729,10 @@
       ]
      }
     ],
-    "gist": null
+    "gist": {
+     "zh": "不少人看重它是公立学校里少有的 IB 课程，也肯定课外活动多、学生背景多元、比 Rangitoto 和 Westlake 轻松。批评集中在管理层只顾名声、学生行为管教不严，对老师的看法不一。有人反映打架、性骚扰或歧视，也有家长说自己两个孩子在读，没有遇到霸凌。",
+     "en": "Many value it as one of the few state schools offering the IB, and like its range of activities, mixed student body and more relaxed feel than Rangitoto or Westlake. Criticism centres on leaders seen as protecting the school’s reputation and on loose discipline, while views on teachers are split. Some report assaults, sexual harassment or discrimination, though one parent with two children there says there is no bullying."
+    }
    },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/36/",
@@ -8640,8 +8643,8 @@
    },
    "bandsPending": false,
    "feedback": {
-    "n": 3,
-    "pos": 3,
+    "n": 4,
+    "pos": 4,
     "mixed": 0,
     "neg": 0,
     "from": "2024-08",
@@ -8649,6 +8652,18 @@
     "themes": {
      "academics": [
       2,
+      0
+     ],
+     "teaching": [
+      1,
+      0
+     ],
+     "pastoral": [
+      1,
+      0
+     ],
+     "settling": [
+      1,
       0
      ]
     },
@@ -8668,11 +8683,23 @@
      },
      "2025": {
       "all": [
-       2,
+       3,
        0,
        0
       ],
       "themes": {
+       "teaching": [
+        1,
+        0
+       ],
+       "pastoral": [
+        1,
+        0
+       ],
+       "settling": [
+        1,
+        0
+       ],
        "academics": [
         1,
         0
@@ -8683,14 +8710,18 @@
     "sources": [
      {
       "site": "xiaohongshu.com",
-      "n": 3,
+      "n": 4,
       "urls": [
        "https://www.xiaohongshu.com/explore/66afa1cc0000000005031dd8",
+       "https://www.xiaohongshu.com/explore/67ddfe49000000001201fb5a",
        "https://www.xiaohongshu.com/explore/67f1f5c40000000009015cd3"
       ]
      }
     ],
-    "gist": null
+    "gist": {
+     "zh": "评论都是好评。有两人认为它比较重视学习，有人喜欢它规模不大。一位新入学孩子的家长说老师很贴心，孩子很快乐。",
+     "en": "All comments are positive. Two people see it as fairly focused on learning, and one likes that it is not too big. The parent of a new pupil says the teacher is caring and the child is happy."
+    }
    },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1226/",
@@ -9736,7 +9767,10 @@
       ]
      }
     ],
-    "gist": null
+    "gist": {
+     "zh": "多数家长满意，提到校园大、设施不错、有游泳池，也有人说学校重视国际生。对学习和体育的看法不一：有人觉得学术不错，也有人说两样都不重视。有家长提醒放学早、没有作业，家长要多花时间。",
+     "en": "Most parents are happy, mentioning the large grounds, good facilities and pool, and one says international students are well looked after. Views on learning and sport differ: one person rates the academics, another says neither is taken seriously. One parent notes that school ends early with no homework, so parents need to put in more time."
+    }
    },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1237/",
@@ -10034,7 +10068,10 @@
       ]
      }
     ],
-    "gist": null
+    "gist": {
+     "zh": "名气很大，不少人把它看作北岸最好的小学之一，好处是活动和比赛多、硬件好。2026 年的批评明显增多，有几人说换了管理层后不如从前，也有人说老师水平不一。常见的顾虑还有学生太多、关注不够，以及华人多、不利于练英语。",
+     "en": "It has a strong name, and many see it as one of the best primaries on the North Shore, with plenty of activities and good facilities. Criticism grew in 2026: several people say it has slipped since the leadership changed, and some find teaching uneven. Other worries are its size, limited individual attention, and fewer chances to practise English because many pupils speak Chinese."
+    }
    },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1242/",
@@ -10810,16 +10847,44 @@
    },
    "bandsPending": false,
    "feedback": {
-    "n": 2,
-    "pos": 1,
+    "n": 3,
+    "pos": 2,
     "mixed": 1,
     "neg": 0,
     "from": "2024-08",
-    "to": "2025-04",
+    "to": "2025-05",
     "themes": {
      "pressure": [
       1,
       0
+     ],
+     "teaching": [
+      1,
+      0
+     ],
+     "settling": [
+      1,
+      0
+     ],
+     "communication": [
+      1,
+      0
+     ],
+     "behaviour": [
+      1,
+      0
+     ],
+     "bullying": [
+      1,
+      0
+     ],
+     "diversity": [
+      1,
+      0
+     ],
+     "facilities": [
+      0,
+      1
      ]
     },
     "years": {
@@ -10838,20 +10903,50 @@
      },
      "2025": {
       "all": [
-       0,
+       1,
        1,
        0
       ],
-      "themes": {}
+      "themes": {
+       "teaching": [
+        1,
+        0
+       ],
+       "settling": [
+        1,
+        0
+       ],
+       "communication": [
+        1,
+        0
+       ],
+       "behaviour": [
+        1,
+        0
+       ],
+       "bullying": [
+        1,
+        0
+       ],
+       "diversity": [
+        1,
+        0
+       ],
+       "facilities": [
+        0,
+        1
+       ]
+      }
      }
     },
     "sources": [
      {
       "site": "xiaohongshu.com",
-      "n": 2,
+      "n": 3,
       "urls": [
        "https://www.xiaohongshu.com/explore/66afa1cc0000000005031dd8",
-       "https://www.xiaohongshu.com/explore/67f1f5c40000000009015cd3"
+       "https://www.xiaohongshu.com/explore/67f1f5c40000000009015cd3",
+       "https://www.xiaohongshu.com/explore/683461c800000000120014f7"
       ]
      }
     ],
@@ -11824,7 +11919,10 @@
       ]
      }
     ],
-    "gist": null
+    "gist": {
+     "zh": "评论不多，都是好评。有两人认为它比较重视学习，有人喜欢它规模较小、感觉温馨。",
+     "en": "There are few comments, all positive. Two people see it as fairly focused on learning, and one likes its smaller size and warmer feel."
+    }
    },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1304/",
@@ -12151,7 +12249,10 @@
       ]
      }
     ],
-    "gist": null
+    "gist": {
+     "zh": "多数评论是差评，最集中的是霸凌，十条里有六条提到，不少人说校方处理不力或淡化问题。也有几人批评管理层。有一人称学校歧视华人。好评较少，有家长说老师友善、支持学生。",
+     "en": "Most comments are negative. Bullying comes up most, in six of ten, and several people say the school handles it badly or plays it down. Some also criticise the leadership, and one person says Chinese people are discriminated against. Praise is limited, though one parent finds the teachers kind and supportive."
+    }
    },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1314/",
@@ -12773,7 +12874,10 @@
       ]
      }
     ],
-    "gist": null
+    "gist": {
+     "zh": "大多是好评。家长喜欢它规模小、感觉温馨，也有人肯定老师和管理层负责。和旁边的 Murrays Bay 相比，各有人支持。",
+     "en": "Mostly positive. Parents like its small size and warm feel, and some praise the teachers and leadership. Compared with neighbouring Murrays Bay, each has its supporters."
+    }
    },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1343/",
@@ -13075,29 +13179,56 @@
    "bands": null,
    "bandsPending": false,
    "feedback": {
-    "n": 1,
-    "pos": 1,
+    "n": 2,
+    "pos": 2,
     "mixed": 0,
     "neg": 0,
     "from": "2026-11",
-    "to": "2026-11",
-    "themes": {},
+    "to": "2026-12",
+    "themes": {
+     "settling": [
+      1,
+      0
+     ],
+     "fees": [
+      1,
+      0
+     ],
+     "facilities": [
+      0,
+      1
+     ]
+    },
     "years": {
      "2026": {
       "all": [
-       1,
+       2,
        0,
        0
       ],
-      "themes": {}
+      "themes": {
+       "settling": [
+        1,
+        0
+       ],
+       "fees": [
+        1,
+        0
+       ],
+       "facilities": [
+        0,
+        1
+       ]
+      }
      }
     },
     "sources": [
      {
       "site": "xiaohongshu.com",
-      "n": 1,
+      "n": 2,
       "urls": [
-       "https://www.xiaohongshu.com/explore/68b70531000000001d018c11"
+       "https://www.xiaohongshu.com/explore/68b70531000000001d018c11",
+       "https://www.xiaohongshu.com/explore/69c98c9c0000000023014698"
       ]
      }
     ],
@@ -13729,7 +13860,10 @@
       ]
      }
     ],
-    "gist": null
+    "gist": {
+     "zh": "大多是好评，几位家长说整体满意，也有人提到学校有 ESOL 课、氛围不错。抱怨较少，主要是接送时段堵车。有一位家长明确表示不推荐，但没有说明原因。",
+     "en": "Mostly positive. Several parents are satisfied overall, and one mentions ESOL classes and a good atmosphere. Complaints are few, mainly traffic at drop-off and pick-up. One parent says they would not recommend it but gives no reason."
+    }
    },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1387/",
@@ -17541,7 +17675,10 @@
       ]
      }
     ],
-    "gist": null
+    "gist": {
+     "zh": "评论不多，看法不一。有人觉得学校友好、小而美，也有人说教学还不错。两人不喜欢开放式教室，其中一位往届学生还说霸凌普遍，教职工不重视。",
+     "en": "There are few comments and views are mixed. Some find it friendly and pleasantly small, and one says the teaching is decent. Two people dislike the open-plan classrooms, and one of them, a former student, says bullying is common and ignored by staff."
+    }
    },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1525/",
@@ -17683,15 +17820,15 @@
    "bands": null,
    "bandsPending": false,
    "feedback": {
-    "n": 4,
+    "n": 5,
     "pos": 1,
-    "mixed": 0,
+    "mixed": 1,
     "neg": 3,
     "from": "2024-04",
     "to": "2026-02",
     "themes": {
      "teaching": [
-      1,
+      2,
       1
      ],
      "leadership": [
@@ -17708,7 +17845,7 @@
      ],
      "bullying": [
       0,
-      1
+      2
      ],
      "safety": [
       0,
@@ -17735,12 +17872,12 @@
      "2024": {
       "all": [
        1,
-       0,
+       1,
        0
       ],
       "themes": {
        "teaching": [
-        1,
+        2,
         0
        ],
        "leadership": [
@@ -17754,6 +17891,10 @@
        "facilities": [
         1,
         0
+       ],
+       "bullying": [
+        0,
+        1
        ]
       }
      },
@@ -17823,9 +17964,19 @@
       "urls": [
        "https://www.schoolparrot.co.nz/schools/target-road-school-58990"
       ]
+     },
+     {
+      "site": "xiaohongshu.com",
+      "n": 1,
+      "urls": [
+       "https://www.xiaohongshu.com/explore/5d40ea1a0000000026004b19"
+      ]
      }
     ],
-    "gist": null
+    "gist": {
+     "zh": "看法不一。有两人说老师不错，也有往届学生怀念在这里的时光。批评主要是霸凌、学生行为差，以及管理层没有解决问题。一位往届学生说自己 2018 年在校时受到排斥，没有得到学习支持。",
+     "en": "Views are mixed. Two people praise the teachers, and one former student looks back fondly. Criticism is mainly about bullying, poor behaviour and leaders not fixing these problems. Another former student says they were excluded and given no learning support in 2018."
+    }
    },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1528/",
@@ -19630,7 +19781,10 @@
       ]
      }
     ],
-    "gist": null
+    "gist": {
+     "zh": "评论都是好评。有人提到国际象棋和兴趣班成绩不错，也有人肯定学校和社区联系紧密，华人家庭较多。有人提醒，周边的初中和高中一般。",
+     "en": "All comments are positive. People mention good results in chess and clubs, close ties with the community and a good number of Chinese families. One person cautions that the nearby intermediate and high schools are average."
+    }
    },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1573/",
@@ -20442,7 +20596,10 @@
       ]
      }
     ],
-    "gist": null
+    "gist": {
+     "zh": "看法两极。五条评论里有三条说到霸凌，其中一位往届学生讲的是 2020 年以前的事。另有往届学生称赞老师有热情，高年级的科学、技术和体育内容丰富。",
+     "en": "Opinions are sharply split. Three of five comments mention bullying, one of them from a former student describing events before 2020. Another former student praises enthusiastic teachers and a rich programme of science, technology and sport in the senior years."
+    }
    },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/1592/",
@@ -21585,7 +21742,10 @@
       ]
      }
     ],
-    "gist": null
+    "gist": {
+     "zh": "看法分歧很大。2025 年有几位家长称赞老师用心、学习方式有趣，孩子更有信心。2026 年的批评较多，主要是基础学习不扎实，有学生觉得没有为高中做好准备。也有人不满意厕所和操场的安排。",
+     "en": "Opinions differ widely. In 2025 several parents praised caring staff, engaging learning and growing confidence. Comments in 2026 are more critical, mainly about weak basics, and one student felt unprepared for high school. Some are also unhappy with the toilets and playground."
+    }
    },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6788/",
@@ -22643,11 +22803,11 @@
    },
    "bandsPending": false,
    "feedback": {
-    "n": 4,
-    "pos": 4,
+    "n": 5,
+    "pos": 5,
     "mixed": 0,
     "neg": 0,
-    "from": "2026-11",
+    "from": "2025-02",
     "to": "2026-11",
     "themes": {
      "teaching": [
@@ -22664,6 +22824,14 @@
      ]
     },
     "years": {
+     "2025": {
+      "all": [
+       1,
+       0,
+       0
+      ],
+      "themes": {}
+     },
      "2026": {
       "all": [
        4,
@@ -22689,13 +22857,17 @@
     "sources": [
      {
       "site": "xiaohongshu.com",
-      "n": 4,
+      "n": 5,
       "urls": [
+       "https://www.xiaohongshu.com/explore/62815b0b000000002103aaa1",
        "https://www.xiaohongshu.com/explore/6afea8e9000000001603e2d1"
       ]
      }
     ],
-    "gist": null
+    "gist": {
+     "zh": "评论都是好评。有家长说老师负责、能因材施教，也鼓励孩子挑战自己。有两人提到活动或比赛多，新生还有高年级学生一对一带着适应。",
+     "en": "All comments are positive. One parent says teachers are dedicated, adapt to each child and encourage them to stretch themselves. Two mention plenty of activities or competitions, and new pupils are paired with an older student to help them settle."
+    }
    },
    "ero": {
     "pageUrl": "https://www.ero.govt.nz/institution/6955/",

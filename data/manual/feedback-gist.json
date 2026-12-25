@@ -34,6 +34,11 @@
   "zh": "2026年的评论几乎都是负面的。多名学生反映歧视和霸凌，也有多人说老师不够关心学生的身心状况；有人不满宗教课的老师，或认为学校偏心。较早的评论中，有家长说女儿喜欢这里，也有学生认可理科老师；有人提到学校小，可选课程和活动较少。",
   "en": "Comments from 2026 are almost all negative. Several students report discrimination and bullying, and several say staff care too little about wellbeing. Some are unhappy with religious education teachers or see favouritism. In older comments, some parents say their daughters like it and some students rate the science teachers. Some note that a small school offers fewer options."
  },
+ "36": {
+  "n": 35,
+  "zh": "不少人看重它是公立学校里少有的 IB 课程，也肯定课外活动多、学生背景多元、比 Rangitoto 和 Westlake 轻松。批评集中在管理层只顾名声、学生行为管教不严，对老师的看法不一。有人反映打架、性骚扰或歧视，也有家长说自己两个孩子在读，没有遇到霸凌。",
+  "en": "Many value it as one of the few state schools offering the IB, and like its range of activities, mixed student body and more relaxed feel than Rangitoto or Westlake. Criticism centres on leaders seen as protecting the school’s reputation and on loose discipline, while views on teachers are split. Some report assaults, sexual harassment or discrimination, though one parent with two children there says there is no bullying."
+ },
  "37": {
   "n": 26,
   "zh": "多人提到学业、体育、艺术方面机会很多，也有多人说老师敬业、愿意帮助学生。另一方面，多人反映有霸凌。2026年有学生说学校看重形象和仪容校规，对学生身心状况关心不够；还有人觉得成绩中等或吃力的孩子容易被忽视，或承受压力。",
@@ -59,15 +64,50 @@
   "zh": "多人喜欢这里自由、接近大学的学习方式，说老师肯支持学生，自闭症、多动症等孩子也过得不错。也有多人嫌校风松散，2026年仍有多人提到有家庭因此另选学校或搬家。有人反映霸凌处理不力，也有多人提到学生接触毒品。",
   "en": "Several people like the freedom and university style of learning, describe supportive teachers, and say neurodivergent students do well. Several others find the school too loose, and in 2026 several still mention families choosing other schools or moving. Some report bullying handled poorly. Several mention drug use among students."
  },
+ "1226": {
+  "n": 4,
+  "zh": "评论都是好评。有两人认为它比较重视学习，有人喜欢它规模不大。一位新入学孩子的家长说老师很贴心，孩子很快乐。",
+  "en": "All comments are positive. Two people see it as fairly focused on learning, and one likes that it is not too big. The parent of a new pupil says the teacher is caring and the child is happy."
+ },
+ "1237": {
+  "n": 8,
+  "zh": "多数家长满意，提到校园大、设施不错、有游泳池，也有人说学校重视国际生。对学习和体育的看法不一：有人觉得学术不错，也有人说两样都不重视。有家长提醒放学早、没有作业，家长要多花时间。",
+  "en": "Most parents are happy, mentioning the large grounds, good facilities and pool, and one says international students are well looked after. Views on learning and sport differ: one person rates the academics, another says neither is taken seriously. One parent notes that school ends early with no homework, so parents need to put in more time."
+ },
+ "1242": {
+  "n": 22,
+  "zh": "名气很大，不少人把它看作北岸最好的小学之一，好处是活动和比赛多、硬件好。2026 年的批评明显增多，有几人说换了管理层后不如从前，也有人说老师水平不一。常见的顾虑还有学生太多、关注不够，以及华人多、不利于练英语。",
+  "en": "It has a strong name, and many see it as one of the best primaries on the North Shore, with plenty of activities and good facilities. Criticism grew in 2026: several people say it has slipped since the leadership changed, and some find teaching uneven. Other worries are its size, limited individual attention, and fewer chances to practise English because many pupils speak Chinese."
+ },
  "1295": {
   "n": 4,
   "zh": "2026年有学生推荐这所学校，其中一人提到机会多、老师和善。同年一名家长说入学登记很简单，前台耐心。2025年一名以前的学生看法较复杂，觉得多数老师不够好，厕所常有问题，但仍留下不少回忆，也会想念学校。",
   "en": "In 2026 some students recommend the school, and one person mentions plenty of opportunities and nice teachers. One parent that year found enrolment simple and the front desk patient. In 2025 one former student had mixed feelings, rating most teachers poorly and noting frequent toilet problems, yet still valuing the memories and missing the school."
  },
+ "1304": {
+  "n": 4,
+  "zh": "评论不多，都是好评。有两人认为它比较重视学习，有人喜欢它规模较小、感觉温馨。",
+  "en": "There are few comments, all positive. Two people see it as fairly focused on learning, and one likes its smaller size and warmer feel."
+ },
+ "1314": {
+  "n": 10,
+  "zh": "多数评论是差评，最集中的是霸凌，十条里有六条提到，不少人说校方处理不力或淡化问题。也有几人批评管理层。有一人称学校歧视华人。好评较少，有家长说老师友善、支持学生。",
+  "en": "Most comments are negative. Bullying comes up most, in six of ten, and several people say the school handles it badly or plays it down. Some also criticise the leadership, and one person says Chinese people are discriminated against. Praise is limited, though one parent finds the teachers kind and supportive."
+ },
+ "1343": {
+  "n": 9,
+  "zh": "大多是好评。家长喜欢它规模小、感觉温馨，也有人肯定老师和管理层负责。和旁边的 Murrays Bay 相比，各有人支持。",
+  "en": "Mostly positive. Parents like its small size and warm feel, and some praise the teachers and leadership. Compared with neighbouring Murrays Bay, each has its supporters."
+ },
  "1386": {
   "n": 7,
   "zh": "对学习质量的看法不一。有人认为在这里能学得好，也有人推荐给正在择校的家庭；有家长则觉得学业偏弱，但对音乐、体育等学业以外的方面评价较好。这些看法都来自2024至2025年，没有更新的评论。",
   "en": "Views on learning are mixed. Some people think students learn well here, and some recommend it to families choosing a school. Some parents find academics weak but are more positive about other areas such as music or sport. These views date from 2024 and 2025, with nothing more recent."
+ },
+ "1387": {
+  "n": 9,
+  "zh": "大多是好评，几位家长说整体满意，也有人提到学校有 ESOL 课、氛围不错。抱怨较少，主要是接送时段堵车。有一位家长明确表示不推荐，但没有说明原因。",
+  "en": "Mostly positive. Several parents are satisfied overall, and one mentions ESOL classes and a good atmosphere. Complaints are few, mainly traffic at drop-off and pick-up. One parent says they would not recommend it but gives no reason."
  },
  "1396": {
   "n": 15,
@@ -79,15 +119,45 @@
   "zh": "多人在比较附近初中时更看好这里，有人提到它与西湖男女校衔接较好。多名学生反映有霸凌，也有多人说部分老师偏心。2024至2025年的学生评论大多不满，2026年则有多名学生表示喜欢学校，有人称赞体育，也有人嫌小卖部太贵。",
   "en": "Several people prefer it when comparing nearby intermediates, and some say it leads well into the Westlake schools. Several students report bullying, and several say some teachers have favourites. Student comments from 2024 and 2025 were mostly unhappy, while in 2026 several students like the school. Some praise sport, and some call the tuck shop overpriced."
  },
+ "1525": {
+  "n": 4,
+  "zh": "评论不多，看法不一。有人觉得学校友好、小而美，也有人说教学还不错。两人不喜欢开放式教室，其中一位往届学生还说霸凌普遍，教职工不重视。",
+  "en": "There are few comments and views are mixed. Some find it friendly and pleasantly small, and one says the teaching is decent. Two people dislike the open-plan classrooms, and one of them, a former student, says bullying is common and ignored by staff."
+ },
+ "1528": {
+  "n": 5,
+  "zh": "看法不一。有两人说老师不错，也有往届学生怀念在这里的时光。批评主要是霸凌、学生行为差，以及管理层没有解决问题。一位往届学生说自己 2018 年在校时受到排斥，没有得到学习支持。",
+  "en": "Views are mixed. Two people praise the teachers, and one former student looks back fondly. Criticism is mainly about bullying, poor behaviour and leaders not fixing these problems. Another former student says they were excluded and given no learning support in 2018."
+ },
+ "1573": {
+  "n": 7,
+  "zh": "评论都是好评。有人提到国际象棋和兴趣班成绩不错，也有人肯定学校和社区联系紧密，华人家庭较多。有人提醒，周边的初中和高中一般。",
+  "en": "All comments are positive. People mention good results in chess and clubs, close ties with the community and a good number of Chinese families. One person cautions that the nearby intermediate and high schools are average."
+ },
+ "1592": {
+  "n": 5,
+  "zh": "看法两极。五条评论里有三条说到霸凌，其中一位往届学生讲的是 2020 年以前的事。另有往届学生称赞老师有热情，高年级的科学、技术和体育内容丰富。",
+  "en": "Opinions are sharply split. Three of five comments mention bullying, one of them from a former student describing events before 2020. Another former student praises enthusiastic teachers and a rich programme of science, technology and sport in the senior years."
+ },
  "6763": {
   "n": 10,
   "zh": "2026年初的讨论大多围绕新校服：有家长认为太贵，要全套换新，又买不到二手，也有人觉得款式太正式，不适合孩子。有家长反映，学校没有理会他们的意见。校服以外，有人反映校内有霸凌。",
   "en": "Discussion in early 2026 is mostly about the new uniform. Some parents say it costs too much and must be bought new, with no second hand options, and some find the style too formal for children. Some parents say the school ignored their objections. Apart from the uniform, some report bullying."
  },
+ "6788": {
+  "n": 10,
+  "zh": "看法分歧很大。2025 年有几位家长称赞老师用心、学习方式有趣，孩子更有信心。2026 年的批评较多，主要是基础学习不扎实，有学生觉得没有为高中做好准备。也有人不满意厕所和操场的安排。",
+  "en": "Opinions differ widely. In 2025 several parents praised caring staff, engaging learning and growing confidence. Comments in 2026 are more critical, mainly about weak basics, and one student felt unprepared for high school. Some are also unhappy with the toilets and playground."
+ },
  "6948": {
   "n": 29,
   "zh": "2025年的家长大多满意，有人喜欢7至10年级连读的安排。2026年评价分歧较大，批评多来自学生：多人反映霸凌和老师态度差，有人说在校压力大、感到不安全，也有人仍称赞学校。另有多人提到，需要学习支持的孩子得到的帮助不够。",
   "en": "Parents commenting in 2025 were mostly happy, and some liked having Years 7 to 10 together. Views in 2026 are more divided, with most criticism from students: several report bullying and poor treatment by teachers, and some feel stressed or unsafe, while some still praise the school. Several say children needing learning support get too little help."
+ },
+ "6955": {
+  "n": 5,
+  "zh": "评论都是好评。有家长说老师负责、能因材施教，也鼓励孩子挑战自己。有两人提到活动或比赛多，新生还有高年级学生一对一带着适应。",
+  "en": "All comments are positive. One parent says teachers are dedicated, adapt to each child and encourage them to stretch themselves. Two mention plenty of activities or competitions, and new pupils are paired with an older student to help them settle."
  },
  "6977": {
   "n": 11,
