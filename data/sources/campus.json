@@ -1,0 +1,374 @@
+{
+ "retrieved": "2026-12-25",
+ "licence": "© OpenStreetMap contributors, ODbL",
+ "schools": {
+  "25": {
+   "hectares": 11.15,
+   "url": "https://www.openstreetmap.org/way/85130322"
+  },
+  "27": {
+   "hectares": 8.06,
+   "url": "https://www.openstreetmap.org/way/55546365"
+  },
+  "28": {
+   "hectares": 16.76,
+   "url": "https://www.openstreetmap.org/way/55546177"
+  },
+  "30": {
+   "hectares": 7.27,
+   "url": "https://www.openstreetmap.org/way/24383513"
+  },
+  "31": {
+   "hectares": 11.27,
+   "url": "https://www.openstreetmap.org/way/174998341"
+  },
+  "32": {
+   "hectares": 8.85,
+   "url": "https://www.openstreetmap.org/relation/16306838"
+  },
+  "35": {
+   "hectares": 4.61,
+   "url": "https://www.openstreetmap.org/way/71890360"
+  },
+  "36": {
+   "hectares": 12.54,
+   "url": "https://www.openstreetmap.org/way/130638618"
+  },
+  "37": {
+   "hectares": 7.31,
+   "url": "https://www.openstreetmap.org/way/55581150"
+  },
+  "38": {
+   "hectares": 7.36,
+   "url": "https://www.openstreetmap.org/way/33105070"
+  },
+  "39": {
+   "hectares": 9.33,
+   "url": "https://www.openstreetmap.org/way/67588402"
+  },
+  "344": {
+   "hectares": 1.88,
+   "url": "https://www.openstreetmap.org/way/80566536"
+  },
+  "563": {
+   "hectares": 2.43,
+   "url": "https://www.openstreetmap.org/way/51949647"
+  },
+  "725": {
+   "hectares": 3.71,
+   "url": "https://www.openstreetmap.org/way/815159301"
+  },
+  "764": {
+   "hectares": 3.62,
+   "url": "https://www.openstreetmap.org/way/872069139"
+  },
+  "767": {
+   "hectares": 2.9,
+   "url": "https://www.openstreetmap.org/way/974597752"
+  },
+  "854": {
+   "hectares": 0.68,
+   "url": "https://www.openstreetmap.org/way/999818091"
+  },
+  "1194": {
+   "hectares": 3.34,
+   "url": "https://www.openstreetmap.org/way/70537792"
+  },
+  "1202": {
+   "hectares": 2.97,
+   "url": "https://www.openstreetmap.org/way/62098111"
+  },
+  "1221": {
+   "hectares": 2.61,
+   "url": "https://www.openstreetmap.org/way/24161273"
+  },
+  "1222": {
+   "hectares": 2.42,
+   "url": "https://www.openstreetmap.org/way/70398041"
+  },
+  "1223": {
+   "hectares": 2.57,
+   "url": "https://www.openstreetmap.org/way/61725679"
+  },
+  "1225": {
+   "hectares": 5,
+   "url": "https://www.openstreetmap.org/way/130638614"
+  },
+  "1226": {
+   "hectares": 2.05,
+   "url": "https://www.openstreetmap.org/way/24203699"
+  },
+  "1228": {
+   "hectares": 4.61,
+   "url": "https://www.openstreetmap.org/way/174998342"
+  },
+  "1229": {
+   "hectares": 2.39,
+   "url": "https://www.openstreetmap.org/way/71867132"
+  },
+  "1230": {
+   "hectares": 1.54,
+   "url": "https://www.openstreetmap.org/way/174998343"
+  },
+  "1231": {
+   "hectares": 2,
+   "url": "https://www.openstreetmap.org/way/203087152"
+  },
+  "1237": {
+   "hectares": 2.73,
+   "url": "https://www.openstreetmap.org/way/61726321"
+  },
+  "1242": {
+   "hectares": 2.91,
+   "url": "https://www.openstreetmap.org/way/70841665"
+  },
+  "1244": {
+   "hectares": 2.64,
+   "url": "https://www.openstreetmap.org/way/49440178"
+  },
+  "1252": {
+   "hectares": 2.05,
+   "url": "https://www.openstreetmap.org/way/342485523"
+  },
+  "1258": {
+   "hectares": 2.17,
+   "url": "https://www.openstreetmap.org/way/268530907"
+  },
+  "1260": {
+   "hectares": 1.32,
+   "url": "https://www.openstreetmap.org/way/36499698"
+  },
+  "1278": {
+   "hectares": 2.44,
+   "url": "https://www.openstreetmap.org/way/55581207"
+  },
+  "1283": {
+   "hectares": 3.01,
+   "url": "https://www.openstreetmap.org/way/68861135"
+  },
+  "1295": {
+   "hectares": 4.95,
+   "url": "https://www.openstreetmap.org/way/203299081"
+  },
+  "1296": {
+   "hectares": 2.48,
+   "url": "https://www.openstreetmap.org/way/71870764"
+  },
+  "1299": {
+   "hectares": 2.28,
+   "url": "https://www.openstreetmap.org/way/84831392"
+  },
+  "1304": {
+   "hectares": 2,
+   "url": "https://www.openstreetmap.org/way/24203038"
+  },
+  "1314": {
+   "hectares": 3.12,
+   "url": "https://www.openstreetmap.org/way/58771151"
+  },
+  "1327": {
+   "hectares": 3.62,
+   "url": "https://www.openstreetmap.org/way/174998339"
+  },
+  "1342": {
+   "hectares": 3.98,
+   "url": "https://www.openstreetmap.org/way/98405091"
+  },
+  "1343": {
+   "hectares": 1.75,
+   "url": "https://www.openstreetmap.org/way/120497227"
+  },
+  "1350": {
+   "hectares": 2.33,
+   "url": "https://www.openstreetmap.org/way/55580572"
+  },
+  "1361": {
+   "hectares": 2.06,
+   "url": "https://www.openstreetmap.org/way/71867698"
+  },
+  "1375": {
+   "hectares": 1.79,
+   "url": "https://www.openstreetmap.org/way/67561436"
+  },
+  "1386": {
+   "hectares": 4.3,
+   "url": "https://www.openstreetmap.org/way/70844785"
+  },
+  "1387": {
+   "hectares": 4.41,
+   "url": "https://www.openstreetmap.org/way/127317793"
+  },
+  "1394": {
+   "hectares": 3.81,
+   "url": "https://www.openstreetmap.org/way/71867234"
+  },
+  "1395": {
+   "hectares": 2,
+   "url": "https://www.openstreetmap.org/way/71868425"
+  },
+  "1396": {
+   "hectares": 3.73,
+   "url": "https://www.openstreetmap.org/way/127725314"
+  },
+  "1400": {
+   "hectares": 1.78,
+   "url": "https://www.openstreetmap.org/way/71867620"
+  },
+  "1406": {
+   "hectares": 2.29,
+   "url": "https://www.openstreetmap.org/way/84529033"
+  },
+  "1407": {
+   "hectares": 3.39,
+   "url": "https://www.openstreetmap.org/way/87314403"
+  },
+  "1433": {
+   "hectares": 1.3,
+   "url": "https://www.openstreetmap.org/way/270282317"
+  },
+  "1464": {
+   "hectares": 1.96,
+   "url": "https://www.openstreetmap.org/way/61853079"
+  },
+  "1481": {
+   "hectares": 3.66,
+   "url": "https://www.openstreetmap.org/way/70844540"
+  },
+  "1482": {
+   "hectares": 3.12,
+   "url": "https://www.openstreetmap.org/way/82967428"
+  },
+  "1492": {
+   "hectares": 2.5,
+   "url": "https://www.openstreetmap.org/way/61698746"
+  },
+  "1500": {
+   "hectares": 0.59,
+   "url": "https://www.openstreetmap.org/way/23616727"
+  },
+  "1512": {
+   "hectares": 0.92,
+   "url": "https://www.openstreetmap.org/way/115434569"
+  },
+  "1513": {
+   "hectares": 3.25,
+   "url": "https://www.openstreetmap.org/way/61727076"
+  },
+  "1516": {
+   "hectares": 2.74,
+   "url": "https://www.openstreetmap.org/way/71867722"
+  },
+  "1518": {
+   "hectares": 3.34,
+   "url": "https://www.openstreetmap.org/way/72036425"
+  },
+  "1524": {
+   "hectares": 3.93,
+   "url": "https://www.openstreetmap.org/way/67588448"
+  },
+  "1525": {
+   "hectares": 2.23,
+   "url": "https://www.openstreetmap.org/way/25518504"
+  },
+  "1528": {
+   "hectares": 2.85,
+   "url": "https://www.openstreetmap.org/way/55580356"
+  },
+  "1538": {
+   "hectares": 2.54,
+   "url": "https://www.openstreetmap.org/way/61726381"
+  },
+  "1541": {
+   "hectares": 1.4,
+   "url": "https://www.openstreetmap.org/way/24203762"
+  },
+  "1543": {
+   "hectares": 2.01,
+   "url": "https://www.openstreetmap.org/way/791595555"
+  },
+  "1552": {
+   "hectares": 3.2,
+   "url": "https://www.openstreetmap.org/way/355670864"
+  },
+  "1555": {
+   "hectares": 5.79,
+   "url": "https://www.openstreetmap.org/way/55546089"
+  },
+  "1556": {
+   "hectares": 1.62,
+   "url": "https://www.openstreetmap.org/way/55581082"
+  },
+  "1571": {
+   "hectares": 3.26,
+   "url": "https://www.openstreetmap.org/way/61727015"
+  },
+  "1572": {
+   "hectares": 3.03,
+   "url": "https://www.openstreetmap.org/way/204768461"
+  },
+  "1573": {
+   "hectares": 2.45,
+   "url": "https://www.openstreetmap.org/way/71867214"
+  },
+  "1574": {
+   "hectares": 0.49,
+   "url": "https://www.openstreetmap.org/way/1035839938"
+  },
+  "1575": {
+   "hectares": 2.41,
+   "url": "https://www.openstreetmap.org/way/71867162"
+  },
+  "1584": {
+   "hectares": 1.61,
+   "url": "https://www.openstreetmap.org/way/629776526"
+  },
+  "1592": {
+   "hectares": 4.26,
+   "url": "https://www.openstreetmap.org/way/58745765"
+  },
+  "1663": {
+   "hectares": 3.54,
+   "url": "https://www.openstreetmap.org/way/87314819"
+  },
+  "4146": {
+   "hectares": 1.69,
+   "url": "https://www.openstreetmap.org/way/204768460"
+  },
+  "4204": {
+   "hectares": 4.19,
+   "url": "https://www.openstreetmap.org/way/345660358"
+  },
+  "6763": {
+   "hectares": 5.92,
+   "url": "https://www.openstreetmap.org/way/328707415"
+  },
+  "6788": {
+   "hectares": 3.24,
+   "url": "https://www.openstreetmap.org/way/200273673"
+  },
+  "6920": {
+   "hectares": 3.77,
+   "url": "https://www.openstreetmap.org/way/61726607"
+  },
+  "6932": {
+   "hectares": 2.63,
+   "url": "https://www.openstreetmap.org/way/81220599"
+  },
+  "6946": {
+   "hectares": 3,
+   "url": "https://www.openstreetmap.org/way/74002151"
+  },
+  "6948": {
+   "hectares": 7.86,
+   "url": "https://www.openstreetmap.org/way/84620560"
+  },
+  "6955": {
+   "hectares": 2.27,
+   "url": "https://www.openstreetmap.org/way/71294463"
+  },
+  "6977": {
+   "hectares": 6.79,
+   "url": "https://www.openstreetmap.org/way/240339236"
+  }
+ }
+}

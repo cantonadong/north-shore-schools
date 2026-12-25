@@ -1,8 +1,8 @@
 import type {ReactNode} from 'react'
 import {dataset} from '../../lib/data'
 import {l,Quote,useI18n} from '../../lib/i18n'
-import {AUTHORITY_LABEL,BAND_KEYS,BAND_LABEL,BAND_RANGE,ERO_KEYS,ERO_LABEL,ERO_LEVEL_LABEL,GENDER_LABEL,inLevel,latest,levelOf,metricByKey,RECENCY_TEXT,REPORT_LABEL,reportKind,sharedKeyOf,sharedLevel,smallCohort,tagsOf,THEME_KEYS,THEME_LABEL,STAGE_LABEL,SUMMARY_LABEL,type MetricKey} from '../../lib/metrics'
-import type {School,SummaryKey,BandKey,AttainmentKey,EroLevel} from '../../lib/types'
+import {AUTHORITY_LABEL,BAND_KEYS,BAND_LABEL,BAND_RANGE,ERO_KEYS,ERO_LABEL,ERO_LEVEL_LABEL,GENDER_LABEL,inLevel,latest,latestNzqa,levelOf,metricByKey,RECENCY_TEXT,REPORT_LABEL,reportKind,sharedKeyOf,sharedLevel,smallCohort,tagsOf,THEME_KEYS,THEME_LABEL,STAGE_LABEL,SUMMARY_LABEL,type MetricKey} from '../../lib/metrics'
+import type {School,SummaryKey,BandKey,AttainmentKey,EroLevel,NzqaKey} from '../../lib/types'
 import {FeedbackTags,SERIES} from '../shared'
 import {Reviews} from '../Reviews'
 import {Bars} from './Bars'
@@ -45,6 +45,7 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
       const v=m.get(s)
       const best=m.better===1 && v===Math.max(...vals) && Math.min(...vals)<v
       const band=s.bands?.[k as BandKey]
+      const official=m.group==='nzqa'?latestNzqa(s,k as NzqaKey):null
       const point=latest(s,(k==='vsExpected'?'l3':k) as AttainmentKey)
       return <>
         {m.group==='basics'?band?<><div className="mb-1 flex gap-1">{[1,2,3,4,5,6].map(step=><span key={step} className={'h-2 flex-1 rounded-sm '+(band.band && step<=band.band?'bg-sea':'bg-sunken')}/>)}</div>
@@ -54,6 +55,10 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
         </>:'–':v===null?'–':<>
           {m.format(v,lang)}{' '}
           {point && <Link url={point.url}>{point.year}</Link>}
+          {official && <><Link url={k==='litnum'?dataset.updated.nzqaUrls.litnum:dataset.updated.nzqaUrls.senior}>{official.year}</Link>
+            {official.count!==undefined && <small className="block text-muted">{t(l(`共 ${official.count} 科次，其中杰出奖 ${official.top}`,`${official.count} awards, ${official.top} of them Outstanding`))}</small>}
+            {official.parts && <small className="block text-muted">{t(l(`阅读 ${official.parts.Reading}% · 写作 ${official.parts.Writing}% · 数学 ${official.parts.Numeracy}%`,`Reading ${official.parts.Reading}% · writing ${official.parts.Writing}% · numeracy ${official.parts.Numeracy}%`))}</small>}
+            {drawer && s.nzqa![k as NzqaKey]!.length>1 && <small className="block text-muted">{s.nzqa![k as NzqaKey]!.slice(0,-1).reverse().map(p=>`${p.year}: ${m.format(p.value,lang)}`).join(' · ')}</small>}</>}
           {k==='roll' && s.rollDate && <small> · {s.rollDate}</small>}
           {m.group==='ero' && <small>{s.ero?.latest?.date.slice(0,7)}</small>}
           {m.group==='attainment' && (!drawer?<div className="relative my-3 h-px bg-line"><span className="absolute size-3 -translate-1/2 rounded-full" style={{left:v+'%',background:SERIES[i]}}/></div>:k!=='retention17' && (s.attainment?.[k as AttainmentKey]?.length??0)>1 && <Trend list={[s]} mini={k as AttainmentKey}/>)}
@@ -81,6 +86,7 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
         {hasSenior && <>
           {section(t(l('NCEA 与升学','NCEA and pathways')))}
           {!drawer && <tr><td colSpan={n}>{t(l('各行圆点均按 0–100% 标示。','All dots use a 0–100% scale.'))}</td></tr>}
+          {(['litnum','ueY13','excellence','scholarship'] as const).map(metric)}
           {exams.map(metric)}
           {drawer?metric('vsExpected'):<tr><td colSpan={n}><Trend list={list}/></td></tr>}
           {drawer && metric('eroMean')}
@@ -122,6 +128,7 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
         {metric('roll')}
         {row(t(l('历年人数','Roll history')),(s,i)=>s.rolls.length>1 && <Bars max={most(s=>s.rolls.map(p=>p.value))} data={s.rolls.map(p=>[String(p.year),p.value])} color={drawer?'var(--sea)':SERIES[i]}/>,t(l('每年 7 月 1 日的在校人数，来源：教育部。','Students on 1 July each year. Source: Ministry of Education.')))}
         {metric('rollGrowth')}{metric('yearSize')}
+        {row(t(l('校园面积','Campus area')),s=>s.campus && <Link url={s.campus.url}>{t(l(`${s.campus.hectares} 公顷`,`${s.campus.hectares} ha`))}</Link>)}{metric('landPer')}
         {row(t(l('各年级人数','Students by year level')),(s,i)=>s.levels && s.stage!=='specialist' && <Bars max={most(s=>s.levels??[])} data={s.levels.flatMap((n,y):[string,number][]=>n?[[y===12?t(l('13 年级及以上','Year 13+')):t(l(`${y+1} 年级`,`Year ${y+1}`)),n]]:[])} color={drawer?'var(--sea)':SERIES[i]}/>,t(l(`${dataset.updated.rolls} 年 7 月，按教育部拨款年级统计，与实际分班略有出入：读到 6 年级的学校可能显示少量 7 年级学生。`,`July ${dataset.updated.rolls}, by Ministry funding year level. This can differ from actual classes: schools ending at Year 6 may show a few Year 7 students.`)))}
         {metric('eqi')}{metric('intlPct')}
         <tr><td colSpan={n} className="p-2 text-muted">{t(l('族裔按人数列出，每人可计入多个族裔。','Ethnicity counts can include each student in more than one group.'))}</td></tr>

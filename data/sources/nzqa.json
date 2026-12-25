@@ -1,0 +1,1585 @@
+{
+ "retrieved": "2026-12-25",
+ "urls": {
+  "senior": "https://www2.nzqa.govt.nz/assets/About-us/Official-releases/2026/OC02294-PRS-6510-OIA-NCEA-L3-UE-and-Scholarship-v1.0.xlsx",
+  "litnum": "https://www2.nzqa.govt.nz/assets/About-us/Official-releases/2026/OC02279-PR-PRS-6442-LitNum-CAAs-Output-v2.0.xlsx"
+ },
+ "schools": {
+  "25": {
+   "ueY13": [
+    {
+     "year": 2021,
+     "value": 67.4,
+     "cohort": 181
+    },
+    {
+     "year": 2022,
+     "value": 62.4,
+     "cohort": 194
+    },
+    {
+     "year": 2023,
+     "value": 60.7,
+     "cohort": 206
+    },
+    {
+     "year": 2024,
+     "value": 55.7,
+     "cohort": 212
+    }
+   ],
+   "excellence": [
+    {
+     "year": 2021,
+     "value": 23.4,
+     "cohort": 154
+    },
+    {
+     "year": 2022,
+     "value": 20.5,
+     "cohort": 146
+    },
+    {
+     "year": 2023,
+     "value": 12.4,
+     "cohort": 153
+    },
+    {
+     "year": 2024,
+     "value": 19,
+     "cohort": 174
+    }
+   ],
+   "scholarship": [
+    {
+     "year": 2021,
+     "value": 2.8,
+     "cohort": 180,
+     "count": 5,
+     "top": 0
+    },
+    {
+     "year": 2022,
+     "value": 3.3,
+     "cohort": 184,
+     "count": 6,
+     "top": 0
+    },
+    {
+     "year": 2023,
+     "value": 2.4,
+     "cohort": 208,
+     "count": 5,
+     "top": 0
+    },
+    {
+     "year": 2024,
+     "value": 3.7,
+     "cohort": 217,
+     "count": 8,
+     "top": 1
+    }
+   ],
+   "litnum": [
+    {
+     "year": 2024,
+     "value": 67.9,
+     "cohort": 452,
+     "parts": {
+      "Reading": 71.3,
+      "Writing": 71.2,
+      "Numeracy": 61.3
+     }
+    },
+    {
+     "year": 2025,
+     "value": 71.8,
+     "cohort": 460,
+     "parts": {
+      "Reading": 77.9,
+      "Writing": 68.5,
+      "Numeracy": 69.2
+     }
+    }
+   ]
+  },
+  "27": {
+   "ueY13": [
+    {
+     "year": 2021,
+     "value": 74.4,
+     "cohort": 250
+    },
+    {
+     "year": 2022,
+     "value": 66.7,
+     "cohort": 207
+    },
+    {
+     "year": 2023,
+     "value": 71.4,
+     "cohort": 203
+    },
+    {
+     "year": 2024,
+     "value": 72.9,
+     "cohort": 236
+    }
+   ],
+   "excellence": [
+    {
+     "year": 2021,
+     "value": 35.8,
+     "cohort": 232
+    },
+    {
+     "year": 2022,
+     "value": 20.4,
+     "cohort": 191
+    },
+    {
+     "year": 2023,
+     "value": 16.8,
+     "cohort": 179
+    },
+    {
+     "year": 2024,
+     "value": 22.5,
+     "cohort": 218
+    }
+   ],
+   "scholarship": [
+    {
+     "year": 2021,
+     "value": 19,
+     "cohort": 290,
+     "count": 55,
+     "top": 7
+    },
+    {
+     "year": 2022,
+     "value": 13.5,
+     "cohort": 215,
+     "count": 29,
+     "top": 1
+    },
+    {
+     "year": 2023,
+     "value": 14.1,
+     "cohort": 206,
+     "count": 29,
+     "top": 2
+    },
+    {
+     "year": 2024,
+     "value": 12.7,
+     "cohort": 251,
+     "count": 32,
+     "top": 1
+    }
+   ],
+   "litnum": [
+    {
+     "year": 2024,
+     "value": 71.8,
+     "cohort": 562,
+     "parts": {
+      "Reading": 74.7,
+      "Writing": 70.6,
+      "Numeracy": 70
+     }
+    },
+    {
+     "year": 2025,
+     "value": 77.5,
+     "cohort": 570,
+     "parts": {
+      "Reading": 76.9,
+      "Writing": 75.5,
+      "Numeracy": 80.1
+     }
+    }
+   ]
+  },
+  "28": {
+   "ueY13": [
+    {
+     "year": 2021,
+     "value": 89,
+     "cohort": 543
+    },
+    {
+     "year": 2022,
+     "value": 81.7,
+     "cohort": 589
+    },
+    {
+     "year": 2023,
+     "value": 77.5,
+     "cohort": 543
+    },
+    {
+     "year": 2024,
+     "value": 77.4,
+     "cohort": 557
+    }
+   ],
+   "excellence": [
+    {
+     "year": 2021,
+     "value": 47,
+     "cohort": 500
+    },
+    {
+     "year": 2022,
+     "value": 35.7,
+     "cohort": 516
+    },
+    {
+     "year": 2023,
+     "value": 27.6,
+     "cohort": 475
+    },
+    {
+     "year": 2024,
+     "value": 31.4,
+     "cohort": 478
+    }
+   ],
+   "scholarship": [
+    {
+     "year": 2021,
+     "value": 43.3,
+     "cohort": 564,
+     "count": 244,
+     "top": 34
+    },
+    {
+     "year": 2022,
+     "value": 32.8,
+     "cohort": 619,
+     "count": 203,
+     "top": 16
+    },
+    {
+     "year": 2023,
+     "value": 36.1,
+     "cohort": 563,
+     "count": 203,
+     "top": 12
+    },
+    {
+     "year": 2024,
+     "value": 55.5,
+     "cohort": 584,
+     "count": 324,
+     "top": 32
+    }
+   ],
+   "litnum": [
+    {
+     "year": 2024,
+     "value": 79.1,
+     "cohort": 1087,
+     "parts": {
+      "Reading": 79.1,
+      "Writing": 78,
+      "Numeracy": 80.4
+     }
+    },
+    {
+     "year": 2025,
+     "value": 83.2,
+     "cohort": 1075,
+     "parts": {
+      "Reading": 81.8,
+      "Writing": 81.1,
+      "Numeracy": 87.1
+     }
+    }
+   ]
+  },
+  "30": {
+   "ueY13": [
+    {
+     "year": 2021,
+     "value": 58.7,
+     "cohort": 63
+    },
+    {
+     "year": 2022,
+     "value": 47.8,
+     "cohort": 69
+    },
+    {
+     "year": 2023,
+     "value": 50.6,
+     "cohort": 89
+    },
+    {
+     "year": 2024,
+     "value": 49.1,
+     "cohort": 116
+    }
+   ],
+   "excellence": [
+    {
+     "year": 2021,
+     "value": 17.2,
+     "cohort": 58
+    },
+    {
+     "year": 2022,
+     "value": 10.9,
+     "cohort": 64
+    },
+    {
+     "year": 2023,
+     "value": 13.3,
+     "cohort": 75
+    },
+    {
+     "year": 2024,
+     "value": 8.2,
+     "cohort": 97
+    }
+   ],
+   "scholarship": [
+    {
+     "year": 2021,
+     "value": 3.2,
+     "cohort": 62,
+     "count": 2,
+     "top": 0
+    },
+    {
+     "year": 2022,
+     "value": 5.7,
+     "cohort": 70,
+     "count": 4,
+     "top": 0
+    },
+    {
+     "year": 2023,
+     "value": 11.2,
+     "cohort": 89,
+     "count": 10,
+     "top": 1
+    },
+    {
+     "year": 2024,
+     "value": 7,
+     "cohort": 114,
+     "count": 8,
+     "top": 2
+    }
+   ],
+   "litnum": [
+    {
+     "year": 2024,
+     "value": 47.1,
+     "cohort": 256,
+     "parts": {
+      "Reading": 57,
+      "Writing": 50,
+      "Numeracy": 36.6
+     }
+    },
+    {
+     "year": 2025,
+     "value": 49.7,
+     "cohort": 309,
+     "parts": {
+      "Reading": 56,
+      "Writing": 48.8,
+      "Numeracy": 44.8
+     }
+    }
+   ]
+  },
+  "31": {
+   "ueY13": [
+    {
+     "year": 2021,
+     "value": 60.4,
+     "cohort": 96
+    },
+    {
+     "year": 2022,
+     "value": 55.8,
+     "cohort": 77
+    },
+    {
+     "year": 2023,
+     "value": 41,
+     "cohort": 78
+    },
+    {
+     "year": 2024,
+     "value": 53.9,
+     "cohort": 76
+    }
+   ],
+   "excellence": [
+    {
+     "year": 2021,
+     "value": 24.7,
+     "cohort": 77
+    },
+    {
+     "year": 2022,
+     "value": 20.3,
+     "cohort": 69
+    },
+    {
+     "year": 2023,
+     "value": 14.3,
+     "cohort": 63
+    },
+    {
+     "year": 2024,
+     "value": 16.1,
+     "cohort": 56
+    }
+   ],
+   "scholarship": [
+    {
+     "year": 2021,
+     "value": 3,
+     "cohort": 100,
+     "count": 3,
+     "top": 0
+    },
+    {
+     "year": 2022,
+     "value": 3.8,
+     "cohort": 80,
+     "count": 3,
+     "top": 1
+    },
+    {
+     "year": 2023,
+     "value": 9.6,
+     "cohort": 73,
+     "count": 7,
+     "top": 0
+    },
+    {
+     "year": 2024,
+     "value": 3.6,
+     "cohort": 84,
+     "count": 3,
+     "top": 0
+    }
+   ],
+   "litnum": [
+    {
+     "year": 2024,
+     "value": 55,
+     "cohort": 222,
+     "parts": {
+      "Reading": 66.4,
+      "Writing": 59.5,
+      "Numeracy": 37.9
+     }
+    },
+    {
+     "year": 2025,
+     "value": 51.9,
+     "cohort": 182,
+     "parts": {
+      "Reading": 56.4,
+      "Writing": 60.6,
+      "Numeracy": 41.5
+     }
+    }
+   ]
+  },
+  "32": {
+   "ueY13": [
+    {
+     "year": 2021,
+     "value": 63.8,
+     "cohort": 177
+    },
+    {
+     "year": 2022,
+     "value": 57.7,
+     "cohort": 213
+    },
+    {
+     "year": 2023,
+     "value": 61.6,
+     "cohort": 190
+    },
+    {
+     "year": 2024,
+     "value": 62.5,
+     "cohort": 261
+    }
+   ],
+   "excellence": [
+    {
+     "year": 2021,
+     "value": 20.9,
+     "cohort": 139
+    },
+    {
+     "year": 2022,
+     "value": 13.4,
+     "cohort": 149
+    },
+    {
+     "year": 2023,
+     "value": 9.8,
+     "cohort": 143
+    },
+    {
+     "year": 2024,
+     "value": 7.8,
+     "cohort": 205
+    }
+   ],
+   "scholarship": [
+    {
+     "year": 2021,
+     "value": 5.3,
+     "cohort": 190,
+     "count": 10,
+     "top": 1
+    },
+    {
+     "year": 2022,
+     "value": 5.2,
+     "cohort": 211,
+     "count": 11,
+     "top": 0
+    },
+    {
+     "year": 2023,
+     "value": 7.9,
+     "cohort": 191,
+     "count": 15,
+     "top": 1
+    },
+    {
+     "year": 2024,
+     "value": 6.4,
+     "cohort": 266,
+     "count": 17,
+     "top": 2
+    }
+   ],
+   "litnum": [
+    {
+     "year": 2024,
+     "value": 63,
+     "cohort": 417,
+     "parts": {
+      "Reading": 67.9,
+      "Writing": 64.9,
+      "Numeracy": 55.7
+     }
+    },
+    {
+     "year": 2025,
+     "value": 61,
+     "cohort": 472,
+     "parts": {
+      "Reading": 67.2,
+      "Writing": 55.3,
+      "Numeracy": 60.7
+     }
+    }
+   ]
+  },
+  "35": {
+   "ueY13": [
+    {
+     "year": 2021,
+     "value": 92.6,
+     "cohort": 135
+    },
+    {
+     "year": 2022,
+     "value": 88.6,
+     "cohort": 114
+    },
+    {
+     "year": 2023,
+     "value": 81.9,
+     "cohort": 105
+    },
+    {
+     "year": 2024,
+     "value": 88.5,
+     "cohort": 130
+    }
+   ],
+   "excellence": [
+    {
+     "year": 2021,
+     "value": 51.5,
+     "cohort": 130
+    },
+    {
+     "year": 2022,
+     "value": 40.4,
+     "cohort": 109
+    },
+    {
+     "year": 2023,
+     "value": 32.6,
+     "cohort": 92
+    },
+    {
+     "year": 2024,
+     "value": 27.9,
+     "cohort": 122
+    }
+   ],
+   "scholarship": [
+    {
+     "year": 2021,
+     "value": 15.6,
+     "cohort": 141,
+     "count": 22,
+     "top": 1
+    },
+    {
+     "year": 2022,
+     "value": 19.8,
+     "cohort": 121,
+     "count": 24,
+     "top": 0
+    },
+    {
+     "year": 2023,
+     "value": 8.3,
+     "cohort": 108,
+     "count": 9,
+     "top": 0
+    },
+    {
+     "year": 2024,
+     "value": 7.3,
+     "cohort": 137,
+     "count": 10,
+     "top": 1
+    }
+   ],
+   "litnum": [
+    {
+     "year": 2024,
+     "value": 83.6,
+     "cohort": 165,
+     "parts": {
+      "Reading": 88.1,
+      "Writing": 88,
+      "Numeracy": 75.7
+     }
+    },
+    {
+     "year": 2025,
+     "value": 89.3,
+     "cohort": 203,
+     "parts": {
+      "Reading": 92.8,
+      "Writing": 91.8,
+      "Numeracy": 84
+     }
+    }
+   ]
+  },
+  "36": {
+   "ueY13": [
+    {
+     "year": 2021,
+     "value": 74.5,
+     "cohort": 290
+    },
+    {
+     "year": 2022,
+     "value": 66.7,
+     "cohort": 285
+    },
+    {
+     "year": 2023,
+     "value": 68,
+     "cohort": 328
+    },
+    {
+     "year": 2024,
+     "value": 68.4,
+     "cohort": 351
+    }
+   ],
+   "excellence": [
+    {
+     "year": 2021,
+     "value": 27.5,
+     "cohort": 247
+    },
+    {
+     "year": 2022,
+     "value": 17,
+     "cohort": 224
+    },
+    {
+     "year": 2023,
+     "value": 19.8,
+     "cohort": 257
+    },
+    {
+     "year": 2024,
+     "value": 17.4,
+     "cohort": 287
+    }
+   ],
+   "scholarship": [
+    {
+     "year": 2021,
+     "value": 14.9,
+     "cohort": 328,
+     "count": 49,
+     "top": 6
+    },
+    {
+     "year": 2022,
+     "value": 18.1,
+     "cohort": 315,
+     "count": 57,
+     "top": 4
+    },
+    {
+     "year": 2023,
+     "value": 16.9,
+     "cohort": 343,
+     "count": 58,
+     "top": 5
+    },
+    {
+     "year": 2024,
+     "value": 22.6,
+     "cohort": 372,
+     "count": 84,
+     "top": 6
+    }
+   ],
+   "litnum": [
+    {
+     "year": 2024,
+     "value": 81.9,
+     "cohort": 515,
+     "parts": {
+      "Reading": 85.3,
+      "Writing": 77.3,
+      "Numeracy": 83.1
+     }
+    },
+    {
+     "year": 2025,
+     "value": 87.3,
+     "cohort": 555,
+     "parts": {
+      "Reading": 87,
+      "Writing": 84,
+      "Numeracy": 90.8
+     }
+    }
+   ]
+  },
+  "37": {
+   "ueY13": [
+    {
+     "year": 2021,
+     "value": 83.2,
+     "cohort": 380
+    },
+    {
+     "year": 2022,
+     "value": 79.1,
+     "cohort": 388
+    },
+    {
+     "year": 2023,
+     "value": 83.5,
+     "cohort": 388
+    },
+    {
+     "year": 2024,
+     "value": 82.3,
+     "cohort": 452
+    }
+   ],
+   "excellence": [
+    {
+     "year": 2021,
+     "value": 34.2,
+     "cohort": 363
+    },
+    {
+     "year": 2022,
+     "value": 27.9,
+     "cohort": 369
+    },
+    {
+     "year": 2023,
+     "value": 26.2,
+     "cohort": 367
+    },
+    {
+     "year": 2024,
+     "value": 26.4,
+     "cohort": 436
+    }
+   ],
+   "scholarship": [
+    {
+     "year": 2021,
+     "value": 55.1,
+     "cohort": 410,
+     "count": 226,
+     "top": 31
+    },
+    {
+     "year": 2022,
+     "value": 48.3,
+     "cohort": 422,
+     "count": 204,
+     "top": 27
+    },
+    {
+     "year": 2023,
+     "value": 65.1,
+     "cohort": 392,
+     "count": 255,
+     "top": 29
+    },
+    {
+     "year": 2024,
+     "value": 68.3,
+     "cohort": 457,
+     "count": 312,
+     "top": 42
+    }
+   ],
+   "litnum": [
+    {
+     "year": 2024,
+     "value": 75.3,
+     "cohort": 755,
+     "parts": {
+      "Reading": 81.6,
+      "Writing": 64.8,
+      "Numeracy": 79.9
+     }
+    },
+    {
+     "year": 2025,
+     "value": 81.4,
+     "cohort": 742,
+     "parts": {
+      "Reading": 80.9,
+      "Writing": 79.6,
+      "Numeracy": 83.8
+     }
+    }
+   ]
+  },
+  "38": {
+   "ueY13": [
+    {
+     "year": 2021,
+     "value": 86,
+     "cohort": 406
+    },
+    {
+     "year": 2022,
+     "value": 83.1,
+     "cohort": 414
+    },
+    {
+     "year": 2023,
+     "value": 78.7,
+     "cohort": 347
+    },
+    {
+     "year": 2024,
+     "value": 82.2,
+     "cohort": 382
+    }
+   ],
+   "excellence": [
+    {
+     "year": 2021,
+     "value": 37.7,
+     "cohort": 377
+    },
+    {
+     "year": 2022,
+     "value": 24.5,
+     "cohort": 372
+    },
+    {
+     "year": 2023,
+     "value": 16.9,
+     "cohort": 301
+    },
+    {
+     "year": 2024,
+     "value": 18.4,
+     "cohort": 354
+    }
+   ],
+   "scholarship": [
+    {
+     "year": 2021,
+     "value": 15,
+     "cohort": 440,
+     "count": 66,
+     "top": 4
+    },
+    {
+     "year": 2022,
+     "value": 12.1,
+     "cohort": 428,
+     "count": 52,
+     "top": 4
+    },
+    {
+     "year": 2023,
+     "value": 12.8,
+     "cohort": 351,
+     "count": 45,
+     "top": 3
+    },
+    {
+     "year": 2024,
+     "value": 17.4,
+     "cohort": 391,
+     "count": 68,
+     "top": 1
+    }
+   ],
+   "litnum": [
+    {
+     "year": 2024,
+     "value": 74.8,
+     "cohort": 578,
+     "parts": {
+      "Reading": 81.8,
+      "Writing": 65.5,
+      "Numeracy": 75.8
+     }
+    },
+    {
+     "year": 2025,
+     "value": 82.9,
+     "cohort": 652,
+     "parts": {
+      "Reading": 81.3,
+      "Writing": 85.3,
+      "Numeracy": 81.8
+     }
+    }
+   ]
+  },
+  "39": {
+   "ueY13": [
+    {
+     "year": 2021,
+     "value": 80.4,
+     "cohort": 148
+    },
+    {
+     "year": 2022,
+     "value": 74,
+     "cohort": 127
+    },
+    {
+     "year": 2023,
+     "value": 82.5,
+     "cohort": 126
+    },
+    {
+     "year": 2024,
+     "value": 69.8,
+     "cohort": 139
+    }
+   ],
+   "excellence": [
+    {
+     "year": 2021,
+     "value": 32.6,
+     "cohort": 129
+    },
+    {
+     "year": 2022,
+     "value": 27.5,
+     "cohort": 109
+    },
+    {
+     "year": 2023,
+     "value": 37.2,
+     "cohort": 113
+    },
+    {
+     "year": 2024,
+     "value": 28.1,
+     "cohort": 121
+    }
+   ],
+   "scholarship": [
+    {
+     "year": 2021,
+     "value": 5.6,
+     "cohort": 144,
+     "count": 8,
+     "top": 1
+    },
+    {
+     "year": 2022,
+     "value": 6.3,
+     "cohort": 127,
+     "count": 8,
+     "top": 1
+    },
+    {
+     "year": 2023,
+     "value": 8.4,
+     "cohort": 131,
+     "count": 11,
+     "top": 1
+    },
+    {
+     "year": 2024,
+     "value": 10.6,
+     "cohort": 142,
+     "count": 15,
+     "top": 0
+    }
+   ],
+   "litnum": [
+    {
+     "year": 2024,
+     "value": 69.5,
+     "cohort": 210,
+     "parts": {
+      "Reading": 80.9,
+      "Writing": 61.3,
+      "Numeracy": 66.7
+     }
+    },
+    {
+     "year": 2025,
+     "value": 83.5,
+     "cohort": 218,
+     "parts": {
+      "Reading": 83.6,
+      "Writing": 87.1,
+      "Numeracy": 79.9
+     }
+    }
+   ]
+  },
+  "432": {
+   "ueY13": [
+    {
+     "year": 2021,
+     "value": 79,
+     "cohort": 105
+    },
+    {
+     "year": 2022,
+     "value": 78.6,
+     "cohort": 103
+    },
+    {
+     "year": 2023,
+     "value": 82.8,
+     "cohort": 99
+    },
+    {
+     "year": 2024,
+     "value": 72.2,
+     "cohort": 133
+    }
+   ],
+   "excellence": [
+    {
+     "year": 2021,
+     "value": 37.9,
+     "cohort": 103
+    },
+    {
+     "year": 2022,
+     "value": 22.2,
+     "cohort": 99
+    },
+    {
+     "year": 2023,
+     "value": 26.3,
+     "cohort": 95
+    },
+    {
+     "year": 2024,
+     "value": 23,
+     "cohort": 126
+    }
+   ],
+   "scholarship": [
+    {
+     "year": 2021,
+     "value": 2.7,
+     "cohort": 110,
+     "count": 3,
+     "top": 0
+    },
+    {
+     "year": 2022,
+     "value": 2.8,
+     "cohort": 106,
+     "count": 3,
+     "top": 0
+    },
+    {
+     "year": 2023,
+     "value": 2.9,
+     "cohort": 104,
+     "count": 3,
+     "top": 0
+    },
+    {
+     "year": 2024,
+     "value": 0.7,
+     "cohort": 135,
+     "count": 1,
+     "top": 0
+    }
+   ],
+   "litnum": [
+    {
+     "year": 2024,
+     "value": 83.3,
+     "cohort": 229,
+     "parts": {
+      "Reading": 87.6,
+      "Writing": 82.7,
+      "Numeracy": 79.7
+     }
+    },
+    {
+     "year": 2025,
+     "value": 87.1,
+     "cohort": 234,
+     "parts": {
+      "Reading": 90.3,
+      "Writing": 88,
+      "Numeracy": 83.1
+     }
+    }
+   ]
+  },
+  "563": {
+   "ueY13": [
+    {
+     "year": 2021,
+     "value": 67.1,
+     "cohort": 258
+    },
+    {
+     "year": 2022,
+     "value": 61.4,
+     "cohort": 264
+    },
+    {
+     "year": 2023,
+     "value": 63.6,
+     "cohort": 261
+    },
+    {
+     "year": 2024,
+     "value": 58.4,
+     "cohort": 262
+    }
+   ],
+   "excellence": [
+    {
+     "year": 2021,
+     "value": 25.9,
+     "cohort": 205
+    },
+    {
+     "year": 2022,
+     "value": 19.1,
+     "cohort": 199
+    },
+    {
+     "year": 2023,
+     "value": 14.7,
+     "cohort": 211
+    },
+    {
+     "year": 2024,
+     "value": 20,
+     "cohort": 195
+    }
+   ],
+   "scholarship": [
+    {
+     "year": 2021,
+     "value": 1.5,
+     "cohort": 260,
+     "count": 4,
+     "top": 0
+    },
+    {
+     "year": 2022,
+     "value": 2.3,
+     "cohort": 256,
+     "count": 6,
+     "top": 1
+    },
+    {
+     "year": 2023,
+     "value": 2.4,
+     "cohort": 255,
+     "count": 6,
+     "top": 0
+    },
+    {
+     "year": 2024,
+     "value": 3.6,
+     "cohort": 251,
+     "count": 9,
+     "top": 1
+    }
+   ],
+   "litnum": [
+    {
+     "year": 2024,
+     "value": 50,
+     "cohort": 123,
+     "parts": {
+      "Reading": 64.2,
+      "Writing": 39.1,
+      "Numeracy": 48.9
+     }
+    },
+    {
+     "year": 2025,
+     "value": 69.5,
+     "cohort": 132,
+     "parts": {
+      "Reading": 80.5,
+      "Writing": 68.3,
+      "Numeracy": 61.2
+     }
+    }
+   ]
+  },
+  "854": {
+   "ueY13": [
+    {
+     "year": 2021,
+     "value": 45.2,
+     "cohort": 42
+    },
+    {
+     "year": 2022,
+     "value": 39.5,
+     "cohort": 38
+    },
+    {
+     "year": 2023,
+     "value": 45.5,
+     "cohort": 22
+    },
+    {
+     "year": 2024,
+     "value": 51.7,
+     "cohort": 29
+    }
+   ],
+   "excellence": [
+    {
+     "year": 2021,
+     "value": 5.4,
+     "cohort": 37
+    },
+    {
+     "year": 2022,
+     "value": 5.7,
+     "cohort": 35
+    },
+    {
+     "year": 2023,
+     "value": 0,
+     "cohort": 21
+    },
+    {
+     "year": 2024,
+     "value": 4,
+     "cohort": 25
+    }
+   ],
+   "litnum": [
+    {
+     "year": 2024,
+     "value": 73.2,
+     "cohort": 46,
+     "parts": {
+      "Reading": 80,
+      "Writing": 80.4,
+      "Numeracy": 59.6
+     }
+    },
+    {
+     "year": 2025,
+     "value": 65.5,
+     "cohort": 39,
+     "parts": {
+      "Reading": 82.9,
+      "Writing": 55.3,
+      "Numeracy": 60.5
+     }
+    }
+   ]
+  },
+  "4204": {
+   "litnum": [
+    {
+     "year": 2025,
+     "value": 94.6,
+     "cohort": 12,
+     "parts": {
+      "Reading": 100,
+      "Writing": 100,
+      "Numeracy": 84.6
+     }
+    }
+   ]
+  },
+  "6763": {
+   "ueY13": [
+    {
+     "year": 2021,
+     "value": 56.9,
+     "cohort": 123
+    },
+    {
+     "year": 2022,
+     "value": 56.2,
+     "cohort": 146
+    },
+    {
+     "year": 2023,
+     "value": 52.4,
+     "cohort": 145
+    },
+    {
+     "year": 2024,
+     "value": 59.6,
+     "cohort": 171
+    }
+   ],
+   "excellence": [
+    {
+     "year": 2021,
+     "value": 10.9,
+     "cohort": 92
+    },
+    {
+     "year": 2022,
+     "value": 10.2,
+     "cohort": 118
+    },
+    {
+     "year": 2023,
+     "value": 5.1,
+     "cohort": 118
+    },
+    {
+     "year": 2024,
+     "value": 12.3,
+     "cohort": 154
+    }
+   ],
+   "scholarship": [
+    {
+     "year": 2021,
+     "value": 4.8,
+     "cohort": 126,
+     "count": 6,
+     "top": 0
+    },
+    {
+     "year": 2022,
+     "value": 0.7,
+     "cohort": 141,
+     "count": 1,
+     "top": 0
+    },
+    {
+     "year": 2023,
+     "value": 2.5,
+     "cohort": 159,
+     "count": 4,
+     "top": 2
+    },
+    {
+     "year": 2024,
+     "value": 0.6,
+     "cohort": 181,
+     "count": 1,
+     "top": 0
+    }
+   ],
+   "litnum": [
+    {
+     "year": 2024,
+     "value": 72.6,
+     "cohort": 401,
+     "parts": {
+      "Reading": 73.2,
+      "Writing": 81.7,
+      "Numeracy": 62.5
+     }
+    },
+    {
+     "year": 2025,
+     "value": 71.5,
+     "cohort": 381,
+     "parts": {
+      "Reading": 76.9,
+      "Writing": 71.7,
+      "Numeracy": 66
+     }
+    }
+   ]
+  },
+  "6948": {
+   "litnum": [
+    {
+     "year": 2024,
+     "value": 79.4,
+     "cohort": 151,
+     "parts": {
+      "Reading": 90.3,
+      "Writing": 67.8,
+      "Numeracy": 79.4
+     }
+    },
+    {
+     "year": 2025,
+     "value": 81,
+     "cohort": 233,
+     "parts": {
+      "Reading": 84.9,
+      "Writing": 78.4,
+      "Numeracy": 79.7
+     }
+    }
+   ]
+  },
+  "6977": {
+   "ueY13": [
+    {
+     "year": 2021,
+     "value": 67,
+     "cohort": 103
+    },
+    {
+     "year": 2022,
+     "value": 58.7,
+     "cohort": 104
+    },
+    {
+     "year": 2023,
+     "value": 66.4,
+     "cohort": 107
+    },
+    {
+     "year": 2024,
+     "value": 64,
+     "cohort": 139
+    }
+   ],
+   "excellence": [
+    {
+     "year": 2021,
+     "value": 36.4,
+     "cohort": 77
+    },
+    {
+     "year": 2022,
+     "value": 18.7,
+     "cohort": 75
+    },
+    {
+     "year": 2023,
+     "value": 17,
+     "cohort": 88
+    },
+    {
+     "year": 2024,
+     "value": 25.5,
+     "cohort": 110
+    }
+   ],
+   "scholarship": [
+    {
+     "year": 2021,
+     "value": 4.3,
+     "cohort": 117,
+     "count": 5,
+     "top": 1
+    },
+    {
+     "year": 2022,
+     "value": 1.9,
+     "cohort": 105,
+     "count": 2,
+     "top": 0
+    },
+    {
+     "year": 2023,
+     "value": 1.8,
+     "cohort": 110,
+     "count": 2,
+     "top": 1
+    },
+    {
+     "year": 2024,
+     "value": 1.4,
+     "cohort": 142,
+     "count": 2,
+     "top": 0
+    }
+   ],
+   "litnum": [
+    {
+     "year": 2024,
+     "value": 49.1,
+     "cohort": 56,
+     "parts": {
+      "Reading": 53.2,
+      "Writing": 52.5,
+      "Numeracy": 39.1
+     }
+    },
+    {
+     "year": 2025,
+     "value": 63.8,
+     "cohort": 287,
+     "parts": {
+      "Reading": 67.8,
+      "Writing": 59.9,
+      "Numeracy": 63.6
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,7 +1,7 @@
 // 所有指标、标签与评分口径。UI 只从这里取，不自行计算。
 import { schools } from './data'
 import { type L, type Lang, l } from './i18n'
-import type { Area, AttainmentKey, Band, BandKey, District, EroKey, EroLevel, Feedback, Level, School, Stage, SummaryKey, ThemeKey } from './types'
+import type { Area, AttainmentKey, Band, BandKey, District, EroKey, EroLevel, Feedback, Level, NzqaKey, School, Stage, SummaryKey, ThemeKey } from './types'
 
 export const LEVEL_LABEL: Record<Level, L> = { primary: l('小学', 'Primary'), intermediate: l('初中', 'Intermediate'), secondary: l('高中', 'Secondary'), specialist: l('特教', 'Specialist') }
 export const levelOf = (s: School): Level => (s.stage === 'composite' ? 'secondary' : s.stage)
@@ -59,6 +59,13 @@ export const cohortOf = (s: School) => latest(s, 'l3')?.cohort ?? null
 export const smallCohort = (s: School) => {
   const c = cohortOf(s)
   return c !== null && c < MIN_COHORT
+}
+
+/** NZQA 数据最新一年；分母不足 MIN_COHORT 时比例不稳定，不参与排名 */
+export const latestNzqa = (s: School, k: NzqaKey) => s.nzqa?.[k]?.at(-1) ?? null
+const nzqaValue = (s: School, k: NzqaKey) => {
+  const p = latestNzqa(s, k)
+  return p && p.cohort >= MIN_COHORT ? p.value : null
 }
 
 /** 14 项 ERO 评级的平均档位（1–4） */
@@ -233,12 +240,12 @@ export const eqiFit = fitLine(eligible.map((s) => [s.eqi!, latest(s, 'l3')!.valu
 export const vsExpected = (s: School) =>
   s.eqi !== null && latest(s, 'l3') && !smallCohort(s) ? latest(s, 'l3')!.value - (eqiFit.intercept + eqiFit.slope * s.eqi) : null
 
-export type MetricKey = AttainmentKey | BandKey | 'basics' | 'eroMean' | 'eroOld' | 'eroBoth' | 'l3Trend' | 'vsExpected' | 'eqi' | 'roll' | 'intlPct' | 'rollGrowth' | 'yearSize' | 'voice'
+export type MetricKey = AttainmentKey | NzqaKey | BandKey | 'landPer' | 'basics' | 'eroMean' | 'eroOld' | 'eroBoth' | 'l3Trend' | 'vsExpected' | 'eqi' | 'roll' | 'intlPct' | 'rollGrowth' | 'yearSize' | 'voice'
 export interface Metric {
   key: MetricKey
   label: L
   short: L
-  group: 'basics' | 'attainment' | 'ero' | 'derived' | 'context' | 'voice'
+  group: 'basics' | 'attainment' | 'nzqa' | 'ero' | 'derived' | 'context' | 'voice'
   /** 适用学段；空 = 全部 */
   levels: Level[]
   /** 1 = 越高越好，0 = 中性背景信息，不代表好坏 */
@@ -259,6 +266,9 @@ const att = (key: AttainmentKey, short: L, zh: string, en: string, source = EC):
 const band = (key: BandKey, label: L, zh: string, en: string): Metric => ({
   key, label, short: label, group: 'basics', levels: JUNIOR, better: 1, scale: [0, 6], get: (s) => bandOf(s, key), format: (v, lang) => BAND_LABEL[v as Band][lang], hint: l(zh, en),
 })
+const nz = (key: NzqaKey, label: L, short: L, zh: string, en: string, format = pct): Metric => ({
+  key, label, short, group: 'nzqa', levels: ['secondary'], better: 1, scale: [0, 100], get: (s) => nzqaValue(s, key), format, hint: l(zh + '来源：NZQA 信息公开文件。', en + ' Source: NZQA information release.'),
+})
 const bandNote = l('ERO 报告只用量词表述（如"绝大多数"），不公布具体百分比。', ' ERO reports use defined words such as "most", not exact percentages.')
 export const METRICS: Metric[] = [
   { key: 'basics', label: l('读写数综合档位', 'Reading, writing and maths'), short: l('读写数', 'R/W/M'), group: 'basics', levels: JUNIOR, better: 1, scale: [0, 6], get: basicsMean, format: (v) => `${v.toFixed(1)}/6`, hint: l('阅读、写作、数学三项 ERO 档位（1–6）的平均，由本站计算。' + bandNote.zh, 'Average of the three ERO bands (1–6), calculated by this site.' + bandNote.en) },
@@ -266,14 +276,18 @@ export const METRICS: Metric[] = [
   band('writing', l('写作达标', 'Writing'), '达到或超过课程标准水平的学生比例档位。' + bandNote.zh, 'Share of learners at or above the expected curriculum level in writing.' + bandNote.en),
   band('maths', l('数学达标', 'Maths'), '达到或超过课程标准水平的学生比例档位。' + bandNote.zh, 'Share of learners at or above the expected curriculum level in maths.' + bandNote.en),
   band('attendance', l('正常出勤', 'Regular attendance'), '正常出勤的学生比例档位。' + bandNote.zh, 'Share of learners attending regularly.' + bandNote.en),
-  att('ue', l('UE', 'UE'), '离校生中获得大学入学资格的比例。部分学校无公开数据。', 'Share of leavers with University Entrance. Not published for some schools.', l('来源：Kiwiblog 转载的教育部数据。', 'Source: Ministry data republished by Kiwiblog.')),
+  nz('ueY13', l('大学入学资格 UE（13 年级）', 'University Entrance (Year 13)'), l('UE', 'UE'), '13 年级本地学生中，当年或之前拿到大学入学资格的比例。各校口径一致。只算 NCEA，走剑桥或 IB 的学生不计入，学校实际水平会被低估。', 'Share of domestic Year 13 students who have gained University Entrance. Same definition for every school. NCEA only, so schools offering Cambridge or IB are understated.'),
+  nz('excellence', l('3 级优异率', 'Level 3 with Excellence'), l('优异', 'Excellence'), '拿到 NCEA 3 级的 13 年级学生中，证书带“优异”（Excellence）的比例，反映拔尖学生有多少。', 'Of Year 13 students who gained NCEA Level 3, the share whose certificate is endorsed with Excellence. Shows how many reach the top.'),
+  nz('scholarship', l('奖学金（每百名 13 年级学生）', 'Scholarships per 100 Year 13 students'), l('奖学金', 'Schol.'), '新西兰奖学金考试（NZ Scholarship）的获奖科次，除以当年 13 年级人数再乘 100。一名学生可以拿多科。它难度高于 NCEA，只反映最拔尖的学生。', 'NZ Scholarship subject awards divided by Year 13 roll, times 100. One student can win several. It is harder than NCEA and reflects only the strongest students.', (v) => v.toFixed(1)),
+  nz('litnum', l('读写算统考通过率', 'Literacy and numeracy tests'), l('读写算', 'Lit/Num'), '全国统一的阅读、写作、数学机考（NCEA 必过项）通过人次除以参考人次，多为 10 年级学生。全国同卷，最适合横向比较；同一学生补考会再计一次。', 'Passes divided by entries in the national reading, writing and numeracy tests required for NCEA, mostly sat in Year 10. Everyone sits the same tests, so schools compare well. Resits count again.'),
+  att('ue', l('UE 离校生', 'UE leavers'), '离校生中获得大学入学资格的比例。部分学校无公开数据。', 'Share of leavers with University Entrance. Not published for some schools.', l('来源：Kiwiblog 转载的教育部数据。', 'Source: Ministry data republished by Kiwiblog.')),
   att('l3', l('L3', 'L3'), `离校生中至少达到 NCEA 3 级或同等水平的比例。全国 ${NATIONAL.year} 年为 ${NATIONAL.l3}%。`, `Share of leavers with at least NCEA Level 3 or equivalent. National ${NATIONAL.year}: ${NATIONAL.l3}%.`),
   att('l2', l('L2', 'L2'), `离校生中至少达到 NCEA 2 级或同等水平的比例。全国 ${NATIONAL.year} 年为 ${NATIONAL.l2}%。`, `Share of leavers with at least NCEA Level 2 or equivalent. National ${NATIONAL.year}: ${NATIONAL.l2}%.`),
   att('l1', l('L1', 'L1'), '离校生中至少达到 NCEA 1 级或同等水平的比例。', 'Share of leavers with at least NCEA Level 1 or equivalent.'),
   att('retention17', l('留校', 'Retention'), '离校生中读到 17 岁或以上才离校的比例。', 'Share of leavers who stayed to age 17 or older.'),
   att('degree', l('读学位', 'Degree'), '离校一年后在新西兰就读学士或以上课程的比例。最新一届是 2024 年离校生；出国留学或间隔年的学生不计入。', 'Share of leavers studying at bachelor level or above in New Zealand one year after leaving. Latest cohort: 2024 leavers. Study overseas and gap years are not counted.'),
   att('tertiary', l('升学', 'Tertiary'), '离校一年后在新西兰就读任何大专课程（含职业课程）的比例。最新一届是 2024 年离校生；出国留学或间隔年的学生不计入。', 'Share of leavers in any tertiary study in New Zealand, vocational included, one year after leaving. Latest cohort: 2024 leavers. Study overseas and gap years are not counted.'),
-  { key: 'eroBoth', label: l('ERO 新旧版合并', 'ERO, new and older reports'), short: l('ERO 合并', 'ERO all'), group: 'ero', levels: JUNIOR, better: 1, scale: [0, 4], get: eroBoth, format: (v) => `${v.toFixed(1)}/4`, hint: l('只取新旧两版报告都评的五个领域（学业与进步、教学、课程、持续改进、参与归属），平均后放在一起排。旧版没有直接给级别，由本站按 ERO 的固定句式换算。两版报告的写法和时间不同，合并名次只供参考。', 'Average of the five areas judged in both formats: success and progress, teaching, curriculum, school improvement and engagement. Older reports state no levels, so this site converts ERO’s standard wording. Formats and dates differ, so treat combined ranks as a guide.') },
+  { key: 'eroBoth', label: l('ERO 新旧版合并', 'ERO, new and older reports'), short: l('ERO 合并', 'ERO all'), group: 'ero', levels: [], better: 1, scale: [0, 4], get: eroBoth, format: (v) => `${v.toFixed(1)}/4`, hint: l('只取新旧两版报告都评的五个领域（学业与进步、教学、课程、持续改进、参与归属），平均后放在一起排。旧版没有直接给级别，由本站按 ERO 的固定句式换算。两版报告的写法和时间不同，合并名次只供参考。', 'Average of the five areas judged in both formats: success and progress, teaching, curriculum, school improvement and engagement. Older reports state no levels, so this site converts ERO’s standard wording. Formats and dates differ, so treat combined ranks as a guide.') },
   { key: 'eroMean', label: l('ERO 新版评级', 'ERO, new reports'), short: l('ERO 新版', 'ERO new'), group: 'ero', levels: [], better: 1, scale: [0, 4], get: eroMean, format: (v) => v.toFixed(2), hint: l('教育评估署 2026 年新版报告 14 个领域的平均档位（满分 4）。平均值由本站计算，ERO 本身不给总评。', 'Average of the 14 judgements in ERO reports since mid-2026 (out of 4). Calculated by this site; ERO gives no overall grade.') },
   { key: 'eroOld', label: l('ERO 旧版评价', 'ERO, older reports'), short: l('ERO 旧版', 'ERO older'), group: 'ero', levels: JUNIOR, better: 1, scale: [0, 4], get: eroOld, format: (v) => `${v.toFixed(1)}/4`, hint: l('2025 年至 2026 年 5 月的旧版报告用固定句式回答问题。本站按 ERO 的四级标尺把其中五项换算成 1–4 级再平均。更早的报告没有统一句式，不换算。', 'Reports from 2025 to May 2026 answer set questions in standard wording. This site converts five of them to ERO’s four-point scale and averages them. Earlier reports have no standard wording and are not converted.') },
   { key: 'vsExpected', label: l('超出预期', 'Versus expected'), short: l('超预期', 'vs exp.'), group: 'derived', levels: ['secondary'], better: 1, scale: null, get: vsExpected, format: pp, hint: l(`NCEA 3 级达成率减去同等 EQI 学校的预期值（百分点）。本站用 ${eqiFit.n} 所学校线性回归估算，仅供参考。`, `NCEA Level 3 rate minus the rate expected for the school's EQI (percentage points). A linear estimate by this site from ${eqiFit.n} schools; indicative only.`) },
@@ -283,46 +297,47 @@ export const METRICS: Metric[] = [
   { key: 'roll', label: l('在校人数', 'Roll'), short: l('人数', 'Roll'), group: 'context', levels: [], better: 0, scale: null, get: (s) => s.roll, format: (v) => v.toLocaleString('en-NZ'), hint: l('教育部目录中的最新在册人数。', 'Latest roll in the Ministry directory.') },
   { key: 'yearSize', label: l('平均每年级人数', 'Students per year level'), short: l('每年级', 'Per year'), group: 'context', levels: ['primary', 'intermediate', 'secondary'], better: 0, scale: null, get: yearSize, format: (v) => Math.round(v).toLocaleString('en-NZ'), hint: l('7 月在校人数除以开设的年级数，反映同龄人规模。不是班级人数，教育部不公布每校班级人数。', 'July roll divided by the number of year levels taught: the size of the peer group. This is not class size, which the Ministry does not publish by school.') },
   { key: 'rollGrowth', label: l('五年人数变化', 'Five-year roll change'), short: l('五年增减', '5-yr roll'), group: 'context', levels: ['primary', 'intermediate', 'secondary'], better: 0, scale: null, get: rollGrowth, format: (v) => `${pp(v)}%`, hint: l('最近一次 7 月人数与五年前相比。增减可能来自社区人口、学区调整或新建学校，不代表好坏。建校不足五年或当时不足 50 人的学校不计算。', 'Latest July roll compared with five years earlier. Changes can reflect local population, zone changes or new schools, not quality. Not calculated for schools under five years old or with fewer than 50 students then.') },
+  { key: 'landPer', label: l('人均校园面积', 'Campus area per student'), short: l('人均面积', 'Area each'), group: 'context', levels: [], better: 0, scale: null, get: (s) => (s.campus && s.roll ? (s.campus.hectares * 1e4) / s.roll : null), format: (v) => `${Math.round(v)} m²`, hint: l('校园占地（含操场和建筑）除以在校人数。边界来自 OpenStreetMap，由志愿者绘制，只作大致比较。', 'Site area, including fields and buildings, divided by roll. Boundaries are drawn by OpenStreetMap volunteers, so treat this as approximate.') },
   { key: 'intlPct', label: l('国际生占比', 'International students'), short: l('国际生', 'Intl'), group: 'context', levels: [], better: 0, scale: null, get: (s) => (s.roll && s.international !== null ? (100 * s.international) / s.roll : null), format: pct, hint: l('国际付费学生占在校人数的比例。', 'International fee-paying students as a share of the roll.') },
 ]
 export const metricsFor = (level: Level) => METRICS.filter((m) => !m.levels.length || m.levels.includes(level))
 export const metricByKey = Object.fromEntries(METRICS.map((m) => [m.key, m])) as Record<MetricKey, Metric>
 
 // ---- 综合分：用户自定权重 ----
-export type WeightKey = Exclude<MetricKey, 'basics' | 'eroOld' | 'eroBoth' | 'l1' | 'tertiary' | 'eqi' | 'roll' | 'intlPct' | 'rollGrowth' | 'yearSize'>
+// 规则：每项先换算成 0–100 分，再按权重平均。换算用固定标尺，不看别的学校，所以分数不会因为名单变化而变。
+export const WEIGHT_KEYS = ['reading', 'writing', 'maths', 'attendance', 'ue', 'l3', 'l2', 'retention17', 'degree', 'eroMean', 'vsExpected', 'l3Trend', 'voice', 'ueY13', 'excellence', 'litnum', 'eroBoth'] as const satisfies MetricKey[]
+export type WeightKey = (typeof WEIGHT_KEYS)[number]
 export type Weights = Record<WeightKey, number>
-export const WEIGHT_KEYS: WeightKey[] = ['reading', 'writing', 'maths', 'attendance', 'ue', 'l3', 'l2', 'retention17', 'degree', 'eroMean', 'vsExpected', 'l3Trend', 'voice']
+/** 档位换成官方区间的中点（%），和高中的百分比同一量纲 */
+export const BAND_POINTS: Record<Band, number> = { 1: 17, 2: 42, 3: 57, 4: 72, 5: 85, 6: 95 }
+/** 单项得分（0–100） */
+export function pointsOf(k: WeightKey, v: number) {
+  if ((BAND_KEYS as string[]).includes(k)) return BAND_POINTS[v as Band]
+  if (k === 'eroMean' || k === 'eroBoth') return (100 * (v - 1)) / 3
+  // 与预期或首年持平 = 50 分，每高 1 个百分点加 2 分
+  if (k === 'vsExpected' || k === 'l3Trend') return Math.max(0, Math.min(100, 50 + 2 * v))
+  return v
+}
 const weights = (w: Partial<Weights>) => Object.fromEntries(WEIGHT_KEYS.map((k) => [k, w[k] ?? 0])) as Weights
 export interface Preset { id: string; label: L; note: L; weights: Weights }
-const eroOnly: Preset = { id: 'ero', label: l('官方评级', 'ERO ratings'), note: l('只看 ERO 14 项评级', 'Only the 14 ERO judgements'), weights: weights({ eroMean: 100 }) }
+const eroOnly: Preset = { id: 'ero', label: l('官方评级', 'ERO ratings'), note: l('只看 ERO 新旧两版都评的五项', 'Only the five areas ERO judged in both report formats'), weights: weights({ eroBoth: 100 }) }
 const junior: Preset[] = [
-  { id: 'balanced', label: l('均衡', 'Balanced'), note: l('读写数为主，兼顾出勤、评级和一成网友口碑', 'Mostly reading, writing and maths, plus attendance, ratings and 10% online feedback'), weights: weights({ reading: 23, writing: 22, maths: 22, attendance: 9, eroMean: 14, voice: 10 }) },
+  { id: 'balanced', label: l('均衡', 'Balanced'), note: l('读写数 60% · 出勤 10% · ERO 评级 20% · 网友口碑 10%', 'Reading, writing, maths 60% · attendance 10% · ERO 20% · online feedback 10%'), weights: weights({ reading: 20, writing: 20, maths: 20, attendance: 10, eroBoth: 20, voice: 10 }) },
   { id: 'academic', label: l('只看学业', 'Academic'), note: l('阅读、写作、数学各三分之一', 'Reading, writing and maths equally'), weights: weights({ reading: 33, writing: 33, maths: 33 }) },
   eroOnly,
 ]
 const senior: Preset[] = [
-  { id: 'balanced', label: l('均衡', 'Balanced'), note: l('兼顾成绩、评级、进步和一成网友口碑', 'Results, ratings, progress and 10% online feedback'), weights: weights({ ue: 14, l3: 23, l2: 9, retention17: 9, eroMean: 13, vsExpected: 13, l3Trend: 9, voice: 10 }) },
-  { id: 'academic', label: l('升学优先', 'University focus'), note: l('看重升读学位、大学入学与高阶成绩', 'Degree study, University Entrance and senior results'), weights: weights({ degree: 40, l3: 35, ue: 15, l2: 10 }) },
-  { id: 'growth', label: l('超出预期', 'Value added'), note: l('看重超出生源预期与进步', 'Results above expectation, and progress'), weights: weights({ l3: 15, retention17: 10, eroMean: 15, vsExpected: 40, l3Trend: 20 }) },
+  { id: 'balanced', label: l('均衡', 'Balanced'), note: l('成绩 60%（UE 20、3 级 20、读写算 10、优异 10）· 超出预期 10% · ERO 评级 20% · 网友口碑 10%', 'Results 60% (UE 20, Level 3 20, literacy and numeracy 10, Excellence 10) · versus expected 10% · ERO 20% · online feedback 10%'), weights: weights({ ueY13: 20, l3: 20, litnum: 10, excellence: 10, vsExpected: 10, eroBoth: 20, voice: 10 }) },
+  { id: 'academic', label: l('升学优先', 'University focus'), note: l('UE 40% · 升读学位 30% · 3 级优异 30%', 'University Entrance 40% · degree study 30% · Excellence 30%'), weights: weights({ ueY13: 40, degree: 30, excellence: 30 }) },
+  { id: 'growth', label: l('超出预期', 'Value added'), note: l('超出生源预期 60% · 三年变化 40%', 'Results above expectation 60% · three-year change 40%'), weights: weights({ vsExpected: 60, l3Trend: 40 }) },
   eroOnly,
 ]
 export const PRESETS: Record<Level, Preset[]> = { primary: junior, intermediate: junior, secondary: senior, specialist: [eroOnly] }
 export const weightKeysFor = (level: Level) => WEIGHT_KEYS.filter((k) => metricsFor(level).some((x) => x.key === k))
 /** 至少要有这么多权重有数据支撑，才给综合分 */
-export const MIN_COVERAGE = 0.6
-
-const range = Object.fromEntries(
-  WEIGHT_KEYS.map((k) => {
-    if (k === 'eroMean') return [k, [1, 4]]
-    if (k === 'voice') return [k, [0, 100]]
-    if ((BAND_KEYS as string[]).includes(k)) return [k, [1, 6]]
-    const v = schools.filter((s) => !smallCohort(s)).map((s) => metricByKey[k].get(s)).filter((x): x is number => x !== null)
-    return [k, [Math.min(...v), Math.max(...v)]]
-  }),
-) as Record<WeightKey, [number, number]>
+export const MIN_COVERAGE = 0.5
 
 export interface Score { value: number | null; coverage: number; missing: WeightKey[] }
-/** 评级和档位按满量程、百分比按全数据集最低到最高，换算到 0–100 后加权。区间不随筛选变化，所以筛选不会改变分数。 */
 export const LEVELS: Level[] = ['primary', 'intermediate', 'secondary', 'specialist']
 export function scoreOf(s: School, w: Weights): Score {
   const missing: WeightKey[] = []
@@ -339,8 +354,7 @@ export function scoreOf(s: School, w: Weights): Score {
       missing.push(k)
       continue
     }
-    const [lo, hi] = range[k]
-    sum += (w[k] * 100 * (v - lo)) / (hi - lo)
+    sum += w[k] * pointsOf(k, v)
     have += w[k]
   }
   const coverage = have / total
@@ -350,3 +364,12 @@ export function scoreOf(s: School, w: Weights): Score {
   const share = active.length < all.length ? w.voice / (total + w.voice) : 0
   return { value: (sum / have) * (1 - share) + (voice(s) ?? VOICE_MEAN) * share, coverage, missing }
 }
+/** 评分规则的说明，关于页和调整权重处共用 */
+export const SCORE_RULES: L[] = [
+  l('百分比直接当分数：3 级达成率 82%，就是 82 分。', 'Percentages are the points: a Level 3 rate of 82% is 82 points.'),
+  l(`ERO 达标档位取官方区间的中点：${([6, 5, 4, 3, 2, 1] as const).map((b) => `${BAND_LABEL[b].zh} ${BAND_POINTS[b]}`).join('、')}。`, `ERO bands use the middle of their official range: ${([6, 5, 4, 3, 2, 1] as const).map((b) => `${BAND_LABEL[b].en} ${BAND_POINTS[b]}`).join(', ')}.`),
+  l('ERO 评级：4 级 100 分，3 级 67，2 级 33，1 级 0。', 'ERO levels: 4 is 100 points, 3 is 67, 2 is 33 and 1 is 0.'),
+  l('超出预期和三年变化：持平 50 分，每高 1 个百分点加 2 分，每低 1 个减 2 分。', 'Versus expected and three-year change: no difference is 50 points, with 2 points added or taken off per percentage point.'),
+  l(`缺一项数据时，按其余项的权重折算并注明缺了多少；官方数据不足权重的 ${MIN_COVERAGE * 100}% 就不给分。`, `If a measure is missing, the rest are reweighted and the gap is shown. With official data for less than ${MIN_COVERAGE * 100}% of the weighting, there is no score.`),
+  l(`网友评论不足 ${MIN_REVIEWS} 条时，口碑按全体平均 ${Math.round(VOICE_MEAN)} 分计。`, `With fewer than ${MIN_REVIEWS} online comments, feedback counts as the overall average of ${Math.round(VOICE_MEAN)}.`),
+]

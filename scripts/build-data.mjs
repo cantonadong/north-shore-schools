@@ -8,6 +8,8 @@ const ero = await readJson(path('data/sources/ero.json'))
 const bandFile = await readJson(path('data/manual/ero-bands.json'), { records: [] })
 const attainment = await readJson(path('data/manual/attainment.json'))
 const rolls = await readJson(path('data/sources/rolls.json'))
+const nzqa = await readJson(path('data/sources/nzqa.json'))
+const campus = await readJson(path('data/sources/campus.json'))
 const feedbackFile = await readJson(path('data/manual/feedback.json'), { retrieved: '', records: [] })
 const errors = []
 const ids = new Set(directory.records.map((r) => r.School_Id))
@@ -36,6 +38,14 @@ for (const [id, m] of Object.entries(byId)) {
     for (const [hi, lo] of [['l1', 'l2'], ['l2', 'l3'], ['l3', 'ue'], ['tertiary', 'degree']])
       if (at(hi, y) < at(lo, y)) errors.push(`${id}/${y}: ${hi} 低于 ${lo}，不可能`)
 }
+
+for (const [id, m] of Object.entries(nzqa.schools))
+  for (const [k, list] of Object.entries(m))
+    for (const p of list) {
+      const tag = `NZQA ${id}/${k}/${p.year}`
+      if (!(p.value >= 0 && p.value <= 100)) errors.push(`${tag}: 数值越界 ${p.value}`)
+      if (!(p.cohort > 0)) errors.push(`${tag}: 缺少人数`)
+    }
 
 // ERO 档位：引文必须逐字存在于官方报告；报告换新后旧提取自动作废
 const QUANTIFIER = { 1: /less than (?:a|one) third|a third or less/i, 2: /less than half/i, 3: /small majority/i, 4: /large majority/i, 5: /\bmost\b/i, 6: /almost all/i }
@@ -136,6 +146,7 @@ const schools = directory.records.map((r) => {
     principal: r.Contact1_Name, phone: r.Telephone, email: r.Email, website: website(r.URL),
     opened: r.DateSchoolOpened?.slice(0, 4) ?? null,
     attainment: byId[r.School_Id] ?? null,
+    nzqa: nzqa.schools[r.School_Id] ?? null, campus: campus.schools[r.School_Id] ?? null,
     bands: bands[r.School_Id] ?? null,
     // 有新报告但档位还没人工提取：界面要说"待整理"，不能说"报告没写"
     bandsPending: !!e?.report && !bands[r.School_Id],
@@ -149,7 +160,7 @@ if (errors.length) {
   process.exit(1)
 }
 await writeJson(path('src/data/schools.json'), {
-  updated: { rolls: rolls.latest, directory: directory.retrieved, ero: ero.retrieved, attainment: attainment.retrieved, feedback: feedbackFile.retrieved },
+  updated: { rolls: rolls.latest, directory: directory.retrieved, ero: ero.retrieved, attainment: attainment.retrieved, feedback: feedbackFile.retrieved, nzqa: nzqa.retrieved, nzqaUrls: nzqa.urls },
   schools,
 })
 const noRolls = schools.filter((s) => !s.rolls.length)

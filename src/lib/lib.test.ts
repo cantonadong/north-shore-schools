@@ -1,7 +1,7 @@
 import { expect, test } from 'vitest'
 import type { ThemeKey } from './types'
 import { schoolById, schools } from './data'
-import { basicsMean, concerns, eqiFit, eroBoth, eroMean, eroOld, latest, LEVELS, inLevel, isSerious, levelOf, mixedOf, PRESETS, recency, reportKind, rollGrowth, scoreOf, SERIOUS, SHARED_KEYS, sharedLevel, tagsOf, voice, VOICE_MEAN, vsExpected, WEIGHT_KEYS } from './metrics'
+import { basicsMean, concerns, eqiFit, eroBoth, eroMean, eroOld, latest, LEVELS, metricByKey, pointsOf, inLevel, isSerious, levelOf, mixedOf, PRESETS, recency, reportKind, rollGrowth, scoreOf, SERIOUS, SHARED_KEYS, sharedLevel, tagsOf, voice, VOICE_MEAN, vsExpected, WEIGHT_KEYS } from './metrics'
 import { defaults, filterSchools, fromQuery, rankSchools, type State, switchLevel, toQuery } from './query'
 import { compactAreas, DISTRICT_KEYS, DISTRICTS_OF } from './metrics'
 import { inZone, zoneById, zones } from './zones'
@@ -95,10 +95,26 @@ test('URL 往返一致；非法参数回落默认值', () => {
   expect(fromQuery('sort=constructor:up&min=__proto__:1&areas=x&w=1-2')).toEqual({ ...defaults, areas: [] })
   // 无学区（30）或不属于该学段（1482）的学校不能作为学区焦点
   for (const id of [30, 1482]) expect(fromQuery(`level=secondary&zoneof=${id}`).zoneOf).toBeNull()
-  expect(WEIGHT_KEYS).toHaveLength(13)
-  // 旧链接只有 12 项权重
-  expect(fromQuery('level=secondary&w=0-0-0-0-15-35-10-0-40-0-0-0').weights).toEqual(PRESETS.secondary[1].weights)
+  expect(WEIGHT_KEYS).toHaveLength(17)
+  // 旧链接只有 12 或 13 项权重
+  for (const old of ['0-0-0-0-15-35-10-0-40-0-0-0', '0-0-0-0-15-35-10-0-40-0-0-0-0'])
+    expect(fromQuery('level=secondary&w=' + old).weights).toEqual({ ...PRESETS.specialist[0].weights, eroBoth: 0, ue: 15, l3: 35, l2: 10, degree: 40 })
   expect(fromQuery('tags=activities,-bullying,x').tags).toEqual(['activities', '-bullying'])
+})
+test('单项得分：固定标尺，档位越高分越高', () => {
+  expect(([1, 2, 3, 4, 5, 6] as const).map((b) => pointsOf('reading', b))).toEqual([17, 42, 57, 72, 85, 95])
+  expect([1, 2.5, 4].map((v) => pointsOf('eroBoth', v))).toEqual([0, 50, 100])
+  expect([-30, 0, 10, 40].map((v) => pointsOf('vsExpected', v))).toEqual([0, 50, 70, 100])
+  expect(pointsOf('ueY13', 77.4)).toBe(77.4)
+  for (const level of LEVELS) for (const p of PRESETS[level]) expect([99, 100]).toContain(Object.values(p.weights).reduce((a, b) => a + b, 0))
+})
+test('NZQA 数据：与官方文件一致；人数太少不给值', () => {
+  const p = by(28).nzqa!
+  expect(p.ueY13!.at(-1)).toMatchObject({ year: 2024, value: 77.4, cohort: 557 })
+  expect(p.scholarship!.at(-1)).toMatchObject({ year: 2024, count: 324, top: 32 })
+  expect(p.litnum!.at(-1)!.parts).toEqual({ Reading: 81.8, Writing: 81.1, Numeracy: 87.1 })
+  expect(metricByKey.ueY13.get(by(1584))).toBeNull()
+  expect(metricByKey.litnum.get(by(4204))).toBeNull()
 })
 test('网友反馈：计数一致；标签至少两人；评论不足不给口碑分，综合分按平均口碑计', () => {
   for (const s of schools) {
@@ -123,7 +139,7 @@ test('网友反馈：计数一致；标签至少两人；评论不足不给口�
   const got = scoreOf(quiet, w).value!
   expect((got - without) * (VOICE_MEAN - without)).toBeGreaterThanOrEqual(0)
   // 只看口碑时，没有足够评论的学校不给分
-  expect(scoreOf(quiet, { ...PRESETS.specialist[0].weights, eroMean: 0, voice: 100 }).value).toBeNull()
+  expect(scoreOf(quiet, { ...PRESETS.specialist[0].weights, eroBoth: 0, voice: 100 }).value).toBeNull()
   // 官方数据缺项时，口碑占比仍是设定的比例
   const share = w.voice / Object.values(w).reduce((a, b) => a + b, 0)
   expect(got).toBeCloseTo(without * (1 - share) + VOICE_MEAN * share, 6)

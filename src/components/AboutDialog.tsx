@@ -1,11 +1,11 @@
 import type { Ref } from 'react'
 import { dataset } from '../lib/data'
 import { l, useI18n } from '../lib/i18n'
-import { BAND_LABEL, BAND_RANGE, METRICS, NATIONAL } from '../lib/metrics'
+import { BAND_LABEL, BAND_RANGE, METRICS, NATIONAL, PRESETS, SCORE_RULES } from '../lib/metrics'
 
 export function AboutDialog({ref}:{ref:Ref<HTMLDialogElement>}) {
   const {t} = useI18n()
-  const {directory,ero,attainment,feedback} = dataset.updated
+  const {directory,ero,attainment,feedback,nzqa,nzqaUrls} = dataset.updated
   return <dialog ref={ref} aria-labelledby="about-title" className="m-auto max-h-[88dvh] w-2xl max-w-[94vw] rounded-xl bg-surface px-5 pb-6 text-sm leading-relaxed text-ink">
     <form method="dialog" className="sticky top-0 flex items-center justify-between border-b border-line bg-surface py-3">
       <h2 id="about-title" className="text-xl font-semibold">{t(l('数据说明','About the data'))}</h2>
@@ -13,6 +13,13 @@ export function AboutDialog({ref}:{ref:Ref<HTMLDialogElement>}) {
     </form>
     <div className="space-y-3 py-4">
       <p>{t(l('收录公立与特色公立学校，不含私立和特许学校。区域包括传统北岸、Hibiscus Coast（Hibiscus and Bays 南纬 36.67° 以北）、上港桥西侧（Hobsonville、Whenuapai、West Harbour）和 Rodney 邻近的六所学校（Ahutoetoe、Coatesville、Dairy Flat、Riverhead、Wainui、Hare Krishna）。小区按教育部登记的街区归并，可能和当地习惯叫法或学区不同，例如 Westlake 两校登记在 Takapuna。','Includes state and state integrated schools, excluding private and charter schools. Areas cover the traditional North Shore, the Hibiscus Coast (Hibiscus and Bays north of 36.67° S), western Upper Harbour (Hobsonville, Whenuapai and West Harbour) and six nearby Rodney schools (Ahutoetoe, Coatesville, Dairy Flat, Riverhead, Wainui and Hare Krishna). Suburb groups follow the Ministry’s registered suburb, which can differ from local usage or school zones: both Westlake schools, for example, are registered in Takapuna.'))}</p>
+      <h3 className="font-semibold">{t(l('综合分怎么算','How the score works'))}</h3>
+      <p>{t(l('每项先换算成 0–100 分，再按权重平均。标尺固定，不受其他学校影响。这是本站的算法，不是官方评分；默认名次按单项官方数据排，不用综合分。','Each measure becomes 0–100 points, then we take the weighted average. The scale is fixed and does not depend on other schools. This is our method, not an official grade. Default ranks use a single official measure instead of this score.'))}</p>
+      <ul className="list-disc space-y-1 pl-5">
+        <li>{t(l('小学、初中：','Primary and intermediate: '))}{t(PRESETS.primary[0].note)}</li>
+        <li>{t(l('高中：','Secondary: '))}{t(PRESETS.secondary[0].note)}</li>
+        {SCORE_RULES.map(x=><li key={x.en}>{t(x)}</li>)}
+      </ul>
       <h3 className="font-semibold">{t(l('“不推荐”是怎么定的','How “not recommended” is decided'))}</h3>
       <p>{t(l(`这是本站的判断，不是官方结论。满足任意一条就会标记，并默认隐藏：读写数三科平均低于 4/6；NCEA 2 级低于全国的 ${NATIONAL.l2}% 或 3 级低于 ${NATIONAL.l3}%（离校生不足 20 人的不判断）；ERO 在学业、进步、读写、数学、教学或领导力上评为“需改进”。缺少数据不会被标记。网友评论无法核实，不参与这项判断。`,`This is our judgement, not an official finding. A school is marked and hidden by default if any of these apply: reading, writing and maths average below 4/6; NCEA Level 2 below the national ${NATIONAL.l2}% or Level 3 below ${NATIONAL.l3}% (not judged with fewer than 20 leavers); or ERO rates achievement, progress, literacy, numeracy, teaching or leadership “Improvement required”. Missing data never counts against a school. Online comments cannot be verified, so they play no part in this.`))}</p>
       <h3 className="font-semibold">{t(l('ERO 新版和旧版报告','ERO’s new and older reports'))}</h3>
@@ -25,7 +32,9 @@ export function AboutDialog({ref}:{ref:Ref<HTMLDialogElement>}) {
         <li>{t(l(`${dataset.updated.rolls} 年 7 月 · 教育部“每校在校人数”文件（2010 年起），用于历年人数和各年级人数。在校总人数取自学校目录，日期更新，所以两者略有不同。`,`July ${dataset.updated.rolls} · Ministry Student Rolls by School file (from 2010), used for roll history and year levels. The headline roll comes from the more recent school directory, so the two differ slightly.`))}</li>
         <li>{t(l('学区边界 · 教育部 Enrolment Scheme Master 文件（CC BY 3.0 NZ），已转换格式并略作简化（容差约 2 米），版本日期见地图。以学校公布为准。','Zone boundaries · Ministry Enrolment Scheme Master file (CC BY 3.0 NZ), converted and simplified to a tolerance of about 2 metres. The map shows the file version. The school has the final say.'))}</li>
         <li>{t(l(`${ero} · 教育评估署（ERO）学校报告。达标档位附逐字原文。中文由 AI 翻译，以英文原文为准。`,`${ero} · Education Review Office (ERO) school reports. Achievement bands include verbatim quotes. English originals take precedence over AI translations into Chinese.`))}</li>
-        <li>{t(l(`${attainment} · 教育部 Education Counts 离校生数据取自搜索摘录，用人数反算核对。大学入学资格（UE）数据由 Kiwiblog 转载。`,`${attainment} · Ministry school leaver data from Education Counts search excerpts, checked against student counts. University Entrance data comes via Kiwiblog.`))}</li>
+        <li>{t(l(`${attainment} · 教育部 Education Counts 离校生数据取自搜索摘录，用人数反算核对。离校生 UE 数据由 Kiwiblog 转载。`,`${attainment} · Ministry school leaver data from Education Counts search excerpts, checked against student counts. University Entrance data comes via Kiwiblog.`))}</li>
+        <li>{t(l(`${nzqa} · NZQA 信息公开文件：13 年级 UE、3 级优异率和奖学金（2021–2024 年），读写算统考（2024–2025 年）。NZQA 提醒，各校生源不同，不赞成拿这些数字排名次。`,`${nzqa} · NZQA information releases: Year 13 University Entrance, Level 3 Excellence and Scholarship (2021–2024), and literacy and numeracy tests (2024–2025). NZQA notes that school contexts differ and does not support league tables.`))} <a className="text-sea underline underline-offset-2" href={nzqaUrls.senior} target="_blank" rel="noreferrer">Excel 1</a> · <a className="text-sea underline underline-offset-2" href={nzqaUrls.litnum} target="_blank" rel="noreferrer">Excel 2</a></li>
+        <li>{t(l('校园面积 · © OpenStreetMap 贡献者（ODbL）。','Campus area · © OpenStreetMap contributors (ODbL).'))}</li>
       </ul>
       <h3 className="font-semibold">{t(l('如何理解档位','Reading the bands'))}</h3>
       <p>{t(l('新西兰没有官方公布每所小学的考试成绩。本站用于逐校比较小学达标情况的唯一官方依据是 ERO 档位。报告日期不同（2024–2026 年），请对照年月。没有新报告不代表学校表现差。以下区间仅适用于明确定义区间的报告。','New Zealand does not publish official test results for each primary school. ERO bands are the only official evidence used here to compare primary achievement by school. Check report dates across 2024–2026. An older report does not imply poor performance. These ranges apply only where the report defines them.'))}</p>

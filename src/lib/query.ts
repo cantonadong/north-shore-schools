@@ -148,8 +148,8 @@ export function fromQuery(query: string): State {
   const base = { ...defaults, ...switchLevel(level) }
   const [sort, dir] = (p.get('sort') ?? '').split(':')
   const w = (p.get('w') ?? '').split('-').map(Number)
-  // 加入口碑之前分享的链接少一项，补 0
-  if (w.length === WEIGHT_KEYS.length - 1) w.push(0)
+  // 旧链接的权重少几项（12 或 13 项），补 0
+  if (w.length === 12 || w.length === 13) w.push(...Array(WEIGHT_KEYS.length - w.length).fill(0))
   const zoned = schoolById.get(Number(p.get('zoneof')))
   const ids = (p.get('compare') ?? '').split(',').map(Number).filter((n) => schoolById.has(n))
   return {

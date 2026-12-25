@@ -9,6 +9,9 @@ export type BandKey = 'reading' | 'writing' | 'maths' | 'attendance'
 /** ERO 量词档位：1 不到三分之一 … 6 几乎全部；null = 报告用词没有对应的官方区间 */
 export type Band = 1 | 2 | 3 | 4 | 5 | 6
 export type AttainmentKey = 'l1' | 'l2' | 'l3' | 'ue' | 'retention17' | 'tertiary' | 'degree'
+/** NZQA 每校数据；和上面的离校生口径不同，分开存 */
+export type NzqaKey = 'ueY13' | 'excellence' | 'scholarship' | 'litnum'
+export interface NzqaPoint { year: number; value: number; cohort: number; count?: number; top?: number; parts?: Record<'Reading' | 'Writing' | 'Numeracy', number> }
 export type EroKey =
   | 'achievement' | 'progress' | 'literacy' | 'numeracy' | 'attendance' | 'engagement' | 'equity'
   | 'leadership' | 'teaching' | 'curriculum' | 'assessment' | 'additionalNeeds' | 'improvement' | 'governance'
@@ -43,6 +46,9 @@ export interface School {
   international: number | null
   principal: string | null; phone: string | null; email: string | null; website: string | null; opened: string | null
   attainment: Partial<Record<AttainmentKey, Point[]>> | null
+  nzqa: Partial<Record<NzqaKey, NzqaPoint[]>> | null
+  /** 校园面积（公顷），按 OpenStreetMap 边界计算 */
+  campus: { hectares: number; url: string } | null
   /** 最近一份 ERO 评估报告中的全校达标/出勤档位，附逐字原文 */
   bands: ({ date: string; url: string; defined: boolean } & Partial<Record<BandKey, { band: Band | null; quote: string; note?: { zh: string; en: string } }>>) | null
   bandsPending: boolean
@@ -54,4 +60,4 @@ export interface School {
     summary: Partial<Record<SummaryKey, string>> | null
   } | null
 }
-export interface Dataset { updated: { rolls: number; directory: string; ero: string; attainment: string; feedback: string }; schools: School[] }
+export interface Dataset { updated: { rolls: number; directory: string; ero: string; attainment: string; feedback: string; nzqa: string; nzqaUrls: { senior: string; litnum: string } }; schools: School[] }

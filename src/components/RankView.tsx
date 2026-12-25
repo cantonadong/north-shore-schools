@@ -53,7 +53,7 @@ export function RankView(props:ViewProps & {rows:Row[]}) {
   const reduced = useReducedMotion()
   const specialist = level==='specialist'
   const junior = level==='primary' || level==='intermediate'
-  const columns:MetricKey[] = junior ? BAND_KEYS : ['l3','ue','degree','eqi']
+  const columns:MetricKey[] = junior ? BAND_KEYS : ['l3','ueY13','excellence','litnum']
   // 按 ERO 排名时，改为显示新旧两版都有的五项
   const byEro = junior && (sort==='eroBoth'||sort==='eroMean'||sort==='eroOld')
   const cols = byEro?'grid-cols-5':'grid-cols-4'
@@ -147,7 +147,7 @@ export function RankView(props:ViewProps & {rows:Row[]}) {
           {t(k==='basics'?l('学业达标','Attainment'):k==='l3'?metricByKey.l3.label:metricByKey[k as MetricKey].short)} <span className="text-xs font-normal text-muted">{t(l(`${counted(k)} 所`,`${counted(k)}`))}</span>
         </button>)}
       </div>
-      {metric?.group==='ero' && <p className="mt-2 text-xs leading-5 text-muted">{t(metric.hint)}{level==='secondary' && t(l('高中的旧版报告没有统一句式，无法换算，所以没有旧版榜和合并榜。',' Older secondary reports have no standard wording to convert, so there is no older or combined ranking.'))}</p>}
+      {metric?.group==='ero' && <p className="mt-2 text-xs leading-5 text-muted">{t(metric.hint)}{level==='secondary' && t(l('高中的旧版报告没有统一句式，无法换算，所以只有拿到新版报告的学校有数据。',' Older secondary reports have no standard wording to convert, so only schools with new reports have data.'))}</p>}
     </div>}
     {sort==='score' && <WeightPanel {...props}/>}
     {!rows.length?<div className="wrap-anywhere">
