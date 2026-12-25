@@ -290,6 +290,10 @@
       1,
       6
      ],
+     "safety": [
+      0,
+      7
+     ],
      "behaviour": [
       0,
       7
@@ -331,6 +335,10 @@
         1,
         3
        ],
+       "safety": [
+        0,
+        4
+       ],
        "bullying": [
         0,
         1
@@ -371,6 +379,10 @@
        "pastoral": [
         0,
         1
+       ],
+       "safety": [
+        0,
+        2
        ]
       }
      },
@@ -406,6 +418,10 @@
         1
        ],
        "diversity": [
+        0,
+        1
+       ],
+       "safety": [
         0,
         1
        ],
@@ -760,6 +776,10 @@
       0,
       1
      ],
+     "safety": [
+      0,
+      1
+     ],
      "pastoral": [
       1,
       0
@@ -812,6 +832,10 @@
         1
        ],
        "leadership": [
+        0,
+        1
+       ],
+       "safety": [
         0,
         1
        ],
@@ -1197,6 +1221,10 @@
       0,
       3
      ],
+     "safety": [
+      0,
+      2
+     ],
      "bullying": [
       1,
       1
@@ -1259,6 +1287,10 @@
         0,
         3
        ],
+       "safety": [
+        0,
+        1
+       ],
        "bullying": [
         1,
         1
@@ -1301,6 +1333,10 @@
         1
        ],
        "fees": [
+        0,
+        1
+       ],
+       "safety": [
         0,
         1
        ],
@@ -1719,6 +1755,10 @@
      "academics": [
       0,
       1
+     ],
+     "safety": [
+      0,
+      1
      ]
     },
     "years": {
@@ -1759,6 +1799,10 @@
         1
        ],
        "academics": [
+        0,
+        1
+       ],
+       "safety": [
         0,
         1
        ]
@@ -2104,6 +2148,10 @@
       0,
       1
      ],
+     "diversity": [
+      0,
+      1
+     ],
      "pastoral": [
       2,
       0
@@ -2130,6 +2178,10 @@
         2
        ],
        "communication": [
+        0,
+        1
+       ],
+       "diversity": [
         0,
         1
        ],
@@ -2987,6 +3039,10 @@
       0,
       2
      ],
+     "safety": [
+      0,
+      1
+     ],
      "behaviour": [
       0,
       1
@@ -3089,6 +3145,10 @@
        "bullying": [
         0,
         3
+       ],
+       "safety": [
+        0,
+        1
        ],
        "fees": [
         0,
@@ -3455,6 +3515,10 @@
       0,
       1
      ],
+     "safety": [
+      0,
+      3
+     ],
      "teaching": [
       2,
       3
@@ -3477,7 +3541,7 @@
      ],
      "bullying": [
       1,
-      2
+      3
      ],
      "fees": [
       0,
@@ -3503,6 +3567,10 @@
        "communication": [
         0,
         1
+       ],
+       "safety": [
+        0,
+        2
        ],
        "academics": [
         1,
@@ -3565,6 +3633,10 @@
         0,
         1
        ],
+       "bullying": [
+        0,
+        1
+       ],
        "teaching": [
         0,
         1
@@ -3600,6 +3672,10 @@
        ],
        "pastoral": [
         1,
+        1
+       ],
+       "safety": [
+        0,
         1
        ],
        "academics": [
@@ -4003,6 +4079,10 @@
       0,
       5
      ],
+     "safety": [
+      0,
+      2
+     ],
      "fees": [
       0,
       1
@@ -4056,6 +4136,10 @@
        "behaviour": [
         0,
         1
+       ],
+       "safety": [
+        0,
+        2
        ]
       }
      },
@@ -4492,6 +4576,10 @@
       0,
       4
      ],
+     "safety": [
+      0,
+      2
+     ],
      "leadership": [
       0,
       1
@@ -4532,6 +4620,10 @@
        "pastoral": [
         0,
         1
+       ],
+       "safety": [
+        0,
+        1
        ]
       }
      },
@@ -4563,6 +4655,10 @@
         2
        ],
        "leadership": [
+        0,
+        1
+       ],
+       "safety": [
         0,
         1
        ],
@@ -5001,6 +5097,10 @@
       1,
       4
      ],
+     "safety": [
+      0,
+      3
+     ],
      "bullying": [
       1,
       3
@@ -5071,6 +5171,10 @@
         1,
         3
        ],
+       "safety": [
+        0,
+        2
+       ],
        "bullying": [
         1,
         2
@@ -5111,6 +5215,10 @@
        "teaching": [
         1,
         0
+       ],
+       "safety": [
+        0,
+        1
        ]
       }
      }
@@ -6235,6 +6343,10 @@
       2,
       1
      ],
+     "safety": [
+      0,
+      6
+     ],
      "pastoral": [
       3,
       1
@@ -6321,6 +6433,10 @@
         1,
         0
        ],
+       "safety": [
+        0,
+        3
+       ],
        "facilities": [
         0,
         1
@@ -6349,6 +6465,10 @@
        "behaviour": [
         0,
         2
+       ],
+       "safety": [
+        0,
+        3
        ],
        "pastoral": [
         3,
@@ -6419,8 +6539,8 @@
      }
     ],
     "gist": {
-     "zh": "多人喜欢这里自由、接近大学的学习方式，说老师肯支持学生，自闭症、多动症等孩子也过得不错。也有多人嫌校风松散，2026年仍有多人提到有家庭因此另选学校或搬家。有人反映霸凌处理不力。",
-     "en": "Several people like the freedom and university style of learning, describe supportive teachers, and say neurodivergent students do well. Several others find the school too loose, and in 2026 several still mention families choosing other schools or moving. Some report bullying handled poorly."
+     "zh": "多人喜欢这里自由、接近大学的学习方式，说老师肯支持学生，自闭症、多动症等孩子也过得不错。也有多人嫌校风松散，2026年仍有多人提到有家庭因此另选学校或搬家。有人反映霸凌处理不力，也有多人提到学生接触毒品。",
+     "en": "Several people like the freedom and university style of learning, describe supportive teachers, and say neurodivergent students do well. Several others find the school too loose, and in 2026 several still mention families choosing other schools or moving. Some report bullying handled poorly. Several mention drug use among students."
     }
    },
    "ero": {
@@ -7860,6 +7980,10 @@
      "bullying": [
       0,
       1
+     ],
+     "safety": [
+      0,
+      1
      ]
     },
     "years": {
@@ -7900,6 +8024,10 @@
         1
        ],
        "bullying": [
+        0,
+        1
+       ],
+       "safety": [
         0,
         1
        ]
@@ -11884,6 +12012,10 @@
       0,
       1
      ],
+     "bullying": [
+      0,
+      6
+     ],
      "behaviour": [
       0,
       1
@@ -11892,10 +12024,6 @@
       0,
       4
      ],
-     "bullying": [
-      0,
-      5
-     ],
      "support": [
       0,
       2
@@ -11903,6 +12031,10 @@
      "communication": [
       0,
       2
+     ],
+     "safety": [
+      0,
+      1
      ],
      "diversity": [
       0,
@@ -11929,6 +12061,10 @@
         0,
         1
        ],
+       "bullying": [
+        0,
+        3
+       ],
        "behaviour": [
         0,
         1
@@ -11936,10 +12072,6 @@
        "leadership": [
         0,
         1
-       ],
-       "bullying": [
-        0,
-        2
        ],
        "support": [
         0,
@@ -11988,6 +12120,10 @@
         2
        ],
        "support": [
+        0,
+        1
+       ],
+       "safety": [
         0,
         1
        ],
@@ -16990,6 +17126,10 @@
       1,
       8
      ],
+     "safety": [
+      0,
+      4
+     ],
      "bullying": [
       0,
       5
@@ -17046,6 +17186,10 @@
        "teaching": [
         0,
         1
+       ],
+       "safety": [
+        0,
+        1
        ]
       }
      },
@@ -17075,6 +17219,10 @@
        "pressure": [
         0,
         1
+       ],
+       "safety": [
+        0,
+        3
        ],
        "activities": [
         0,
@@ -17562,6 +17710,10 @@
       0,
       1
      ],
+     "safety": [
+      0,
+      1
+     ],
      "diversity": [
       0,
       1
@@ -17617,6 +17769,10 @@
         1
        ],
        "leadership": [
+        0,
+        1
+       ],
+       "safety": [
         0,
         1
        ],
@@ -18405,6 +18561,10 @@
      "teaching": [
       1,
       1
+     ],
+     "safety": [
+      0,
+      1
      ]
     },
     "years": {
@@ -18432,6 +18592,10 @@
         1
        ],
        "teaching": [
+        0,
+        1
+       ],
+       "safety": [
         0,
         1
        ]
@@ -20193,6 +20357,10 @@
       0,
       1
      ],
+     "bullying": [
+      0,
+      3
+     ],
      "academics": [
       1,
       0
@@ -20205,9 +20373,9 @@
       1,
       0
      ],
-     "bullying": [
+     "safety": [
       0,
-      2
+      1
      ]
     },
     "years": {
@@ -20224,7 +20392,7 @@
        ],
        "bullying": [
         0,
-        1
+        2
        ]
       }
      },
@@ -20248,6 +20416,10 @@
         0
        ],
        "bullying": [
+        0,
+        1
+       ],
+       "safety": [
         0,
         1
        ]
@@ -21073,6 +21245,10 @@
       0,
       2
      ],
+     "safety": [
+      0,
+      1
+     ],
      "academics": [
       0,
       1
@@ -21108,6 +21284,10 @@
         2
        ],
        "bullying": [
+        0,
+        1
+       ],
+       "safety": [
         0,
         1
        ],
@@ -22130,11 +22310,15 @@
      ],
      "bullying": [
       0,
-      7
+      8
      ],
      "diversity": [
       0,
-      2
+      3
+     ],
+     "safety": [
+      0,
+      7
      ],
      "pressure": [
       0,
@@ -22154,6 +22338,10 @@
         2
        ],
        "behaviour": [
+        0,
+        1
+       ],
+       "safety": [
         0,
         1
        ],
@@ -22225,7 +22413,11 @@
        ],
        "bullying": [
         0,
-        5
+        6
+       ],
+       "diversity": [
+        0,
+        3
        ],
        "teaching": [
         1,
@@ -22234,6 +22426,10 @@
        "pastoral": [
         1,
         4
+       ],
+       "safety": [
+        0,
+        6
        ],
        "behaviour": [
         0,
@@ -22246,10 +22442,6 @@
        "academics": [
         0,
         1
-       ],
-       "diversity": [
-        0,
-        2
        ],
        "pressure": [
         0,

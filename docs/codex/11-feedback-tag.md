@@ -22,7 +22,8 @@ Read every thread and comment yourself and judge the meaning. Do not classify wi
 
 ## Fields
 - `sentiment`: 1 overall positive, 0 mixed, -1 negative. Judge the person's words about the school, not the topic.
-- `themes`, only when clearly said; 1 positive, -1 negative: teaching, academics, support (struggling or special-needs pupils), activities (sport, arts, clubs), pastoral (care, belonging), bullying (-1 reported or badly handled; 1 absent or well handled), behaviour (discipline, vaping), communication (with families), leadership, facilities, fees, pressure (-1 too much), diversity (racism or inclusion), settling (how newcomers, migrants and pupils new to English settle in, ESOL help), classroom (class size, composite classes, open-plan rooms), community (parents, PTA, neighbourhood feel). `{}` is fine.
+- `themes`, only when clearly said; 1 positive, -1 negative: teaching, academics, support (struggling or special-needs pupils), activities (sport, arts, clubs), pastoral (care, belonging), bullying (-1 reported or badly handled; 1 absent or well handled), behaviour (discipline, vaping), communication (with families), leadership, facilities, fees, pressure (-1 too much), diversity (racism or inclusion), settling (how newcomers, migrants and pupils new to English settle in, ESOL help), classroom (class size, composite classes, open-plan rooms), community (parents, PTA, neighbourhood feel), safety (-1 only: fights or assault, sexual harassment, threats or weapons, illegal drugs, staff harming pupils, self-harm linked to school).
+  Never miss a report of bullying, discrimination (diversity -1) or a safety problem: the site highlights even one, verified or not. `{}` is fine.
 
 Precision matters more than quantity: when unsure, leave it out.
 Before finishing, re-read 10 random records against the text and fix systematic errors. Check that the JSON parses and `threadsRead` has every key.

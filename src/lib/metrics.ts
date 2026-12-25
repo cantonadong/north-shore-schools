@@ -159,6 +159,7 @@ export const THEME_LABEL: Record<ThemeKey, { name: L; pos: L; neg: L }> = {
   settling: { name: l('新生适应与英语支持', 'Settling in and English support'), pos: l('插班适应好', 'Newcomers settle well'), neg: l('插班适应难', 'Hard for newcomers') },
   classroom: { name: l('班级与教室', 'Class set-up'), pos: l('班级安排受好评', 'Class set-up praised'), neg: l('班级安排受差评', 'Class set-up criticised') },
   community: { name: l('家长社区', 'Parent community'), pos: l('家长社区好', 'Strong community'), neg: l('家长社区受差评', 'Community criticised') },
+  safety: { name: l('校园安全', 'Safety'), pos: l('校园安全', 'Feels safe'), neg: l('有人反映安全问题', 'Safety concerns reported') },
 }
 export const THEME_KEYS = Object.keys(THEME_LABEL) as ThemeKey[]
 const newest = Math.max(0, ...schools.flatMap((s) => Object.keys(s.feedback?.years ?? {}).map(Number)))
@@ -168,6 +169,9 @@ export const recency = (year: number) => Math.max(0.25, Math.round(100 - 15 * (n
 export const RECENCY_TEXT = [0, 1, 2].map((i) => `${newest - i} × ${recency(newest - i)}`).join(', ')
 const weighted = (s: School, pick: (y: Feedback['years'][string]) => number) =>
   Object.entries(s.feedback?.years ?? {}).reduce((a, [y, v]) => a + recency(+y) * pick(v), 0)
+/** 严重反映：无法核实也要让家长看到，有一条就标，并醒目显示 */
+export const SERIOUS: ThemeKey[] = ['bullying', 'diversity', 'safety']
+export const isSerious = (k: TagKey) => k[0] === '-' && SERIOUS.includes(k.slice(1) as ThemeKey)
 /** 至少两条评论、且占该校评论一成以上说到同一点，才显示成标签 */
 export const MIN_MENTIONS = 2
 const MIN_SHARE = 0.1
@@ -178,7 +182,7 @@ export type TagKey = ThemeKey | `-${ThemeKey}`
 export const TAG_KEYS: TagKey[] = [...THEME_KEYS, ...THEME_KEYS.map((k) => `-${k}` as const)]
 export const tagLabel = (k: TagKey): L => (k[0] === '-' ? THEME_LABEL[k.slice(1) as ThemeKey].neg : THEME_LABEL[k as ThemeKey].pos)
 const tagged = new WeakMap<School, { key: TagKey; count: number }[]>()
-/** 一个主题正负两边都有人说时，只在按年份加权后更多的一边打标签；显示真实条数，从多到少 */
+/** 一个主题正负两边都有人说时，只在按年份加权后更多的一边打标签；严重反映只要有就标，不被好评抵消，并排在最前 */
 export function tagsOf(s: School) {
   const known = tagged.get(s)
   if (known) return known
@@ -186,9 +190,10 @@ export function tagsOf(s: School) {
     const [pos, neg] = s.feedback?.themes[k] ?? [0, 0]
     const least = Math.max(MIN_MENTIONS, MIN_SHARE * (s.feedback?.n ?? 0))
     const lean = weighted(s, (y) => (y.themes[k]?.[0] ?? 0) - (y.themes[k]?.[1] ?? 0))
+    if (SERIOUS.includes(k)) return [...(neg ? [{ key: `-${k}` as const, count: neg }] : []), ...(pos >= least && lean > 0 ? [{ key: k, count: pos }] : [])]
     if (pos >= least && lean > 0) return [{ key: k, count: pos }]
     return neg >= least && lean < 0 ? [{ key: `-${k}`, count: neg }] : []
-  }).sort((a, b) => b.count - a.count)
+  }).sort((a, b) => +isSerious(b.key) - +isSerious(a.key) || b.count - a.count)
   tagged.set(s, out)
   return out
 }

@@ -16,6 +16,8 @@
   --sea-soft: #d9ecee;
   --accent: #bf1f3a; /* pōhutukawa 红：只用于"已选入对比"和主操作 */
   --on-accent: #ffffff;
+  --alert: #7a3300; /* 严重反映（霸凌、歧视、安全）标签专用 */
+  --alert-soft: #ffd9b3;
   /* ERO 1–4 档：同一色相由浅到深 */
   --ero-1: #8fbcc4;
   --ero-2: #5a9ba7;
@@ -39,6 +41,8 @@
   --sea-soft: #14414c;
   --accent: #f0607a;
   --on-accent: #22060c;
+  --alert: #ffd0a1;
+  --alert-soft: #5c300a;
   --ero-1: #2f6570;
   --ero-2: #42909e;
   --ero-3: #6fbfcb;
@@ -59,6 +63,8 @@
   --color-sea-soft: var(--sea-soft);
   --color-accent: var(--accent);
   --color-on-accent: var(--on-accent);
+  --color-alert: var(--alert);
+  --color-alert-soft: var(--alert-soft);
   --font-sans: 'Schibsted Grotesk Variable', 'PingFang SC', 'Microsoft YaHei UI', 'Microsoft YaHei', sans-serif;
 }
 body {

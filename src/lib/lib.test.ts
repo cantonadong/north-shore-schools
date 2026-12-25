@@ -1,7 +1,7 @@
 import { expect, test } from 'vitest'
 import type { ThemeKey } from './types'
 import { schoolById, schools } from './data'
-import { basicsMean, concerns, eqiFit, eroBoth, eroMean, eroOld, latest, LEVELS, inLevel, levelOf, PRESETS, recency, reportKind, rollGrowth, scoreOf, SHARED_KEYS, sharedLevel, tagsOf, voice, VOICE_MEAN, vsExpected, WEIGHT_KEYS } from './metrics'
+import { basicsMean, concerns, eqiFit, eroBoth, eroMean, eroOld, latest, LEVELS, inLevel, isSerious, levelOf, PRESETS, recency, reportKind, rollGrowth, scoreOf, SERIOUS, SHARED_KEYS, sharedLevel, tagsOf, voice, VOICE_MEAN, vsExpected, WEIGHT_KEYS } from './metrics'
 import { defaults, filterSchools, fromQuery, rankSchools, type State, switchLevel, toQuery } from './query'
 import { compactAreas, DISTRICT_KEYS, DISTRICTS_OF } from './metrics'
 import { inZone, zoneById, zones } from './zones'
@@ -110,7 +110,9 @@ test('网友反馈：计数一致；标签至少两人；评论不足不给口�
     expect(years.every(([y]) => +y >= 2024), s.name).toBe(true)
     expect([0, 1, 2].map((i) => years.reduce((a, [, v]) => a + v.all[i], 0)), s.name).toEqual([f.pos, f.mixed, f.neg])
     for (const [k, v] of Object.entries(f.themes)) expect([0, 1].map((i) => years.reduce((a, [, y]) => a + (y.themes[k as ThemeKey]?.[i] ?? 0), 0)), s.name).toEqual(v)
-    expect(tagsOf(s).every((x) => x.count >= 2 && x.count <= f.n), s.name).toBe(true)
+    expect(tagsOf(s).every((x) => x.count >= (isSerious(x.key) ? 1 : 2) && x.count <= f.n), s.name).toBe(true)
+    // 严重反映一条不漏
+    for (const k of SERIOUS) expect(tagsOf(s).find((x) => x.key === `-${k}`)?.count ?? 0, s.name).toBe(f.themes[k]?.[1] ?? 0)
     expect(voice(s) === null, s.name).toBe(f.n < 5)
   }
   expect([2026, 2025, 2024].map(recency)).toEqual([1, 0.85, 0.7])

@@ -15,7 +15,7 @@ export type EroKey =
 export type EroLevel = 1 | 2 | 3 | 4
 export type SummaryKey = 'learners' | 'teaching' | 'curriculum' | 'improvement' | 'inclusion' | 'community'
 /** 网友反馈的主题；同一帖内每人每校只算一次，跨帖无法识别同一人 */
-export type ThemeKey = 'teaching' | 'academics' | 'support' | 'activities' | 'pastoral' | 'bullying' | 'behaviour' | 'communication' | 'leadership' | 'facilities' | 'fees' | 'pressure' | 'diversity' | 'settling' | 'classroom' | 'community'
+export type ThemeKey = 'teaching' | 'academics' | 'support' | 'activities' | 'pastoral' | 'bullying' | 'behaviour' | 'communication' | 'leadership' | 'facilities' | 'fees' | 'pressure' | 'diversity' | 'settling' | 'classroom' | 'community' | 'safety'
 export interface Feedback {
   n: number; pos: number; mixed: number; neg: number; from: string; to: string
   /** 每个主题 [正面条数, 负面条数] */

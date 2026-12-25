@@ -59,7 +59,7 @@ for (const b of bandFile.records) {
 const unextracted = directory.records.filter((r) => ero.schools[r.School_Id]?.report && !bands[r.School_Id]).map((r) => r.School_Id)
 
 // 网友反馈：只存主题和正负面，不存原文；汇总成每校计数
-const THEMES = ['teaching', 'academics', 'support', 'activities', 'pastoral', 'bullying', 'behaviour', 'communication', 'leadership', 'facilities', 'fees', 'pressure', 'diversity', 'settling', 'classroom', 'community']
+const THEMES = ['teaching', 'academics', 'support', 'activities', 'pastoral', 'bullying', 'behaviour', 'communication', 'leadership', 'facilities', 'fees', 'pressure', 'diversity', 'settling', 'classroom', 'community', 'safety']
 const feedback = {}
 for (const [i, f] of feedbackFile.records.entries()) {
   const tag = `反馈 #${i} ${f.schoolId}`

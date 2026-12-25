@@ -20,7 +20,7 @@ const seen=new Set(Object.keys(J('data/cache/feedback/reddit.json').items).map(t
 for(const f of ['rep-en','rep-zh'])if(existsSync(`${S}/${f}/result.json`))for(const x of J(`${S}/${f}/result.json`).records)if(!seen.has(thread(x.url))){add({...x,themes:{...x.themes,...more[`${x.url}|${x.schoolId}|${x.date}`]}});console.log('extra',x.site,x.schoolId,x.date,x.summary)}
 // 人工复核裁定：剔除或改判
 const review=J('data/manual/feedback-review.json').records,used=new Set()
-const final=out.flatMap(x=>{const id=createHash('sha1').update([x.schoolId,x.site,x.date,x.text].join('|')).digest('hex').slice(0,8),v=review[id];if(!v)return [x];used.add(id);return v.drop?[]:[{...x,sentiment:v.sentiment}]})
+const final=out.flatMap(x=>{const id=createHash('sha1').update([x.schoolId,x.site,x.date,x.text].join('|')).digest('hex').slice(0,8),v=review[id];if(!v)return [x];used.add(id);return v.drop?[]:[{...x,sentiment:v.sentiment??x.sentiment,themes:{...x.themes,...v.themes}}]})
 console.log('复核裁定',Object.keys(review).length,'已套用',used.size)
 const keep=final.filter(x=>+x.date.slice(0,4)>=FEEDBACK_FROM).sort((a,b)=>a.schoolId-b.schoolId||a.site.localeCompare(b.site)||a.date.localeCompare(b.date))
 // 写“网友怎么说”时用的原文，只留在工作目录

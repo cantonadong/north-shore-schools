@@ -1,6 +1,18 @@
 {
  "note": "人工复核裁定。键 = sha1(学校ID|网站|年月|原文) 前 8 位，不含原文；merge.mjs 自动套用",
  "records": {
+  "37132476": {
+   "themes": {
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "97477308": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
   "95ce2fa0": {
    "drop": true,
    "why": "joke"
@@ -96,6 +108,630 @@
   "2a834783": {
    "sentiment": -1,
    "why": "星级与文字明显相反"
+  },
+  "5d64eeca": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "5b6b4750": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "9db6b8d8": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "fec6030a": {
+   "themes": {
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "9b2953bc": {
+   "themes": {
+    "bullying": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "73671a6a": {
+   "themes": {
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "2ab6886b": {
+   "themes": {
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "1b460c01": {
+   "themes": {
+    "bullying": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "9e3f64f5": {
+   "themes": {
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "9b2890cc": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "7a588540": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "d32e1b83": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "081c32fb": {
+   "themes": {
+    "diversity": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "c68e564a": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "34fc6841": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "3cafc5f1": {
+   "themes": {
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "6fdb27a8": {
+   "themes": {
+    "diversity": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "4201e901": {
+   "themes": {
+    "bullying": -1,
+    "diversity": -1
+   },
+   "why": "严重反映补标"
+  },
+  "e377a257": {
+   "themes": {
+    "diversity": -1
+   },
+   "why": "严重反映补标"
+  },
+  "6009859f": {
+   "themes": {
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "f7a8e93d": {
+   "themes": {
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "706d9e71": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "1db77749": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "8753f724": {
+   "themes": {
+    "diversity": -1
+   },
+   "why": "严重反映补标"
+  },
+  "9038734e": {
+   "themes": {
+    "diversity": -1
+   },
+   "why": "严重反映补标"
+  },
+  "51b45b91": {
+   "themes": {
+    "diversity": -1
+   },
+   "why": "严重反映补标"
+  },
+  "4395c68f": {
+   "themes": {
+    "bullying": -1,
+    "diversity": -1
+   },
+   "why": "严重反映补标"
+  },
+  "df988d94": {
+   "themes": {
+    "bullying": -1,
+    "diversity": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "f5ec1dd5": {
+   "themes": {
+    "diversity": -1
+   },
+   "why": "严重反映补标"
+  },
+  "531f06a3": {
+   "themes": {
+    "diversity": -1
+   },
+   "why": "严重反映补标"
+  },
+  "61641fc2": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "ce3ae537": {
+   "themes": {
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "1f400fc4": {
+   "themes": {
+    "bullying": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "b8a423e2": {
+   "themes": {
+    "diversity": -1
+   },
+   "why": "严重反映补标"
+  },
+  "b37da4d6": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "93f45d04": {
+   "themes": {
+    "bullying": -1,
+    "diversity": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "6f00cdc7": {
+   "themes": {
+    "diversity": -1
+   },
+   "why": "严重反映补标"
+  },
+  "fb57a87a": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "6386b272": {
+   "themes": {
+    "bullying": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "fe9e1617": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "b801e48d": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "00d5f6c0": {
+   "themes": {
+    "bullying": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "4507432e": {
+   "themes": {
+    "bullying": -1,
+    "diversity": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "a5fa59d0": {
+   "themes": {
+    "bullying": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "4c9fd45f": {
+   "themes": {
+    "diversity": -1
+   },
+   "why": "严重反映补标"
+  },
+  "fc76c0ea": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "d65e6fd9": {
+   "themes": {
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "6b7dca17": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "230ea680": {
+   "themes": {
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "727be115": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "72a0291b": {
+   "themes": {
+    "bullying": -1,
+    "diversity": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "ef9c7748": {
+   "themes": {
+    "diversity": -1
+   },
+   "why": "严重反映补标"
+  },
+  "c30d8ad8": {
+   "themes": {
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "5889f301": {
+   "themes": {
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "9a38e350": {
+   "themes": {
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "7c010bdc": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "5281b85e": {
+   "themes": {
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "d388b0fa": {
+   "themes": {
+    "bullying": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "63ea94ff": {
+   "themes": {
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "ca099da5": {
+   "themes": {
+    "bullying": -1,
+    "diversity": -1
+   },
+   "why": "严重反映补标"
+  },
+  "13fd2c0d": {
+   "themes": {
+    "bullying": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "f1fecdac": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "0024dddc": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "a151cadf": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "274a0ac4": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "1e4b884a": {
+   "themes": {
+    "bullying": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "1f2a50a8": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "fca13c64": {
+   "themes": {
+    "diversity": -1
+   },
+   "why": "严重反映补标"
+  },
+  "639eeaaf": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "263f1683": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "d906ac8f": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "8bdd3c23": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "50b18e6c": {
+   "themes": {
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "f6769dbd": {
+   "themes": {
+    "bullying": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "3c757130": {
+   "themes": {
+    "bullying": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "80b34b76": {
+   "themes": {
+    "bullying": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "3d0ee697": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "b4ea4e23": {
+   "themes": {
+    "diversity": -1
+   },
+   "why": "严重反映补标"
+  },
+  "0fff8fee": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "c515ec8c": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "f4579fca": {
+   "themes": {
+    "bullying": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "403bd16d": {
+   "themes": {
+    "diversity": -1
+   },
+   "why": "严重反映补标"
+  },
+  "99bc46e3": {
+   "themes": {
+    "bullying": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "9eea19c7": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "8040f6aa": {
+   "themes": {
+    "bullying": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "414116ec": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "6705f301": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "492cdf62": {
+   "themes": {
+    "bullying": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "d224c33e": {
+   "themes": {
+    "bullying": -1,
+    "diversity": -1
+   },
+   "why": "严重反映补标"
+  },
+  "7e15ed05": {
+   "themes": {
+    "bullying": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "2aa1d590": {
+   "themes": {
+    "bullying": -1
+   },
+   "why": "严重反映补标"
+  },
+  "da3dbbd8": {
+   "themes": {
+    "bullying": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "4b24bc13": {
+   "themes": {
+    "bullying": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "a700e4e8": {
+   "themes": {
+    "bullying": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "0574049b": {
+   "themes": {
+    "bullying": -1,
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "7e113849": {
+   "themes": {
+    "diversity": -1
+   },
+   "why": "严重反映补标"
+  },
+  "0606c363": {
+   "themes": {
+    "safety": -1
+   },
+   "why": "严重反映补标"
+  },
+  "6cf619a2": {
+   "themes": {
+    "bullying": -1,
+    "diversity": -1
+   },
+   "why": "严重反映补标"
   }
  }
 }
