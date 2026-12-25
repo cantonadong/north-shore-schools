@@ -133,7 +133,7 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
           {row(t(l('校服','Uniform')),s=><Life s={s} k="uniform"/>)}
           {row(t(l('午餐','Lunch')),s=><Life s={s} k="lunch"/>)}
           {row(t(l('托管','Care')),s=><Life s={s} k="care"/>)}
-          {row(t(l('设施','Facilities')),s=><Life s={s} k="facilities"/>,t(l('只列官网提到的。教育部不公布每所学校的校舍新旧和质量评级。','Only what the website mentions. The Ministry does not publish building age or condition by school.')))}
+          {row(t(l('设施','Facilities')),s=><Life s={s} k="facilities"/>,t(l('来自学校官网，以及 Sport NZ 泳池名单和教育部扩建名单。泳池目前是否开放请问学校。校舍新旧和质量没有每校的公开评级。','From school websites, plus Sport NZ’s pool list and the Ministry’s list of funded classrooms. Ask the school whether its pool is in use. Building age and condition are not published by school.')))}
           {row(t(l('社团和活动','Clubs and activities')),s=><Life s={s} k="clubs"/>)}
           {row(t(l('营地和出行','Camps and trips')),s=><Life s={s} k="camps"/>)}
           {list.some(s=>s.profile?.destinations.length) && row(t(l('毕业去向（学校自述）','Leaver destinations (school’s own account)')),s=><Life s={s} k="destinations"/>,t(l('学校自己公布的内容，口径不一，不宜直接比较。升奥克兰大学、AUT 或海外大学的比例，没有公开的每校统一数据。','Published by the school in its own terms, so not directly comparable. No consistent school-level figures are published for entry to the University of Auckland, AUT or overseas universities.')))}

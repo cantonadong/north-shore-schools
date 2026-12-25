@@ -101,6 +101,12 @@ npm run data:build
 
 用户把 “Teacher numbers by school” Excel（https://www.educationcounts.govt.nz/statistics/teacher-numbers ，该站拒绝程序访问）放到 `data/inbox/Teacher-Numbers-By-School.xlsx`，再运行 `npm run data:teachers && npm run data:build`。RTLB 牵头学校（`metrics.ts` 的 `RTLB_LEAD`）不算师生比，更新时到教育部 Find an RTLB service 页核对名单。现用文件来自该文件 2026-11-05 的公开存档。师生比 = 同一年 7 月人数 ÷ FTTE，所以历年人数（第 9 步）也要更新到同一年。
 
+## 16. 官方名单：泳池、免费午餐、获批新教室（每年一次）
+
+`data/manual/official-lists.json`，每条带原文和网址，构建时补进设施和午餐。免费午餐名单每年会换，到 education.govt.nz 搜 “List of schools in the Healthy School Lunches programme”；新教室搜 “School property growth projects”；泳池是 Sport NZ 的 Auckland aquatics 表。按校名逐所核对，注意外地有同名学校。
+
+没有公开的每校数据（2026-12-25 查过）：正常出勤率（教育部拒绝披露）、毕业生去各大学的人数、班级人数、教师流动率。
+
 ## 11. ERO 新版与旧版评级
 - 新版（2026 年第 2 学期起）直接给 14 项级别，`npm run data:ero` 会自动解析，不用手工处理。学校换了新版报告后，会自动从旧版榜移到新版榜。
 - 旧版（2025 年至 2026 年 5 月的 School Report）用固定句式，由 `src/lib/metrics.ts` 的 `OLD_WORDING` 换算成 1–4 级。更早的 Evaluation Report 没有统一句式，不换算。

@@ -363,6 +363,16 @@
       "year": null,
       "quote": "Other school facilities include:",
       "url": "https://www.orewacollege.nz/facilities-bookings"
+     },
+     {
+      "key": "building",
+      "note": {
+       "zh": "获批新建 12 间教室，预计 2027 年第 1 季度完工",
+       "en": "12 new classrooms funded, due Q1 2027"
+      },
+      "year": null,
+      "quote": "Orewa College Auckland 12 Classrooms English Medium Classrooms Q1 2026 Q1 2027",
+      "url": "https://web-assets.education.govt.nz/s3fs-public/2025-08/School%20property%20growth%20projects.pdf?VersionId=ckB3Bl.c0mWhcafDehCGFmrLErz1.VOv"
      }
     ],
     "clubs": [
@@ -2171,6 +2181,16 @@
       "year": null,
       "quote": "direct on site adjacent to the lower courts below the gyms.",
       "url": "https://www.rangitoto.school.nz/uniformshop/"
+     },
+     {
+      "key": "building",
+      "note": {
+       "zh": "获批新建 10 间教室，预计 2027 年第 1 季度完工",
+       "en": "10 new classrooms funded, due Q1 2027"
+      },
+      "year": null,
+      "quote": "Rangitoto College Auckland 10 Classrooms English Medium Classrooms Q1 2026 Q1 2027",
+      "url": "https://web-assets.education.govt.nz/s3fs-public/2025-08/School%20property%20growth%20projects.pdf?VersionId=ckB3Bl.c0mWhcafDehCGFmrLErz1.VOv"
      }
     ],
     "clubs": [
@@ -6539,6 +6559,16 @@
       "year": null,
       "quote": "a combination of heritage protected buildings and modern built-for-purpose educational blocks.",
       "url": "https://takapuna.school.nz/our-school/school-information"
+     },
+     {
+      "key": "pool",
+      "note": {
+       "zh": "室外泳池（Sport NZ 名单）",
+       "en": "Outdoor pool (Sport NZ list)"
+      },
+      "year": null,
+      "quote": "Takapuna Grammar School … Swimming pool (outdoor)",
+      "url": "https://sportnz.org.nz/media/yyak0c55/auckland-aquatics-fpt-rst-validated-data.pdf"
      }
     ],
     "clubs": [
@@ -8501,6 +8531,16 @@
       "year": null,
       "quote": "students in our Dance studio.",
       "url": "https://www.westlakegirls.school.nz/wp-content/uploads/2026/07/Clubs-and-Activities-2026.pdf"
+     },
+     {
+      "key": "pool",
+      "note": {
+       "zh": "室外泳池（Sport NZ 名单）",
+       "en": "Outdoor pool (Sport NZ list)"
+      },
+      "year": null,
+      "quote": "Westlake Girls' High School … Swimming pool (outdoor)",
+      "url": "https://sportnz.org.nz/media/yyak0c55/auckland-aquatics-fpt-rst-validated-data.pdf"
      }
     ],
     "clubs": [
@@ -14087,7 +14127,17 @@
      "quote": "Please note that uniform orders are only processed Tuesday and Thursday each week",
      "url": "https://vanguard.school.nz/uniform/"
     },
-    "lunch": [],
+    "lunch": [
+     {
+      "kind": "free",
+      "note": {
+       "zh": "政府免费午餐计划",
+       "en": "Government lunch programme"
+      },
+      "quote": "Vanguard Military School External Secondary (Year 9-15)",
+      "url": "https://web-assets.education.govt.nz/s3fs-public/2026-06/List%20of%20schools%20in%20the%20Healthy%20School%20Lunches%20programme%2020260626.pdf?VersionId=odY2OrbVa10QfUZsKPzpDVUwU7BzsuOa"
+     }
+    ],
     "facilities": [],
     "clubs": [
      {
@@ -19112,6 +19162,16 @@
       "year": null,
       "quote": "Trustees and is based on-site in the school hall.",
       "url": "https://www.bps.school.nz/after-school-care"
+     },
+     {
+      "key": "pool",
+      "note": {
+       "zh": "室外泳池（Sport NZ 名单）",
+       "en": "Outdoor pool (Sport NZ list)"
+      },
+      "year": null,
+      "quote": "Birkenhead School … Swimming pool (outdoor)",
+      "url": "https://sportnz.org.nz/media/yyak0c55/auckland-aquatics-fpt-rst-validated-data.pdf"
      }
     ],
     "clubs": [],
@@ -19593,6 +19653,16 @@
       "year": null,
       "quote": "LIBRARY ADMIN & RESOURCES",
       "url": "https://www.brownsbay.school.nz/index.php/about-us/staff-directory"
+     },
+     {
+      "key": "pool",
+      "note": {
+       "zh": "室外泳池（Sport NZ 名单）",
+       "en": "Outdoor pool (Sport NZ list)"
+      },
+      "year": null,
+      "quote": "Browns Bay School … Swimming pool (outdoor)",
+      "url": "https://sportnz.org.nz/media/yyak0c55/auckland-aquatics-fpt-rst-validated-data.pdf"
      }
     ],
     "clubs": [
@@ -20136,6 +20206,16 @@
       "year": null,
       "quote": "SKIDS are run from the school hall every day.",
       "url": "https://www.campbellsbay.school.nz/before-after-school-care"
+     },
+     {
+      "key": "pool",
+      "note": {
+       "zh": "室外泳池（Sport NZ 名单）",
+       "en": "Outdoor pool (Sport NZ list)"
+      },
+      "year": null,
+      "quote": "Campbells Bay School … Swimming pool (outdoor)",
+      "url": "https://sportnz.org.nz/media/yyak0c55/auckland-aquatics-fpt-rst-validated-data.pdf"
      }
     ],
     "clubs": [
@@ -22465,7 +22545,18 @@
      "url": "https://forresthill.school.nz/our-school"
     },
     "lunch": [],
-    "facilities": [],
+    "facilities": [
+     {
+      "key": "pool",
+      "note": {
+       "zh": "室外泳池（Sport NZ 名单）",
+       "en": "Outdoor pool (Sport NZ list)"
+      },
+      "year": null,
+      "quote": "Forrest Hill School … Swimming pool (outdoor)",
+      "url": "https://sportnz.org.nz/media/yyak0c55/auckland-aquatics-fpt-rst-validated-data.pdf"
+     }
+    ],
     "clubs": [],
     "camps": [],
     "care": [
@@ -22918,6 +23009,16 @@
       "year": null,
       "quote": "This includes playing on the fields, play structures, or court area.",
       "url": "https://www.glamorgan.school.nz/parent-information"
+     },
+     {
+      "key": "pool",
+      "note": {
+       "zh": "室外泳池（Sport NZ 名单）",
+       "en": "Outdoor pool (Sport NZ list)"
+      },
+      "year": null,
+      "quote": "Glamorgan School … Swimming pool (outdoor)",
+      "url": "https://sportnz.org.nz/media/yyak0c55/auckland-aquatics-fpt-rst-validated-data.pdf"
      }
     ],
     "clubs": [
@@ -24247,7 +24348,18 @@
       "url": "https://www.greenhithe.school.nz/lunch-orders/"
      }
     ],
-    "facilities": [],
+    "facilities": [
+     {
+      "key": "pool",
+      "note": {
+       "zh": "室外泳池（Sport NZ 名单）",
+       "en": "Outdoor pool (Sport NZ list)"
+      },
+      "year": null,
+      "quote": "Greenhithe School … Swimming pool (outdoor)",
+      "url": "https://sportnz.org.nz/media/yyak0c55/auckland-aquatics-fpt-rst-validated-data.pdf"
+     }
+    ],
     "clubs": [
      {
       "kind": "sport",
@@ -26101,6 +26213,16 @@
       "year": null,
       "quote": "at 3pm the children report to the Hall, the roll is taken and afternoon tea is served.",
       "url": "https://www.kauripark.school.nz/our-school/general-information"
+     },
+     {
+      "key": "pool",
+      "note": {
+       "zh": "室外泳池（Sport NZ 名单）",
+       "en": "Outdoor pool (Sport NZ list)"
+      },
+      "year": null,
+      "quote": "Kauri Park School … Swimming pool (outdoor)",
+      "url": "https://sportnz.org.nz/media/yyak0c55/auckland-aquatics-fpt-rst-validated-data.pdf"
      }
     ],
     "clubs": [],
@@ -27844,6 +27966,16 @@
       "year": null,
       "quote": "2hours specialist teachers per week (STEAM / Garden to Table / Visual Arts / Te Reo Maori)",
       "url": "https://www.marlboroughprimary.school.nz/wp-content/uploads/2026/05/Marlborough-Primary-School-INTERNATIONAL-STUDENT-PROSPECTUS-2026.docx-2.pdf"
+     },
+     {
+      "key": "pool",
+      "note": {
+       "zh": "室外泳池（Sport NZ 名单）",
+       "en": "Outdoor pool (Sport NZ list)"
+      },
+      "year": null,
+      "quote": "Marlborough School … Swimming pool (outdoor)",
+      "url": "https://sportnz.org.nz/media/yyak0c55/auckland-aquatics-fpt-rst-validated-data.pdf"
      }
     ],
     "clubs": [
@@ -29084,6 +29216,16 @@
       "year": null,
       "quote": "Our PTA run a second hand uniform shop located at the back of the school hall.",
       "url": "https://murraysbay.school.nz/school-information/"
+     },
+     {
+      "key": "pool",
+      "note": {
+       "zh": "室外泳池（Sport NZ 名单）",
+       "en": "Outdoor pool (Sport NZ list)"
+      },
+      "year": null,
+      "quote": "Murrays Bay School … Swimming pool (outdoor)",
+      "url": "https://sportnz.org.nz/media/yyak0c55/auckland-aquatics-fpt-rst-validated-data.pdf"
      }
     ],
     "clubs": [
@@ -30655,6 +30797,16 @@
       "year": null,
       "quote": "Vegetable gardens",
       "url": "https://www.northcross.school.nz/facilities/"
+     },
+     {
+      "key": "building",
+      "note": {
+       "zh": "获批新建 8 间教室，预计 2026 年第 4 季度完工",
+       "en": "8 new classrooms funded, due Q4 2026"
+      },
+      "year": null,
+      "quote": "Northcross Intermediate Auckland 8 Classrooms English Medium Classrooms Q1 2026 Q4 2026",
+      "url": "https://web-assets.education.govt.nz/s3fs-public/2025-08/School%20property%20growth%20projects.pdf?VersionId=ckB3Bl.c0mWhcafDehCGFmrLErz1.VOv"
      }
     ],
     "clubs": [
@@ -31136,7 +31288,17 @@
     "retrieved": "2026-12-25",
     "costs": [],
     "uniform": null,
-    "lunch": [],
+    "lunch": [
+     {
+      "kind": "free",
+      "note": {
+       "zh": "政府免费午餐计划",
+       "en": "Government lunch programme"
+      },
+      "quote": "Onepoto School External Contributing (Year 1-6)",
+      "url": "https://web-assets.education.govt.nz/s3fs-public/2026-06/List%20of%20schools%20in%20the%20Healthy%20School%20Lunches%20programme%2020260626.pdf?VersionId=odY2OrbVa10QfUZsKPzpDVUwU7BzsuOa"
+     }
+    ],
     "facilities": [],
     "clubs": [],
     "camps": [],
@@ -32567,6 +32729,16 @@
       "year": null,
       "quote": "the development of our back bank (previously unused) into an amazing play space.",
       "url": "https://www.riverhead.school.nz/about-us"
+     },
+     {
+      "key": "pool",
+      "note": {
+       "zh": "室外泳池（Sport NZ 名单）",
+       "en": "Outdoor pool (Sport NZ list)"
+      },
+      "year": null,
+      "quote": "Riverhead School … Swimming pool (outdoor)",
+      "url": "https://sportnz.org.nz/media/yyak0c55/auckland-aquatics-fpt-rst-validated-data.pdf"
      }
     ],
     "clubs": [
@@ -33941,6 +34113,16 @@
       "year": null,
       "quote": "between 2.30 pm and 3.00 pm in the school hall",
       "url": "https://www.sjmb.school.nz/uniform/"
+     },
+     {
+      "key": "pool",
+      "note": {
+       "zh": "室外泳池（Sport NZ 名单）",
+       "en": "Outdoor pool (Sport NZ list)"
+      },
+      "year": null,
+      "quote": "St John's School (Mairangi Bay) … Swimming pool (outdoor)",
+      "url": "https://sportnz.org.nz/media/yyak0c55/auckland-aquatics-fpt-rst-validated-data.pdf"
      }
     ],
     "clubs": [
@@ -35632,6 +35814,16 @@
       "year": null,
       "quote": "Year 0, 1, and 2 – Camp Day on the school field.",
       "url": "https://www.stanleybay.school.nz/learning-585214.html"
+     },
+     {
+      "key": "pool",
+      "note": {
+       "zh": "室外泳池（Sport NZ 名单）",
+       "en": "Outdoor pool (Sport NZ list)"
+      },
+      "year": null,
+      "quote": "Stanley Bay School … Swimming pool (outdoor)",
+      "url": "https://sportnz.org.nz/media/yyak0c55/auckland-aquatics-fpt-rst-validated-data.pdf"
      }
     ],
     "clubs": [
@@ -36098,6 +36290,16 @@
       "year": null,
       "quote": "As an Enviroschool we have a fruit orchard, and recycling, composting and worm farm facilities.",
       "url": "https://www.stanmore.school.nz/"
+     },
+     {
+      "key": "pool",
+      "note": {
+       "zh": "室外泳池（Sport NZ 名单）",
+       "en": "Outdoor pool (Sport NZ list)"
+      },
+      "year": null,
+      "quote": "Stanmore Bay School … Swimming pool (outdoor)",
+      "url": "https://sportnz.org.nz/media/yyak0c55/auckland-aquatics-fpt-rst-validated-data.pdf"
      }
     ],
     "clubs": [
@@ -36553,6 +36755,16 @@
       "year": null,
       "quote": "All proceeds are going towards our very own Whare Tākaro (Play Shed)",
       "url": "https://sunnybrae.school.nz/"
+     },
+     {
+      "key": "pool",
+      "note": {
+       "zh": "室外泳池（Sport NZ 名单）",
+       "en": "Outdoor pool (Sport NZ list)"
+      },
+      "year": null,
+      "quote": "Sunnybrae Normal School … Swimming pool (outdoor)",
+      "url": "https://sportnz.org.nz/media/yyak0c55/auckland-aquatics-fpt-rst-validated-data.pdf"
      }
     ],
     "clubs": [
@@ -38523,6 +38735,16 @@
       "year": null,
       "quote": "T o hire our school hall, please contact",
       "url": "https://www.target.school.nz/school-information"
+     },
+     {
+      "key": "pool",
+      "note": {
+       "zh": "室外泳池（Sport NZ 名单）",
+       "en": "Outdoor pool (Sport NZ list)"
+      },
+      "year": null,
+      "quote": "Target Road School … Swimming pool (outdoor)",
+      "url": "https://sportnz.org.nz/media/yyak0c55/auckland-aquatics-fpt-rst-validated-data.pdf"
      }
     ],
     "clubs": [],
@@ -39020,6 +39242,16 @@
       "year": null,
       "quote": "Following an extensive building programme, Torbay’s learning environment is now truly outstanding.",
       "url": "https://www.torbay.school.nz/"
+     },
+     {
+      "key": "pool",
+      "note": {
+       "zh": "室外泳池（Sport NZ 名单）",
+       "en": "Outdoor pool (Sport NZ list)"
+      },
+      "year": null,
+      "quote": "Torbay School … Swimming pool (outdoor)",
+      "url": "https://sportnz.org.nz/media/yyak0c55/auckland-aquatics-fpt-rst-validated-data.pdf"
      }
     ],
     "clubs": [
@@ -41526,7 +41758,18 @@
     ],
     "uniform": null,
     "lunch": [],
-    "facilities": [],
+    "facilities": [
+     {
+      "key": "pool",
+      "note": {
+       "zh": "室外泳池（Sport NZ 名单）",
+       "en": "Outdoor pool (Sport NZ list)"
+      },
+      "year": null,
+      "quote": "Wairau Valley Special School … Swimming pool (outdoor)",
+      "url": "https://sportnz.org.nz/media/yyak0c55/auckland-aquatics-fpt-rst-validated-data.pdf"
+     }
+    ],
     "clubs": [],
     "camps": [],
     "care": [],
@@ -41781,7 +42024,18 @@
     ],
     "uniform": null,
     "lunch": [],
-    "facilities": [],
+    "facilities": [
+     {
+      "key": "pool",
+      "note": {
+       "zh": "室外泳池（Sport NZ 名单）",
+       "en": "Outdoor pool (Sport NZ list)"
+      },
+      "year": null,
+      "quote": "Whangaparaoa School (Auckland) … Swimming pool (outdoor)",
+      "url": "https://sportnz.org.nz/media/yyak0c55/auckland-aquatics-fpt-rst-validated-data.pdf"
+     }
+    ],
     "clubs": [],
     "camps": [
      {
@@ -42308,6 +42562,16 @@
       "year": null,
       "quote": "Our school hall is a dynamic space for assemblies, performances, sports, and celebrations.",
       "url": "https://www.whenuapai.school.nz/our-school/facilities/"
+     },
+     {
+      "key": "building",
+      "note": {
+       "zh": "获批新建 6 间教室，预计 2026 年第 4 季度完工",
+       "en": "6 new classrooms funded, due Q4 2026"
+      },
+      "year": null,
+      "quote": "Whenuapai School Auckland 6 Classrooms English Medium Classrooms Q4 2025 Q4 2026",
+      "url": "https://web-assets.education.govt.nz/s3fs-public/2025-08/School%20property%20growth%20projects.pdf?VersionId=ckB3Bl.c0mWhcafDehCGFmrLErz1.VOv"
      }
     ],
     "clubs": [
@@ -44060,7 +44324,28 @@
      }
     ]
    },
-   "profile": null,
+   "profile": {
+    "retrieved": "2026-12-25",
+    "costs": [],
+    "uniform": null,
+    "lunch": [
+     {
+      "kind": "free",
+      "note": {
+       "zh": "政府免费午餐计划",
+       "en": "Government lunch programme"
+      },
+      "quote": "TKKM o Te Raki Paewhenua External Composite (Year 1-15)",
+      "url": "https://web-assets.education.govt.nz/s3fs-public/2026-06/List%20of%20schools%20in%20the%20Healthy%20School%20Lunches%20programme%2020260626.pdf?VersionId=odY2OrbVa10QfUZsKPzpDVUwU7BzsuOa"
+     }
+    ],
+    "facilities": [],
+    "clubs": [],
+    "camps": [],
+    "care": [],
+    "teachers": null,
+    "destinations": []
+   },
    "nzqa": null,
    "campus": {
     "hectares": 1.61,

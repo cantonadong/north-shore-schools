@@ -12,6 +12,7 @@ const nzqa = await readJson(path('data/sources/nzqa.json'))
 const campus = await readJson(path('data/sources/campus.json'))
 const teachers = await readJson(path('data/sources/teachers.json'))
 const profiles = await readJson(path('data/manual/profiles.json'), { retrieved: '', schools: {} })
+const official = await readJson(path('data/manual/official-lists.json'))
 const feedbackFile = await readJson(path('data/manual/feedback.json'), { retrieved: '', records: [] })
 const errors = []
 const ids = new Set(directory.records.map((r) => r.School_Id))
@@ -119,6 +120,16 @@ const yearsOf = (type) => {
   return m ? [+m[1], Math.min(+m[2], 13)] : YEARS[type] ?? null
 }
 const num = (v) => (Number.isFinite(+v) && v !== null && v !== '' ? +v : null)
+/** 官网没提到的，用三份官方名单补：泳池（Sport NZ）、免费午餐和获批新教室（教育部） */
+function withOfficial(id) {
+  const p = structuredClone(profiles.schools[id] ?? { retrieved: official.retrieved, costs: [], uniform: null, lunch: [], facilities: [], clubs: [], camps: [], care: [], teachers: null, destinations: [] })
+  const { pools, freeLunch, growth } = official
+  const pool = pools.schools[id], room = growth.schools[id]
+  if (pool && !p.facilities.some((f) => f.key === 'pool')) p.facilities.push({ key: 'pool', note: { zh: `${pool.type === 'indoor' ? '室内' : '室外'}泳池（Sport NZ 名单）`, en: `${pool.type === 'indoor' ? 'Indoor' : 'Outdoor'} pool (Sport NZ list)` }, year: null, quote: pool.quote, url: pools.url })
+  if (freeLunch.schools[id] && !p.lunch.some((x) => x.kind === 'free')) p.lunch.unshift({ kind: 'free', note: { zh: '政府免费午餐计划', en: 'Government lunch programme' }, quote: freeLunch.schools[id], url: freeLunch.url })
+  if (room) { const [y, q] = room.end.split('Q'); p.facilities.push({ key: 'building', note: { zh: `获批新建 ${room.rooms} 间教室，预计 ${y} 年第 ${q} 季度完工`, en: `${room.rooms} new classrooms funded, due Q${q} ${y}` }, year: null, quote: room.quote, url: growth.url }) }
+  return p
+}
 /** 目录里登记的网址打不开（证书只对不带 www 的地址有效），换成能打开的 */
 const SITE_FIX = { 'www.forresthill.school.nz': 'https://forresthill.school.nz' }
 const website = (u) => SITE_FIX[u?.replace(/^https?:\/\/|\/$/g, '')] ?? (!u ? null : /^https?:\/\//.test(u) ? u : `http://${u}`)
@@ -150,7 +161,7 @@ const schools = directory.records.map((r) => {
     principal: r.Contact1_Name, phone: r.Telephone, email: r.Email, website: website(r.URL),
     opened: r.DateSchoolOpened?.slice(0, 4) ?? null,
     attainment: byId[r.School_Id] ?? null,
-    profile: profiles.schools[r.School_Id] ?? null,
+    profile: withOfficial(r.School_Id),
     nzqa: nzqa.schools[r.School_Id] ?? null, campus: campus.schools[r.School_Id] ?? null, teachers: teachers.schools[r.School_Id] ?? [],
     bands: bands[r.School_Id] ?? null,
     // 有新报告但档位还没人工提取：界面要说"待整理"，不能说"报告没写"

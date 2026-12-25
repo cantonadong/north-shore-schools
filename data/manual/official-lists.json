@@ -1,0 +1,212 @@
+{
+  "retrieved": "2026-12-25",
+  "pools": {
+    "title": "Sport NZ — Auckland aquatic facilities",
+    "url": "https://sportnz.org.nz/media/yyak0c55/auckland-aquatics-fpt-rst-validated-data.pdf",
+    "schools": {
+      "31": {
+        "type": "outdoor",
+        "quote": "Birkenhead College … Swimming pool (outdoor)"
+      },
+      "32": {
+        "type": "indoor",
+        "quote": "Northcote College … Swimming pool (indoor)"
+      },
+      "36": {
+        "type": "outdoor",
+        "quote": "Takapuna Grammar School … Swimming pool (outdoor)"
+      },
+      "38": {
+        "type": "outdoor",
+        "quote": "Westlake Girls' High School … Swimming pool (outdoor)"
+      },
+      "1221": {
+        "type": "outdoor",
+        "quote": "Bayswater school … Swimming pool (outdoor)"
+      },
+      "1226": {
+        "type": "outdoor",
+        "quote": "Belmont School (Auckland) … Swimming pool (outdoor)"
+      },
+      "1229": {
+        "type": "outdoor",
+        "quote": "Birkdale North School … Swimming pool (outdoor)"
+      },
+      "1230": {
+        "type": "outdoor",
+        "quote": "Birkdale Primary School … Swimming pool (outdoor)"
+      },
+      "1231": {
+        "type": "outdoor",
+        "quote": "Birkenhead School … Swimming pool (outdoor)"
+      },
+      "1237": {
+        "type": "outdoor",
+        "quote": "Browns Bay School … Swimming pool (outdoor)"
+      },
+      "1242": {
+        "type": "outdoor",
+        "quote": "Campbells Bay School … Swimming pool (outdoor)"
+      },
+      "1244": {
+        "type": "outdoor",
+        "quote": "Chelsea School … Swimming pool (outdoor)"
+      },
+      "1252": {
+        "type": "outdoor",
+        "quote": "Coatesville School … Swimming pool (outdoor)"
+      },
+      "1258": {
+        "type": "outdoor",
+        "quote": "Dairy Flat School … Swimming pool (outdoor)"
+      },
+      "1260": {
+        "type": "outdoor",
+        "quote": "Devonport Primary School … Swimming pool (outdoor)"
+      },
+      "1278": {
+        "type": "outdoor",
+        "quote": "Forrest Hill School … Swimming pool (outdoor)"
+      },
+      "1283": {
+        "type": "outdoor",
+        "quote": "Glamorgan School … Swimming pool (outdoor)"
+      },
+      "1296": {
+        "type": "outdoor",
+        "quote": "Glenfield Primary School … Swimming pool (outdoor)"
+      },
+      "1299": {
+        "type": "outdoor",
+        "quote": "Greenhithe School … Swimming pool (outdoor)"
+      },
+      "1304": {
+        "type": "outdoor",
+        "quote": "Hauraki School … Swimming pool (outdoor)"
+      },
+      "1314": {
+        "type": "outdoor",
+        "quote": "Hobsonville School … Swimming pool (outdoor)"
+      },
+      "1327": {
+        "type": "outdoor",
+        "quote": "Kauri Park School … Swimming pool (outdoor)"
+      },
+      "1361": {
+        "type": "outdoor",
+        "quote": "Marlborough School … Swimming pool (outdoor)"
+      },
+      "1375": {
+        "type": "outdoor",
+        "quote": "Milford School (Auckland) … Swimming pool (outdoor)"
+      },
+      "1387": {
+        "type": "outdoor",
+        "quote": "Murrays Bay School … Swimming pool (outdoor)"
+      },
+      "1395": {
+        "type": "indoor",
+        "quote": "Northcote Primary School … Swimming pool (indoor)"
+      },
+      "1433": {
+        "type": "outdoor",
+        "quote": "Ridgeview School … Swimming pool (outdoor)"
+      },
+      "1464": {
+        "type": "outdoor",
+        "quote": "Riverhead School … Swimming pool (outdoor)"
+      },
+      "1492": {
+        "type": "outdoor",
+        "quote": "St John's School (Mairangi Bay) … Swimming pool (outdoor)"
+      },
+      "1505": {
+        "type": "outdoor",
+        "quote": "St Mary's School (Northcote) … Swimming pool (outdoor)"
+      },
+      "1512": {
+        "type": "outdoor",
+        "quote": "Stanley Bay School … Swimming pool (outdoor)"
+      },
+      "1513": {
+        "type": "outdoor",
+        "quote": "Stanmore Bay School … Swimming pool (outdoor)"
+      },
+      "1516": {
+        "type": "outdoor",
+        "quote": "Sunnybrae Normal School … Swimming pool (outdoor)"
+      },
+      "1518": {
+        "type": "indoor",
+        "quote": "Sunnynook Primary school … Swimming pool (indoor)"
+      },
+      "1525": {
+        "type": "outdoor",
+        "quote": "Takapuna School … Swimming pool (outdoor)"
+      },
+      "1528": {
+        "type": "outdoor",
+        "quote": "Target Road School … Swimming pool (outdoor)"
+      },
+      "1538": {
+        "type": "outdoor",
+        "quote": "Torbay School … Swimming pool (outdoor)"
+      },
+      "1541": {
+        "type": "outdoor",
+        "quote": "Vauxhall School … Swimming pool (outdoor)"
+      },
+      "1552": {
+        "type": "outdoor",
+        "quote": "Wainui Primary School … Swimming pool (outdoor)"
+      },
+      "1556": {
+        "type": "outdoor",
+        "quote": "Wairau Valley Special School … Swimming pool (outdoor)"
+      },
+      "1571": {
+        "type": "outdoor",
+        "quote": "Whangaparaoa School (Auckland) … Swimming pool (outdoor)"
+      },
+      "1573": {
+        "type": "outdoor",
+        "quote": "Willow Park School … Swimming pool (outdoor)"
+      }
+    }
+  },
+  "freeLunch": {
+    "title": "Ministry of Education — schools in the Healthy School Lunches programme, 26 June 2026",
+    "url": "https://web-assets.education.govt.nz/s3fs-public/2026-06/List%20of%20schools%20in%20the%20Healthy%20School%20Lunches%20programme%2020260626.pdf?VersionId=odY2OrbVa10QfUZsKPzpDVUwU7BzsuOa",
+    "schools": {
+      "854": "Vanguard Military School External Secondary (Year 9-15)",
+      "1400": "Onepoto School External Contributing (Year 1-6)",
+      "1584": "TKKM o Te Raki Paewhenua External Composite (Year 1-15)"
+    }
+  },
+  "growth": {
+    "title": "Ministry of Education — school property projects funded by Budget 2025",
+    "url": "https://web-assets.education.govt.nz/s3fs-public/2025-08/School%20property%20growth%20projects.pdf?VersionId=ckB3Bl.c0mWhcafDehCGFmrLErz1.VOv",
+    "schools": {
+      "25": {
+        "rooms": 12,
+        "end": "2027Q1",
+        "quote": "Orewa College Auckland 12 Classrooms English Medium Classrooms Q1 2026 Q1 2027"
+      },
+      "28": {
+        "rooms": 10,
+        "end": "2027Q1",
+        "quote": "Rangitoto College Auckland 10 Classrooms English Medium Classrooms Q1 2026 Q1 2027"
+      },
+      "1396": {
+        "rooms": 8,
+        "end": "2026Q4",
+        "quote": "Northcross Intermediate Auckland 8 Classrooms English Medium Classrooms Q1 2026 Q4 2026"
+      },
+      "1572": {
+        "rooms": 6,
+        "end": "2026Q4",
+        "quote": "Whenuapai School Auckland 6 Classrooms English Medium Classrooms Q4 2025 Q4 2026"
+      }
+    }
+  }
+}
