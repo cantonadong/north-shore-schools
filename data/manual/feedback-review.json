@@ -1,0 +1,101 @@
+{
+ "note": "人工复核裁定。键 = sha1(学校ID|网站|年月|原文) 前 8 位，不含原文；merge.mjs 自动套用",
+ "records": {
+  "95ce2fa0": {
+   "drop": true,
+   "why": "joke"
+  },
+  "cd9cb7c8": {
+   "drop": true,
+   "why": "hearsay"
+  },
+  "4d08130e": {
+   "drop": true,
+   "why": "old-experience"
+  },
+  "da1311b5": {
+   "drop": true,
+   "why": "hearsay"
+  },
+  "67f42853": {
+   "drop": true,
+   "why": "not-about-school"
+  },
+  "8f10dee6": {
+   "drop": true,
+   "why": "promo"
+  },
+  "ce35f305": {
+   "drop": true,
+   "why": "joke"
+  },
+  "abf18698": {
+   "drop": true,
+   "why": "hearsay"
+  },
+  "15f1a797": {
+   "drop": true,
+   "why": "not-about-school"
+  },
+  "256d1e3d": {
+   "drop": true,
+   "why": "not-about-school"
+  },
+  "b9da6500": {
+   "drop": true,
+   "why": "not-about-school"
+  },
+  "34259e42": {
+   "drop": true,
+   "why": "not-about-school"
+  },
+  "285a207c": {
+   "drop": true,
+   "why": "not-about-school"
+  },
+  "2c599cf9": {
+   "drop": true,
+   "why": "not-about-school"
+  },
+  "feb608ca": {
+   "drop": true,
+   "why": "not-about-school"
+  },
+  "ecdbff0b": {
+   "drop": true,
+   "why": "not-about-school"
+  },
+  "2aa763fd": {
+   "drop": true,
+   "why": "not-about-school"
+  },
+  "7f4b50b0": {
+   "drop": true,
+   "why": "not-about-school"
+  },
+  "a649d17c": {
+   "drop": true,
+   "why": "promo"
+  },
+  "e30c1640": {
+   "drop": true,
+   "why": "promo"
+  },
+  "8593c1cd": {
+   "drop": true,
+   "why": "joke"
+  },
+  "0378b3fd": {
+   "drop": true,
+   "why": "joke"
+  },
+  "2c662161": {
+   "drop": true,
+   "why": "duplicate"
+  },
+  "2a834783": {
+   "sentiment": -1,
+   "why": "星级与文字明显相反"
+  }
+ }
+}

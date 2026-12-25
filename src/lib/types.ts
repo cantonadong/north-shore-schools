@@ -15,12 +15,16 @@ export type EroKey =
 export type EroLevel = 1 | 2 | 3 | 4
 export type SummaryKey = 'learners' | 'teaching' | 'curriculum' | 'improvement' | 'inclusion' | 'community'
 /** 网友反馈的主题；同一帖内每人每校只算一次，跨帖无法识别同一人 */
-export type ThemeKey = 'teaching' | 'academics' | 'support' | 'activities' | 'pastoral' | 'bullying' | 'behaviour' | 'communication' | 'leadership' | 'facilities' | 'fees' | 'pressure' | 'diversity'
+export type ThemeKey = 'teaching' | 'academics' | 'support' | 'activities' | 'pastoral' | 'bullying' | 'behaviour' | 'communication' | 'leadership' | 'facilities' | 'fees' | 'pressure' | 'diversity' | 'settling' | 'classroom' | 'community'
 export interface Feedback {
   n: number; pos: number; mixed: number; neg: number; from: string; to: string
   /** 每个主题 [正面条数, 负面条数] */
   themes: Partial<Record<ThemeKey, [number, number]>>
+  /** 按发布年份分开的条数，用于新近加权；all = [好评, 中评, 差评] */
+  years: Record<string, { all: [number, number, number]; themes: Partial<Record<ThemeKey, [number, number]>> }>
   sources: { site: string; n: number; urls: string[] }[]
+  /** 由 AI 根据这些评论概括，不是原话；评论太少的学校没有 */
+  gist: { zh: string; en: string } | null
 }
 export interface Point { year: number; value: number; source: string; url: string; cohort?: number }
 export interface School {

@@ -67,11 +67,15 @@ npm run data:build
 
 ## 10. 网友反馈（每年一次即可）
 仅供用户个人非商业使用。原文只留在 `data/cache/feedback/`（不进仓库），`data/manual/feedback.json` 只存主题、正负面和链接。
+只收 2024 年起发布的评价（`config.mjs` 的 `FEEDBACK_FROM`）。口碑分和关键词正负按年份加权：最新一年 1，每早一年减 0.15，最低 0.25（`metrics.ts` 的 `recency`）。
 1. 请用户把 CentBrowser 以 `--remote-debugging-port=9222 --restore-last-session` 重开，并登录小红书和 Reddit。
 2. `node scripts/collect-feedback.mjs reddit` 和 `... xhs`：并行读取，可断点续跑；要重新收集先移走旧的缓存文件。出现验证就停下，请用户处理，不要绕过。
 3. SchoolParrot：依次运行 `scripts/feedback/parrot.mjs`、`parrot-items.mjs`（参数都是 `data/cache/feedback`）。正负面用评论者打的星，AI 只标主题。
 4. `split.mjs` 分任务 → Codex 按 `docs/codex/11-feedback-tag.md` 归类 → `check.mjs` 抽查 → `review-prep.mjs` 盲审 → `review-merge.mjs` → `merge.mjs` 写入。
-5. 其他需要并行读网页的场合用 `tools/reader`（无头，可复用登录）。Reddit 拒绝无头访问，不要伪装。
+   之后每次只处理新帖：`split-new.mjs` → 两个模型互不看答案各归类一遍 → `compare.mjs`（只收一致的，其余看原文裁定）→ `merge.mjs`。SchoolParrot 的主题用 `parrot-agree.mjs` 核对两份。Facebook 公共主页用 `facebook.mjs`，天维网指定帖用 `skykiwi.mjs`。
+   合并后再审一遍全部新记录（打卡、广告、玩笑、转述），裁定写进 `data/manual/feedback-review.json`，合并时自动套用。
+5. “网友怎么说”：`merge.mjs` 会在工作目录写出 `gist-in.json`（含原文，不进仓库）。让 Claude 为满 4 条的学校各写两三句中英文概括，存进 `data/manual/feedback-gist.json`，`n` 填当时的评论条数；条数变了页面会自动隐藏旧概括，`data:build` 会列出要重写的学校。不引原话，不涉及个人，说法与人数相符。
+6. 其他需要并行读网页的场合用 `tools/reader`（无头，可复用登录）。Reddit 拒绝无头访问，不要伪装。
 
 ## 原则
 - 没有数据就留空。不估算、不插值、不凭记忆填。

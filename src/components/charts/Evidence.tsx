@@ -1,7 +1,7 @@
 import type {ReactNode} from 'react'
 import {dataset} from '../../lib/data'
 import {l,Quote,useI18n} from '../../lib/i18n'
-import {AUTHORITY_LABEL,BAND_KEYS,BAND_LABEL,BAND_RANGE,ERO_KEYS,ERO_LABEL,ERO_LEVEL_LABEL,GENDER_LABEL,inLevel,latest,levelOf,metricByKey,REPORT_LABEL,reportKind,sharedKeyOf,sharedLevel,smallCohort,tagsOf,THEME_KEYS,THEME_LABEL,STAGE_LABEL,SUMMARY_LABEL,type MetricKey} from '../../lib/metrics'
+import {AUTHORITY_LABEL,BAND_KEYS,BAND_LABEL,BAND_RANGE,ERO_KEYS,ERO_LABEL,ERO_LEVEL_LABEL,GENDER_LABEL,inLevel,latest,levelOf,metricByKey,RECENCY_TEXT,REPORT_LABEL,reportKind,sharedKeyOf,sharedLevel,smallCohort,tagsOf,THEME_KEYS,THEME_LABEL,STAGE_LABEL,SUMMARY_LABEL,type MetricKey} from '../../lib/metrics'
 import type {School,SummaryKey,BandKey,AttainmentKey,EroLevel} from '../../lib/types'
 import {FeedbackTags,SERIES} from '../shared'
 import {Bars} from './Bars'
@@ -107,10 +107,11 @@ export function Evidence({list,header}:{list:School[],header?:(s:School,i:number
         }))}
         {list.some(s=>s.feedback) && <>
           {section(t(l('网友反馈（匿名，未经核实）','Online feedback (anonymous, unverified)')))}
-          <tr><td colSpan={n} className="p-2 text-muted">{t(l('按公开网站上 2021 年以后的评论归纳，同一帖里每人每校只计一次，主题由 AI 标注。发言的人往往感受强烈，不代表多数家庭，也不影响“不推荐”的判断。','Summarised from comments posted on public sites since 2021, counted once per person per school within a thread, with themes labelled by AI. People who post tend to feel strongly. This does not represent most families and never affects the “not recommended” mark.'))}</td></tr>
+          <tr><td colSpan={n} className="p-2 text-muted">{t(l(`按公开网站上 2024 年起的评论归纳，同一帖里每人每校只计一次，主题由 AI 标注。算口碑分和判断关键词正负时，越新的评论权重越高（${RECENCY_TEXT}）；页面上的条数不加权。发言的人往往感受强烈，不代表多数家庭，也不影响“不推荐”的判断。`,`Summarised from comments posted on public sites since 2024, counted once per person per school within a thread, with themes labelled by AI. Newer comments weigh more in the feedback score and in whether a keyword is positive or negative (${RECENCY_TEXT}); the counts shown are unweighted. People who post tend to feel strongly. This does not represent most families and never affects the “not recommended” mark.`))}</td></tr>
+          {list.some(s=>s.feedback?.gist) && row(t(l('网友怎么说','What people say')),s=>s.feedback?.gist && t(s.feedback.gist),t(l('由 AI 根据这些评论概括，不是原话，也未经核实。','Summarised by AI from these comments. Not quotes, and unverified.')))}
           {metric('voice')}
           {row(t(l('评论','Comments')),s=>s.feedback && <>{t(l(`共 ${s.feedback.n} 条：好评 ${s.feedback.pos}，中评 ${s.feedback.mixed}，差评 ${s.feedback.neg}`,`${s.feedback.n} in total: ${s.feedback.pos} positive, ${s.feedback.mixed} mixed, ${s.feedback.neg} negative`))}<br/><small className="text-muted">{s.feedback.from} – {s.feedback.to}</small></>)}
-          {row(t(l('关键词','Keywords')),s=>tagsOf(s).length>0 ? <FeedbackTags school={s}/> : null,t(l('至少两条评论、且占该校评论一成以上说到，并且一边多于另一边时，才列为关键词。数字是评论条数。','A keyword needs at least two comments and a tenth of the school’s total, with more on that side than the other. Numbers are comments.')))}
+          {row(t(l('关键词','Keywords')),s=>tagsOf(s).length>0 ? <FeedbackTags school={s}/> : null,t(l('至少两条评论、且占该校评论一成以上说到，并且加权后一边多于另一边时，才列为关键词。数字是评论条数。','A keyword needs at least two comments and a tenth of the school’s total, with more weight on that side than the other. Numbers are comments.')))}
           {row(t(l('各主题正负条数','Themes, for and against')),s=>s.feedback && Object.keys(s.feedback.themes).length>0 ? <ul>{THEME_KEYS.filter(k=>s.feedback!.themes[k]).map(k=><li key={k} className="flex justify-between gap-2"><span>{t(THEME_LABEL[k].name)}</span><span className="tabular-nums whitespace-nowrap">+{s.feedback!.themes[k]![0]} / −{s.feedback!.themes[k]![1]}</span></li>)}</ul> : null)}
           {row(source,s=>s.feedback && <ul>{s.feedback.sources.map(x=><li key={x.site}>{x.site} · {x.n} {x.urls.slice(0,5).map((u,i)=><span key={u}><Link url={u} label={`${s.name}, ${x.site} ${i+1}`}>[{i+1}]</Link> </span>)}</li>)}</ul>)}
         </>}

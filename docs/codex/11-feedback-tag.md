@@ -12,15 +12,17 @@ Read every thread and comment yourself and judge the meaning. Do not classify wi
 - The search match in `schools` is only a hint. Decide from the text which school is meant. Common short names: Rangi/Rangitoto/朗伊托托, Long Bay/长湾, WBHS/西湖男校, WGHS/西湖女校, TGS/Takapuna Grammar, MBI/Murrays Bay Intermediate, TNIS/Takapuna Normal Intermediate, LBC/Long Bay College, KingsWay (Red Beach, not King's College or Kingsway elsewhere). If the school is unclear, make no record.
 - A reply such as "agreed" counts only when it is clear what it agrees with, and it adds a judgement.
 - No record for: questions, news facts, rankings or results reposted without the person's own opinion, house prices, zoning facts, jokes, comments on other schools.
+- No record for outings: playground, basketball-court, beach or scenery posts that only visit the school grounds, campus tours by people without a child there, and delegation or school-visit reports.
+- No record for someone who only passed by, or who repeats what others say without any link to the school.
 - No record for advertising: estate agents, tutoring or migration agencies, school marketing accounts, and posts that end with a sales contact or a course offer. This is common on Xiaohongshu, so be strict.
 - Nothing about an identifiable person (named or recognisable teacher or pupil) unless the rest of the comment stands without it.
 - Drop old experience: if the text says the time at school was before about 2015 ("in the 90s", "25 years ago"), make no record even though the comment is recent.
 - No record for: guesses from someone who says they do not know the school, objections to religion as such, or outrage at one news event without experience of the school.
-- 2021 or later only. For dates without a year (for example `11-20`) use 2026; `编辑于` dates count as given. A comment without a date takes the thread's date.
+- 2024 or later only. For dates without a year (for example `11-20`) use 2026; `编辑于` dates count as given. A comment without a date takes the thread's date.
 
 ## Fields
 - `sentiment`: 1 overall positive, 0 mixed, -1 negative. Judge the person's words about the school, not the topic.
-- `themes`, only when clearly said; 1 positive, -1 negative: teaching, academics, support (struggling or special-needs pupils), activities (sport, arts, clubs), pastoral (care, belonging), bullying (-1 reported or badly handled; 1 absent or well handled), behaviour (discipline, vaping), communication (with families), leadership, facilities, fees, pressure (-1 too much), diversity (racism or inclusion). `{}` is fine.
+- `themes`, only when clearly said; 1 positive, -1 negative: teaching, academics, support (struggling or special-needs pupils), activities (sport, arts, clubs), pastoral (care, belonging), bullying (-1 reported or badly handled; 1 absent or well handled), behaviour (discipline, vaping), communication (with families), leadership, facilities, fees, pressure (-1 too much), diversity (racism or inclusion), settling (how newcomers, migrants and pupils new to English settle in, ESOL help), classroom (class size, composite classes, open-plan rooms), community (parents, PTA, neighbourhood feel). `{}` is fine.
 
 Precision matters more than quantity: when unsure, leave it out.
 Before finishing, re-read 10 random records against the text and fix systematic errors. Check that the JSON parses and `threadsRead` has every key.

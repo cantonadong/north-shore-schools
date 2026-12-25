@@ -6,6 +6,9 @@ import { fileURLToPath } from 'node:url'
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 export const path = (...p) => join(ROOT, ...p)
 
+/** 网友反馈只收这一年及以后发布的 */
+export const FEEDBACK_FROM = 2024
+
 export const DIRECTORY_RESOURCE = '4b292323-9fcc-41f8-814b-3c7b19cf14b3'
 
 const BOARDS = ['Devonport-Takapuna', 'Kaipātiki', 'Upper Harbour', 'Hibiscus and Bays']

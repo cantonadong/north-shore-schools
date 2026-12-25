@@ -2,7 +2,7 @@
 import {readFileSync as r,writeFileSync as w,mkdirSync} from 'node:fs'
 const S=process.argv[2]
 const f='docs/codex/11-feedback-tag.md';let t=r(f,'utf8').replaceAll('\r\n','\n')
-const a='- 2021 or later only.'
+const a='- 2024 or later only.'
 if(!t.includes('Drop old experience'))t=t.replace(a,"- Drop old experience: if the text says the time at school was before about 2015 (\"in the 90s\", \"25 years ago\"), make no record even though the comment is recent.\n- No record for: guesses from someone who says they do not know the school, objections to religion as such, or outrage at one news event without experience of the school.\n"+a)
 if(!t.includes('# Second pass'))t+=`
 # Second pass (independent review)

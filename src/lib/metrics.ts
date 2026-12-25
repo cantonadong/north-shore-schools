@@ -1,7 +1,7 @@
 // 所有指标、标签与评分口径。UI 只从这里取，不自行计算。
 import { schools } from './data'
 import { type L, type Lang, l } from './i18n'
-import type { Area, AttainmentKey, Band, BandKey, District, EroKey, EroLevel, Level, School, Stage, SummaryKey, ThemeKey } from './types'
+import type { Area, AttainmentKey, Band, BandKey, District, EroKey, EroLevel, Feedback, Level, School, Stage, SummaryKey, ThemeKey } from './types'
 
 export const LEVEL_LABEL: Record<Level, L> = { primary: l('小学', 'Primary'), intermediate: l('初中', 'Intermediate'), secondary: l('高中', 'Secondary'), specialist: l('特教', 'Specialist') }
 export const levelOf = (s: School): Level => (s.stage === 'composite' ? 'secondary' : s.stage)
@@ -156,8 +156,18 @@ export const THEME_LABEL: Record<ThemeKey, { name: L; pos: L; neg: L }> = {
   fees: { name: l('费用', 'Costs'), pos: l('费用合理', 'Fair costs'), neg: l('费用偏高', 'High costs') },
   pressure: { name: l('学习压力', 'Pressure'), pos: l('压力适中', 'Manageable workload'), neg: l('压力大', 'High pressure') },
   diversity: { name: l('多元与包容', 'Inclusion'), pos: l('多元包容', 'Inclusive'), neg: l('有人反映歧视', 'Discrimination reported') },
+  settling: { name: l('新生适应与英语支持', 'Settling in and English support'), pos: l('插班适应好', 'Newcomers settle well'), neg: l('插班适应难', 'Hard for newcomers') },
+  classroom: { name: l('班级与教室', 'Class set-up'), pos: l('班级安排受好评', 'Class set-up praised'), neg: l('班级安排受差评', 'Class set-up criticised') },
+  community: { name: l('家长社区', 'Parent community'), pos: l('家长社区好', 'Strong community'), neg: l('家长社区受差评', 'Community criticised') },
 }
 export const THEME_KEYS = Object.keys(THEME_LABEL) as ThemeKey[]
+const newest = Math.max(0, ...schools.flatMap((s) => Object.keys(s.feedback?.years ?? {}).map(Number)))
+/** 评论的新近权重：最新一年 1，每早一年减 0.15，最低 0.25（用户指定：2026 年 1、2025 年 0.85、2024 年 0.7） */
+export const recency = (year: number) => Math.max(0.25, Math.round(100 - 15 * (newest - year)) / 100)
+/** 页面说明用，如 "2026 × 1, 2025 × 0.85" */
+export const RECENCY_TEXT = [0, 1, 2].map((i) => `${newest - i} × ${recency(newest - i)}`).join(', ')
+const weighted = (s: School, pick: (y: Feedback['years'][string]) => number) =>
+  Object.entries(s.feedback?.years ?? {}).reduce((a, [y, v]) => a + recency(+y) * pick(v), 0)
 /** 至少两条评论、且占该校评论一成以上说到同一点，才显示成标签 */
 export const MIN_MENTIONS = 2
 const MIN_SHARE = 0.1
@@ -168,26 +178,29 @@ export type TagKey = ThemeKey | `-${ThemeKey}`
 export const TAG_KEYS: TagKey[] = [...THEME_KEYS, ...THEME_KEYS.map((k) => `-${k}` as const)]
 export const tagLabel = (k: TagKey): L => (k[0] === '-' ? THEME_LABEL[k.slice(1) as ThemeKey].neg : THEME_LABEL[k as ThemeKey].pos)
 const tagged = new WeakMap<School, { key: TagKey; count: number }[]>()
-/** 一个主题正负两边都有人说时，只在一边明显更多（多于另一边）时打标签；按条数从多到少 */
+/** 一个主题正负两边都有人说时，只在按年份加权后更多的一边打标签；显示真实条数，从多到少 */
 export function tagsOf(s: School) {
   const known = tagged.get(s)
   if (known) return known
   const out = THEME_KEYS.flatMap((k): { key: TagKey; count: number }[] => {
     const [pos, neg] = s.feedback?.themes[k] ?? [0, 0]
     const least = Math.max(MIN_MENTIONS, MIN_SHARE * (s.feedback?.n ?? 0))
-    if (pos >= least && pos > neg) return [{ key: k, count: pos }]
-    return neg >= least && neg > pos ? [{ key: `-${k}`, count: neg }] : []
+    const lean = weighted(s, (y) => (y.themes[k]?.[0] ?? 0) - (y.themes[k]?.[1] ?? 0))
+    if (pos >= least && lean > 0) return [{ key: k, count: pos }]
+    return neg >= least && lean < 0 ? [{ key: `-${k}`, count: neg }] : []
   }).sort((a, b) => b.count - a.count)
   tagged.set(s, out)
   return out
 }
-const heard = schools.reduce((a, s) => ({ n: a.n + (s.feedback?.n ?? 0), good: a.good + (s.feedback ? s.feedback.pos + s.feedback.mixed / 2 : 0) }), { n: 0, good: 0 })
-/** 全部学校评论的平均好评度（0–100）；中评算一半 */
+const mass = (s: School) => weighted(s, (y) => y.all[0] + y.all[1] + y.all[2])
+const good = (s: School) => weighted(s, (y) => y.all[0] + y.all[1] / 2)
+const heard = schools.reduce((a, s) => ({ n: a.n + mass(s), good: a.good + good(s) }), { n: 0, good: 0 })
+/** 全部学校评论的平均好评度（0–100），按年份加权；中评算一半 */
 export const VOICE_MEAN = heard.n ? (100 * heard.good) / heard.n : 50
 /** 相当于先给每所学校加上这么多条"平均评论"，评论越少越靠近平均 */
 const VOICE_PRIOR = 10
 export const voice = (s: School) =>
-  s.feedback && s.feedback.n >= MIN_REVIEWS ? (100 * (s.feedback.pos + s.feedback.mixed / 2) + VOICE_PRIOR * VOICE_MEAN) / (s.feedback.n + VOICE_PRIOR) : null
+  s.feedback && s.feedback.n >= MIN_REVIEWS ? (100 * good(s) + VOICE_PRIOR * VOICE_MEAN) / (mass(s) + VOICE_PRIOR) : null
 
 export function fitLine(pts: [number, number][]) {
   const n = pts.length

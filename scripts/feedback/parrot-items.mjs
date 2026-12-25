@@ -1,4 +1,5 @@
 // 第 2 步：拆成单条评论并准备归类任务 tag-p1、tag-p2
+import {FEEDBACK_FROM} from '../config.mjs'
 import {readFileSync as r,writeFileSync as w,mkdirSync} from 'node:fs'
 const S=process.argv[2]
 const d=JSON.parse(r(S+'/parrot/raw.json','utf8'))
@@ -18,7 +19,7 @@ for(const [id,x] of Object.entries(d)){
     let body=x.text.slice(k.index+k[0].length,end).split(/\| Like\b/)[0].replace(/\s*\|\s*/g,' / ').trim()
     roles[k[1]]=(roles[k[1]]??0)+1
     const dt=new Date(k[3]+' UTC').toISOString().slice(0,10)
-    if(+dt.slice(0,4)<2021)return
+    if(+dt.slice(0,4)<FEEDBACK_FROM)return
     items.push({key:`p${id}-${i}`,schoolId:+id,school:x.name,site:'schoolparrot.co.nz',url:x.url,date:dt.slice(0,7),role:k[1],stars:+k[2],text:body.slice(0,1800)})
   })
 }
